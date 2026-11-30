@@ -356,4 +356,41 @@ describe('chat du salon', () => {
     await host.socket.emitWithAck('room:mute', { id: bobId, muted: false });
     expect(await bob.emitWithAck('chat:send', { text: 'merci' })).toEqual({ ok: true });
   });
+
+  it('enchaîne trois parties d’affilée dans le même salon (Rejouer, puis Retour au salon)', async () => {
+    const { host, bob } = await twoPlayers();
+    const answerOf = (s: AnyAck) =>
+      s.question.prompt.includes('Australie') ? 'Canberra' : 'Seine';
+    const playToPodium = async () => {
+      for (let round = 1; round <= 2; round++) {
+        const q = await waitGame(bob, (s) => s.phase === 'question' && s.round === round);
+        for (const socket of [host.socket, bob]) {
+          const res: AnyAck = await socket.emitWithAck('game:answer', { text: answerOf(q) });
+          expect(res).toMatchObject({ ok: true, result: 'correct' });
+        }
+      }
+      return waitGame(host.socket, (s) => s.phase === 'podium');
+    };
+
+    let started = playToPodium();
+    expect(await host.socket.emitWithAck('game:start', {})).toEqual({ ok: true });
+    expect((await started).leaderboard).toHaveLength(2);
+
+    // Deuxième partie avec « Rejouer » depuis le podium.
+    started = playToPodium();
+    expect(await host.socket.emitWithAck('game:restart', {})).toEqual({ ok: true });
+    await started;
+
+    // Troisième partie, encore « Rejouer » : le bouton doit marcher à chaque fois.
+    started = playToPodium();
+    expect(await host.socket.emitWithAck('game:restart', {})).toEqual({ ok: true });
+    const third = await started;
+    expect(third.leaderboard.every((l: AnyAck) => l.score > 0)).toBe(true);
+
+    // Puis retour au salon et nouvelle partie lancée normalement.
+    expect(await host.socket.emitWithAck('game:lobby', {})).toEqual({ ok: true });
+    started = playToPodium();
+    expect(await host.socket.emitWithAck('game:start', {})).toEqual({ ok: true });
+    await started;
+  });
 });
