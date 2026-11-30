@@ -147,6 +147,113 @@
       "prompt": "Quelle tarte toute simple, garnie de sucre et de crème, est une spécialité ardennaise ?",
       "answers": ["Tarte au sucre", "Galette au sucre"],
       "source": "https://fr.wikipedia.org/wiki/Tarte_au_sucre"
+    },
+    {
+      "id": "ard2-001",
+      "difficulty": 2,
+      "prompt": "Dans quelle ville de la Marne se trouve la cathédrale du sacre des rois de France ?",
+      "answers": ["Reims"],
+      "source": "https://fr.wikipedia.org/wiki/Cath%C3%A9drale_Notre-Dame_de_Reims"
+    },
+    {
+      "id": "ard2-002",
+      "difficulty": 2,
+      "prompt": "Quelle ville est la préfecture de l'Aube ?",
+      "answers": ["Troyes"],
+      "source": "https://fr.wikipedia.org/wiki/Aube_%28d%C3%A9partement%29"
+    },
+    {
+      "id": "ard2-003",
+      "difficulty": 2,
+      "prompt": "Quelle ville est la préfecture de la Marne ?",
+      "answers": ["Châlons-en-Champagne", "Chalons en Champagne", "Châlons"],
+      "reject": ["Reims"],
+      "source": "https://fr.wikipedia.org/wiki/Marne_%28d%C3%A9partement%29"
+    },
+    {
+      "id": "ard2-004",
+      "difficulty": 3,
+      "prompt": "Quel est le numéro du département de l'Aube ?",
+      "answers": ["10"],
+      "source": "https://fr.wikipedia.org/wiki/Aube_%28d%C3%A9partement%29"
+    },
+    {
+      "id": "ard2-005",
+      "difficulty": 2,
+      "prompt": "Quel biscuit rose est une spécialité de Reims ?",
+      "answers": ["Biscuit rose de Reims", "Biscuit rose"],
+      "source": "https://fr.wikipedia.org/wiki/Biscuit_rose_de_Reims"
+    },
+    {
+      "id": "ard2-006",
+      "difficulty": 3,
+      "prompt": "Quel écrivain, ami de Rimbaud, a été son compagnon tumultueux ?",
+      "answers": ["Paul Verlaine", "Verlaine"],
+      "lastNameOk": true,
+      "source": "https://fr.wikipedia.org/wiki/Paul_Verlaine"
+    },
+    {
+      "id": "ard2-007",
+      "difficulty": 2,
+      "prompt": "Quel fleuve prend sa source sur le plateau de Langres et traverse les Ardennes avant la Belgique ?",
+      "answers": ["Meuse", "La Meuse"],
+      "source": "https://fr.wikipedia.org/wiki/Meuse_%28fleuve%29"
+    },
+    {
+      "id": "ard2-008",
+      "difficulty": 3,
+      "prompt": "Comment s'appelle le musée de Charleville-Mézières consacré au poète né dans la ville ?",
+      "answers": ["Musée Arthur Rimbaud", "Musée Rimbaud"],
+      "source": "https://fr.wikipedia.org/wiki/Mus%C3%A9e_Arthur-Rimbaud"
+    },
+    {
+      "id": "ard2-009",
+      "difficulty": 2,
+      "prompt": "Quelle ville de l'Aube est connue pour son andouillette ?",
+      "answers": ["Troyes"],
+      "source": "https://fr.wikipedia.org/wiki/Andouillette_de_Troyes"
+    },
+    {
+      "id": "ard2-010",
+      "difficulty": 3,
+      "prompt": "Quel fromage de l'Aube a la forme d'un cylindre à croûte fleurie et porte le nom d'un village ?",
+      "answers": ["Chaource"],
+      "source": "https://fr.wikipedia.org/wiki/Chaource_%28fromage%29"
+    },
+    {
+      "id": "ard2-011",
+      "difficulty": 2,
+      "prompt": "Quelle célèbre maison de champagne a son siège à Épernay et un moine comme cuvée de prestige ?",
+      "answers": ["Moët & Chandon", "Moet et Chandon", "Moët et Chandon", "Moët"],
+      "source": "https://fr.wikipedia.org/wiki/Mo%C3%ABt_%26_Chandon"
+    },
+    {
+      "id": "ard2-012",
+      "difficulty": 3,
+      "prompt": "Quelle forêt couvre une grande partie des Ardennes françaises et belges ?",
+      "answers": ["Forêt d'Ardenne", "Ardenne", "Forêt des Ardennes"],
+      "source": "https://fr.wikipedia.org/wiki/Ardenne"
+    },
+    {
+      "id": "ard2-013",
+      "difficulty": 3,
+      "prompt": "Quel club de football de Sedan évoluait en Ligue 1 dans les années 2000 ?",
+      "answers": ["CS Sedan Ardennes", "Sedan", "CSSA"],
+      "source": "https://fr.wikipedia.org/wiki/Club_sportif_Sedan_Ardennes"
+    },
+    {
+      "id": "ard2-014",
+      "difficulty": 2,
+      "prompt": "Dans quelle ville se trouve le château fort de Sedan ?",
+      "answers": ["Sedan"],
+      "source": "https://fr.wikipedia.org/wiki/Ch%C3%A2teau_de_Sedan"
+    },
+    {
+      "id": "ard2-015",
+      "difficulty": 3,
+      "prompt": "Comment s'appelle le cheval magique qui portait les quatre fils Aymon, légende des Ardennes ?",
+      "answers": ["Bayard", "Cheval Bayard"],
+      "source": "https://fr.wikipedia.org/wiki/Bayard_%28cheval%29"
     }
   ]
 }

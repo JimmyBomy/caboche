@@ -121,6 +121,127 @@
       "prompt": "Quel poisson remonte les rivières pour se reproduire là où il est né ?",
       "answers": ["Saumon", "Le saumon"],
       "source": "https://fr.wikipedia.org/wiki/Saumon"
+    },
+    {
+      "id": "ani2-001",
+      "difficulty": 1,
+      "prompt": "Quel animal est surnommé le roi de la jungle ?",
+      "answers": ["Lion", "Le lion"],
+      "source": "https://fr.wikipedia.org/wiki/Lion"
+    },
+    {
+      "id": "ani2-002",
+      "difficulty": 1,
+      "prompt": "Quel est le plus grand animal terrestre ?",
+      "answers": ["Éléphant", "Elephant", "Éléphant d'Afrique"],
+      "reject": ["Girafe"],
+      "source": "https://fr.wikipedia.org/wiki/%C3%89l%C3%A9phant_d%27Afrique"
+    },
+    {
+      "id": "ani2-003",
+      "difficulty": 1,
+      "prompt": "Quel est l'animal le plus grand en hauteur ?",
+      "answers": ["Girafe"],
+      "source": "https://fr.wikipedia.org/wiki/Girafe"
+    },
+    {
+      "id": "ani2-004",
+      "difficulty": 2,
+      "prompt": "Combien de pattes a un insecte ?",
+      "answers": ["6", "six"],
+      "source": "https://fr.wikipedia.org/wiki/Insecte"
+    },
+    {
+      "id": "ani2-005",
+      "difficulty": 2,
+      "prompt": "Quel oiseau est le symbole de la France ?",
+      "answers": ["Coq", "Le coq", "Coq gaulois"],
+      "source": "https://fr.wikipedia.org/wiki/Coq_gaulois"
+    },
+    {
+      "id": "ani2-006",
+      "difficulty": 2,
+      "prompt": "Quel animal marin a huit bras ?",
+      "answers": ["Pieuvre", "Poulpe"],
+      "source": "https://fr.wikipedia.org/wiki/Poulpe"
+    },
+    {
+      "id": "ani2-007",
+      "difficulty": 2,
+      "prompt": "Comment appelle-t-on le petit du cheval ?",
+      "answers": ["Poulain"],
+      "source": "https://fr.wikipedia.org/wiki/Poulain"
+    },
+    {
+      "id": "ani2-008",
+      "difficulty": 2,
+      "prompt": "Quel animal est le meilleur ami de l'homme selon l'expression ?",
+      "answers": ["Chien", "Le chien"],
+      "source": "https://fr.wikipedia.org/wiki/Chien"
+    },
+    {
+      "id": "ani2-009",
+      "difficulty": 2,
+      "prompt": "Quel oiseau nocturne a de grands yeux et tourne la tête très loin ?",
+      "answers": ["Hibou", "Chouette"],
+      "source": "https://fr.wikipedia.org/wiki/Strigiformes"
+    },
+    {
+      "id": "ani2-010",
+      "difficulty": 2,
+      "prompt": "Quel mammifère construit des barrages sur les rivières ?",
+      "answers": ["Castor"],
+      "source": "https://fr.wikipedia.org/wiki/Castor"
+    },
+    {
+      "id": "ani2-011",
+      "difficulty": 3,
+      "prompt": "Quel est l'oiseau le plus rapide en piqué ?",
+      "answers": ["Faucon pèlerin", "Faucon"],
+      "source": "https://fr.wikipedia.org/wiki/Faucon_p%C3%A8lerin"
+    },
+    {
+      "id": "ani2-012",
+      "difficulty": 2,
+      "prompt": "Quel animal australien porte son petit dans une poche, et mange de l'eucalyptus ?",
+      "answers": ["Koala"],
+      "reject": ["Kangourou"],
+      "source": "https://fr.wikipedia.org/wiki/Koala"
+    },
+    {
+      "id": "ani2-013",
+      "difficulty": 2,
+      "prompt": "Quel reptile peut vivre plus de 100 ans, avec une carapace ?",
+      "answers": ["Tortue", "Tortue géante"],
+      "source": "https://fr.wikipedia.org/wiki/Tortue"
+    },
+    {
+      "id": "ani2-014",
+      "difficulty": 3,
+      "prompt": "Comment appelle-t-on la femelle du sanglier ?",
+      "answers": ["Laie"],
+      "source": "https://fr.wikipedia.org/wiki/Sanglier"
+    },
+    {
+      "id": "ani2-015",
+      "difficulty": 2,
+      "prompt": "Quel poisson a un long nez en forme d'épée ?",
+      "answers": ["Espadon"],
+      "source": "https://fr.wikipedia.org/wiki/Espadon"
+    },
+    {
+      "id": "ani2-016",
+      "difficulty": 2,
+      "prompt": "Quel mammifère marin est connu pour son intelligence et ses sifflements ?",
+      "answers": ["Dauphin"],
+      "source": "https://fr.wikipedia.org/wiki/Dauphin"
+    },
+    {
+      "id": "ani2-017",
+      "difficulty": 3,
+      "prompt": "Quel animal produit la soie ?",
+      "answers": ["Ver à soie", "Bombyx", "Chenille du bombyx"],
+      "source": "https://fr.wikipedia.org/wiki/Bombyx_du_m%C3%BBrier"
     }
   ]
 }

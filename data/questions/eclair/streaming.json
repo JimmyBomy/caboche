@@ -98,6 +98,48 @@
       "prompt": "Quel logiciel libre est le plus utilisé par les streamers pour diffuser en direct ?",
       "answers": ["OBS", "OBS Studio"],
       "source": "https://fr.wikipedia.org/wiki/OBS_Studio"
+    },
+    {
+      "id": "str2-001",
+      "difficulty": 2,
+      "prompt": "Comment appelle-t-on un abonnement payant à une chaîne Twitch ?",
+      "answers": ["Sub", "Abonnement", "Subscription"],
+      "source": "https://fr.wikipedia.org/wiki/Twitch"
+    },
+    {
+      "id": "str2-002",
+      "difficulty": 2,
+      "prompt": "Quelle monnaie virtuelle de Twitch sert à encourager un streamer ?",
+      "answers": ["Bits", "Bit"],
+      "source": "https://fr.wikipedia.org/wiki/Twitch"
+    },
+    {
+      "id": "str2-003",
+      "difficulty": 2,
+      "prompt": "Quel événement de boxe entre youtubeurs et streamers espagnols organise Ibai ?",
+      "answers": ["La Velada del Año", "La Velada", "Velada"],
+      "source": "https://fr.wikipedia.org/wiki/La_Velada_del_A%C3%B1o"
+    },
+    {
+      "id": "str2-004",
+      "difficulty": 2,
+      "prompt": "Quelle plateforme de live concurrente de Twitch a signé de gros streamers en 2023 ?",
+      "answers": ["Kick"],
+      "source": "https://fr.wikipedia.org/wiki/Kick_%28service%29"
+    },
+    {
+      "id": "str2-005",
+      "difficulty": 2,
+      "prompt": "Quel streamer français a fondé l'équipe d'esport Karmine Corp avec Prime ?",
+      "answers": ["Kameto"],
+      "source": "https://fr.wikipedia.org/wiki/Karmine_Corp"
+    },
+    {
+      "id": "str2-006",
+      "difficulty": 3,
+      "prompt": "Quel streamer français est connu pour le « Popcorn » sur Twitch ?",
+      "answers": ["Domingo"],
+      "source": "https://fr.wikipedia.org/wiki/Domingo_%28vid%C3%A9aste%29"
     }
   ]
 }

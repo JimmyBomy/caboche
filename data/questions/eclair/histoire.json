@@ -176,6 +176,184 @@
       "prompt": "En quelle année la France a-t-elle adopté l'euro en pièces et billets ?",
       "answers": ["2002"],
       "source": "https://fr.wikipedia.org/wiki/Euro"
+    },
+    {
+      "id": "his2-001",
+      "difficulty": 2,
+      "prompt": "Quel roi de France a été guillotiné en 1793 ?",
+      "answers": ["Louis XVI", "Louis 16"],
+      "reject": ["Louis XIV", "Louis XV"],
+      "source": "https://fr.wikipedia.org/wiki/Louis_XVI"
+    },
+    {
+      "id": "his2-002",
+      "difficulty": 2,
+      "prompt": "En quelle année a pris fin la Seconde Guerre mondiale ?",
+      "answers": ["1945"],
+      "source": "https://fr.wikipedia.org/wiki/Seconde_Guerre_mondiale"
+    },
+    {
+      "id": "his2-003",
+      "difficulty": 1,
+      "prompt": "En quelle année a commencé la Seconde Guerre mondiale ?",
+      "answers": ["1939"],
+      "source": "https://fr.wikipedia.org/wiki/Seconde_Guerre_mondiale"
+    },
+    {
+      "id": "his2-004",
+      "difficulty": 2,
+      "prompt": "Quel général carthaginois a traversé les Alpes avec des éléphants ?",
+      "answers": ["Hannibal", "Hannibal Barca"],
+      "source": "https://fr.wikipedia.org/wiki/Hannibal_Barca"
+    },
+    {
+      "id": "his2-005",
+      "difficulty": 2,
+      "prompt": "Quel chef gaulois a été vaincu par Jules César à Alésia ?",
+      "answers": ["Vercingétorix", "Vercingetorix"],
+      "source": "https://fr.wikipedia.org/wiki/Vercing%C3%A9torix"
+    },
+    {
+      "id": "his2-006",
+      "difficulty": 2,
+      "prompt": "Quel navigateur portugais a mené la première expédition autour du monde ?",
+      "answers": ["Magellan", "Fernand de Magellan"],
+      "fact": "Magellan est mort pendant le voyage, aux Philippines.",
+      "source": "https://fr.wikipedia.org/wiki/Fernand_de_Magellan"
+    },
+    {
+      "id": "his2-007",
+      "difficulty": 3,
+      "prompt": "Quel président américain a été assassiné à Dallas en 1963 ?",
+      "answers": ["John F. Kennedy", "Kennedy", "JFK"],
+      "source": "https://fr.wikipedia.org/wiki/John_Fitzgerald_Kennedy"
+    },
+    {
+      "id": "his2-008",
+      "difficulty": 2,
+      "prompt": "Quel leader sud-africain a passé 27 ans en prison avant de devenir président ?",
+      "answers": ["Nelson Mandela", "Mandela"],
+      "lastNameOk": true,
+      "source": "https://fr.wikipedia.org/wiki/Nelson_Mandela"
+    },
+    {
+      "id": "his2-009",
+      "difficulty": 3,
+      "prompt": "En quelle année a été votée l'abolition de la peine de mort en France ?",
+      "answers": ["1981"],
+      "source": "https://fr.wikipedia.org/wiki/Abolition_de_la_peine_de_mort_en_France"
+    },
+    {
+      "id": "his2-010",
+      "difficulty": 2,
+      "prompt": "Quel mur séparait Berlin-Est et Berlin-Ouest ?",
+      "answers": ["Mur de Berlin", "Le mur de Berlin"],
+      "source": "https://fr.wikipedia.org/wiki/Mur_de_Berlin"
+    },
+    {
+      "id": "his2-011",
+      "difficulty": 3,
+      "prompt": "Quel est le nom de la tapisserie qui raconte la conquête de l'Angleterre en 1066 ?",
+      "answers": ["Tapisserie de Bayeux", "Bayeux"],
+      "source": "https://fr.wikipedia.org/wiki/Tapisserie_de_Bayeux"
+    },
+    {
+      "id": "his2-012",
+      "difficulty": 2,
+      "prompt": "Quel empereur a été couronné à Notre-Dame de Paris en 1804 ?",
+      "answers": ["Napoléon", "Napoléon Ier", "Napoléon Bonaparte"],
+      "source": "https://fr.wikipedia.org/wiki/Sacre_de_Napol%C3%A9on"
+    },
+    {
+      "id": "his2-013",
+      "difficulty": 2,
+      "prompt": "Quel scientifique a été jugé par l'Inquisition pour avoir défendu que la Terre tourne autour du Soleil ?",
+      "answers": ["Galilée", "Galilee", "Galileo"],
+      "source": "https://fr.wikipedia.org/wiki/Galil%C3%A9e_%28savant%29"
+    },
+    {
+      "id": "his2-014",
+      "difficulty": 2,
+      "prompt": "Quelle civilisation a construit Machu Picchu ?",
+      "answers": ["Incas", "Inca", "Les Incas"],
+      "reject": ["Aztèques", "Mayas"],
+      "source": "https://fr.wikipedia.org/wiki/Machu_Picchu"
+    },
+    {
+      "id": "his2-015",
+      "difficulty": 3,
+      "prompt": "Quel roi a fait construire le château de Chambord ?",
+      "answers": ["François Ier", "François 1er", "François 1"],
+      "source": "https://fr.wikipedia.org/wiki/Ch%C3%A2teau_de_Chambord"
+    },
+    {
+      "id": "his2-016",
+      "difficulty": 1,
+      "prompt": "Quel peuple antique a construit les pyramides de Gizeh ?",
+      "answers": ["Égyptiens", "Egyptiens", "Les Égyptiens"],
+      "source": "https://fr.wikipedia.org/wiki/Pyramides_de_Gizeh"
+    },
+    {
+      "id": "his2-017",
+      "difficulty": 3,
+      "prompt": "Quel est le nom du premier homme à avoir voyagé dans l'espace en 1961 ?",
+      "answers": ["Youri Gagarine", "Gagarine", "Iouri Gagarine"],
+      "reject": ["Neil Armstrong", "Armstrong"],
+      "lastNameOk": true,
+      "source": "https://fr.wikipedia.org/wiki/Youri_Gagarine"
+    },
+    {
+      "id": "his2-018",
+      "difficulty": 2,
+      "prompt": "Qui a été le premier homme à marcher sur la Lune ?",
+      "answers": ["Neil Armstrong", "Armstrong"],
+      "reject": ["Buzz Aldrin", "Aldrin"],
+      "lastNameOk": true,
+      "source": "https://fr.wikipedia.org/wiki/Neil_Armstrong"
+    },
+    {
+      "id": "his2-019",
+      "difficulty": 3,
+      "prompt": "Quelle ville a été ensevelie par l'éruption du Vésuve en 79 ?",
+      "answers": ["Pompéi", "Pompei"],
+      "source": "https://fr.wikipedia.org/wiki/Pomp%C3%A9i"
+    },
+    {
+      "id": "his2-020",
+      "difficulty": 2,
+      "prompt": "Quel personnage est surnommé « le Petit Caporal » ?",
+      "answers": ["Napoléon", "Napoléon Bonaparte", "Bonaparte"],
+      "source": "https://fr.wikipedia.org/wiki/Napol%C3%A9on_Ier"
+    },
+    {
+      "id": "his2-021",
+      "difficulty": 3,
+      "prompt": "Quelle guerre a opposé la France et l'Angleterre de 1337 à 1453 ?",
+      "answers": ["Guerre de Cent Ans", "Cent Ans"],
+      "source": "https://fr.wikipedia.org/wiki/Guerre_de_Cent_Ans"
+    },
+    {
+      "id": "his2-022",
+      "difficulty": 2,
+      "prompt": "En quelle année a eu lieu la chute de Constantinople ?",
+      "answers": ["1453"],
+      "source": "https://fr.wikipedia.org/wiki/Chute_de_Constantinople"
+    },
+    {
+      "id": "his2-023",
+      "difficulty": 2,
+      "prompt": "Quel mouvement de mai 1968 a secoué la France ?",
+      "answers": ["Mai 68", "Mai 1968"],
+      "source": "https://fr.wikipedia.org/wiki/Mai_68"
+    },
+    {
+      "id": "his2-024",
+      "difficulty": 3,
+      "prompt": "Quel président de la République a fait construire le Centre Pompidou ? Donne son nom.",
+      "answers": ["Georges Pompidou", "Pompidou"],
+      "lastNameOk": true,
+      "fact": "Il a été inauguré en 1977, après sa mort.",
+      "source": "https://fr.wikipedia.org/wiki/Centre_Pompidou"
     }
   ]
 }

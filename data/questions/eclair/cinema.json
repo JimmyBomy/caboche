@@ -173,6 +173,166 @@
       "prompt": "Quel film de Bong Joon-ho a reçu la Palme d'or 2019 puis l'Oscar du meilleur film ?",
       "answers": ["Parasite"],
       "source": "https://fr.wikipedia.org/wiki/Parasite_%28film%2C_2019%29"
+    },
+    {
+      "id": "cin2-001",
+      "difficulty": 1,
+      "prompt": "Quel super-héros est surnommé le Chevalier noir ?",
+      "answers": ["Batman"],
+      "source": "https://fr.wikipedia.org/wiki/Batman"
+    },
+    {
+      "id": "cin2-002",
+      "difficulty": 1,
+      "prompt": "Quel super-héros vient de la planète Krypton ?",
+      "answers": ["Superman"],
+      "source": "https://fr.wikipedia.org/wiki/Superman"
+    },
+    {
+      "id": "cin2-003",
+      "difficulty": 2,
+      "prompt": "Comment s'appelle le marteau de Thor ?",
+      "answers": ["Mjöllnir", "Mjollnir", "Mjolnir"],
+      "source": "https://fr.wikipedia.org/wiki/Mj%C3%B6llnir"
+    },
+    {
+      "id": "cin2-004",
+      "difficulty": 2,
+      "prompt": "Quel acteur incarne Iron Man dans les films Marvel ?",
+      "answers": ["Robert Downey Jr.", "Robert Downey Jr", "Robert Downey", "Downey"],
+      "source": "https://fr.wikipedia.org/wiki/Robert_Downey_Jr."
+    },
+    {
+      "id": "cin2-005",
+      "difficulty": 2,
+      "prompt": "Quel film de Pixar se déroule dans la tête d'une jeune fille nommée Riley ?",
+      "answers": ["Vice-versa", "Vice versa", "Inside Out"],
+      "source": "https://fr.wikipedia.org/wiki/Vice-versa_%28film%2C_2015%29"
+    },
+    {
+      "id": "cin2-006",
+      "difficulty": 1,
+      "prompt": "Quel cowboy jouet est le héros de « Toy Story » ?",
+      "answers": ["Woody", "Le shérif Woody"],
+      "reject": ["Buzz", "Buzz l'Éclair"],
+      "source": "https://fr.wikipedia.org/wiki/Woody_%28Toy_Story%29"
+    },
+    {
+      "id": "cin2-007",
+      "difficulty": 2,
+      "prompt": "Quelle série animée suit la famille de Homer à Springfield ?",
+      "answers": ["Les Simpson", "Simpson", "The Simpsons"],
+      "source": "https://fr.wikipedia.org/wiki/Les_Simpson"
+    },
+    {
+      "id": "cin2-008",
+      "difficulty": 2,
+      "prompt": "Dans « Le Seigneur des anneaux », qui porte l'Anneau jusqu'au Mordor ?",
+      "answers": ["Frodon", "Frodo", "Frodon Sacquet"],
+      "reject": ["Sam", "Gollum"],
+      "source": "https://fr.wikipedia.org/wiki/Frodon_Sacquet"
+    },
+    {
+      "id": "cin2-009",
+      "difficulty": 2,
+      "prompt": "Quel réalisateur a signé « Pulp Fiction » ?",
+      "answers": ["Quentin Tarantino", "Tarantino"],
+      "lastNameOk": true,
+      "source": "https://fr.wikipedia.org/wiki/Quentin_Tarantino"
+    },
+    {
+      "id": "cin2-010",
+      "difficulty": 2,
+      "prompt": "Quel acteur joue Forrest Gump ?",
+      "answers": ["Tom Hanks", "Hanks"],
+      "lastNameOk": true,
+      "source": "https://fr.wikipedia.org/wiki/Tom_Hanks"
+    },
+    {
+      "id": "cin2-011",
+      "difficulty": 2,
+      "prompt": "Quelle série française raconte les aventures d'Arsène Lupin version moderne avec Omar Sy ?",
+      "answers": ["Lupin"],
+      "source": "https://fr.wikipedia.org/wiki/Lupin_%28s%C3%A9rie_t%C3%A9l%C3%A9vis%C3%A9e%29"
+    },
+    {
+      "id": "cin2-012",
+      "difficulty": 3,
+      "prompt": "Quel film français de 2008 se déroule à Bergues chez les Ch'tis ?",
+      "answers": ["Bienvenue chez les Ch'tis", "Bienvenue chez les Chtis"],
+      "source": "https://fr.wikipedia.org/wiki/Bienvenue_chez_les_Ch%27tis"
+    },
+    {
+      "id": "cin2-013",
+      "difficulty": 2,
+      "prompt": "Quel réalisateur japonais a créé « Le Voyage de Chihiro » ?",
+      "answers": ["Hayao Miyazaki", "Miyazaki"],
+      "lastNameOk": true,
+      "source": "https://fr.wikipedia.org/wiki/Hayao_Miyazaki"
+    },
+    {
+      "id": "cin2-014",
+      "difficulty": 2,
+      "prompt": "Comment s'appelle le robot nettoyeur de Pixar sur une Terre abandonnée ?",
+      "answers": ["WALL-E", "Wall-E", "Walle"],
+      "source": "https://fr.wikipedia.org/wiki/WALL-E"
+    },
+    {
+      "id": "cin2-015",
+      "difficulty": 3,
+      "prompt": "Quel film de 1999 propose de choisir entre la pilule rouge et la pilule bleue ?",
+      "answers": ["Matrix", "The Matrix"],
+      "source": "https://fr.wikipedia.org/wiki/Matrix_%28film%29"
+    },
+    {
+      "id": "cin2-016",
+      "difficulty": 2,
+      "prompt": "Dans « Star Wars », quelle petite créature verte enseigne la Force ?",
+      "answers": ["Yoda", "Maître Yoda"],
+      "source": "https://fr.wikipedia.org/wiki/Yoda"
+    },
+    {
+      "id": "cin2-017",
+      "difficulty": 2,
+      "prompt": "Quelle série de Netflix met en scène Mercredi Addams à l'académie Nevermore ?",
+      "answers": ["Mercredi", "Wednesday"],
+      "source": "https://fr.wikipedia.org/wiki/Mercredi_%28s%C3%A9rie_t%C3%A9l%C3%A9vis%C3%A9e%29"
+    },
+    {
+      "id": "cin2-018",
+      "difficulty": 2,
+      "prompt": "Quel film d'animation Disney raconte l'histoire d'une famille colombienne aux pouvoirs magiques ?",
+      "answers": ["Encanto", "Encanto : La Fantastique Famille Madrigal"],
+      "source": "https://fr.wikipedia.org/wiki/Encanto_%3A_La_Fantastique_Famille_Madrigal"
+    },
+    {
+      "id": "cin2-019",
+      "difficulty": 3,
+      "prompt": "Quel acteur français joue Obélix dans « Astérix et Obélix : Mission Cléopâtre » ?",
+      "answers": ["Gérard Depardieu", "Depardieu"],
+      "lastNameOk": true,
+      "source": "https://fr.wikipedia.org/wiki/Ast%C3%A9rix_et_Ob%C3%A9lix_%3A_Mission_Cl%C3%A9op%C3%A2tre"
+    },
+    {
+      "id": "cin2-020",
+      "difficulty": 2,
+      "prompt": "Comment s'appelle le chef cuisinier rat de « Ratatouille » ?",
+      "answers": ["Rémy", "Remy"],
+      "source": "https://fr.wikipedia.org/wiki/Ratatouille_%28film%29"
+    },
+    {
+      "id": "cin2-021",
+      "difficulty": 3,
+      "prompt": "Quelle série suit le quotidien de six amis à New York dans les années 1990 ?",
+      "answers": ["Friends"],
+      "source": "https://fr.wikipedia.org/wiki/Friends"
+    },
+    {
+      "id": "cin2-022",
+      "difficulty": 2,
+      "prompt": "Quel méchant de Marvel veut réunir les six Pierres d'Infinité ?",
+      "answers": ["Thanos"],
+      "source": "https://fr.wikipedia.org/wiki/Thanos"
     }
   ]
 }

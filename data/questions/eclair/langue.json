@@ -123,6 +123,71 @@
       "prompt": "Quel est le nom du point d'exclamation et d'interrogation combinés « ‽ » ?",
       "answers": ["Point exclarogatif", "Exclarogatif", "Interrobang"],
       "source": "https://fr.wikipedia.org/wiki/Point_exclarogatif"
+    },
+    {
+      "id": "lan2-001",
+      "difficulty": 2,
+      "prompt": "Quel est le pluriel de « bijou » ?",
+      "answers": ["Bijoux"],
+      "source": "https://fr.wikipedia.org/wiki/Pluriels_irr%C3%A9guliers_en_fran%C3%A7ais"
+    },
+    {
+      "id": "lan2-002",
+      "difficulty": 2,
+      "prompt": "Quel est le féminin de « canard » ?",
+      "answers": ["Cane"],
+      "source": "https://fr.wikipedia.org/wiki/Canard"
+    },
+    {
+      "id": "lan2-003",
+      "difficulty": 2,
+      "prompt": "Quel est le petit de la poule ?",
+      "answers": ["Poussin"],
+      "source": "https://fr.wikipedia.org/wiki/Poussin_%28oiseau%29"
+    },
+    {
+      "id": "lan2-004",
+      "difficulty": 3,
+      "prompt": "Quel mot désigne une figure de style qui dit moins pour suggérer plus, comme « Va, je ne te hais point » ?",
+      "answers": ["Litote"],
+      "reject": ["Euphémisme"],
+      "source": "https://fr.wikipedia.org/wiki/Litote"
+    },
+    {
+      "id": "lan2-005",
+      "difficulty": 2,
+      "prompt": "Combien de voyelles compte l'alphabet français, y compris le Y ?",
+      "answers": ["6", "six"],
+      "source": "https://fr.wikipedia.org/wiki/Voyelle"
+    },
+    {
+      "id": "lan2-006",
+      "difficulty": 2,
+      "prompt": "Quel mot verlan signifie « louche » ?",
+      "answers": ["Chelou"],
+      "source": "https://fr.wikipedia.org/wiki/Verlan"
+    },
+    {
+      "id": "lan2-007",
+      "difficulty": 3,
+      "prompt": "Comment appelle-t-on un mot formé des initiales prononcées comme un mot, comme « OVNI » ?",
+      "answers": ["Acronyme"],
+      "reject": ["Sigle"],
+      "source": "https://fr.wikipedia.org/wiki/Acronyme"
+    },
+    {
+      "id": "lan2-008",
+      "difficulty": 2,
+      "prompt": "Quel est le contraire de « généreux » ?",
+      "answers": ["Avare", "Radin", "Égoïste"],
+      "source": "https://fr.wikipedia.org/wiki/Avarice"
+    },
+    {
+      "id": "lan2-009",
+      "difficulty": 2,
+      "prompt": "Quel est l'infinitif de « nous fûmes » ?",
+      "answers": ["Être", "Etre"],
+      "source": "https://fr.wikipedia.org/wiki/%C3%8Atre_%28verbe%29"
     }
   ]
 }

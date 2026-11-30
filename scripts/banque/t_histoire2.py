@@ -1,0 +1,28 @@
+THEME = 'histoire'
+PREFIX = 'his2'
+Q = [
+ (2, "Quel roi de France a été guillotiné en 1793 ?", ["Louis XVI", "Louis 16"], "Louis XVI", None, ["Louis XIV", "Louis XV"]),
+ (2, "En quelle année a pris fin la Seconde Guerre mondiale ?", ["1945"], "Seconde Guerre mondiale"),
+ (1, "En quelle année a commencé la Seconde Guerre mondiale ?", ["1939"], "Seconde Guerre mondiale"),
+ (2, "Quel général carthaginois a traversé les Alpes avec des éléphants ?", ["Hannibal", "Hannibal Barca"], "Hannibal Barca"),
+ (2, "Quel chef gaulois a été vaincu par Jules César à Alésia ?", ["Vercingétorix", "Vercingetorix"], "Vercingétorix"),
+ (2, "Quel navigateur portugais a mené la première expédition autour du monde ?", ["Magellan", "Fernand de Magellan"], "Fernand de Magellan", "Magellan est mort pendant le voyage, aux Philippines."),
+ (3, "Quel président américain a été assassiné à Dallas en 1963 ?", ["John F. Kennedy", "Kennedy", "JFK"], "John Fitzgerald Kennedy"),
+ (2, "Quel leader sud-africain a passé 27 ans en prison avant de devenir président ?", ["Nelson Mandela", "Mandela"], "Nelson Mandela", None, None, True),
+ (3, "En quelle année a été votée l'abolition de la peine de mort en France ?", ["1981"], "Abolition de la peine de mort en France"),
+ (2, "Quel mur séparait Berlin-Est et Berlin-Ouest ?", ["Mur de Berlin", "Le mur de Berlin"], "Mur de Berlin"),
+ (3, "Quel est le nom de la tapisserie qui raconte la conquête de l'Angleterre en 1066 ?", ["Tapisserie de Bayeux", "Bayeux"], "Tapisserie de Bayeux"),
+ (2, "Quel empereur a été couronné à Notre-Dame de Paris en 1804 ?", ["Napoléon", "Napoléon Ier", "Napoléon Bonaparte"], "Sacre de Napoléon"),
+ (2, "Quel scientifique a été jugé par l'Inquisition pour avoir défendu que la Terre tourne autour du Soleil ?", ["Galilée", "Galilee", "Galileo"], "Galilée (savant)"),
+ (2, "Quelle civilisation a construit Machu Picchu ?", ["Incas", "Inca", "Les Incas"], "Machu Picchu", None, ["Aztèques", "Mayas"]),
+ (3, "Quel roi a fait construire le château de Chambord ?", ["François Ier", "François 1er", "François 1"], "Château de Chambord"),
+ (1, "Quel peuple antique a construit les pyramides de Gizeh ?", ["Égyptiens", "Egyptiens", "Les Égyptiens"], "Pyramides de Gizeh"),
+ (3, "Quel est le nom du premier homme à avoir voyagé dans l'espace en 1961 ?", ["Youri Gagarine", "Gagarine", "Iouri Gagarine"], "Youri Gagarine", None, ["Neil Armstrong", "Armstrong"], True),
+ (2, "Qui a été le premier homme à marcher sur la Lune ?", ["Neil Armstrong", "Armstrong"], "Neil Armstrong", None, ["Buzz Aldrin", "Aldrin"], True),
+ (3, "Quelle ville a été ensevelie par l'éruption du Vésuve en 79 ?", ["Pompéi", "Pompei"], "Pompéi"),
+ (2, "Quel personnage est surnommé « le Petit Caporal » ?", ["Napoléon", "Napoléon Bonaparte", "Bonaparte"], "Napoléon Ier"),
+ (3, "Quelle guerre a opposé la France et l'Angleterre de 1337 à 1453 ?", ["Guerre de Cent Ans", "Cent Ans"], "Guerre de Cent Ans"),
+ (2, "En quelle année a eu lieu la chute de Constantinople ?", ["1453"], "Chute de Constantinople"),
+ (2, "Quel mouvement de mai 1968 a secoué la France ?", ["Mai 68", "Mai 1968"], "Mai 68"),
+ (3, "Quel président de la République a fait construire le Centre Pompidou ? Donne son nom.", ["Georges Pompidou", "Pompidou"], "Centre Pompidou", "Il a été inauguré en 1977, après sa mort.", None, True),
+]

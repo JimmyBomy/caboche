@@ -153,6 +153,117 @@
       "prompt": "Qui a peint le plafond de la chapelle Sixtine ?",
       "answers": ["Michel-Ange", "Michel Ange", "Michelangelo"],
       "source": "https://fr.wikipedia.org/wiki/Plafond_de_la_chapelle_Sixtine"
+    },
+    {
+      "id": "art2-001",
+      "difficulty": 2,
+      "prompt": "Qui a écrit « Germinal » ?",
+      "answers": ["Émile Zola", "Zola", "Emile Zola"],
+      "lastNameOk": true,
+      "source": "https://fr.wikipedia.org/wiki/Germinal_%28roman%29"
+    },
+    {
+      "id": "art2-002",
+      "difficulty": 2,
+      "prompt": "Qui a écrit « Le Comte de Monte-Cristo » ?",
+      "answers": ["Alexandre Dumas", "Dumas"],
+      "lastNameOk": true,
+      "source": "https://fr.wikipedia.org/wiki/Le_Comte_de_Monte-Cristo"
+    },
+    {
+      "id": "art2-003",
+      "difficulty": 2,
+      "prompt": "Quel poète a écrit « Le Dormeur du val » ?",
+      "answers": ["Arthur Rimbaud", "Rimbaud"],
+      "lastNameOk": true,
+      "source": "https://fr.wikipedia.org/wiki/Le_Dormeur_du_val"
+    },
+    {
+      "id": "art2-004",
+      "difficulty": 2,
+      "prompt": "Qui a écrit « L'Étranger » et « La Peste » ?",
+      "answers": ["Albert Camus", "Camus"],
+      "lastNameOk": true,
+      "source": "https://fr.wikipedia.org/wiki/Albert_Camus"
+    },
+    {
+      "id": "art2-005",
+      "difficulty": 2,
+      "prompt": "Qui a créé le personnage de Tintin ?",
+      "answers": ["Hergé", "Herge"],
+      "source": "https://fr.wikipedia.org/wiki/Herg%C3%A9"
+    },
+    {
+      "id": "art2-006",
+      "difficulty": 2,
+      "prompt": "Quels auteurs ont créé Astérix ? Donne l'un des deux.",
+      "answers": ["Goscinny", "Uderzo", "René Goscinny", "Albert Uderzo"],
+      "source": "https://fr.wikipedia.org/wiki/Ast%C3%A9rix"
+    },
+    {
+      "id": "art2-007",
+      "difficulty": 2,
+      "prompt": "Quel mangaka a créé « One Piece » ?",
+      "answers": ["Eiichirō Oda", "Eiichiro Oda", "Oda"],
+      "source": "https://fr.wikipedia.org/wiki/Eiichir%C5%8D_Oda"
+    },
+    {
+      "id": "art2-008",
+      "difficulty": 2,
+      "prompt": "Quel manga suit Naruto Uzumaki, ninja du village de Konoha ?",
+      "answers": ["Naruto"],
+      "source": "https://fr.wikipedia.org/wiki/Naruto"
+    },
+    {
+      "id": "art2-009",
+      "difficulty": 3,
+      "prompt": "Quel écrivain russe a écrit « Crime et Châtiment » ?",
+      "answers": ["Fiodor Dostoïevski", "Dostoïevski", "Dostoievski"],
+      "source": "https://fr.wikipedia.org/wiki/Crime_et_Ch%C3%A2timent"
+    },
+    {
+      "id": "art2-010",
+      "difficulty": 2,
+      "prompt": "Qui a écrit « Les Trois Mousquetaires » ?",
+      "answers": ["Alexandre Dumas", "Dumas"],
+      "lastNameOk": true,
+      "source": "https://fr.wikipedia.org/wiki/Les_Trois_Mousquetaires"
+    },
+    {
+      "id": "art2-011",
+      "difficulty": 3,
+      "prompt": "Quel peintre français est célèbre pour ses danseuses de ballet ?",
+      "answers": ["Edgar Degas", "Degas"],
+      "lastNameOk": true,
+      "source": "https://fr.wikipedia.org/wiki/Edgar_Degas"
+    },
+    {
+      "id": "art2-012",
+      "difficulty": 2,
+      "prompt": "Dans quelle ville se trouve le musée du Prado ?",
+      "answers": ["Madrid"],
+      "source": "https://fr.wikipedia.org/wiki/Mus%C3%A9e_du_Prado"
+    },
+    {
+      "id": "art2-013",
+      "difficulty": 2,
+      "prompt": "Qui a écrit « Candide » ?",
+      "answers": ["Voltaire"],
+      "source": "https://fr.wikipedia.org/wiki/Candide"
+    },
+    {
+      "id": "art2-014",
+      "difficulty": 3,
+      "prompt": "Quel architecte a conçu la pyramide du Louvre ?",
+      "answers": ["Ieoh Ming Pei", "Pei", "I. M. Pei", "IM Pei"],
+      "source": "https://fr.wikipedia.org/wiki/Pyramide_du_Louvre"
+    },
+    {
+      "id": "art2-015",
+      "difficulty": 2,
+      "prompt": "Quel personnage de Hugo est un forçat devenu maire ?",
+      "answers": ["Jean Valjean", "Valjean"],
+      "source": "https://fr.wikipedia.org/wiki/Jean_Valjean"
     }
   ]
 }

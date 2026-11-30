@@ -128,6 +128,90 @@
       "prompt": "Quelle marque japonaise d'automobiles a un logo à six étoiles, l'amas des Pléiades ?",
       "answers": ["Subaru"],
       "source": "https://fr.wikipedia.org/wiki/Subaru"
+    },
+    {
+      "id": "mar2-001",
+      "difficulty": 2,
+      "prompt": "Quelle marque française de voitures a pour logo deux chevrons ?",
+      "answers": ["Citroën", "Citroen"],
+      "source": "https://fr.wikipedia.org/wiki/Citro%C3%ABn"
+    },
+    {
+      "id": "mar2-002",
+      "difficulty": 2,
+      "prompt": "Quelle chaîne de restauration rapide a pour mascotte un colonel ?",
+      "answers": ["KFC", "Kentucky Fried Chicken"],
+      "source": "https://fr.wikipedia.org/wiki/KFC"
+    },
+    {
+      "id": "mar2-003",
+      "difficulty": 2,
+      "prompt": "Quelle marque de chocolat suisse a une montagne, le Cervin, sur son emballage ?",
+      "answers": ["Toblerone"],
+      "source": "https://fr.wikipedia.org/wiki/Toblerone"
+    },
+    {
+      "id": "mar2-004",
+      "difficulty": 2,
+      "prompt": "Quel réseau social a pour logo un fantôme sur fond jaune ?",
+      "answers": ["Snapchat"],
+      "source": "https://fr.wikipedia.org/wiki/Snapchat"
+    },
+    {
+      "id": "mar2-005",
+      "difficulty": 2,
+      "prompt": "Quelle marque allemande de voitures porte un nom qui veut dire « voiture du peuple » ?",
+      "answers": ["Volkswagen", "VW"],
+      "source": "https://fr.wikipedia.org/wiki/Volkswagen"
+    },
+    {
+      "id": "mar2-006",
+      "difficulty": 3,
+      "prompt": "Quelle maison de luxe française, née sellier en 1837, est célèbre pour ses carrés de soie ?",
+      "answers": ["Hermès", "Hermes"],
+      "source": "https://fr.wikipedia.org/wiki/Herm%C3%A8s_International"
+    },
+    {
+      "id": "mar2-007",
+      "difficulty": 2,
+      "prompt": "Quelle marque de console a créé la Game Boy ?",
+      "answers": ["Nintendo"],
+      "source": "https://fr.wikipedia.org/wiki/Game_Boy"
+    },
+    {
+      "id": "mar2-008",
+      "difficulty": 2,
+      "prompt": "Quelle marque de téléphones coréenne fabrique les Galaxy ?",
+      "answers": ["Samsung"],
+      "source": "https://fr.wikipedia.org/wiki/Samsung"
+    },
+    {
+      "id": "mar2-009",
+      "difficulty": 2,
+      "prompt": "Quelle marque de jouets a créé la poupée Barbie ?",
+      "answers": ["Mattel"],
+      "source": "https://fr.wikipedia.org/wiki/Barbie"
+    },
+    {
+      "id": "mar2-010",
+      "difficulty": 2,
+      "prompt": "Quelle marque de pâtes alimentaires italienne est la plus vendue au monde ?",
+      "answers": ["Barilla"],
+      "source": "https://fr.wikipedia.org/wiki/Barilla"
+    },
+    {
+      "id": "mar2-011",
+      "difficulty": 3,
+      "prompt": "Quelle enseigne française de sport a été fondée près de Lille en 1976 ?",
+      "answers": ["Decathlon", "Décathlon"],
+      "source": "https://fr.wikipedia.org/wiki/Decathlon_%28entreprise%29"
+    },
+    {
+      "id": "mar2-012",
+      "difficulty": 2,
+      "prompt": "Quelle marque de soda a pour mascotte un ours polaire à Noël ?",
+      "answers": ["Coca-Cola", "Coca Cola", "Coca"],
+      "source": "https://fr.wikipedia.org/wiki/Coca-Cola"
     }
   ]
 }

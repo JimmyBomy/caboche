@@ -127,6 +127,84 @@
       "prompt": "Que signifie l'acronyme « GIF » ? Tape juste les trois mots anglais.",
       "answers": ["Graphics Interchange Format"],
       "source": "https://fr.wikipedia.org/wiki/Graphics_Interchange_Format"
+    },
+    {
+      "id": "web2-001",
+      "difficulty": 2,
+      "prompt": "Quelle plateforme a racheté Instagram en 2012 ?",
+      "answers": ["Facebook", "Meta"],
+      "source": "https://fr.wikipedia.org/wiki/Instagram"
+    },
+    {
+      "id": "web2-002",
+      "difficulty": 2,
+      "prompt": "Quel milliardaire a racheté Twitter en 2022 ?",
+      "answers": ["Elon Musk", "Musk"],
+      "lastNameOk": true,
+      "source": "https://fr.wikipedia.org/wiki/Elon_Musk"
+    },
+    {
+      "id": "web2-003",
+      "difficulty": 2,
+      "prompt": "Que signifie l'abréviation « MDR » ?",
+      "answers": ["Mort de rire"],
+      "source": "https://fr.wikipedia.org/wiki/MDR"
+    },
+    {
+      "id": "web2-004",
+      "difficulty": 2,
+      "prompt": "Quel site de vente aux enchères en ligne a été créé en 1995 aux États-Unis ?",
+      "answers": ["eBay"],
+      "source": "https://fr.wikipedia.org/wiki/EBay"
+    },
+    {
+      "id": "web2-005",
+      "difficulty": 2,
+      "prompt": "Quel navigateur web de Google est le plus utilisé au monde ?",
+      "answers": ["Chrome", "Google Chrome"],
+      "source": "https://fr.wikipedia.org/wiki/Google_Chrome"
+    },
+    {
+      "id": "web2-006",
+      "difficulty": 2,
+      "prompt": "Quel réseau social professionnel appartient à Microsoft ?",
+      "answers": ["LinkedIn"],
+      "source": "https://fr.wikipedia.org/wiki/LinkedIn"
+    },
+    {
+      "id": "web2-007",
+      "difficulty": 3,
+      "prompt": "Comment appelle-t-on une attaque où un faux message imite une banque pour voler des identifiants ?",
+      "answers": ["Hameçonnage", "Phishing", "Hameconnage"],
+      "source": "https://fr.wikipedia.org/wiki/Hame%C3%A7onnage"
+    },
+    {
+      "id": "web2-008",
+      "difficulty": 2,
+      "prompt": "Quelle plateforme de musique en streaming est suédoise ?",
+      "answers": ["Spotify"],
+      "source": "https://fr.wikipedia.org/wiki/Spotify"
+    },
+    {
+      "id": "web2-009",
+      "difficulty": 2,
+      "prompt": "Quel mot désigne un petit dessin qui exprime une émotion, comme 😂 ?",
+      "answers": ["Emoji", "Émoji", "Emojis"],
+      "source": "https://fr.wikipedia.org/wiki/Emoji"
+    },
+    {
+      "id": "web2-010",
+      "difficulty": 3,
+      "prompt": "Quelle application de discussion vocale, très utilisée par les joueurs, a pour mascotte Clyde ?",
+      "answers": ["Discord"],
+      "source": "https://fr.wikipedia.org/wiki/Discord_%28logiciel%29"
+    },
+    {
+      "id": "web2-011",
+      "difficulty": 2,
+      "prompt": "Que veut dire « IRL » ?",
+      "answers": ["In real life", "Dans la vraie vie", "Vie réelle"],
+      "source": "https://fr.wikipedia.org/wiki/IRL"
     }
   ]
 }

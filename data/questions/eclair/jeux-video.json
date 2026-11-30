@@ -157,6 +157,141 @@
       "prompt": "Quel jeu de Valve oppose terroristes et antiterroristes ?",
       "answers": ["Counter-Strike", "Counter Strike", "CS", "CS2", "CSGO"],
       "source": "https://fr.wikipedia.org/wiki/Counter-Strike"
+    },
+    {
+      "id": "jv2-001",
+      "difficulty": 1,
+      "prompt": "Quelle entreprise fabrique la Xbox ?",
+      "answers": ["Microsoft"],
+      "source": "https://fr.wikipedia.org/wiki/Xbox"
+    },
+    {
+      "id": "jv2-002",
+      "difficulty": 2,
+      "prompt": "Dans quel jeu incarne-t-on Kratos, dieu de la guerre ?",
+      "answers": ["God of War"],
+      "source": "https://fr.wikipedia.org/wiki/God_of_War"
+    },
+    {
+      "id": "jv2-003",
+      "difficulty": 2,
+      "prompt": "Quel jeu de Mojang appartient aujourd'hui à Microsoft et a dépassé les 300 millions de ventes ?",
+      "answers": ["Minecraft"],
+      "source": "https://fr.wikipedia.org/wiki/Minecraft"
+    },
+    {
+      "id": "jv2-004",
+      "difficulty": 2,
+      "prompt": "Comment s'appelle le dinosaure vert compagnon de Mario ?",
+      "answers": ["Yoshi"],
+      "source": "https://fr.wikipedia.org/wiki/Yoshi"
+    },
+    {
+      "id": "jv2-005",
+      "difficulty": 2,
+      "prompt": "Dans « The Legend of Zelda », comment s'appelle le héros ?",
+      "answers": ["Link"],
+      "reject": ["Zelda"],
+      "source": "https://fr.wikipedia.org/wiki/Link_%28Zelda%29"
+    },
+    {
+      "id": "jv2-006",
+      "difficulty": 2,
+      "prompt": "Quel jeu de course de Nintendo met en scène des carapaces et des peaux de banane ?",
+      "answers": ["Mario Kart"],
+      "source": "https://fr.wikipedia.org/wiki/Mario_Kart"
+    },
+    {
+      "id": "jv2-007",
+      "difficulty": 2,
+      "prompt": "Quel jeu de Nintendo de 2020 se joue sur une île avec des animaux habitants ?",
+      "answers": ["Animal Crossing", "Animal Crossing New Horizons"],
+      "source": "https://fr.wikipedia.org/wiki/Animal_Crossing%3A_New_Horizons"
+    },
+    {
+      "id": "jv2-008",
+      "difficulty": 3,
+      "prompt": "Quel studio polonais a développé « The Witcher 3 » et « Cyberpunk 2077 » ?",
+      "answers": ["CD Projekt", "CD Projekt Red", "CDPR"],
+      "source": "https://fr.wikipedia.org/wiki/CD_Projekt"
+    },
+    {
+      "id": "jv2-009",
+      "difficulty": 2,
+      "prompt": "Dans quel jeu affronte-t-on des zombies avec des plantes ?",
+      "answers": ["Plantes contre zombies", "Plants vs Zombies", "Plants vs. Zombies"],
+      "source": "https://fr.wikipedia.org/wiki/Plants_vs._Zombies"
+    },
+    {
+      "id": "jv2-010",
+      "difficulty": 2,
+      "prompt": "Quel Pokémon porte le numéro 1 du Pokédex national ?",
+      "answers": ["Bulbizarre", "Bulbasaur"],
+      "source": "https://fr.wikipedia.org/wiki/Bulbizarre"
+    },
+    {
+      "id": "jv2-011",
+      "difficulty": 2,
+      "prompt": "Quelle console de Sony est sortie en novembre 2020 ?",
+      "answers": ["PlayStation 5", "PS5"],
+      "source": "https://fr.wikipedia.org/wiki/PlayStation_5"
+    },
+    {
+      "id": "jv2-012",
+      "difficulty": 3,
+      "prompt": "Quel jeu de Valve met en scène Gordon Freeman ?",
+      "answers": ["Half-Life", "Half Life"],
+      "source": "https://fr.wikipedia.org/wiki/Half-Life"
+    },
+    {
+      "id": "jv2-013",
+      "difficulty": 2,
+      "prompt": "Quel jeu de rôle de Bethesda se déroule en Bordeciel ?",
+      "answers": ["Skyrim", "The Elder Scrolls V Skyrim"],
+      "source": "https://fr.wikipedia.org/wiki/The_Elder_Scrolls_V%3A_Skyrim"
+    },
+    {
+      "id": "jv2-014",
+      "difficulty": 3,
+      "prompt": "Quel jeu de 2017 a popularisé le battle royale, avec la fameuse poêle comme protection ?",
+      "answers": ["PUBG", "PlayerUnknown's Battlegrounds", "Battlegrounds"],
+      "source": "https://fr.wikipedia.org/wiki/PUBG%3A_Battlegrounds"
+    },
+    {
+      "id": "jv2-015",
+      "difficulty": 2,
+      "prompt": "Quel personnage de Capcom est un chasseur de démons de la série « Devil May Cry » ?",
+      "answers": ["Dante"],
+      "source": "https://fr.wikipedia.org/wiki/Devil_May_Cry"
+    },
+    {
+      "id": "jv2-016",
+      "difficulty": 2,
+      "prompt": "Dans quel jeu de Rockstar suit-on Arthur Morgan ?",
+      "answers": ["Red Dead Redemption 2", "Red Dead Redemption", "RDR2"],
+      "source": "https://fr.wikipedia.org/wiki/Red_Dead_Redemption_II"
+    },
+    {
+      "id": "jv2-017",
+      "difficulty": 2,
+      "prompt": "Quel jeu de stratégie de Supercell met en scène des villages et des clans ?",
+      "answers": ["Clash of Clans"],
+      "source": "https://fr.wikipedia.org/wiki/Clash_of_Clans"
+    },
+    {
+      "id": "jv2-018",
+      "difficulty": 3,
+      "prompt": "Quel est le nom de la princesse que Mario sauve le plus souvent ?",
+      "answers": ["Peach", "Princesse Peach"],
+      "reject": ["Daisy", "Zelda"],
+      "source": "https://fr.wikipedia.org/wiki/Princesse_Peach"
+    },
+    {
+      "id": "jv2-019",
+      "difficulty": 2,
+      "prompt": "Quel jeu de Riot Games est un jeu de tir tactique sorti en 2020 ?",
+      "answers": ["Valorant"],
+      "source": "https://fr.wikipedia.org/wiki/Valorant"
     }
   ]
 }

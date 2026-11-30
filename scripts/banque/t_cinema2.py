@@ -1,0 +1,26 @@
+THEME = 'cinema'
+PREFIX = 'cin2'
+Q = [
+ (1, "Quel super-héros est surnommé le Chevalier noir ?", ["Batman"], "Batman"),
+ (1, "Quel super-héros vient de la planète Krypton ?", ["Superman"], "Superman"),
+ (2, "Comment s'appelle le marteau de Thor ?", ["Mjöllnir", "Mjollnir", "Mjolnir"], "Mjöllnir"),
+ (2, "Quel acteur incarne Iron Man dans les films Marvel ?", ["Robert Downey Jr.", "Robert Downey Jr", "Robert Downey", "Downey"], "Robert Downey Jr."),
+ (2, "Quel film de Pixar se déroule dans la tête d'une jeune fille nommée Riley ?", ["Vice-versa", "Vice versa", "Inside Out"], "Vice-versa (film, 2015)"),
+ (1, "Quel cowboy jouet est le héros de « Toy Story » ?", ["Woody", "Le shérif Woody"], "Woody (Toy Story)", None, ["Buzz", "Buzz l'Éclair"]),
+ (2, "Quelle série animée suit la famille de Homer à Springfield ?", ["Les Simpson", "Simpson", "The Simpsons"], "Les Simpson"),
+ (2, "Dans « Le Seigneur des anneaux », qui porte l'Anneau jusqu'au Mordor ?", ["Frodon", "Frodo", "Frodon Sacquet"], "Frodon Sacquet", None, ["Sam", "Gollum"]),
+ (2, "Quel réalisateur a signé « Pulp Fiction » ?", ["Quentin Tarantino", "Tarantino"], "Quentin Tarantino", None, None, True),
+ (2, "Quel acteur joue Forrest Gump ?", ["Tom Hanks", "Hanks"], "Tom Hanks", None, None, True),
+ (2, "Quelle série française raconte les aventures d'Arsène Lupin version moderne avec Omar Sy ?", ["Lupin"], "Lupin (série télévisée)"),
+ (3, "Quel film français de 2008 se déroule à Bergues chez les Ch'tis ?", ["Bienvenue chez les Ch'tis", "Bienvenue chez les Chtis"], "Bienvenue chez les Ch'tis"),
+ (2, "Quel réalisateur japonais a créé « Le Voyage de Chihiro » ?", ["Hayao Miyazaki", "Miyazaki"], "Hayao Miyazaki", None, None, True),
+ (2, "Comment s'appelle le robot nettoyeur de Pixar sur une Terre abandonnée ?", ["WALL-E", "Wall-E", "Walle"], "WALL-E"),
+ (3, "Quel film de 1999 propose de choisir entre la pilule rouge et la pilule bleue ?", ["Matrix", "The Matrix"], "Matrix (film)"),
+ (2, "Dans « Star Wars », quelle petite créature verte enseigne la Force ?", ["Yoda", "Maître Yoda"], "Yoda"),
+ (2, "Quelle série de Netflix met en scène Mercredi Addams à l'académie Nevermore ?", ["Mercredi", "Wednesday"], "Mercredi (série télévisée)"),
+ (2, "Quel film d'animation Disney raconte l'histoire d'une famille colombienne aux pouvoirs magiques ?", ["Encanto", "Encanto : La Fantastique Famille Madrigal"], "Encanto : La Fantastique Famille Madrigal"),
+ (3, "Quel acteur français joue Obélix dans « Astérix et Obélix : Mission Cléopâtre » ?", ["Gérard Depardieu", "Depardieu"], "Astérix et Obélix : Mission Cléopâtre", None, None, True),
+ (2, "Comment s'appelle le chef cuisinier rat de « Ratatouille » ?", ["Rémy", "Remy"], "Ratatouille (film)"),
+ (3, "Quelle série suit le quotidien de six amis à New York dans les années 1990 ?", ["Friends"], "Friends"),
+ (2, "Quel méchant de Marvel veut réunir les six Pierres d'Infinité ?", ["Thanos"], "Thanos"),
+]
