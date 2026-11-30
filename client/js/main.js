@@ -1,5 +1,6 @@
 import { fillAvatarSelects, avatarElement } from './avatar.js';
 import { t, translatePage } from './i18n.js';
+import { setupTextSize } from './textsize.js';
 import { connect, request } from './net.js';
 import { loadProfile, saveProfile, saveToken } from './profile.js';
 
@@ -13,6 +14,7 @@ const codeInput = $('code');
 const errorBox = $('error');
 
 translatePage();
+setupTextSize(document.getElementById('text-size'));
 const profile = loadProfile();
 nicknameInput.value = profile.nickname;
 fillAvatarSelects(shapeSelect, colorSelect, profile.avatar);

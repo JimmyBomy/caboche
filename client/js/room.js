@@ -1,5 +1,6 @@
 import { avatarElement, fillAvatarSelects } from './avatar.js';
 import { t, translatePage } from './i18n.js';
+import { setupTextSize } from './textsize.js';
 import { connect, request } from './net.js';
 import { loadProfile, loadToken, saveProfile, saveToken } from './profile.js';
 
@@ -9,6 +10,7 @@ const statusBox = $('status');
 const errorBox = $('error');
 
 translatePage();
+setupTextSize(document.getElementById('text-size'));
 $('room-code').textContent = code;
 document.title = `${code} · Caboche`;
 
@@ -91,13 +93,11 @@ function showLobby() {
   game = null;
   $('game').hidden = true;
   $('lobby').hidden = false;
-  $('page').classList.remove('page--wide');
 }
 
 function showGame() {
   $('lobby').hidden = true;
   $('game').hidden = false;
-  $('page').classList.add('page--wide');
 }
 
 /* ---------- Réglages ---------- */
@@ -243,11 +243,24 @@ function renderStage(fresh) {
   const form = $('answer-form');
   $('host-end').hidden = true;
   stage.className = `stage stage--${game.phase}`;
+  const card = $('card');
+  const face = { question: 'paper', reveal: 'back', countdown: 'paper' }[game.phase] ?? 'table';
+  card.className = `card card--${face}`;
+  if (fresh && game.phase === 'reveal') {
+    card.classList.remove('card--flip');
+    void card.offsetWidth;
+    card.classList.add('card--flip');
+  }
   $('round').textContent = game.round
     ? t('game.round', { n: game.round, total: game.rounds })
     : t('game.getReady');
   $('theme-tag').textContent = game.question ? t(`theme.${game.question.theme}`) : '';
   $('theme-tag').hidden = !game.question;
+  $('round').textContent = game.round ? `${game.round}/${game.rounds}` : '';
+  $('round').setAttribute(
+    'aria-label',
+    game.round ? t('game.round', { n: game.round, total: game.rounds }) : '',
+  );
 
   if (game.phase === 'countdown') {
     form.hidden = true;
@@ -272,7 +285,7 @@ function renderStage(fresh) {
 
   if (game.phase === 'reveal') {
     const box = el('div', 'reveal');
-    box.append(el('p', 'question question--small', game.question.prompt));
+    box.append(el('p', 'reveal__question', game.question.prompt));
     box.append(el('p', 'reveal__label', t('game.answerWas')));
     box.append(el('p', 'reveal__answer', game.reveal.answer));
     if (game.reveal.fact) box.append(el('p', 'reveal__fact', game.reveal.fact));
@@ -297,7 +310,9 @@ function renderStage(fresh) {
   }
 
   if (game.phase === 'podium') {
-    $('round').textContent = t('game.podium');
+    $('theme-tag').textContent = t('game.podium');
+    $('theme-tag').hidden = false;
+    $('round').textContent = '';
     const stats = el('dl', 'stats');
     const add = (key, value) => {
       if (!value) return;
@@ -316,7 +331,10 @@ function renderStage(fresh) {
     if (st.stubborn) {
       add(
         'stubborn',
-        t('stats.stubbornValue', { name: st.stubborn.nickname, n: st.stubborn.value }),
+        t(st.stubborn.value > 1 ? 'stats.stubbornValue' : 'stats.stubbornValueOne', {
+          name: st.stubborn.nickname,
+          n: st.stubborn.value,
+        }),
       );
     }
     if (st.theme) {
@@ -372,6 +390,8 @@ function tick() {
   requestAnimationFrame(tick);
   if (!game) return;
   const bar = $('timer-bar');
+  const fuse = bar.parentElement;
+  fuse.hidden = !(game.phase === 'question' || game.phase === 'countdown');
   const num = $('timer-num');
   if (!game.endsAt) {
     bar.style.transform = 'scaleX(0)';
@@ -380,7 +400,7 @@ function tick() {
   }
   const left = Math.max(0, game.endsAt - (Date.now() + clockOffset));
   bar.style.transform = `scaleX(${Math.min(1, left / phaseTotal)})`;
-  bar.classList.toggle('timer__bar--late', game.phase === 'question' && left < 5000);
+  bar.classList.toggle('fuse__bar--late', game.phase === 'question' && left < 5000);
   const secs = Math.ceil(left / 1000);
   num.textContent = game.phase === 'question' ? String(secs) : '';
   if (game.phase === 'countdown') {
@@ -425,9 +445,8 @@ $('answer-form').addEventListener('submit', async (e) => {
     $('answer-form').hidden = true;
     feedback.textContent = t('game.wrongLast');
   } else {
-    feedback.textContent = t(response.result === 'close' ? 'game.close' : 'game.wrong', {
-      n: triesLeft,
-    });
+    const key = response.result === 'close' ? 'game.close' : 'game.wrong';
+    feedback.textContent = t(triesLeft === 1 ? `${key}One` : key, { n: triesLeft });
   }
   feedback.className = `feedback feedback--${response.result}`;
   feedback.classList.remove('shake');

@@ -10,6 +10,7 @@ await rm(out, { recursive: true, force: true });
 await mkdir(out, { recursive: true });
 
 await cp('client/og.jpg', `${out}/og.jpg`);
+await cp('client/fonts', `${out}/fonts`, { recursive: true });
 
 // Les noms de fichiers portent une empreinte du contenu : un navigateur ou Cloudflare
 // qui garde l'ancienne version en cache charge forcément la nouvelle après une mise à jour.
