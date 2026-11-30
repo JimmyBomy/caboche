@@ -114,8 +114,36 @@ describe('matchAnswer', () => {
     expect(matchAnswer('Pluton', { answers: ['Platon'] })).toBe('wrong');
     expect(matchAnswer('Plton', { answers: ['Platon'] })).toBe('close');
     expect(matchAnswer('basketball', { answers: ['Baseball'] })).toBe('wrong');
-    // Un pluriel n'est pas un autre mot : « Presque ! ».
-    expect(matchAnswer('Bleu', { answers: ['Les Bleus'] })).toBe('close');
+    // Un pluriel n'est pas un autre mot.
+    expect(matchAnswer('Bleu', { answers: ['Les Bleus'] })).toBe('correct');
+  });
+
+  it('pluriels et accords sont acceptés, pas les fautes', () => {
+    expect(matchAnswer('pyramide', { answers: ['Les pyramides'] })).toBe('correct');
+    expect(matchAnswer('Pyramides', { answers: ['Pyramide'] })).toBe('correct');
+    expect(matchAnswer('chevaux', { answers: ['Cheval'] })).toBe('correct');
+    expect(matchAnswer('cheval', { answers: ['Chevaux'] })).toBe('correct');
+    expect(matchAnswer('bleues', { answers: ['Bleu'] })).toBe('correct');
+    expect(matchAnswer('chauves souris', { answers: ['Chauve-souris'] })).toBe('correct');
+    expect(matchAnswer('aurores boreales', { answers: ['Aurore boréale'] })).toBe('correct');
+    // Oublier un e n'est pas un accord : c'est une faute.
+    expect(matchAnswer('Zidan', { answers: ['Zidane'] })).toBe('close');
+    expect(matchAnswer('pyramid', { answers: ['Pyramide'] })).toBe('close');
+  });
+
+  it('un s, un x ou un e qui change le mot reste faux', () => {
+    expect(matchAnswer('Reine', { answers: ['Rein'] })).not.toBe('correct');
+    expect(matchAnswer('reines', { answers: ['Rein'] })).not.toBe('correct');
+    expect(matchAnswer('Rein', { answers: ['Reine'] })).not.toBe('correct');
+    expect(matchAnswer('France', { answers: ['Franc'] })).not.toBe('correct');
+    expect(matchAnswer('Grece', { answers: ['Grec'] })).not.toBe('correct');
+    expect(matchAnswer('Amazone', { answers: ['Amazon'] })).not.toBe('correct');
+    expect(matchAnswer('Marx', { answers: ['Mars'] })).not.toBe('correct');
+    expect(matchAnswer('Mars', { answers: ['Marx'] })).not.toBe('correct');
+    expect(matchAnswer('Mais', { answers: ['Mai'] })).not.toBe('correct');
+    expect(matchAnswer('Maree', { answers: ['Mare'] })).not.toBe('correct');
+    expect(matchAnswer('Rennes', { answers: ['Renne'] })).not.toBe('correct');
+    expect(matchAnswer('Athenes', { answers: ['Athéna', 'Athene'] })).not.toBe('correct');
   });
 });
 
