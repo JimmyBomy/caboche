@@ -9,6 +9,7 @@ await mkdir(out, { recursive: true });
 
 for (const file of ['index.html', 'room.html']) await cp(`client/${file}`, `${out}/${file}`);
 await cp('client/css', `${out}/css`, { recursive: true });
+await cp('client/og.jpg', `${out}/og.jpg`);
 
 await build({
   entryPoints: ['client/js/main.js', 'client/js/room.js'],
