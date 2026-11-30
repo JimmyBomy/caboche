@@ -1,0 +1,278 @@
+{
+  "theme": "animaux",
+  "questions": [
+    {
+      "id": "img-ani-001",
+      "difficulty": 1,
+      "prompt": "Quel est cet animal ?",
+      "answers": ["Ornithorynque"],
+      "image": {
+        "file": "p-91b1854edc0a.webp",
+        "alt": "Photo d'un animal",
+        "credit": "Dr. Philip Bethge",
+        "license": "CC BY-SA 4.0"
+      },
+      "source": "https://commons.wikimedia.org/wiki/File:Ornithorhynchus.jpg"
+    },
+    {
+      "id": "img-ani-002",
+      "difficulty": 1,
+      "prompt": "Quel est cet animal ?",
+      "answers": ["Panda roux", "Petit panda"],
+      "image": {
+        "file": "p-f18ba21b0161.webp",
+        "alt": "Photo d'un animal",
+        "credit": "Auteur inconnu",
+        "license": "CC BY 4.0"
+      },
+      "source": "https://commons.wikimedia.org/wiki/File:Ailurus_mosaic.jpg"
+    },
+    {
+      "id": "img-ani-003",
+      "difficulty": 2,
+      "prompt": "Quel est cet animal ?",
+      "answers": ["Axolotl"],
+      "image": {
+        "file": "p-0b327a6501f0.webp",
+        "alt": "Photo d'un animal",
+        "credit": "Axolotover",
+        "license": "CC0"
+      },
+      "source": "https://commons.wikimedia.org/wiki/File:Leucistic.png"
+    },
+    {
+      "id": "img-ani-004",
+      "difficulty": 2,
+      "prompt": "Quel est cet animal ?",
+      "answers": ["Tatou"],
+      "image": {
+        "file": "p-87454ac3051e.webp",
+        "alt": "Photo d'un animal",
+        "credit": "Hollingsworth, John and Karen",
+        "license": "domaine public"
+      },
+      "source": "https://commons.wikimedia.org/wiki/File:Dasypus_novemcinctus.jpg"
+    },
+    {
+      "id": "img-ani-005",
+      "difficulty": 2,
+      "prompt": "Quel est cet animal ?",
+      "answers": ["Okapi"],
+      "image": {
+        "file": "p-9b8ac86d5b30.webp",
+        "alt": "Photo d'un animal",
+        "credit": "Raul654",
+        "license": "CC BY-SA 3.0"
+      },
+      "source": "https://commons.wikimedia.org/wiki/File:Okapi2.jpg"
+    },
+    {
+      "id": "img-ani-006",
+      "difficulty": 1,
+      "prompt": "Quel est cet animal ?",
+      "answers": ["Flamant rose", "Flamant"],
+      "image": {
+        "file": "p-23ac733f4804.webp",
+        "alt": "Photo d'un animal",
+        "credit": "Alexandre Benbrik",
+        "license": "CC BY-SA 4.0"
+      },
+      "source": "https://commons.wikimedia.org/wiki/File:Flamant_Rose_Villeneuve-l%C3%A8s-Maguelone.jpg"
+    },
+    {
+      "id": "img-ani-007",
+      "difficulty": 2,
+      "prompt": "Quel est cet animal ?",
+      "answers": ["Paresseux"],
+      "image": {
+        "file": "p-2f35d91cc3ad.webp",
+        "alt": "Photo d'un animal",
+        "credit": "Stefan Laube ( Tauchgurke )",
+        "license": "domaine public"
+      },
+      "source": "https://commons.wikimedia.org/wiki/File:Bradypus.jpg"
+    },
+    {
+      "id": "img-ani-008",
+      "difficulty": 2,
+      "prompt": "Quel est cet animal ?",
+      "answers": ["Suricate"],
+      "image": {
+        "file": "p-f921c62932d8.webp",
+        "alt": "Photo d'un animal",
+        "credit": "Sylfred1977",
+        "license": "CC BY-SA 3.0"
+      },
+      "source": "https://commons.wikimedia.org/wiki/File:Suricata_suricatta18082009b.jpg"
+    },
+    {
+      "id": "img-ani-009",
+      "difficulty": 3,
+      "prompt": "Quel est cet animal ?",
+      "answers": ["Tapir"],
+      "image": {
+        "file": "p-c6f9214cfc90.webp",
+        "alt": "Photo d'un animal",
+        "credit": "de:User:Bradypus",
+        "license": "CC BY-SA 3.0"
+      },
+      "source": "https://commons.wikimedia.org/wiki/File:Flachlandtapir.jpg"
+    },
+    {
+      "id": "img-ani-010",
+      "difficulty": 2,
+      "prompt": "Quel est cet animal ?",
+      "answers": ["Pangolin"],
+      "image": {
+        "file": "p-730e46d7f80b.webp",
+        "alt": "Photo d'un animal",
+        "credit": "Masteraah",
+        "license": "domaine public"
+      },
+      "source": "https://commons.wikimedia.org/wiki/File:Steppenschuppentier2.jpg"
+    },
+    {
+      "id": "img-ani-011",
+      "difficulty": 1,
+      "prompt": "Quel est cet animal ?",
+      "answers": ["Koala"],
+      "image": {
+        "file": "p-b5f6dd674182.webp",
+        "alt": "Photo d'un animal",
+        "credit": "Diliff",
+        "license": "CC BY-SA 3.0"
+      },
+      "source": "https://commons.wikimedia.org/wiki/File:Koala_climbing_tree.jpg"
+    },
+    {
+      "id": "img-ani-012",
+      "difficulty": 2,
+      "prompt": "Quel est cet animal ?",
+      "answers": ["Hippocampe"],
+      "image": {
+        "file": "p-3cb45c70de7c.webp",
+        "alt": "Photo d'un animal",
+        "credit": "H. Zell",
+        "license": "CC BY-SA 3.0"
+      },
+      "source": "https://commons.wikimedia.org/wiki/File:Hippocampus_barbouri_01.JPG"
+    },
+    {
+      "id": "img-ani-013",
+      "difficulty": 3,
+      "prompt": "Quel est cet animal ?",
+      "answers": ["Fennec"],
+      "image": {
+        "file": "p-c795812f2825.webp",
+        "alt": "Photo d'un animal",
+        "credit": "Drew Avery",
+        "license": "CC BY 2.0"
+      },
+      "source": "https://commons.wikimedia.org/wiki/File:Fennec_Fox_Vulpes_zerda.jpg"
+    },
+    {
+      "id": "img-ani-014",
+      "difficulty": 2,
+      "prompt": "Quel est cet animal ?",
+      "answers": ["Toucan"],
+      "image": {
+        "file": "p-e82da2837b60.webp",
+        "alt": "Photo d'un animal",
+        "credit": "Giles Laurent",
+        "license": "CC BY-SA 4.0"
+      },
+      "source": "https://commons.wikimedia.org/wiki/File:006_Toco_toucan_in_Encontro_das_%C3%81guas_State_Park_Photo_by_Giles_Laurent.jpg"
+    },
+    {
+      "id": "img-ani-015",
+      "difficulty": 3,
+      "prompt": "Quel est cet animal ?",
+      "answers": ["Narval"],
+      "image": {
+        "file": "p-58257f185ab9.webp",
+        "alt": "Photo d'un animal",
+        "credit": "Dr. Kristin Laidre, Polar Science Center, UW NOAA/OAR/OER",
+        "license": "domaine public"
+      },
+      "source": "https://commons.wikimedia.org/wiki/File:Pod_Monodon_monoceros.jpg"
+    },
+    {
+      "id": "img-ani-016",
+      "difficulty": 1,
+      "prompt": "Quel est cet animal ?",
+      "answers": ["Capybara", "Cabiai"],
+      "image": {
+        "file": "p-a5c70cc14162.webp",
+        "alt": "Photo d'un animal",
+        "credit": "Paul Hermans",
+        "license": "CC BY-SA 3.0"
+      },
+      "source": "https://commons.wikimedia.org/wiki/File:Familiepark_Harry_Malter_-_Capibara_-_13-07-2010_11-15-57.JPG"
+    },
+    {
+      "id": "img-ani-017",
+      "difficulty": 3,
+      "prompt": "Quel est cet animal ?",
+      "answers": ["Tarsier"],
+      "image": {
+        "file": "p-5abaf5e281f8.webp",
+        "alt": "Photo d'un animal",
+        "credit": "Charles J. Sharp",
+        "license": "CC BY-SA 4.0"
+      },
+      "source": "https://commons.wikimedia.org/wiki/File:Philippine_tarsier_%28Carlito_syrichta_fraterculus%29_Bohol_2.jpg"
+    },
+    {
+      "id": "img-ani-018",
+      "difficulty": 3,
+      "prompt": "Quel est cet animal ?",
+      "answers": ["Quokka"],
+      "image": {
+        "file": "p-954180064d07.webp",
+        "alt": "Photo d'un animal",
+        "credit": "Ena Music",
+        "license": "CC BY-SA 4.0"
+      },
+      "source": "https://commons.wikimedia.org/wiki/File:RottnestQuokka.jpg"
+    },
+    {
+      "id": "img-ani-019",
+      "difficulty": 2,
+      "prompt": "Quel est cet animal ?",
+      "answers": ["Harfang des neiges", "Harfang", "Chouette harfang"],
+      "image": {
+        "file": "p-dc3ec1bb986f.webp",
+        "alt": "Photo d'un animal",
+        "credit": "David Syzdek",
+        "license": "CC BY-SA 2.0"
+      },
+      "source": "https://commons.wikimedia.org/wiki/File:Bubo_scandiacus_Delta_3.jpg"
+    },
+    {
+      "id": "img-ani-020",
+      "difficulty": 1,
+      "prompt": "Quel est cet animal ?",
+      "answers": ["Caméléon"],
+      "image": {
+        "file": "p-a1b4760fd518.webp",
+        "alt": "Photo d'un animal",
+        "credit": "Anne97432",
+        "license": "CC BY 2.5"
+      },
+      "source": "https://commons.wikimedia.org/wiki/File:Chameleon02.jpg"
+    },
+    {
+      "id": "img-ani-021",
+      "difficulty": 2,
+      "prompt": "Quel est cet animal ?",
+      "answers": ["Fourmilier", "Tamanoir", "Grand fourmilier"],
+      "image": {
+        "file": "p-a22a3dc7e700.webp",
+        "alt": "Photo d'un animal",
+        "credit": "Karmelo777",
+        "license": "CC BY-SA 4.0"
+      },
+      "source": "https://commons.wikimedia.org/wiki/File:Oso_Bandera_%28cropped%29.jpg"
+    }
+  ]
+}

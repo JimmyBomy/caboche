@@ -1,0 +1,227 @@
+{
+  "theme": "art",
+  "questions": [
+    {
+      "id": "img-tab-001",
+      "difficulty": 1,
+      "prompt": "Qui a peint ce tableau ?",
+      "answers": ["Léonard de Vinci", "De Vinci", "Vinci", "Leonardo da Vinci"],
+      "image": {
+        "file": "p-e7334323814b.webp",
+        "alt": "Un tableau",
+        "credit": "Léonard de Vinci",
+        "license": "domaine public"
+      },
+      "source": "https://commons.wikimedia.org/wiki/File:Mona_Lisa%2C_by_Leonardo_da_Vinci%2C_from_C2RMF_natural_color.jpg"
+    },
+    {
+      "id": "img-tab-002",
+      "difficulty": 2,
+      "prompt": "Qui a peint ce tableau ?",
+      "answers": ["Vincent van Gogh", "Van Gogh"],
+      "lastNameOk": true,
+      "image": {
+        "file": "p-9ad504354ff2.webp",
+        "alt": "Un tableau",
+        "credit": "Vincent van Gogh",
+        "license": "domaine public"
+      },
+      "source": "https://commons.wikimedia.org/wiki/File:Van_Gogh_-_Starry_Night_-_Google_Art_Project.jpg"
+    },
+    {
+      "id": "img-tab-003",
+      "difficulty": 2,
+      "prompt": "Qui a peint ce tableau ?",
+      "answers": ["Edvard Munch"],
+      "lastNameOk": true,
+      "image": {
+        "file": "p-44cc9c5c06a0.webp",
+        "alt": "Un tableau",
+        "credit": "Edvard Munch",
+        "license": "domaine public"
+      },
+      "source": "https://commons.wikimedia.org/wiki/File:Edvard_Munch_-_The_Scream.jpg"
+    },
+    {
+      "id": "img-tab-004",
+      "difficulty": 3,
+      "prompt": "Qui a peint ce tableau ?",
+      "answers": ["Johannes Vermeer"],
+      "lastNameOk": true,
+      "image": {
+        "file": "p-bfeab18f0e32.webp",
+        "alt": "Un tableau",
+        "credit": "Johannes Vermeer",
+        "license": "domaine public"
+      },
+      "source": "https://commons.wikimedia.org/wiki/File:1665_Girl_with_a_Pearl_Earring.jpg"
+    },
+    {
+      "id": "img-tab-005",
+      "difficulty": 3,
+      "prompt": "Qui a peint ce tableau ?",
+      "answers": ["Eugène Delacroix"],
+      "lastNameOk": true,
+      "image": {
+        "file": "p-d828849c6090.webp",
+        "alt": "Un tableau",
+        "credit": "Eugène Delacroix",
+        "license": "domaine public"
+      },
+      "source": "https://commons.wikimedia.org/wiki/File:La_Libert%C3%A9_guidant_le_peuple_-_Eug%C3%A8ne_Delacroix_-_Mus%C3%A9e_du_Louvre_Peintures_RF_129_-_apr%C3%A8s_restauration_2024.jpg"
+    },
+    {
+      "id": "img-tab-006",
+      "difficulty": 3,
+      "prompt": "Qui a peint ce tableau ?",
+      "answers": ["Sandro Botticelli"],
+      "lastNameOk": true,
+      "image": {
+        "file": "p-8832d774b6a5.webp",
+        "alt": "Un tableau",
+        "credit": "Sandro Botticelli",
+        "license": "domaine public"
+      },
+      "source": "https://commons.wikimedia.org/wiki/File:Sandro_Botticelli_-_La_nascita_di_Venere_-_Google_Art_Project_-_edited.jpg"
+    },
+    {
+      "id": "img-tab-007",
+      "difficulty": 3,
+      "prompt": "Qui a peint ce tableau ?",
+      "answers": ["Claude Monet"],
+      "reject": ["Manet"],
+      "lastNameOk": true,
+      "image": {
+        "file": "p-a3efe438f3a3.webp",
+        "alt": "Un tableau",
+        "credit": "Claude Monet",
+        "license": "domaine public"
+      },
+      "source": "https://commons.wikimedia.org/wiki/File:Claude_Monet%2C_Impression%2C_soleil_levant.jpg"
+    },
+    {
+      "id": "img-tab-008",
+      "difficulty": 3,
+      "prompt": "Qui a réalisé cette estampe ?",
+      "answers": ["Hokusai", "Katsushika Hokusai"],
+      "image": {
+        "file": "p-9d2acc9fabf8.webp",
+        "alt": "Une estampe",
+        "credit": "Hokusai",
+        "license": "domaine public"
+      },
+      "source": "https://commons.wikimedia.org/wiki/File:Tsunami_by_hokusai_19th_century.jpg"
+    },
+    {
+      "id": "img-tab-009",
+      "difficulty": 3,
+      "prompt": "Qui a peint ce tableau ?",
+      "answers": ["Georges Seurat"],
+      "lastNameOk": true,
+      "image": {
+        "file": "p-ce0e17b72e99.webp",
+        "alt": "Un tableau",
+        "credit": "Georges Seurat",
+        "license": "domaine public"
+      },
+      "source": "https://commons.wikimedia.org/wiki/File:A_Sunday_on_La_Grande_Jatte%2C_Georges_Seurat%2C_1884.jpg"
+    },
+    {
+      "id": "img-tab-010",
+      "difficulty": 3,
+      "prompt": "Qui a peint ce tableau ?",
+      "answers": ["Gustav Klimt"],
+      "lastNameOk": true,
+      "image": {
+        "file": "p-d4866f4fa6c7.webp",
+        "alt": "Un tableau",
+        "credit": "Gustav Klimt",
+        "license": "domaine public"
+      },
+      "source": "https://commons.wikimedia.org/wiki/File:The_Kiss_-_Gustav_Klimt_-_Google_Cultural_Institute.jpg"
+    },
+    {
+      "id": "img-tab-011",
+      "difficulty": 3,
+      "prompt": "Qui a peint ce tableau ?",
+      "answers": ["Théodore Géricault"],
+      "lastNameOk": true,
+      "image": {
+        "file": "p-a225bd15c33d.webp",
+        "alt": "Un tableau",
+        "credit": "Théodore Géricault",
+        "license": "domaine public"
+      },
+      "source": "https://commons.wikimedia.org/wiki/File:JEAN_LOUIS_TH%C3%89ODORE_G%C3%89RICAULT_-_La_Balsa_de_la_Medusa_%28Museo_del_Louvre%2C_1818-19%29.jpg"
+    },
+    {
+      "id": "img-tab-012",
+      "difficulty": 2,
+      "prompt": "Qui a peint cette fresque ?",
+      "answers": ["Michel-Ange", "Michelangelo"],
+      "image": {
+        "file": "p-48f9255d9b98.webp",
+        "alt": "Une fresque",
+        "credit": "Michel-Ange Buronarroti",
+        "license": "domaine public"
+      },
+      "source": "https://commons.wikimedia.org/wiki/File:Creaci%C3%B3n_de_Ad%C3%A1n.jpg"
+    },
+    {
+      "id": "img-tab-013",
+      "difficulty": 3,
+      "prompt": "Qui a peint ce tableau ?",
+      "answers": ["Édouard Manet"],
+      "reject": ["Monet"],
+      "lastNameOk": true,
+      "image": {
+        "file": "p-44917a6af2e3.webp",
+        "alt": "Un tableau",
+        "credit": "Édouard Manet",
+        "license": "domaine public"
+      },
+      "source": "https://commons.wikimedia.org/wiki/File:%C3%89douard_Manet_-_Le_D%C3%A9jeuner_sur_l%27herbe.jpg"
+    },
+    {
+      "id": "img-tab-014",
+      "difficulty": 3,
+      "prompt": "Qui a peint ce tableau ?",
+      "answers": ["Diego Velázquez"],
+      "lastNameOk": true,
+      "image": {
+        "file": "p-0457fe1e6b6d.webp",
+        "alt": "Un tableau",
+        "credit": "Diego Vélasquez",
+        "license": "domaine public"
+      },
+      "source": "https://commons.wikimedia.org/wiki/File:Las_Meninas%2C_by_Diego_Vel%C3%A1zquez%2C_from_Prado_in_Google_Earth.jpg"
+    },
+    {
+      "id": "img-tab-015",
+      "difficulty": 3,
+      "prompt": "Qui a peint ce tableau ?",
+      "answers": ["Rembrandt", "Rembrandt van Rijn"],
+      "image": {
+        "file": "p-b23b07ac5e59.webp",
+        "alt": "Un tableau",
+        "credit": "Rembrandt",
+        "license": "domaine public"
+      },
+      "source": "https://commons.wikimedia.org/wiki/File:La_ronda_de_noche%2C_por_Rembrandt_van_Rijn.jpg"
+    },
+    {
+      "id": "img-tab-016",
+      "difficulty": 3,
+      "prompt": "Qui a peint ce tableau ?",
+      "answers": ["Auguste Renoir", "Pierre-Auguste Renoir"],
+      "lastNameOk": true,
+      "image": {
+        "file": "p-784954bc7579.webp",
+        "alt": "Un tableau",
+        "credit": "Auguste Renoir",
+        "license": "domaine public"
+      },
+      "source": "https://commons.wikimedia.org/wiki/File:Pierre-Auguste_Renoir%2C_Le_Moulin_de_la_Galette.jpg"
+    }
+  ]
+}
