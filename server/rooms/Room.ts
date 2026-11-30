@@ -11,6 +11,8 @@ export interface Member {
   connected: boolean;
   /** Arrivée dans le salon, sert à choisir le prochain hôte. */
   joinedAt: number;
+  /** Questions que ce joueur a déjà vues sur son appareil (envoyées à l'arrivée). */
+  seen?: ReadonlySet<string>;
 }
 
 export interface PublicPlayer {
@@ -42,8 +44,8 @@ export class Room {
   hostId: string | null = null;
   settings: GameSettings = { ...DEFAULT_SETTINGS, themes: [] };
   game: Game | null = null;
-  /** Questions des 3 dernières parties, pour ne pas les resservir tout de suite. */
-  recentGames: string[][] = [];
+  /** Toutes les questions déjà jouées dans ce salon, dans l'ordre. */
+  playedIds: string[] = [];
 
   constructor(
     readonly code: string,
@@ -103,12 +105,23 @@ export class Room {
     return [...this.members.values()].filter((m) => m.connected).map((m) => m.id);
   }
 
-  recentQuestionIds(): Set<string> {
-    return new Set(this.recentGames.flat());
+  /**
+   * Combien de fois chaque question a déjà été vue : jouée dans ce salon (compte double)
+   * ou vue par un joueur présent sur son appareil.
+   */
+  seenCounts(): Map<string, number> {
+    const counts = new Map<string, number>();
+    const add = (id: string, n: number) => counts.set(id, (counts.get(id) ?? 0) + n);
+    for (const id of new Set(this.playedIds)) add(id, 2);
+    for (const m of this.members.values()) {
+      if (!m.connected || !m.seen) continue;
+      for (const id of m.seen) add(id, 1);
+    }
+    return counts;
   }
 
   rememberGame(ids: string[]): void {
-    this.recentGames = [...this.recentGames, ids].slice(-3);
+    this.playedIds = [...this.playedIds, ...ids].slice(-5000);
   }
 
   endGame(): void {

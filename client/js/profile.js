@@ -44,3 +44,22 @@ export function saveProfile({ nickname, avatar }) {
 
 export const loadToken = (code) => read(sessionStorage, `caboche:token:${code}`);
 export const saveToken = (code, token) => write(sessionStorage, `caboche:token:${code}`, token);
+
+const SEEN_KEY = 'caboche:vues';
+const SEEN_MAX = 3000;
+
+/** Questions déjà vues sur cet appareil, des plus anciennes aux plus récentes. */
+export function loadSeen() {
+  try {
+    const list = JSON.parse(read(localStorage, SEEN_KEY) ?? '[]');
+    return Array.isArray(list) ? list.filter((id) => /^[a-z0-9-]{1,40}$/.test(id)) : [];
+  } catch {
+    return [];
+  }
+}
+
+export function rememberSeen(id) {
+  const list = loadSeen().filter((x) => x !== id);
+  list.push(id);
+  write(localStorage, SEEN_KEY, JSON.stringify(list.slice(-SEEN_MAX)));
+}

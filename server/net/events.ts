@@ -28,6 +28,11 @@ export const clientEvents = {
       nickname: nicknameField,
       avatar: avatarSchema,
       token: tokenField.optional(),
+      /** Questions déjà vues sur cet appareil, pour ne pas les resservir. */
+      seen: z
+        .array(z.string().regex(/^[a-z0-9-]{1,40}$/))
+        .max(3000)
+        .optional(),
     })
     .strict(),
   'room:leave': z.object({}).strict(),

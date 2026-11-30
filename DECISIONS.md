@@ -43,3 +43,9 @@ Aucun `helmet` : les quatre en têtes de sécurité tiennent en quinze lignes da
 - **Photos (monuments, tableaux, animaux)** : `scripts/images/fetch.py` récupère l'image principale de la page Wikipédia, ne garde que les licences libres et enregistre l'auteur et la licence, affichés à la révélation. Wikimedia limite les robots : le script va lentement.
 - **Propositions de questions** : page `/proposer` (5 envois par 10 minutes et par adresse), relecture sur `/admin`. Le mot de passe n'est pas dans le dépôt, seulement son empreinte scrypt (`config.adminHash`, remplaçable par `CABOCHE_ADMIN_HASH`). Une proposition acceptée entre dans la banque tout de suite. Fichier `suggestions.json` dans `CABOCHE_DATA_DIR` (`/var/lib/caboche` en ligne, via `StateDirectory`).
 - **Design « table de jeu »** : Atkinson Hyperlegible (lisibilité) et Bricolage Grotesque, servies par le serveur, licences OFL dans `client/fonts`.
+
+## Jamais les mêmes questions
+
+- Chaque appareil garde la liste des questions déjà vues (localStorage, 3 000 au plus) et l'envoie en rejoignant un salon. Les identifiants ne disent rien des réponses.
+- Le salon garde toutes les questions jouées depuis sa création.
+- Le tirage classe les questions par paliers : jamais vues d'abord, puis vues par un joueur, puis jouées dans le salon ; à vue égale, le bon niveau passe avant. Les thèmes alternent dans chaque palier. Une partie reste complète même quand la banque est épuisée.

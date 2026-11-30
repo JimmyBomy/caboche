@@ -2,7 +2,14 @@ import { avatarElement, fillAvatarSelects } from './avatar.js';
 import { t, translatePage } from './i18n.js';
 import { setupTextSize } from './textsize.js';
 import { connect, request } from './net.js';
-import { loadProfile, loadToken, saveProfile, saveToken } from './profile.js';
+import {
+  loadProfile,
+  loadSeen,
+  loadToken,
+  rememberSeen,
+  saveProfile,
+  saveToken,
+} from './profile.js';
 
 const $ = (id) => document.getElementById(id);
 const code = location.pathname.split('/')[2]?.toUpperCase() ?? '';
@@ -397,6 +404,7 @@ function onGameState(state) {
   if (fresh && state.phase === 'question') {
     myFound = false;
     triesLeft = 5;
+    if (state.question?.id) rememberSeen(state.question.id);
   }
   phaseKey = key;
   game = state;
@@ -492,6 +500,7 @@ async function join(profile) {
     code,
     nickname: profile.nickname,
     avatar: profile.avatar,
+    seen: loadSeen(),
     ...(loadToken(code) ? { token: loadToken(code) } : {}),
   });
   if (!response.ok) {
