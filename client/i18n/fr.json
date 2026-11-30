@@ -67,9 +67,9 @@
   "game.correct": "Trouvé ! +{gain} points, tu es {rank}.",
   "game.rank1": "1er",
   "game.rankN": "{n}e",
-  "game.wrong": "Non. Essais restants : {n}.",
+  "game.wrong": "Non. Il te reste {n} essais.",
   "game.wrongLast": "Non, et c'était ton dernier essai.",
-  "game.close": "Presque ! Essais restants : {n}.",
+  "game.close": "Presque ! Il te reste {n} essais.",
   "game.noTries": "Plus d'essai pour cette question.",
   "game.tooFast": "Doucement, une réponse à la fois.",
   "game.alreadyFound": "Tu as déjà trouvé, savoure.",
@@ -112,5 +112,8 @@
   "error.game_running": "Une partie est déjà en cours.",
   "error.no_game": "Pas de partie en cours.",
   "error.no_questions": "Aucune question pour ces réglages. Ajoute des thèmes.",
-  "error.not_now": "Pas maintenant."
+  "error.not_now": "Pas maintenant.",
+  "stats.stubbornValueOne": "{name}, 1 essai raté",
+  "game.wrongOne": "Non. Dernier essai.",
+  "game.closeOne": "Presque ! Dernier essai."
 }
