@@ -119,6 +119,7 @@ function renderPlayers(next) {
   $('player-count').textContent = `${snapshot.players.length}/${snapshot.maxPlayers}`;
   renderSettings();
   renderChatState();
+  if (game) syncHostEnd();
   if (!snapshot.playing && !$('game').hidden) showLobby();
 }
 
@@ -564,7 +565,7 @@ function nameOf(id) {
 function renderStage(fresh) {
   const stage = $('stage');
   const form = $('answer-form');
-  $('host-end').hidden = true;
+  syncHostEnd();
   stage.className = `stage stage--${game.phase}`;
   if (game.phase !== 'question') $('stamp').hidden = true;
   const card = $('card');
@@ -702,10 +703,20 @@ function renderStage(fresh) {
     sound.drumroll();
     setTimeout(() => sound.fanfare(true), 1900);
     stage.replaceChildren(miniPodium(true), stats, suggest);
-    $('host-end').hidden = !isHost();
-    $('feedback').textContent = isHost() ? '' : t('game.waitHost');
     $('feedback').className = 'feedback';
+    syncHostEnd();
   }
+}
+
+/**
+ * Boutons de l'hôte au podium (Rejouer, Retour au salon). Recalculés à chaque état reçu
+ * et à chaque changement de joueurs : un état arrivé pendant le podium (un joueur qui part,
+ * un nouvel hôte) ne doit jamais les faire disparaître.
+ */
+function syncHostEnd() {
+  const podium = game?.phase === 'podium';
+  $('host-end').hidden = !(podium && isHost());
+  if (podium) $('feedback').textContent = isHost() ? '' : t('game.waitHost');
 }
 
 /** Trois marches : 2e à gauche, 1er au centre, 3e à droite. */
