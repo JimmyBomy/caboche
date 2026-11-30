@@ -127,6 +127,10 @@ export const THEME_LOOK = {
     color: '#ff9ed2',
     icon: '<path d="M9 3l3 3 3-3 5 3-2 4-2-1v12H8V9l-2 1-2-4z"/>',
   },
+  regions: {
+    color: '#f7b2c4',
+    icon: '<path d="M12 21s-6-5.5-6-11a6 6 0 0 1 12 0c0 5.5-6 11-6 11z"/><circle cx="12" cy="10" r="2.2"/>',
+  },
   pays: {
     color: '#5fc4f0',
     icon: '<path d="M5 21V3M5 4c3-1.5 5 1.5 8 0s5-1 6 0v8c-1-1-3-1.5-6 0s-5-1.5-8 0"/>',

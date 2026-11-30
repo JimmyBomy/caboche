@@ -1,0 +1,992 @@
+{
+  "theme": "regions",
+  "questions": [
+    {
+      "id": "reg-001",
+      "difficulty": 1,
+      "prompt": "Quelle ville est surnommée la Ville Lumière ?",
+      "answers": ["Paris"],
+      "source": "https://fr.wikipedia.org/wiki/Paris"
+    },
+    {
+      "id": "reg-002",
+      "difficulty": 2,
+      "prompt": "Combien d'arrondissements compte Paris ?",
+      "answers": ["20", "vingt"],
+      "source": "https://fr.wikipedia.org/wiki/Arrondissements_de_Paris"
+    },
+    {
+      "id": "reg-003",
+      "difficulty": 2,
+      "prompt": "Quel quartier parisien de la rive gauche est célèbre pour ses étudiants et la Sorbonne ?",
+      "answers": ["Quartier latin", "Le Quartier latin"],
+      "source": "https://fr.wikipedia.org/wiki/Quartier_latin"
+    },
+    {
+      "id": "reg-004",
+      "difficulty": 2,
+      "prompt": "Quelle avenue parisienne relie la Concorde à l'Arc de triomphe ?",
+      "answers": ["Champs-Élysées", "Champs Elysees", "Avenue des Champs-Élysées"],
+      "source": "https://fr.wikipedia.org/wiki/Avenue_des_Champs-%C3%89lys%C3%A9es"
+    },
+    {
+      "id": "reg-005",
+      "difficulty": 2,
+      "prompt": "Quelle basilique domine Marseille depuis sa colline, surnommée « la Bonne Mère » ?",
+      "answers": ["Notre-Dame-de-la-Garde", "Notre Dame de la Garde", "Bonne Mère"],
+      "source": "https://fr.wikipedia.org/wiki/Basilique_Notre-Dame-de-la-Garde"
+    },
+    {
+      "id": "reg-006",
+      "difficulty": 2,
+      "prompt": "Comment s'appelle le vieux port historique de Marseille ?",
+      "answers": ["Vieux-Port", "Le Vieux-Port", "Vieux Port"],
+      "source": "https://fr.wikipedia.org/wiki/Vieux-Port_de_Marseille"
+    },
+    {
+      "id": "reg-007",
+      "difficulty": 2,
+      "prompt": "Quel club de football joue au stade Vélodrome ?",
+      "answers": ["OM", "Olympique de Marseille", "Marseille"],
+      "source": "https://fr.wikipedia.org/wiki/Olympique_de_Marseille"
+    },
+    {
+      "id": "reg-008",
+      "difficulty": 2,
+      "prompt": "Comment s'appellent les petits restaurants typiques de Lyon ?",
+      "answers": ["Bouchons", "Bouchon", "Bouchons lyonnais"],
+      "source": "https://fr.wikipedia.org/wiki/Bouchon_lyonnais"
+    },
+    {
+      "id": "reg-009",
+      "difficulty": 2,
+      "prompt": "Quelle célèbre marionnette est née à Lyon au début du XIXe siècle ?",
+      "answers": ["Guignol"],
+      "person": true,
+      "source": "https://fr.wikipedia.org/wiki/Guignol"
+    },
+    {
+      "id": "reg-010",
+      "difficulty": 2,
+      "prompt": "Quelle basilique domine Lyon depuis la colline qui prie ?",
+      "answers": ["Fourvière", "Fourviere", "Notre-Dame de Fourvière"],
+      "source": "https://fr.wikipedia.org/wiki/Basilique_Notre-Dame_de_Fourvi%C3%A8re"
+    },
+    {
+      "id": "reg-011",
+      "difficulty": 2,
+      "prompt": "Quelle saucisse est une spécialité de Toulouse et de son cassoulet ?",
+      "answers": ["Saucisse de Toulouse", "Toulouse"],
+      "source": "https://fr.wikipedia.org/wiki/Saucisse_de_Toulouse"
+    },
+    {
+      "id": "reg-012",
+      "difficulty": 2,
+      "prompt": "Quelle promenade longe la baie des Anges à Nice ?",
+      "answers": ["Promenade des Anglais", "La Promenade des Anglais"],
+      "source": "https://fr.wikipedia.org/wiki/Promenade_des_Anglais"
+    },
+    {
+      "id": "reg-013",
+      "difficulty": 2,
+      "prompt": "Quel éléphant mécanique géant se promène sur l'île de Nantes ?",
+      "answers": ["Grand Éléphant", "Grand Elephant", "L'éléphant"],
+      "source": "https://fr.wikipedia.org/wiki/Les_Machines_de_l%27%C3%AEle"
+    },
+    {
+      "id": "reg-014",
+      "difficulty": 2,
+      "prompt": "Quelle ville a été la capitale des ducs de Bretagne, avec leur château ?",
+      "answers": ["Nantes"],
+      "reject": ["Rennes"],
+      "source": "https://fr.wikipedia.org/wiki/Ch%C3%A2teau_des_ducs_de_Bretagne"
+    },
+    {
+      "id": "reg-015",
+      "difficulty": 2,
+      "prompt": "Quel monument de Bordeaux est un immense bassin plat qui reflète la place de la Bourse ?",
+      "answers": ["Miroir d'eau", "Le Miroir d'eau"],
+      "source": "https://fr.wikipedia.org/wiki/Miroir_d%27eau_%28Bordeaux%29"
+    },
+    {
+      "id": "reg-016",
+      "difficulty": 2,
+      "prompt": "Quelle gaufre fourrée est une spécialité de Lille ?",
+      "answers": ["Gaufre de Lille", "Gaufre fourrée", "Gaufre"],
+      "source": "https://fr.wikipedia.org/wiki/Gaufre"
+    },
+    {
+      "id": "reg-017",
+      "difficulty": 2,
+      "prompt": "Quel quartier pittoresque de Strasbourg est bordé de canaux et de maisons à colombages ?",
+      "answers": ["Petite France", "La Petite France"],
+      "source": "https://fr.wikipedia.org/wiki/Petite_France_%28Strasbourg%29"
+    },
+    {
+      "id": "reg-018",
+      "difficulty": 2,
+      "prompt": "Quel célèbre marché de fin d'année se tient chaque hiver à Strasbourg ?",
+      "answers": ["Marché de Noël", "Christkindelsmärik", "Marché de Noël de Strasbourg"],
+      "person": true,
+      "source": "https://fr.wikipedia.org/wiki/March%C3%A9_de_No%C3%ABl_de_Strasbourg"
+    },
+    {
+      "id": "reg-019",
+      "difficulty": 2,
+      "prompt": "Quelle grande place de Montpellier est surnommée « l'Œuf » ?",
+      "answers": ["Place de la Comédie", "Comédie"],
+      "person": true,
+      "source": "https://fr.wikipedia.org/wiki/Place_de_la_Com%C3%A9die"
+    },
+    {
+      "id": "reg-020",
+      "difficulty": 2,
+      "prompt": "Quelle ville bretonne est le siège du Parlement de Bretagne ?",
+      "answers": ["Rennes"],
+      "reject": ["Nantes"],
+      "source": "https://fr.wikipedia.org/wiki/Parlement_de_Bretagne"
+    },
+    {
+      "id": "reg-021",
+      "difficulty": 2,
+      "prompt": "Dans quelle ville se déroule le festival des Vieilles Charrues ?",
+      "answers": ["Carhaix", "Carhaix-Plouguer"],
+      "source": "https://fr.wikipedia.org/wiki/Festival_des_Vieilles_Charrues"
+    },
+    {
+      "id": "reg-022",
+      "difficulty": 2,
+      "prompt": "Quelle ville de la Somme possède la plus grande cathédrale gothique de France ?",
+      "answers": ["Amiens"],
+      "source": "https://fr.wikipedia.org/wiki/Cath%C3%A9drale_Notre-Dame_d%27Amiens"
+    },
+    {
+      "id": "reg-023",
+      "difficulty": 2,
+      "prompt": "Quelle ville des Alpes a accueilli les Jeux olympiques d'hiver de 1968 ?",
+      "answers": ["Grenoble"],
+      "source": "https://fr.wikipedia.org/wiki/Jeux_olympiques_d%27hiver_de_1968"
+    },
+    {
+      "id": "reg-024",
+      "difficulty": 2,
+      "prompt": "Quelle ville de Lorraine est célèbre pour la place Stanislas ?",
+      "answers": ["Nancy"],
+      "source": "https://fr.wikipedia.org/wiki/Place_Stanislas"
+    },
+    {
+      "id": "reg-025",
+      "difficulty": 2,
+      "prompt": "Quelle ville de Charente-Maritime est célèbre pour son Vieux-Port gardé par deux tours ?",
+      "answers": ["La Rochelle", "Rochelle"],
+      "source": "https://fr.wikipedia.org/wiki/La_Rochelle"
+    },
+    {
+      "id": "reg-026",
+      "difficulty": 2,
+      "prompt": "Dans quelle ville se trouve la Cité de l'espace ?",
+      "answers": ["Toulouse"],
+      "source": "https://fr.wikipedia.org/wiki/Cit%C3%A9_de_l%27espace"
+    },
+    {
+      "id": "reg-027",
+      "difficulty": 2,
+      "prompt": "Quelle ville du Vaucluse accueille chaque été un grand festival de théâtre ?",
+      "answers": ["Avignon"],
+      "source": "https://fr.wikipedia.org/wiki/Festival_d%27Avignon"
+    },
+    {
+      "id": "reg-028",
+      "difficulty": 3,
+      "prompt": "Quel pont d'Avignon, inachevé, est connu par une chanson ?",
+      "answers": ["Pont Saint-Bénezet", "Saint-Bénezet", "Pont d'Avignon"],
+      "source": "https://fr.wikipedia.org/wiki/Pont_Saint-B%C3%A9nezet"
+    },
+    {
+      "id": "reg-029",
+      "difficulty": 2,
+      "prompt": "Quelle région est célèbre pour ses crêpes, son cidre et ses menhirs ?",
+      "answers": ["Bretagne"],
+      "source": "https://fr.wikipedia.org/wiki/Bretagne"
+    },
+    {
+      "id": "reg-030",
+      "difficulty": 2,
+      "prompt": "Quelle région est célèbre pour le camembert, le calvados et ses plages du Débarquement ?",
+      "answers": ["Normandie"],
+      "source": "https://fr.wikipedia.org/wiki/Normandie"
+    },
+    {
+      "id": "reg-031",
+      "difficulty": 2,
+      "prompt": "Quelle région française a sa propre langue, le corse, et pour emblème une tête de Maure ?",
+      "answers": ["Corse"],
+      "source": "https://fr.wikipedia.org/wiki/Drapeau_de_la_Corse"
+    },
+    {
+      "id": "reg-032",
+      "difficulty": 2,
+      "prompt": "Quelle région est célèbre pour sa choucroute, ses winstubs et ses cigognes ?",
+      "answers": ["Alsace"],
+      "source": "https://fr.wikipedia.org/wiki/Alsace"
+    },
+    {
+      "id": "reg-033",
+      "difficulty": 2,
+      "prompt": "Quelle tarte alsacienne fine se garnit de crème, d'oignons et de lardons ?",
+      "answers": ["Tarte flambée", "Flammekueche", "Flammekuche"],
+      "source": "https://fr.wikipedia.org/wiki/Tarte_flamb%C3%A9e"
+    },
+    {
+      "id": "reg-034",
+      "difficulty": 2,
+      "prompt": "Quelle région est célèbre pour sa quiche et sa mirabelle ?",
+      "answers": ["Lorraine"],
+      "source": "https://fr.wikipedia.org/wiki/Lorraine"
+    },
+    {
+      "id": "reg-035",
+      "difficulty": 2,
+      "prompt": "Quel plat savoyard se fait avec du pain trempé dans du fromage fondu ?",
+      "answers": ["Fondue", "Fondue savoyarde"],
+      "source": "https://fr.wikipedia.org/wiki/Fondue_savoyarde"
+    },
+    {
+      "id": "reg-036",
+      "difficulty": 2,
+      "prompt": "Quel volcan endormi est le plus célèbre d'Auvergne, près de Clermont-Ferrand ?",
+      "answers": ["Puy de Dôme", "Puy-de-Dôme"],
+      "source": "https://fr.wikipedia.org/wiki/Puy_de_D%C3%B4me"
+    },
+    {
+      "id": "reg-037",
+      "difficulty": 2,
+      "prompt": "Quel fabricant de pneus a son siège à Clermont-Ferrand ?",
+      "answers": ["Michelin"],
+      "source": "https://fr.wikipedia.org/wiki/Michelin"
+    },
+    {
+      "id": "reg-038",
+      "difficulty": 2,
+      "prompt": "Quelle région est célèbre pour ses châteaux de la Renaissance comme Chambord et Chenonceau ?",
+      "answers": ["Val de Loire", "Centre-Val de Loire", "Loire"],
+      "source": "https://fr.wikipedia.org/wiki/Val_de_Loire"
+    },
+    {
+      "id": "reg-039",
+      "difficulty": 2,
+      "prompt": "Quelle région française a pour danse la farandole et pour symbole la cigale ?",
+      "answers": ["Provence"],
+      "source": "https://fr.wikipedia.org/wiki/Provence"
+    },
+    {
+      "id": "reg-040",
+      "difficulty": 2,
+      "prompt": "Quelle boisson anisée est l'apéritif typique de Provence ?",
+      "answers": ["Pastis"],
+      "source": "https://fr.wikipedia.org/wiki/Pastis"
+    },
+    {
+      "id": "reg-041",
+      "difficulty": 2,
+      "prompt": "Quelles gorges profondes du Verdon sont surnommées le Grand Canyon de l'Europe ?",
+      "answers": ["Gorges du Verdon", "Verdon"],
+      "source": "https://fr.wikipedia.org/wiki/Gorges_du_Verdon"
+    },
+    {
+      "id": "reg-042",
+      "difficulty": 2,
+      "prompt": "Quel parc naturel de Camargue est célèbre pour ses chevaux blancs et ses flamants roses ?",
+      "answers": ["Camargue"],
+      "source": "https://fr.wikipedia.org/wiki/Camargue"
+    },
+    {
+      "id": "reg-043",
+      "difficulty": 2,
+      "prompt": "Quelle région du Sud-Ouest est célèbre pour la pelote, le piment d'Espelette et le jambon de Bayonne ?",
+      "answers": ["Pays basque", "Pays Basque"],
+      "source": "https://fr.wikipedia.org/wiki/Pays_basque"
+    },
+    {
+      "id": "reg-044",
+      "difficulty": 2,
+      "prompt": "Quelle ville balnéaire basque est la capitale européenne du surf ?",
+      "answers": ["Biarritz"],
+      "source": "https://fr.wikipedia.org/wiki/Biarritz"
+    },
+    {
+      "id": "reg-045",
+      "difficulty": 2,
+      "prompt": "Quel département de Nouvelle-Aquitaine est célèbre pour sa grande forêt de pins ?",
+      "answers": ["Landes"],
+      "source": "https://fr.wikipedia.org/wiki/For%C3%AAt_des_Landes"
+    },
+    {
+      "id": "reg-046",
+      "difficulty": 2,
+      "prompt": "Dans quelle région se trouve la grotte de Lascaux et ses peintures préhistoriques ?",
+      "answers": ["Dordogne", "Périgord", "Nouvelle-Aquitaine"],
+      "source": "https://fr.wikipedia.org/wiki/Grotte_de_Lascaux"
+    },
+    {
+      "id": "reg-047",
+      "difficulty": 2,
+      "prompt": "Comment appelle-t-on les habitants du Nord dans le film « Bienvenue chez les Ch'tis » ?",
+      "answers": ["Ch'tis", "Chtis", "Ch'ti"],
+      "source": "https://fr.wikipedia.org/wiki/Bienvenue_chez_les_Ch%27tis"
+    },
+    {
+      "id": "reg-048",
+      "difficulty": 2,
+      "prompt": "Quel marais vendéen et charentais est surnommé la « Venise verte » ?",
+      "answers": ["Marais poitevin", "Marais Poitevin"],
+      "source": "https://fr.wikipedia.org/wiki/Marais_poitevin"
+    },
+    {
+      "id": "reg-049",
+      "difficulty": 2,
+      "prompt": "Quel grand parc à thème de Vendée est célèbre pour ses spectacles historiques ?",
+      "answers": ["Puy du Fou", "Le Puy du Fou"],
+      "person": true,
+      "source": "https://fr.wikipedia.org/wiki/Puy_du_Fou"
+    },
+    {
+      "id": "reg-050",
+      "difficulty": 2,
+      "prompt": "Quel parc d'attractions de la Vienne est consacré à l'image et au futur ?",
+      "answers": ["Futuroscope", "Le Futuroscope"],
+      "source": "https://fr.wikipedia.org/wiki/Futuroscope"
+    },
+    {
+      "id": "reg-051",
+      "difficulty": 2,
+      "prompt": "Quelle ville des Hautes-Pyrénées accueille des millions de pèlerins chaque année ?",
+      "answers": ["Lourdes"],
+      "source": "https://fr.wikipedia.org/wiki/Lourdes"
+    },
+    {
+      "id": "reg-052",
+      "difficulty": 2,
+      "prompt": "Quelle île des Antilles françaises a la forme d'un papillon ?",
+      "answers": ["Guadeloupe", "La Guadeloupe"],
+      "source": "https://fr.wikipedia.org/wiki/Guadeloupe"
+    },
+    {
+      "id": "reg-053",
+      "difficulty": 2,
+      "prompt": "Quel volcan actif domine la Guadeloupe ?",
+      "answers": ["La Soufrière", "Soufrière", "Soufriere"],
+      "reject": ["Montagne Pelée"],
+      "source": "https://fr.wikipedia.org/wiki/La_Soufri%C3%A8re_%28Guadeloupe%29"
+    },
+    {
+      "id": "reg-054",
+      "difficulty": 2,
+      "prompt": "Quel volcan a détruit la ville de Saint-Pierre, en Martinique, en 1902 ?",
+      "answers": ["Montagne Pelée", "Montagne Pelee", "Pelée"],
+      "reject": ["Soufrière"],
+      "source": "https://fr.wikipedia.org/wiki/Montagne_Pel%C3%A9e"
+    },
+    {
+      "id": "reg-055",
+      "difficulty": 2,
+      "prompt": "Quelle île des Antilles est surnommée « l'île aux fleurs » ?",
+      "answers": ["Martinique", "La Martinique"],
+      "reject": ["Guadeloupe"],
+      "source": "https://fr.wikipedia.org/wiki/Martinique"
+    },
+    {
+      "id": "reg-056",
+      "difficulty": 2,
+      "prompt": "Quelle est la préfecture de la Guadeloupe ?",
+      "answers": ["Basse-Terre", "Basse Terre"],
+      "reject": ["Pointe-à-Pitre"],
+      "source": "https://fr.wikipedia.org/wiki/Basse-Terre"
+    },
+    {
+      "id": "reg-057",
+      "difficulty": 2,
+      "prompt": "Quel petit beignet salé, souvent à la morue, est typique des Antilles ?",
+      "answers": ["Accras", "Acras"],
+      "source": "https://fr.wikipedia.org/wiki/Accra_%28cuisine%29"
+    },
+    {
+      "id": "reg-058",
+      "difficulty": 2,
+      "prompt": "Quel alcool de canne à sucre est une fierté des Antilles ?",
+      "answers": ["Rhum"],
+      "source": "https://fr.wikipedia.org/wiki/Rhum"
+    },
+    {
+      "id": "reg-059",
+      "difficulty": 2,
+      "prompt": "Quelle est la préfecture de la Guyane ?",
+      "answers": ["Cayenne"],
+      "source": "https://fr.wikipedia.org/wiki/Cayenne"
+    },
+    {
+      "id": "reg-060",
+      "difficulty": 2,
+      "prompt": "Depuis quelle ville de Guyane décollent les fusées Ariane ?",
+      "answers": ["Kourou"],
+      "source": "https://fr.wikipedia.org/wiki/Centre_spatial_guyanais"
+    },
+    {
+      "id": "reg-061",
+      "difficulty": 2,
+      "prompt": "Quel fleuve forme la frontière entre la Guyane et le Suriname ?",
+      "answers": ["Maroni", "Le Maroni"],
+      "reject": ["Oyapock"],
+      "source": "https://fr.wikipedia.org/wiki/Maroni"
+    },
+    {
+      "id": "reg-062",
+      "difficulty": 2,
+      "prompt": "Quelle est la préfecture de La Réunion ?",
+      "answers": ["Saint-Denis", "Saint Denis"],
+      "source": "https://fr.wikipedia.org/wiki/Saint-Denis_%28La_R%C3%A9union%29"
+    },
+    {
+      "id": "reg-063",
+      "difficulty": 2,
+      "prompt": "Quel plat réunionnais de viande en sauce se sert avec du riz et des grains ?",
+      "answers": ["Cari", "Carry"],
+      "source": "https://fr.wikipedia.org/wiki/Cari"
+    },
+    {
+      "id": "reg-064",
+      "difficulty": 2,
+      "prompt": "Quel est le plus haut sommet de La Réunion, et de l'océan Indien ?",
+      "answers": ["Piton des Neiges", "Piton des neiges"],
+      "reject": ["Piton de la Fournaise"],
+      "source": "https://fr.wikipedia.org/wiki/Piton_des_Neiges"
+    },
+    {
+      "id": "reg-065",
+      "difficulty": 3,
+      "prompt": "Quel cirque de La Réunion ne se rejoint qu'à pied ou en hélicoptère ?",
+      "answers": ["Mafate", "Cirque de Mafate"],
+      "source": "https://fr.wikipedia.org/wiki/Cirque_de_Mafate"
+    },
+    {
+      "id": "reg-066",
+      "difficulty": 2,
+      "prompt": "Quelle est la préfecture de Mayotte ?",
+      "answers": ["Mamoudzou"],
+      "source": "https://fr.wikipedia.org/wiki/Mamoudzou"
+    },
+    {
+      "id": "reg-067",
+      "difficulty": 2,
+      "prompt": "Quelle collectivité française du Pacifique a pour capitale Nouméa ?",
+      "answers": ["Nouvelle-Calédonie", "Nouvelle Caledonie"],
+      "source": "https://fr.wikipedia.org/wiki/Nouvelle-Cal%C3%A9donie"
+    },
+    {
+      "id": "reg-068",
+      "difficulty": 2,
+      "prompt": "Quel peuple autochtone vit en Nouvelle-Calédonie ?",
+      "answers": ["Kanak", "Kanaks", "Canaques"],
+      "source": "https://fr.wikipedia.org/wiki/Kanak"
+    },
+    {
+      "id": "reg-069",
+      "difficulty": 2,
+      "prompt": "Quel métal fait de la Nouvelle-Calédonie l'un des premiers producteurs mondiaux ?",
+      "answers": ["Nickel"],
+      "source": "https://fr.wikipedia.org/wiki/Nickel"
+    },
+    {
+      "id": "reg-070",
+      "difficulty": 3,
+      "prompt": "Quel archipel français, au large du Canada, est le dernier vestige de la Nouvelle-France ?",
+      "answers": ["Saint-Pierre-et-Miquelon", "Saint Pierre et Miquelon"],
+      "source": "https://fr.wikipedia.org/wiki/Saint-Pierre-et-Miquelon"
+    },
+    {
+      "id": "reg-071",
+      "difficulty": 3,
+      "prompt": "Quelle petite île française des Antilles, prisée des stars, a pour chef-lieu Gustavia ?",
+      "answers": ["Saint-Barthélemy", "Saint Barthelemy", "Saint-Barth", "St Barth"],
+      "source": "https://fr.wikipedia.org/wiki/Saint-Barth%C3%A9lemy"
+    },
+    {
+      "id": "reg-072",
+      "difficulty": 3,
+      "prompt": "Quelle île des Antilles est partagée entre la France et les Pays-Bas ?",
+      "answers": ["Saint-Martin", "Saint Martin"],
+      "source": "https://fr.wikipedia.org/wiki/Saint-Martin_%28%C3%AEle%29"
+    },
+    {
+      "id": "reg-073",
+      "difficulty": 3,
+      "prompt": "Quelle collectivité française du Pacifique comprend les îles Wallis et Futuna ?",
+      "answers": ["Wallis-et-Futuna", "Wallis et Futuna"],
+      "source": "https://fr.wikipedia.org/wiki/Wallis-et-Futuna"
+    },
+    {
+      "id": "reg-074",
+      "difficulty": 2,
+      "prompt": "Quelle musique et danse traditionnelle de Guadeloupe se joue au tambour ka ?",
+      "answers": ["Gwoka", "Gwo ka", "Gwo-ka"],
+      "source": "https://fr.wikipedia.org/wiki/Gwoka"
+    },
+    {
+      "id": "reg-075",
+      "difficulty": 2,
+      "prompt": "Quelle musique traditionnelle de La Réunion, inscrite à l'Unesco, est née chez les esclaves ?",
+      "answers": ["Maloya"],
+      "reject": ["Séga"],
+      "source": "https://fr.wikipedia.org/wiki/Maloya"
+    },
+    {
+      "id": "reg-076",
+      "difficulty": 2,
+      "prompt": "Quel groupe antillais a popularisé le zouk dans les années 1980 ?",
+      "answers": ["Kassav", "Kassav'"],
+      "source": "https://fr.wikipedia.org/wiki/Kassav%27"
+    },
+    {
+      "id": "reg2-001",
+      "difficulty": 2,
+      "prompt": "Quelle île de Paris abrite la cathédrale Notre-Dame ?",
+      "answers": ["Île de la Cité", "Ile de la Cite", "La Cité"],
+      "reject": ["Île Saint-Louis"],
+      "source": "https://fr.wikipedia.org/wiki/%C3%8Ele_de_la_Cit%C3%A9"
+    },
+    {
+      "id": "reg2-002",
+      "difficulty": 2,
+      "prompt": "Quel cimetière parisien abrite les tombes de Jim Morrison, Édith Piaf et Chopin ?",
+      "answers": ["Père-Lachaise", "Pere Lachaise", "Cimetière du Père-Lachaise"],
+      "source": "https://fr.wikipedia.org/wiki/Cimeti%C3%A8re_du_P%C3%A8re-Lachaise"
+    },
+    {
+      "id": "reg2-003",
+      "difficulty": 3,
+      "prompt": "Quelles galeries souterraines de Paris abritent les ossements de millions de Parisiens ?",
+      "answers": ["Catacombes", "Les Catacombes", "Catacombes de Paris"],
+      "source": "https://fr.wikipedia.org/wiki/Catacombes_de_Paris"
+    },
+    {
+      "id": "reg2-004",
+      "difficulty": 2,
+      "prompt": "Quel archipel de calanques et de criques s'étend entre Marseille et Cassis ?",
+      "answers": ["Calanques", "Les Calanques", "Parc national des Calanques"],
+      "source": "https://fr.wikipedia.org/wiki/Parc_national_des_Calanques"
+    },
+    {
+      "id": "reg2-005",
+      "difficulty": 2,
+      "prompt": "Quels deux fleuves se rejoignent à Lyon ?",
+      "answers": ["Rhône et Saône", "Rhone et Saone", "Saône et Rhône", "Saone et Rhone"],
+      "source": "https://fr.wikipedia.org/wiki/Confluent_du_Rh%C3%B4ne_et_de_la_Sa%C3%B4ne"
+    },
+    {
+      "id": "reg2-006",
+      "difficulty": 3,
+      "prompt": "Comment s'appellent les passages couverts qui traversent les immeubles du Vieux Lyon ?",
+      "answers": ["Traboules", "Traboule"],
+      "source": "https://fr.wikipedia.org/wiki/Traboule"
+    },
+    {
+      "id": "reg2-007",
+      "difficulty": 2,
+      "prompt": "Quelle ville est la plus peuplée de la Côte d'Azur ?",
+      "answers": ["Nice"],
+      "reject": ["Marseille", "Cannes"],
+      "source": "https://fr.wikipedia.org/wiki/Nice"
+    },
+    {
+      "id": "reg2-008",
+      "difficulty": 3,
+      "prompt": "Quel plat niçois est une galette fine à la farine de pois chiche ?",
+      "answers": ["Socca", "La socca"],
+      "source": "https://fr.wikipedia.org/wiki/Socca"
+    },
+    {
+      "id": "reg2-009",
+      "difficulty": 2,
+      "prompt": "Quel petit biscuit sec au beurre, en forme de rectangle à 52 dents, vient de Nantes ?",
+      "answers": ["Petit Beurre", "Petit-Beurre", "Petit Beurre LU", "LU"],
+      "source": "https://fr.wikipedia.org/wiki/Petit-Beurre"
+    },
+    {
+      "id": "reg2-010",
+      "difficulty": 2,
+      "prompt": "Quelle ville du Nord est connue pour son beffroi et sa Grand-Place, et pour être la capitale des Flandres françaises ?",
+      "answers": ["Lille"],
+      "source": "https://fr.wikipedia.org/wiki/Lille"
+    },
+    {
+      "id": "reg2-011",
+      "difficulty": 2,
+      "prompt": "Quelle ville de Lorraine porte le nom d'un célèbre bonbon à la bergamote ?",
+      "answers": ["Nancy"],
+      "source": "https://fr.wikipedia.org/wiki/Bergamote_de_Nancy"
+    },
+    {
+      "id": "reg2-012",
+      "difficulty": 2,
+      "prompt": "Quelle ville alsacienne, aux maisons colorées, a inspiré le village de « La Belle et la Bête » ?",
+      "answers": ["Colmar"],
+      "source": "https://fr.wikipedia.org/wiki/Colmar"
+    },
+    {
+      "id": "reg2-013",
+      "difficulty": 2,
+      "prompt": "Quel fleuve traverse Strasbourg avant de rejoindre le Rhin ?",
+      "answers": ["Ill", "L'Ill"],
+      "source": "https://fr.wikipedia.org/wiki/Ill_%28rivi%C3%A8re%29"
+    },
+    {
+      "id": "reg2-014",
+      "difficulty": 2,
+      "prompt": "Quelle ville de Haute-Savoie est surnommée la Venise des Alpes ?",
+      "answers": ["Annecy"],
+      "source": "https://fr.wikipedia.org/wiki/Annecy"
+    },
+    {
+      "id": "reg2-015",
+      "difficulty": 2,
+      "prompt": "Quelle ville est surnommée la capitale des Alpes ?",
+      "answers": ["Grenoble"],
+      "source": "https://fr.wikipedia.org/wiki/Grenoble"
+    },
+    {
+      "id": "reg2-016",
+      "difficulty": 2,
+      "prompt": "Quel port breton est le premier port militaire de France, à la pointe du Finistère ?",
+      "answers": ["Brest"],
+      "source": "https://fr.wikipedia.org/wiki/Brest"
+    },
+    {
+      "id": "reg2-017",
+      "difficulty": 2,
+      "prompt": "Quelle cité corsaire bretonne est entourée de remparts face à la mer ?",
+      "answers": ["Saint-Malo", "Saint Malo"],
+      "source": "https://fr.wikipedia.org/wiki/Saint-Malo"
+    },
+    {
+      "id": "reg2-018",
+      "difficulty": 2,
+      "prompt": "Quelle ville de Bretagne est célèbre pour ses biscuits et ses galettes de Pont-Aven ?",
+      "answers": ["Pont-Aven", "Pont Aven"],
+      "source": "https://fr.wikipedia.org/wiki/Pont-Aven"
+    },
+    {
+      "id": "reg2-019",
+      "difficulty": 2,
+      "prompt": "Quelle ville du Calvados accueille chaque année un festival du cinéma américain ?",
+      "answers": ["Deauville"],
+      "source": "https://fr.wikipedia.org/wiki/Festival_du_cin%C3%A9ma_am%C3%A9ricain_de_Deauville"
+    },
+    {
+      "id": "reg2-020",
+      "difficulty": 2,
+      "prompt": "Quelle ville du Pas-de-Calais accueille un musée du Louvre, ouvert en 2012 ?",
+      "answers": ["Lens"],
+      "source": "https://fr.wikipedia.org/wiki/Louvre-Lens"
+    },
+    {
+      "id": "reg2-021",
+      "difficulty": 2,
+      "prompt": "Quelle ville de la Somme est célèbre pour ses hortillonnages, des jardins flottants ?",
+      "answers": ["Amiens"],
+      "source": "https://fr.wikipedia.org/wiki/Hortillonnages_d%27Amiens"
+    },
+    {
+      "id": "reg2-022",
+      "difficulty": 2,
+      "prompt": "Quelle ville de l'Hérault, sur la Méditerranée, est surnommée « l'île singulière » et célèbre pour ses joutes ?",
+      "answers": ["Sète", "Sete"],
+      "source": "https://fr.wikipedia.org/wiki/S%C3%A8te"
+    },
+    {
+      "id": "reg2-023",
+      "difficulty": 2,
+      "prompt": "Quelle ville provençale est célèbre pour ses arènes romaines et sa Maison carrée ?",
+      "answers": ["Nîmes", "Nimes"],
+      "reject": ["Arles"],
+      "source": "https://fr.wikipedia.org/wiki/N%C3%AEmes"
+    },
+    {
+      "id": "reg2-024",
+      "difficulty": 2,
+      "prompt": "Quelle ville des Bouches-du-Rhône a inspiré de nombreux tableaux à Van Gogh ?",
+      "answers": ["Arles"],
+      "reject": ["Nîmes"],
+      "source": "https://fr.wikipedia.org/wiki/Arles"
+    },
+    {
+      "id": "reg2-025",
+      "difficulty": 2,
+      "prompt": "Quelle ville universitaire, avec Marseille, se trouve en Provence et est célèbre pour ses calissons ?",
+      "answers": ["Aix-en-Provence", "Aix en Provence", "Aix"],
+      "source": "https://fr.wikipedia.org/wiki/Calisson"
+    },
+    {
+      "id": "reg2-026",
+      "difficulty": 2,
+      "prompt": "Quelle ville du Puy-de-Dôme est la capitale de l'Auvergne ?",
+      "answers": ["Clermont-Ferrand", "Clermont Ferrand", "Clermont"],
+      "source": "https://fr.wikipedia.org/wiki/Clermont-Ferrand"
+    },
+    {
+      "id": "reg2-027",
+      "difficulty": 2,
+      "prompt": "Quelle ville du Doubs est la ville natale de Victor Hugo ?",
+      "answers": ["Besançon", "Besancon"],
+      "source": "https://fr.wikipedia.org/wiki/Besan%C3%A7on"
+    },
+    {
+      "id": "reg2-028",
+      "difficulty": 2,
+      "prompt": "Quelle ville de la Loire-Atlantique, avec ses marais salants, produit un sel réputé ?",
+      "answers": ["Guérande", "Guerande"],
+      "source": "https://fr.wikipedia.org/wiki/Sel_de_Gu%C3%A9rande"
+    },
+    {
+      "id": "reg2-029",
+      "difficulty": 2,
+      "prompt": "Quelle ville de la Charente donne son nom à une eau-de-vie célèbre ?",
+      "answers": ["Cognac"],
+      "source": "https://fr.wikipedia.org/wiki/Cognac_%28ville%29"
+    },
+    {
+      "id": "reg2-030",
+      "difficulty": 2,
+      "prompt": "Quelle ville du Lot-et-Garonne est célèbre pour ses pruneaux ?",
+      "answers": ["Agen"],
+      "source": "https://fr.wikipedia.org/wiki/Pruneau_d%27Agen"
+    },
+    {
+      "id": "reg2-031",
+      "difficulty": 2,
+      "prompt": "Quelle ville des Pyrénées-Atlantiques est célèbre pour son jambon et ses fêtes d'été ?",
+      "answers": ["Bayonne"],
+      "source": "https://fr.wikipedia.org/wiki/F%C3%AAtes_de_Bayonne"
+    },
+    {
+      "id": "reg2-032",
+      "difficulty": 2,
+      "prompt": "Quelle ville de la Vienne a donné son nom à une bataille de 732 contre les Omeyyades ?",
+      "answers": ["Poitiers"],
+      "source": "https://fr.wikipedia.org/wiki/Bataille_de_Poitiers_%28732%29"
+    },
+    {
+      "id": "reg2-033",
+      "difficulty": 2,
+      "prompt": "Quelle ville de Seine-et-Marne abrite un grand parc d'attractions de Disney ?",
+      "answers": ["Marne-la-Vallée", "Marne la Vallee", "Chessy"],
+      "source": "https://fr.wikipedia.org/wiki/Disneyland_Paris"
+    },
+    {
+      "id": "reg2-034",
+      "difficulty": 2,
+      "prompt": "Dans quelle ville des Yvelines se trouve le château de Louis XIV ?",
+      "answers": ["Versailles"],
+      "source": "https://fr.wikipedia.org/wiki/Ch%C3%A2teau_de_Versailles"
+    },
+    {
+      "id": "reg2-035",
+      "difficulty": 2,
+      "prompt": "Quelle est la plus grande région de France métropolitaine par la superficie ?",
+      "answers": ["Nouvelle-Aquitaine", "Nouvelle Aquitaine"],
+      "reject": ["Occitanie"],
+      "source": "https://fr.wikipedia.org/wiki/Nouvelle-Aquitaine"
+    },
+    {
+      "id": "reg2-036",
+      "difficulty": 2,
+      "prompt": "Quelle région de France métropolitaine est la plus peuplée ?",
+      "answers": ["Île-de-France", "Ile de France"],
+      "source": "https://fr.wikipedia.org/wiki/%C3%8Ele-de-France"
+    },
+    {
+      "id": "reg2-037",
+      "difficulty": 2,
+      "prompt": "Quelle région porte le nom de deux régions fusionnées en 2016 : Nord-Pas-de-Calais et Picardie ?",
+      "answers": ["Hauts-de-France", "Hauts de France"],
+      "source": "https://fr.wikipedia.org/wiki/Hauts-de-France"
+    },
+    {
+      "id": "reg2-038",
+      "difficulty": 2,
+      "prompt": "Comment s'appelle le patois parlé dans le Nord et le Pas-de-Calais ?",
+      "answers": ["Ch'ti", "Chti", "Picard", "Ch'timi"],
+      "source": "https://fr.wikipedia.org/wiki/Picard_%28langue%29"
+    },
+    {
+      "id": "reg2-039",
+      "difficulty": 2,
+      "prompt": "Quel instrument à vent traditionnel breton accompagne les bagadoù avec la bombarde ?",
+      "answers": ["Cornemuse", "Biniou"],
+      "source": "https://fr.wikipedia.org/wiki/Biniou"
+    },
+    {
+      "id": "reg2-040",
+      "difficulty": 2,
+      "prompt": "Comment s'appelle la fête bretonne où l'on danse au son des musiques traditionnelles ?",
+      "answers": ["Fest-noz", "Fest noz"],
+      "source": "https://fr.wikipedia.org/wiki/Fest-noz"
+    },
+    {
+      "id": "reg2-041",
+      "difficulty": 2,
+      "prompt": "Quel sport de balle basque se joue contre un mur, le fronton ?",
+      "answers": ["Pelote basque", "Pelote"],
+      "source": "https://fr.wikipedia.org/wiki/Pelote_basque"
+    },
+    {
+      "id": "reg2-042",
+      "difficulty": 2,
+      "prompt": "Quelle chaîne de volcans s'étend au nord du Massif central, près de Clermont-Ferrand ?",
+      "answers": ["Chaîne des Puys", "Chaine des Puys", "Puys"],
+      "source": "https://fr.wikipedia.org/wiki/Cha%C3%AEne_des_Puys"
+    },
+    {
+      "id": "reg2-043",
+      "difficulty": 2,
+      "prompt": "Quel plat d'Auvergne mêle purée de pommes de terre et tomme fraîche qui file ?",
+      "answers": ["Aligot", "L'aligot"],
+      "reject": ["Truffade"],
+      "source": "https://fr.wikipedia.org/wiki/Aligot"
+    },
+    {
+      "id": "reg2-044",
+      "difficulty": 2,
+      "prompt": "Quel fromage AOP en forme de cœur vient du pays de Bray, en Normandie ?",
+      "answers": ["Neufchâtel", "Neufchatel"],
+      "source": "https://fr.wikipedia.org/wiki/Neufch%C3%A2tel_%28fromage%29"
+    },
+    {
+      "id": "reg2-045",
+      "difficulty": 2,
+      "prompt": "Quelle région est célèbre pour ses lacs, ses volcans et ses fromages comme le cantal et le saint-nectaire ?",
+      "answers": ["Auvergne"],
+      "source": "https://fr.wikipedia.org/wiki/Auvergne"
+    },
+    {
+      "id": "reg2-046",
+      "difficulty": 2,
+      "prompt": "Quel département alpin abrite le parc national de la Vanoise ?",
+      "answers": ["Savoie"],
+      "reject": ["Haute-Savoie"],
+      "source": "https://fr.wikipedia.org/wiki/Parc_national_de_la_Vanoise"
+    },
+    {
+      "id": "reg2-047",
+      "difficulty": 2,
+      "prompt": "Quelle île de Charente-Maritime est reliée au continent par un pont depuis 1988 ?",
+      "answers": ["Île de Ré", "Ile de Re", "Ré"],
+      "reject": ["Oléron"],
+      "source": "https://fr.wikipedia.org/wiki/%C3%8Ele_de_R%C3%A9"
+    },
+    {
+      "id": "reg2-048",
+      "difficulty": 2,
+      "prompt": "Quelle est la plus grande île de la façade atlantique française ?",
+      "answers": ["Oléron", "Oleron", "Île d'Oléron"],
+      "reject": ["Ré"],
+      "source": "https://fr.wikipedia.org/wiki/%C3%8Ele_d%27Ol%C3%A9ron"
+    },
+    {
+      "id": "reg2-049",
+      "difficulty": 2,
+      "prompt": "Quel grand estuaire est formé par la Garonne et la Dordogne ?",
+      "answers": ["Gironde", "Estuaire de la Gironde"],
+      "person": true,
+      "source": "https://fr.wikipedia.org/wiki/Estuaire_de_la_Gironde"
+    },
+    {
+      "id": "reg2-050",
+      "difficulty": 2,
+      "prompt": "Combien de départements et régions d'outre-mer compte la France ?",
+      "answers": ["5", "cinq"],
+      "fact": "Guadeloupe, Martinique, Guyane, La Réunion et Mayotte.",
+      "source": "https://fr.wikipedia.org/wiki/D%C3%A9partement_et_r%C3%A9gion_d%27outre-mer"
+    },
+    {
+      "id": "reg2-051",
+      "difficulty": 2,
+      "prompt": "Quel est le plus grand département de France par la superficie ?",
+      "answers": ["Guyane", "La Guyane"],
+      "source": "https://fr.wikipedia.org/wiki/Guyane"
+    },
+    {
+      "id": "reg2-052",
+      "difficulty": 2,
+      "prompt": "Quel ancien bagne de Guyane comptait l'île du Diable ?",
+      "answers": ["Îles du Salut", "Iles du Salut", "Bagne de Cayenne"],
+      "source": "https://fr.wikipedia.org/wiki/%C3%8Eles_du_Salut"
+    },
+    {
+      "id": "reg2-053",
+      "difficulty": 2,
+      "prompt": "Quel volcan de La Réunion est l'un des plus actifs du monde ?",
+      "answers": ["Piton de la Fournaise", "La Fournaise", "Fournaise"],
+      "reject": ["Piton des Neiges"],
+      "source": "https://fr.wikipedia.org/wiki/Piton_de_la_Fournaise"
+    },
+    {
+      "id": "reg2-054",
+      "difficulty": 2,
+      "prompt": "Quelle épice, gousse d'une orchidée, est une spécialité de La Réunion, ancienne île Bourbon ?",
+      "answers": ["Vanille", "Vanille Bourbon"],
+      "source": "https://fr.wikipedia.org/wiki/Vanille"
+    },
+    {
+      "id": "reg2-055",
+      "difficulty": 2,
+      "prompt": "Quel requin, présent autour de La Réunion, a fait fermer de nombreuses plages ?",
+      "answers": ["Requin bouledogue", "Bouledogue"],
+      "reject": ["Requin blanc"],
+      "source": "https://fr.wikipedia.org/wiki/Requin_bouledogue"
+    },
+    {
+      "id": "reg2-056",
+      "difficulty": 2,
+      "prompt": "Quel poète et homme politique martiniquais a fondé le mouvement de la négritude ?",
+      "answers": ["Aimé Césaire", "Aime Cesaire", "Césaire"],
+      "lastNameOk": true,
+      "person": true,
+      "source": "https://fr.wikipedia.org/wiki/Aim%C3%A9_C%C3%A9saire"
+    },
+    {
+      "id": "reg2-057",
+      "difficulty": 2,
+      "prompt": "Quel petit archipel de Guadeloupe, au sud de Basse-Terre, abrite une baie parmi les plus belles du monde ?",
+      "answers": ["Les Saintes", "Saintes"],
+      "source": "https://fr.wikipedia.org/wiki/Les_Saintes"
+    },
+    {
+      "id": "reg2-058",
+      "difficulty": 2,
+      "prompt": "Quelle île de Polynésie française, au lagon célèbre, est surnommée la perle du Pacifique ?",
+      "answers": ["Bora-Bora", "Bora Bora"],
+      "source": "https://fr.wikipedia.org/wiki/Bora-Bora"
+    },
+    {
+      "id": "reg2-059",
+      "difficulty": 2,
+      "prompt": "Quelle perle noire est une richesse de la Polynésie française ?",
+      "answers": ["Perle de Tahiti", "Perle noire de Tahiti", "Perle noire"],
+      "source": "https://fr.wikipedia.org/wiki/Perle_de_Tahiti"
+    },
+    {
+      "id": "reg2-060",
+      "difficulty": 2,
+      "prompt": "Quel sport de glisse est roi à Teahupo'o, à Tahiti, site du surf des Jeux de Paris 2024 ?",
+      "answers": ["Surf", "Le surf"],
+      "source": "https://fr.wikipedia.org/wiki/Teahupoo"
+    },
+    {
+      "id": "reg2-061",
+      "difficulty": 2,
+      "prompt": "Quelle est la capitale de la Nouvelle-Calédonie ?",
+      "answers": ["Nouméa", "Noumea"],
+      "source": "https://fr.wikipedia.org/wiki/Noum%C3%A9a"
+    }
+  ]
+}
