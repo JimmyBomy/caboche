@@ -2,21 +2,18 @@ import type { Scheduler } from '../rooms/RoomManager.js';
 import type { Avatar } from '../rooms/identity.js';
 import type { EclairQuestion, Theme } from '../questions/schema.js';
 import { censor } from '../stats/moderation.js';
-import { matchAnswer, safeToShow, type MatchResult } from './matcher.js';
+import { matchAnswer, revealedAnswer, safeToShow, type MatchResult } from './matcher.js';
 import { seededRandom, shuffle } from './rng.js';
 import type { GameSettings } from './settings.js';
 
 export const TIMINGS = {
   countdownMs: 3_000,
   revealMs: 5_000,
-  intermissionMs: 6_000,
-  /** Une pause avec classement toutes les N questions. */
-  intermissionEvery: 5,
   maxTries: 5,
   minTryGapMs: 400,
 };
 
-export type Phase = 'countdown' | 'question' | 'reveal' | 'intermission' | 'podium';
+export type Phase = 'countdown' | 'question' | 'reveal' | 'podium';
 
 /** Ce que le jeu a besoin de savoir des joueurs, sans dépendre du salon ni du réseau. */
 export interface Roster {
@@ -247,13 +244,8 @@ export class Game {
     for (const line of this.scores.values()) {
       if (!this.finds.some((f) => f.id === line.id)) line.streak = 0;
     }
-    this.setPhase('reveal', TIMINGS.revealMs, () => {
-      const done = this.index + 1;
-      const last = done >= this.questions.length;
-      if (!last && done % TIMINGS.intermissionEvery === 0) {
-        this.setPhase('intermission', TIMINGS.intermissionMs, () => this.nextQuestion());
-      } else this.nextQuestion();
-    });
+    // Les questions s'enchaînent sans pause : le classement reste visible à côté de la carte.
+    this.setPhase('reveal', TIMINGS.revealMs, () => this.nextQuestion());
   }
 
   private podium(): void {
@@ -368,7 +360,7 @@ export class Game {
       reveal:
         showAnswer && q
           ? {
-              answer: q.answers[0] ?? '',
+              answer: revealedAnswer(q),
               fact: q.fact ?? null,
               credit: q.image ? `${q.image.credit}, ${q.image.license}` : null,
               results: this.finds.map((f) => ({ ...f })),

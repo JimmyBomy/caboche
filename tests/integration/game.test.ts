@@ -32,7 +32,7 @@ const questions: EclairQuestion[] = [
 const saved = { ...TIMINGS };
 let t: TestServer;
 beforeEach(async () => {
-  Object.assign(TIMINGS, { countdownMs: 60, revealMs: 80, intermissionMs: 60, minTryGapMs: 0 });
+  Object.assign(TIMINGS, { countdownMs: 60, revealMs: 80, minTryGapMs: 0 });
   t = await startServer({ questions });
 });
 afterEach(async () => {

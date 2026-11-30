@@ -659,18 +659,6 @@ function renderStage(fresh) {
     return;
   }
 
-  if (game.phase === 'intermission') {
-    sound.fanfare();
-    stage.replaceChildren(
-      el('p', 'stage__big', t('game.intermission')),
-      el('p', 'stage__sub', t('game.intermissionSub', { n: game.round, total: game.rounds })),
-      miniPodium(),
-      breakTable(),
-    );
-    breakBase = new Map(game.leaderboard.map((l) => [l.id, { score: l.score, rank: l.rank }]));
-    return;
-  }
-
   if (game.phase === 'podium') {
     $('theme-tag').textContent = t('game.podium');
     $('theme-tag').hidden = false;
@@ -710,7 +698,8 @@ function renderStage(fresh) {
     link.href = '/proposer';
     link.target = '_blank';
     suggest.append(link);
-    sound.fanfare(true);
+    sound.drumroll();
+    setTimeout(() => sound.fanfare(true), 1900);
     stage.replaceChildren(miniPodium(true), stats, suggest);
     $('host-end').hidden = !isHost();
     $('feedback').textContent = isHost() ? '' : t('game.waitHost');
@@ -718,69 +707,67 @@ function renderStage(fresh) {
   }
 }
 
-/** Scores et places à la pause précédente (ou au début de la partie). */
-let breakBase = new Map();
-
-/** L'entracte : ce que chacun a pris depuis la dernière pause, et les places gagnées. */
-function breakTable() {
-  const list = el('ol', 'break');
-  for (const line of game.leaderboard) {
-    const base = breakBase.get(line.id);
-    const item = el('li', 'break__line');
-    if (line.id === myId) item.classList.add('break__line--me');
-    item.append(el('span', 'break__rank', String(line.rank)));
-    item.append(avatarElement(line.avatar));
-    item.append(el('span', 'break__name', line.nickname));
-    const gain = line.score - (base?.score ?? 0);
-    item.append(el('span', 'break__gain', gain ? `+${gain}` : '0'));
-    const move = base ? base.rank - line.rank : 0;
-    const moveText =
-      move > 0
-        ? t(move === 1 ? 'game.breakUpOne' : 'game.breakUp', { n: move })
-        : move < 0
-          ? t(-move === 1 ? 'game.breakDownOne' : 'game.breakDown', { n: -move })
-          : '';
-    const moveNode = el('span', 'break__move', moveText);
-    if (move > 0) moveNode.classList.add('break__move--up');
-    if (move < 0) moveNode.classList.add('break__move--down');
-    item.append(moveNode);
-    item.append(el('span', 'break__score', t('game.points', { n: line.score })));
-    list.append(item);
-  }
-  return list;
-}
-
 /** Trois marches : 2e à gauche, 1er au centre, 3e à droite. */
 function miniPodium(final = false) {
   const wrap = el('div', final ? 'podium podium--final' : 'podium');
+  if (final) wrap.append(el('div', 'podium__lights'));
   const top = game.leaderboard.slice(0, 3);
   const order = [top[1], top[0], top[2]];
+  // Les marches montent l'une après l'autre : 3e, puis 2e, puis roulement et 1er.
+  const delays = { 3: 300, 2: 900, 1: 1900 };
   order.forEach((line, i) => {
-    const step = el('div', `podium__step podium__step--${[2, 1, 3][i]}`);
+    const slot = [2, 1, 3][i];
+    const step = el('div', `podium__step podium__step--${slot}`);
     if (line) {
+      if (final && slot === 1) step.append(el('span', 'podium__rays'));
       if (final && line.rank === 1) step.append(el('span', 'podium__crown'));
-      step.append(avatarElement(line.avatar));
-      step.append(el('span', 'podium__name', line.nickname));
-      step.append(el('span', 'podium__score', t('game.points', { n: line.score })));
+      const pawn = el('span', 'podium__pawn');
+      pawn.append(avatarElement(line.avatar));
+      step.append(pawn);
+      const tag = el('span', 'podium__tag');
+      tag.append(el('span', 'podium__name', line.nickname));
+      const score = el('span', 'podium__score');
+      tag.append(score);
+      step.append(tag);
       step.append(el('span', 'podium__place', String(line.rank)));
+      const points = (n) => t('game.points', { n });
+      if (final && !reduceMotion.matches) {
+        score.textContent = points(0);
+        setTimeout(() => rollPoints(score, line.score, points), delays[slot]);
+      } else {
+        score.textContent = points(line.score);
+      }
     }
     wrap.append(step);
   });
-  if (final) wrap.append(confetti());
+  if (final) wrap.append(confetti(true));
   return wrap;
 }
 
-/** Une seule pluie de confettis aux couleurs des pions, coupée si le mouvement est réduit. */
-function confetti() {
+/** Les points du podium qui grimpent de zéro à leur valeur. */
+function rollPoints(node, to, format) {
+  const start = window.performance.now();
+  const step = (now) => {
+    const k = Math.min(1, (now - start) / 900);
+    node.textContent = format(Math.round(to * (1 - (1 - k) ** 3)));
+    if (k < 1 && node.isConnected) requestAnimationFrame(step);
+  };
+  requestAnimationFrame(step);
+}
+
+/** Une pluie de confettis aux couleurs des pions, coupée si le mouvement est réduit. */
+function confetti(big = false) {
   const box = el('div', 'confetti');
   box.setAttribute('aria-hidden', 'true');
   const colors = ['braise', 'moutarde', 'menthe', 'lagon', 'prune', 'craie'];
-  for (let i = 0; i < 48; i++) {
+  const count = big ? 90 : 48;
+  for (let i = 0; i < count; i++) {
     const bit = el('span', `confetti__bit avatar--${colors[i % colors.length]}`);
     bit.style.setProperty('--x', `${(i * 37) % 100}%`);
-    bit.style.setProperty('--delay', `${((i * 13) % 24) / 20}s`);
-    bit.style.setProperty('--drift', `${((i * 29) % 80) - 40}px`);
+    bit.style.setProperty('--delay', `${((i * 13) % 30) / 20}s`);
+    bit.style.setProperty('--drift', `${((i * 29) % 120) - 60}px`);
     bit.style.setProperty('--turn', `${(i * 47) % 360}deg`);
+    if (i % 3 === 0) bit.classList.add('confetti__bit--rond');
     box.append(bit);
   }
   return box;
@@ -798,7 +785,6 @@ function onGameState(state) {
   }
   if (fresh && state.phase === 'countdown') {
     // Nouvelle partie : les scores repartent de zéro, sans défiler à l'envers.
-    breakBase = new Map();
     shownScores.clear();
   }
   if (!fresh && state.phase === 'question' && game) {
@@ -901,6 +887,8 @@ $('answer-form').addEventListener('submit', async (e) => {
 
 /** Le tampon posé sur la carte quand on trouve. */
 function showStamp(gain, rank) {
+  // La réponse peut arriver juste après la révélation : le tampon n'a alors plus sa place.
+  if (!game || game.phase !== 'question') return;
   const stamp = $('stamp');
   stamp.replaceChildren(el('span', 'stamp__word', t('game.stamp')));
   if (gain !== undefined) {

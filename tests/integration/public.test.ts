@@ -32,7 +32,7 @@ const saved = { ...TIMINGS };
 let t: TestServer;
 let dir: string;
 beforeEach(async () => {
-  Object.assign(TIMINGS, { countdownMs: 40, revealMs: 40, intermissionMs: 40, minTryGapMs: 0 });
+  Object.assign(TIMINGS, { countdownMs: 40, revealMs: 40, minTryGapMs: 0 });
   dir = mkdtempSync(join(tmpdir(), 'caboche-pub-'));
   t = await startServer({ questions, dataDir: dir });
 });

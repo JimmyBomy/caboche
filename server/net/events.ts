@@ -1,5 +1,11 @@
 import { z } from 'zod';
-import { AVATAR_COLORS, AVATAR_SHAPES } from '../rooms/identity.js';
+import {
+  AVATAR_COLORS,
+  AVATAR_EXTRAS,
+  AVATAR_EYES,
+  AVATAR_MOUTHS,
+  AVATAR_SHAPES,
+} from '../rooms/identity.js';
 import { settingsSchema } from '../game/settings.js';
 import { CODE_PATTERN } from '../rooms/codes.js';
 
@@ -11,6 +17,9 @@ import { CODE_PATTERN } from '../rooms/codes.js';
 export const avatarSchema = z.object({
   shape: z.enum(AVATAR_SHAPES),
   color: z.enum(AVATAR_COLORS),
+  eyes: z.enum(AVATAR_EYES).optional(),
+  mouth: z.enum(AVATAR_MOUTHS).optional(),
+  extra: z.enum(AVATAR_EXTRAS).optional(),
 });
 
 const nicknameField = z.string().max(64);

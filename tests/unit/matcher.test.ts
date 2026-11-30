@@ -3,6 +3,7 @@ import {
   distance,
   matchAnswer,
   rememberAnswers,
+  revealedAnswer,
   mentionsAnswer,
   normalize,
   safeToShow,
@@ -137,5 +138,34 @@ describe('réponses visibles et chat', () => {
     expect(safeToShow('Paros', paris)).toBe(false);
     expect(safeToShow('Paris Texas', paris)).toBe(false);
     expect(safeToShow('Japon', australie)).toBe(true);
+  });
+});
+
+describe('réponse montrée à la révélation', () => {
+  it('montre la première réponse pour une question à réponse unique', () => {
+    expect(revealedAnswer({ prompt: 'Capitale du Canada ?', answers: ['Ottawa', 'Otawa'] })).toBe(
+      'Ottawa',
+    );
+  });
+
+  it('montre toutes les bonnes réponses quand on en demande une parmi plusieurs', () => {
+    expect(
+      revealedAnswer({
+        prompt: 'Quels pays co-organisent la Coupe du monde 2026 ? Donne l’un des deux.',
+        answers: ['Canada', 'Mexique'],
+      }),
+    ).toBe('Canada ou Mexique');
+    expect(
+      revealedAnswer({
+        prompt: "Quels amis ont fondé Apple ? Donne l'un des deux.",
+        answers: ['Steve Jobs', 'Steve Wozniak', 'Jobs', 'Wozniak'],
+      }),
+    ).toBe('Steve Jobs ou Steve Wozniak');
+    expect(
+      revealedAnswer({
+        prompt: "Les neveux de Donald ? Donne l'un des trois.",
+        answers: ['Riri', 'Fifi', 'Loulou'],
+      }),
+    ).toBe('Riri, Fifi ou Loulou');
   });
 });

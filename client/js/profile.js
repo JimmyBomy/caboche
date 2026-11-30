@@ -2,6 +2,22 @@
 
 export const SHAPES = ['rond', 'carre', 'triangle', 'losange', 'etoile', 'goutte'];
 export const COLORS = ['braise', 'moutarde', 'menthe', 'lagon', 'prune', 'craie'];
+export const EYES = ['points', 'ronds', 'rieurs', 'clin', 'mi-clos', 'coeurs'];
+export const MOUTHS = ['sourire', 'rire', 'oh', 'langue', 'moue', 'dents'];
+export const EXTRAS = ['aucun', 'lunettes', 'moustache', 'beret', 'casquette', 'noeud', 'antennes'];
+
+const pick = (list) => list[Math.floor(Math.random() * list.length)];
+
+/** Un pion tiré au hasard ; un accessoire une fois sur deux, pour garder des pions sobres. */
+export function randomAvatar() {
+  return {
+    shape: pick(SHAPES),
+    color: pick(COLORS),
+    eyes: pick(EYES),
+    mouth: pick(MOUTHS),
+    extra: Math.random() < 0.5 ? 'aucun' : pick(EXTRAS.slice(1)),
+  };
+}
 
 function read(storage, key) {
   try {
@@ -29,12 +45,19 @@ export function loadProfile() {
     avatar = null;
   }
   if (!avatar || !SHAPES.includes(avatar.shape) || !COLORS.includes(avatar.color)) {
-    avatar = {
-      shape: SHAPES[Math.floor(Math.random() * SHAPES.length)],
-      color: COLORS[Math.floor(Math.random() * COLORS.length)],
-    };
+    avatar = randomAvatar();
   }
-  return { nickname, avatar };
+  // Pion d'avant les visages : il garde sa forme et sa couleur, et gagne un visage simple.
+  return {
+    nickname,
+    avatar: {
+      shape: avatar.shape,
+      color: avatar.color,
+      eyes: EYES.includes(avatar.eyes) ? avatar.eyes : 'points',
+      mouth: MOUTHS.includes(avatar.mouth) ? avatar.mouth : 'sourire',
+      extra: EXTRAS.includes(avatar.extra) ? avatar.extra : 'aucun',
+    },
+  };
 }
 
 export function saveProfile({ nickname, avatar }) {
