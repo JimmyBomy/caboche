@@ -10,7 +10,7 @@
         "file": "p-99f928d4ad3a.webp",
         "alt": "Photo d'un monument",
         "credit": "Benh LIEU SONG",
-        "license": "Public domain"
+        "license": "domaine public"
       },
       "source": "https://commons.wikimedia.org/wiki/File:Tour_Eiffel_Wikimedia_Commons.jpg"
     },
@@ -182,19 +182,6 @@
         "license": "CC BY 2.5"
       },
       "source": "https://commons.wikimedia.org/wiki/File:GG-ftpoint-bridge-2.jpg"
-    },
-    {
-      "id": "img-mon-015",
-      "difficulty": 3,
-      "prompt": "Quel est ce monument ?",
-      "answers": ["Burj Khalifa"],
-      "image": {
-        "file": "p-d30e0b593217.webp",
-        "alt": "Photo d'une tour",
-        "credit": "Mguil13",
-        "license": "CC BY-SA 4.0"
-      },
-      "source": "https://commons.wikimedia.org/wiki/File:Vue_du_haut_Burj.jpg"
     },
     {
       "id": "img-mon-016",

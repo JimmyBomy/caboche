@@ -4,3 +4,4 @@ coverage/
 data/reports.jsonl
 *.log
 var/
+__pycache__/

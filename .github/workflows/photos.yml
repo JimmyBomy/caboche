@@ -1,11 +1,9 @@
 # Télécharge les photos Wikimedia Commons listées dans scripts/images/liste.py
 # et pousse le résultat (images, crédits, questions) sur la branche lancée.
 name: Photos Wikimedia
+# À lancer à la main (onglet Actions, « Run workflow ») sur une branche après avoir modifié liste.py.
 on:
   workflow_dispatch:
-  push:
-    branches: [photos-wikimedia]
-    paths: [scripts/images/liste.py, scripts/images/fetch.py, .github/workflows/photos.yml]
 permissions:
   contents: write
 concurrency:

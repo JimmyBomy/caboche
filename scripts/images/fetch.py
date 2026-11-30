@@ -19,6 +19,7 @@ CREDITS = pathlib.Path(__file__).parent / 'credits.json'
 API = 'https://fr.wikipedia.org/w/api.php'
 UA = 'CabocheBot/1.0 (https://caboche.jimmybomy.fr) python-urllib'
 FREE = re.compile(r'^(CC0|CC BY|CC-BY|Public domain|Domaine public|PD|No restrictions|Copyrighted free use|FAL|Attribution)', re.I)
+FR_LICENSE = {'public domain': 'domaine public', 'no restrictions': 'domaine public'}
 PAUSE = 1.5  # secondes entre deux requêtes
 
 
@@ -122,7 +123,7 @@ def main():
             q['reject'] = opts['refus']
         if opts.get('nom'):
             q['lastNameOk'] = True
-        q['image'] = {'file': file, 'alt': alt, 'credit': c['credit'], 'license': c['license']}
+        q['image'] = {'file': file, 'alt': alt, 'credit': c['credit'], 'license': FR_LICENSE.get(c['license'].lower(), c['license'])}
         q['source'] = c['source']
         questions.append((theme, q))
 
