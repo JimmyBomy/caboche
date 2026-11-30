@@ -1,0 +1,28 @@
+THEME = 'histoire'
+PREFIX = 'his'
+Q = [
+ (1, "En quelle année a eu lieu la prise de la Bastille ?", ["1789"], "Prise de la Bastille"),
+ (1, "Quel empereur français a été exilé sur l'île de Sainte-Hélène ?", ["Napoléon", "Napoléon Ier", "Napoléon Bonaparte", "Bonaparte"], "Napoléon Ier"),
+ (1, "En quelle année l'homme a-t-il marché sur la Lune pour la première fois ?", ["1969"], "Apollo 11"),
+ (2, "Quel roi de France était surnommé le Roi-Soleil ?", ["Louis XIV", "Louis 14"], "Louis XIV", None, ["Louis XV", "Louis XVI", "Louis XIII"]),
+ (1, "En quelle année est tombé le mur de Berlin ?", ["1989"], "Chute du mur de Berlin"),
+ (2, "Quelle jeune femme a mené les troupes françaises à Orléans en 1429 ?", ["Jeanne d'Arc"], "Jeanne d'Arc"),
+ (2, "Qui était le premier président de la Ve République ?", ["Charles de Gaulle", "De Gaulle"], "Charles de Gaulle", None, None, True),
+ (1, "En quelle année a commencé la Première Guerre mondiale ?", ["1914"], "Première Guerre mondiale"),
+ (2, "Quel navire a coulé lors de son voyage inaugural en avril 1912 ?", ["Titanic", "Le Titanic"], "Titanic"),
+ (2, "Quel jour de juin 1944 a eu lieu le débarquement en Normandie ?", ["6 juin", "6", "6 juin 1944"], "Débarquement de Normandie"),
+ (2, "Quel pharaon est célèbre pour son tombeau retrouvé presque intact en 1922 ?", ["Toutânkhamon", "Toutankhamon"], "Toutânkhamon"),
+ (3, "Quelle bataille de 1815 marque la défaite finale de Napoléon ?", ["Waterloo"], "Bataille de Waterloo"),
+ (2, "Quel mur a été construit par les Chinois pour se protéger des invasions du nord ?", ["Grande Muraille", "La Grande Muraille", "Grande Muraille de Chine"], "Grande Muraille"),
+ (2, "En quelle année Christophe Colomb a-t-il atteint l'Amérique ?", ["1492"], "Christophe Colomb"),
+ (3, "Quel roi des Francs a été baptisé à Reims ?", ["Clovis", "Clovis Ier"], "Clovis Ier"),
+ (2, "Quelle ville a été frappée par la première bombe atomique utilisée en guerre ?", ["Hiroshima"], "Bombardements atomiques d'Hiroshima et Nagasaki", None, ["Nagasaki"]),
+ (3, "Quel président américain a aboli l'esclavage en 1865 ?", ["Abraham Lincoln", "Lincoln"], "Abraham Lincoln", None, None, True),
+ (2, "Quelle reine de France a été guillotinée en 1793 ?", ["Marie-Antoinette", "Marie Antoinette"], "Marie-Antoinette d'Autriche"),
+ (3, "En quelle année les femmes ont-elles voté pour la première fois en France ?", ["1945"], "Droit de vote des femmes en France", "Le droit est accordé en 1944, le premier vote a lieu en avril 1945."),
+ (2, "Quel empereur romain aurait dit « Veni, vidi, vici » ?", ["Jules César", "César"], "Veni, vidi, vici", "Techniquement César n'a jamais porté le titre d'empereur.", None, True),
+ (1, "Quel peuple scandinave a navigué sur des drakkars ?", ["Vikings", "Viking", "Les Vikings"], "Vikings"),
+ (3, "Quel traité signé en 1919 a mis fin à la Première Guerre mondiale avec l'Allemagne ?", ["Traité de Versailles", "Versailles"], "Traité de Versailles"),
+ (2, "Qui a été la première femme à recevoir un prix Nobel ?", ["Marie Curie", "Curie"], "Marie Curie", None, None, True),
+ (3, "En quelle année la France a-t-elle adopté l'euro en pièces et billets ?", ["2002"], "Euro"),
+]

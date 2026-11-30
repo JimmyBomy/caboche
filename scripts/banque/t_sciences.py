@@ -1,0 +1,28 @@
+THEME = 'sciences'
+PREFIX = 'sci'
+Q = [
+ (1, "Quelle planète est surnommée la planète rouge ?", ["Mars"], "Mars (planète)"),
+ (1, "Quelle est la formule chimique de l'eau ?", ["H2O"], "Eau"),
+ (1, "Quelle est la plus grande planète du système solaire ?", ["Jupiter"], "Jupiter (planète)", None, ["Saturne"]),
+ (2, "Quel est le symbole chimique de l'or ?", ["Au"], "Or", "Du latin aurum.", ["Or", "Ag"]),
+ (2, "Combien d'os compte le squelette d'un adulte humain ?", ["206"], "Squelette humain"),
+ (1, "Quel gaz les plantes absorbent-elles pour la photosynthèse ?", ["Dioxyde de carbone", "CO2", "Gaz carbonique"], "Photosynthèse", None, ["Oxygène"]),
+ (2, "Quelle est la planète la plus proche du Soleil ?", ["Mercure"], "Mercure (planète)", None, ["Vénus"]),
+ (2, "Qui a formulé la théorie de la relativité ?", ["Albert Einstein", "Einstein"], "Albert Einstein", None, None, True),
+ (1, "À combien de degrés Celsius l'eau bout-elle au niveau de la mer ?", ["100"], "Point d'ébullition"),
+ (2, "Quel organe du corps humain produit l'insuline ?", ["Pancréas", "Le pancréas"], "Pancréas"),
+ (2, "Quel est l'élément chimique le plus abondant dans l'univers ?", ["Hydrogène"], "Hydrogène", None, ["Hélium", "Oxygène"]),
+ (3, "Quel scientifique a découvert la pénicilline en 1928 ?", ["Alexander Fleming", "Fleming"], "Alexander Fleming", None, None, True),
+ (2, "Combien de chromosomes possède une cellule humaine normale ?", ["46"], "Chromosome"),
+ (1, "Quel est le satellite naturel de la Terre ?", ["Lune", "La Lune"], "Lune"),
+ (2, "Quelle est la vitesse de la lumière, arrondie, en kilomètres par seconde ?", ["300000", "300 000"], "Vitesse de la lumière", "Exactement 299 792,458 km/s dans le vide."),
+ (3, "Quelle particule de l'atome porte une charge négative ?", ["Électron", "Electron"], "Électron", None, ["Proton", "Neutron"]),
+ (2, "Quel scientifique est associé aux trois lois du mouvement et à la gravitation ?", ["Isaac Newton", "Newton"], "Isaac Newton", None, None, True),
+ (2, "Combien de cœurs a une pieuvre ?", ["3", "trois"], "Octopoda"),
+ (3, "Quel est le symbole chimique du fer ?", ["Fe"], "Fer", "Du latin ferrum."),
+ (2, "Quel groupe sanguin est appelé donneur universel pour les globules rouges ?", ["O négatif", "O-", "O moins"], "Groupe sanguin", None, ["O positif", "AB"]),
+ (1, "Quelle est l'étoile la plus proche de la Terre ?", ["Soleil", "Le Soleil"], "Soleil"),
+ (3, "Quelle planète du système solaire tourne sur elle-même dans le sens inverse des autres, avec Uranus ?", ["Vénus"], "Vénus (planète)"),
+ (2, "Quel métal est liquide à température ambiante ?", ["Mercure"], "Mercure (chimie)"),
+ (3, "Quelle unité mesure la fréquence ?", ["Hertz", "Hz"], "Hertz"),
+]

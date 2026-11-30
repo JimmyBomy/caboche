@@ -1,7 +1,6 @@
 import type { AddressInfo } from 'node:net';
 import { io as ioClient, type Socket } from 'socket.io-client';
 import { createCabocheServer, type CabocheServer } from '../../server/app.js';
-import type { RoomManagerOptions } from '../../server/rooms/RoomManager.js';
 
 export interface TestServer {
   server: CabocheServer;
@@ -11,7 +10,7 @@ export interface TestServer {
 }
 
 export async function startServer(
-  options: Omit<RoomManagerOptions, 'onRoomChanged'> = {},
+  options: Parameters<typeof createCabocheServer>[0] = {},
 ): Promise<TestServer> {
   const server = createCabocheServer(options);
   await new Promise<void>((resolve) => server.httpServer.listen(0, '127.0.0.1', resolve));

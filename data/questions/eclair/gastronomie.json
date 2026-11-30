@@ -1,0 +1,141 @@
+{
+  "theme": "gastronomie",
+  "questions": [
+    {
+      "id": "gas-001",
+      "difficulty": 1,
+      "prompt": "Quel fromage normand est vendu dans une boîte ronde en bois ?",
+      "answers": ["Camembert", "Le camembert"],
+      "source": "https://fr.wikipedia.org/wiki/Camembert_de_Normandie"
+    },
+    {
+      "id": "gas-002",
+      "difficulty": 1,
+      "prompt": "De quel pays vient la pizza ?",
+      "answers": ["Italie"],
+      "source": "https://fr.wikipedia.org/wiki/Pizza"
+    },
+    {
+      "id": "gas-003",
+      "difficulty": 2,
+      "prompt": "Quel fromage bleu est affiné dans les caves de Roquefort-sur-Soulzon ?",
+      "answers": ["Roquefort"],
+      "source": "https://fr.wikipedia.org/wiki/Roquefort"
+    },
+    {
+      "id": "gas-004",
+      "difficulty": 2,
+      "prompt": "Quel plat alsacien associe chou fermenté, saucisses et pommes de terre ?",
+      "answers": ["Choucroute", "Choucroute garnie"],
+      "source": "https://fr.wikipedia.org/wiki/Choucroute_garnie"
+    },
+    {
+      "id": "gas-005",
+      "difficulty": 2,
+      "prompt": "Quelle ville a donné son nom à une moutarde célèbre ?",
+      "answers": ["Dijon"],
+      "source": "https://fr.wikipedia.org/wiki/Moutarde_de_Dijon"
+    },
+    {
+      "id": "gas-006",
+      "difficulty": 1,
+      "prompt": "Quel légume est la base du guacamole ?",
+      "answers": ["Avocat", "L'avocat"],
+      "fact": "L'avocat est botaniquement un fruit.",
+      "source": "https://fr.wikipedia.org/wiki/Guacamole"
+    },
+    {
+      "id": "gas-007",
+      "difficulty": 2,
+      "prompt": "Quel plat provençal mijote aubergines, courgettes, poivrons et tomates ?",
+      "answers": ["Ratatouille"],
+      "source": "https://fr.wikipedia.org/wiki/Ratatouille"
+    },
+    {
+      "id": "gas-008",
+      "difficulty": 2,
+      "prompt": "Quel pays est le berceau des sushis ?",
+      "answers": ["Japon"],
+      "source": "https://fr.wikipedia.org/wiki/Sushi"
+    },
+    {
+      "id": "gas-009",
+      "difficulty": 3,
+      "prompt": "Quelle épice, la plus chère au monde, provient du pistil d'une fleur de crocus ?",
+      "answers": ["Safran"],
+      "source": "https://fr.wikipedia.org/wiki/Safran_%28%C3%A9pice%29"
+    },
+    {
+      "id": "gas-010",
+      "difficulty": 2,
+      "prompt": "Quelle pâtisserie en forme de couronne à la praline tire son nom d'une course cycliste ?",
+      "answers": ["Paris-Brest", "Paris Brest"],
+      "source": "https://fr.wikipedia.org/wiki/Paris-Brest"
+    },
+    {
+      "id": "gas-011",
+      "difficulty": 2,
+      "prompt": "Quel plat marseillais est une soupe de poissons de roche ?",
+      "answers": ["Bouillabaisse"],
+      "source": "https://fr.wikipedia.org/wiki/Bouillabaisse"
+    },
+    {
+      "id": "gas-012",
+      "difficulty": 1,
+      "prompt": "Avec quel fruit fabrique-t-on le cidre ?",
+      "answers": ["Pomme", "La pomme", "Pommes"],
+      "source": "https://fr.wikipedia.org/wiki/Cidre"
+    },
+    {
+      "id": "gas-013",
+      "difficulty": 3,
+      "prompt": "Quel fromage sert à la fondue savoyarde avec le comté et l'emmental ?",
+      "answers": ["Beaufort", "Abondance"],
+      "source": "https://fr.wikipedia.org/wiki/Fondue_savoyarde"
+    },
+    {
+      "id": "gas-014",
+      "difficulty": 2,
+      "prompt": "Quelle boisson pétillante porte le nom d'une région française ?",
+      "answers": ["Champagne"],
+      "source": "https://fr.wikipedia.org/wiki/Champagne_%28vin%29"
+    },
+    {
+      "id": "gas-015",
+      "difficulty": 2,
+      "prompt": "De quel pays est originaire le plat « paella » ?",
+      "answers": ["Espagne"],
+      "source": "https://fr.wikipedia.org/wiki/Paella"
+    },
+    {
+      "id": "gas-016",
+      "difficulty": 3,
+      "prompt": "Quel chef français triplement étoilé était surnommé « le pape de la cuisine » ?",
+      "answers": ["Paul Bocuse", "Bocuse"],
+      "lastNameOk": true,
+      "source": "https://fr.wikipedia.org/wiki/Paul_Bocuse"
+    },
+    {
+      "id": "gas-017",
+      "difficulty": 2,
+      "prompt": "Quelle sauce émulsionnée se fait avec du jaune d'œuf, de la moutarde et de l'huile ?",
+      "answers": ["Mayonnaise", "Mayo"],
+      "source": "https://fr.wikipedia.org/wiki/Mayonnaise"
+    },
+    {
+      "id": "gas-018",
+      "difficulty": 2,
+      "prompt": "Quel gâteau breton signifie « gâteau au beurre » en breton ?",
+      "answers": ["Kouign-amann", "Kouign amann", "Kouignamann"],
+      "source": "https://fr.wikipedia.org/wiki/Kouign-amann"
+    },
+    {
+      "id": "gas-019",
+      "difficulty": 1,
+      "prompt": "Quel pays est célèbre pour ses tacos et ses burritos ?",
+      "answers": ["Mexique"],
+      "fact": "Le burrito est surtout populaire dans le nord du Mexique et aux États-Unis.",
+      "source": "https://fr.wikipedia.org/wiki/Cuisine_mexicaine"
+    }
+  ]
+}

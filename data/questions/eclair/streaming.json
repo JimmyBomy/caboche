@@ -1,0 +1,103 @@
+{
+  "theme": "streaming",
+  "questions": [
+    {
+      "id": "str-001",
+      "difficulty": 1,
+      "prompt": "Quelle plateforme de streaming en direct a un logo violet ?",
+      "answers": ["Twitch"],
+      "source": "https://fr.wikipedia.org/wiki/Twitch"
+    },
+    {
+      "id": "str-002",
+      "difficulty": 2,
+      "prompt": "Quelle entreprise a racheté Twitch en 2014 ?",
+      "answers": ["Amazon"],
+      "source": "https://fr.wikipedia.org/wiki/Twitch"
+    },
+    {
+      "id": "str-003",
+      "difficulty": 2,
+      "prompt": "Comment appelle-t-on l'envoi de spectateurs d'une chaîne vers une autre à la fin d'un live Twitch ?",
+      "answers": ["Raid", "Un raid"],
+      "source": "https://fr.wikipedia.org/wiki/Twitch"
+    },
+    {
+      "id": "str-004",
+      "difficulty": 2,
+      "prompt": "Quel événement caritatif annuel de ZeratoR réunit des streamers français ?",
+      "answers": ["ZEvent", "Z Event"],
+      "source": "https://fr.wikipedia.org/wiki/ZEvent"
+    },
+    {
+      "id": "str-005",
+      "difficulty": 2,
+      "prompt": "Quelle course de petites voitures organisée par Squeezie réunit des streamers sur circuit ?",
+      "answers": ["GP Explorer", "Grand Prix Explorer"],
+      "source": "https://fr.wikipedia.org/wiki/GP_Explorer"
+    },
+    {
+      "id": "str-006",
+      "difficulty": 2,
+      "prompt": "Quel streamer espagnol a organisé « La Velada del Año » ?",
+      "answers": ["Ibai", "Ibai Llanos", "Llanos"],
+      "source": "https://fr.wikipedia.org/wiki/Ibai_Llanos"
+    },
+    {
+      "id": "str-007",
+      "difficulty": 1,
+      "prompt": "Sur Twitch, comment appelle-t-on les petites images utilisées dans le chat ?",
+      "answers": ["Emotes", "Emote", "Émoticônes", "Emoticones"],
+      "source": "https://fr.wikipedia.org/wiki/Twitch"
+    },
+    {
+      "id": "str-008",
+      "difficulty": 2,
+      "prompt": "Quel youtubeur français est connu pour « Qui est l'imposteur ? » et le GP Explorer ?",
+      "answers": ["Squeezie"],
+      "source": "https://fr.wikipedia.org/wiki/Squeezie"
+    },
+    {
+      "id": "str-009",
+      "difficulty": 3,
+      "prompt": "Quelle émote Twitch emblématique montre le visage d'un employé de Twitch, Josh DeSeno ?",
+      "answers": ["Kappa"],
+      "source": "https://fr.wikipedia.org/wiki/Kappa_%28%C3%A9motic%C3%B4ne%29"
+    },
+    {
+      "id": "str-010",
+      "difficulty": 2,
+      "prompt": "Comment appelle-t-on les personnes chargées de surveiller le chat d'un stream ?",
+      "answers": ["Modérateurs", "Modos", "Modo", "Modérateur", "Mods"],
+      "source": "https://fr.wikipedia.org/wiki/Mod%C3%A9ration"
+    },
+    {
+      "id": "str-011",
+      "difficulty": 2,
+      "prompt": "Quel streamer français organise le ZEvent ?",
+      "answers": ["ZeratoR", "Zerator"],
+      "source": "https://fr.wikipedia.org/wiki/ZeratoR"
+    },
+    {
+      "id": "str-012",
+      "difficulty": 3,
+      "prompt": "Quel streamer américain a battu en 2021 le record d'abonnés Twitch avec son « subathon » ?",
+      "answers": ["Ludwig", "Ludwig Ahgren"],
+      "source": "https://fr.wikipedia.org/wiki/Ludwig_Ahgren"
+    },
+    {
+      "id": "str-013",
+      "difficulty": 2,
+      "prompt": "Comment appelle-t-on un court extrait d'un live partagé par les viewers sur Twitch ?",
+      "answers": ["Clip", "Un clip"],
+      "source": "https://fr.wikipedia.org/wiki/Twitch"
+    },
+    {
+      "id": "str-014",
+      "difficulty": 2,
+      "prompt": "Quel logiciel libre est le plus utilisé par les streamers pour diffuser en direct ?",
+      "answers": ["OBS", "OBS Studio"],
+      "source": "https://fr.wikipedia.org/wiki/OBS_Studio"
+    }
+  ]
+}

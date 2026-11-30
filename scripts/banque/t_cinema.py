@@ -1,0 +1,28 @@
+THEME = 'cinema'
+PREFIX = 'cin'
+Q = [
+ (1, "Quel réalisateur a signé « Titanic » et « Avatar » ?", ["James Cameron", "Cameron"], "James Cameron", None, None, True),
+ (1, "Comment s'appelle le sorcier à lunettes et à la cicatrice en forme d'éclair ?", ["Harry Potter", "Harry"], "Harry Potter (personnage)"),
+ (2, "Dans « Star Wars », qui est le père de Luke Skywalker ?", ["Dark Vador", "Vador", "Anakin Skywalker", "Anakin", "Darth Vader"], "Dark Vador"),
+ (1, "Quel film d'animation Disney de 2013 met en scène les sœurs Anna et Elsa ?", ["La Reine des neiges", "Reine des neiges", "Frozen"], "La Reine des neiges (film, 2013)"),
+ (2, "Quel acteur français joue le rôle principal dans « Intouchables » avec François Cluzet ?", ["Omar Sy", "Omar"], "Intouchables"),
+ (2, "Quelle série met en scène un professeur de chimie devenu fabricant de méthamphétamine ?", ["Breaking Bad"], "Breaking Bad"),
+ (1, "Quel ogre vert vit dans un marais avec un âne bavard ?", ["Shrek"], "Shrek"),
+ (2, "Quelle série Netflix sud-coréenne de 2021 reprend des jeux d'enfants mortels ?", ["Squid Game"], "Squid Game"),
+ (2, "Dans quelle ville se déroule la série « La Casa de Papel » pour son premier braquage ?", ["Madrid"], "La casa de papel"),
+ (1, "Quel super-héros a pour identité secrète Peter Parker ?", ["Spider-Man", "Spiderman", "Spider Man"], "Spider-Man"),
+ (3, "Quel film de 1997 a remporté 11 Oscars, un record partagé ?", ["Titanic"], "Titanic (film, 1997)", "Record partagé avec « Ben-Hur » et « Le Retour du roi »."),
+ (2, "Quel réalisateur français a tourné « Le Fabuleux Destin d'Amélie Poulain » ?", ["Jean-Pierre Jeunet", "Jeunet"], "Jean-Pierre Jeunet", None, None, True),
+ (2, "Dans quelle série trouve-t-on les familles Stark et Lannister ?", ["Game of Thrones", "Le Trône de fer", "GOT"], "Game of Thrones"),
+ (1, "Comment s'appelle le petit poisson-clown perdu chez Pixar ?", ["Nemo", "Némo"], "Le Monde de Nemo"),
+ (3, "Quel film de Christopher Nolan de 2023 raconte la création de la bombe atomique ?", ["Oppenheimer"], "Oppenheimer (film)"),
+ (2, "Qui joue Jack Sparrow dans « Pirates des Caraïbes » ?", ["Johnny Depp", "Depp"], "Johnny Depp", None, None, True),
+ (2, "Dans « Le Roi lion », comment s'appelle l'oncle de Simba ?", ["Scar"], "Le Roi lion"),
+ (3, "Quelle ville accueille chaque année le plus célèbre festival de cinéma de France ?", ["Cannes"], "Festival de Cannes"),
+ (2, "Quelle saga met en scène Dominic Toretto et des voitures de course ?", ["Fast and Furious", "Fast & Furious", "Fast and the Furious"], "Fast and Furious"),
+ (1, "Quel personnage de dessin animé jaune vit dans un ananas sous la mer ?", ["Bob l'éponge", "Bob", "SpongeBob", "Bob l'eponge"], "Bob l'éponge"),
+ (3, "Quel acteur a reçu l'Oscar en 2016 pour « The Revenant » ?", ["Leonardo DiCaprio", "DiCaprio", "Di Caprio"], "Leonardo DiCaprio", None, None, True),
+ (2, "Comment s'appelle l'école de sorcellerie de Harry Potter ?", ["Poudlard", "Hogwarts"], "Poudlard"),
+ (2, "Quelle série suit des enfants d'Hawkins face au Monde à l'envers ?", ["Stranger Things"], "Stranger Things"),
+ (3, "Quel film de Bong Joon-ho a reçu la Palme d'or 2019 puis l'Oscar du meilleur film ?", ["Parasite"], "Parasite (film, 2019)"),
+]

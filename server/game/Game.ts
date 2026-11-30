@@ -1,0 +1,369 @@
+import type { Scheduler } from '../rooms/RoomManager.js';
+import type { Avatar } from '../rooms/identity.js';
+import type { EclairQuestion, Theme } from '../questions/schema.js';
+import { matchAnswer } from './matcher.js';
+import { seededRandom, shuffle } from './rng.js';
+import type { GameSettings } from './settings.js';
+
+export const TIMINGS = {
+  countdownMs: 3_000,
+  revealMs: 5_000,
+  intermissionMs: 6_000,
+  /** Une pause avec classement toutes les N questions. */
+  intermissionEvery: 5,
+  maxTries: 5,
+  minTryGapMs: 400,
+};
+
+export type Phase = 'countdown' | 'question' | 'reveal' | 'intermission' | 'podium';
+
+/** Ce que le jeu a besoin de savoir des joueurs, sans dépendre du salon ni du réseau. */
+export interface Roster {
+  /** Joueurs actuellement présents et connectés. */
+  connectedIds(): string[];
+  profile(id: string): { nickname: string; avatar: Avatar } | undefined;
+}
+
+interface ScoreLine {
+  id: string;
+  nickname: string;
+  avatar: Avatar;
+  score: number;
+  correct: number;
+  streak: number;
+  bestStreak: number;
+  wrongTries: number;
+  fastestMs: number | null;
+  totalTimeMs: number;
+  byTheme: Partial<Record<Theme, number>>;
+}
+
+interface Find {
+  id: string;
+  rank: number;
+  ms: number;
+  gain: number;
+}
+
+export type AnswerResult =
+  | { ok: true; result: 'correct'; rank: number; gain: number }
+  | { ok: true; result: 'wrong' | 'close'; triesLeft: number }
+  | { ok: false; error: 'not_now' | 'already_found' | 'no_tries_left' | 'too_fast' };
+
+export interface GameOptions {
+  questions: EclairQuestion[];
+  settings: GameSettings;
+  roster: Roster;
+  scheduler: Scheduler;
+  seed: number;
+  onChange: () => void;
+}
+
+export function pointsFor(rank: number, remainingMs: number, totalMs: number): number {
+  const base = rank === 1 ? 100 : rank === 2 ? 80 : rank === 3 ? 65 : 50;
+  const speed = Math.round((30 * Math.max(0, remainingMs)) / totalMs);
+  return base + speed;
+}
+
+/**
+ * Une partie Éclair : machine à états pilotée par des minuteurs serveur.
+ * Ne connaît ni Socket.IO ni le salon, seulement un `Roster` et une fonction `onChange`.
+ */
+export class Game {
+  phase: Phase = 'countdown';
+  endsAt: number | null = null;
+  index = -1;
+  readonly questions: EclairQuestion[];
+  readonly settings: GameSettings;
+  private readonly scores = new Map<string, ScoreLine>();
+  private finds: Find[] = [];
+  private tries = new Map<string, { count: number; last: number }>();
+  private questionStartedAt = 0;
+  private firstBloodTaken = false;
+  private timer: unknown = null;
+  private stopped = false;
+  private readonly roster: Roster;
+  private readonly scheduler: Scheduler;
+  private readonly onChange: () => void;
+
+  constructor(options: GameOptions) {
+    this.questions = options.questions;
+    this.settings = options.settings;
+    this.roster = options.roster;
+    this.scheduler = options.scheduler;
+    this.onChange = options.onChange;
+    void options.seed;
+    for (const id of this.roster.connectedIds()) this.ensurePlayer(id);
+  }
+
+  get durationMs(): number {
+    return this.settings.timeSec * 1000;
+  }
+
+  get current(): EclairQuestion | undefined {
+    return this.questions[this.index];
+  }
+
+  start(): void {
+    this.setPhase('countdown', TIMINGS.countdownMs, () => this.nextQuestion());
+  }
+
+  stop(): void {
+    this.stopped = true;
+    if (this.timer !== null) this.scheduler.clearTimeout(this.timer);
+    this.timer = null;
+  }
+
+  /** Ajoute un joueur arrivé en cours de partie (0 point). */
+  ensurePlayer(id: string): void {
+    if (this.scores.has(id)) return;
+    const profile = this.roster.profile(id);
+    if (!profile) return;
+    this.scores.set(id, {
+      id,
+      nickname: profile.nickname,
+      avatar: profile.avatar,
+      score: 0,
+      correct: 0,
+      streak: 0,
+      bestStreak: 0,
+      wrongTries: 0,
+      fastestMs: null,
+      totalTimeMs: 0,
+      byTheme: {},
+    });
+  }
+
+  answer(playerId: string, text: string): AnswerResult {
+    const q = this.current;
+    if (this.phase !== 'question' || !q) return { ok: false, error: 'not_now' };
+    this.ensurePlayer(playerId);
+    if (this.finds.some((f) => f.id === playerId)) return { ok: false, error: 'already_found' };
+    const now = this.scheduler.now();
+    const tries = this.tries.get(playerId) ?? { count: 0, last: -Infinity };
+    if (tries.count >= TIMINGS.maxTries) return { ok: false, error: 'no_tries_left' };
+    if (now - tries.last < TIMINGS.minTryGapMs) return { ok: false, error: 'too_fast' };
+    tries.count++;
+    tries.last = now;
+    this.tries.set(playerId, tries);
+
+    const line = this.scores.get(playerId);
+    if (!line) return { ok: false, error: 'not_now' };
+    const result = matchAnswer(text, q);
+    if (result !== 'correct') {
+      line.wrongTries++;
+      return { ok: true, result, triesLeft: TIMINGS.maxTries - tries.count };
+    }
+
+    const rank = this.finds.length + 1;
+    const ms = now - this.questionStartedAt;
+    let gain = pointsFor(rank, (this.endsAt ?? now) - now, this.durationMs);
+    if (!this.firstBloodTaken) {
+      this.firstBloodTaken = true;
+      gain += 10;
+    }
+    this.finds.push({ id: playerId, rank, ms, gain });
+    line.score += gain;
+    line.correct++;
+    line.streak++;
+    line.bestStreak = Math.max(line.bestStreak, line.streak);
+    line.totalTimeMs += ms;
+    line.fastestMs = line.fastestMs === null ? ms : Math.min(line.fastestMs, ms);
+    line.byTheme[q.theme] = (line.byTheme[q.theme] ?? 0) + 1;
+
+    const waiting = this.roster.connectedIds().filter((id) => !this.finds.some((f) => f.id === id));
+    if (waiting.length === 0) this.reveal();
+    else this.onChange();
+    return { ok: true, result: 'correct', rank, gain };
+  }
+
+  /** Un joueur parti peut débloquer la question si tous les autres ont trouvé. */
+  rosterChanged(): void {
+    if (this.phase !== 'question') return;
+    const connected = this.roster.connectedIds();
+    if (connected.length > 0 && connected.every((id) => this.finds.some((f) => f.id === id))) {
+      this.reveal();
+    }
+  }
+
+  private nextQuestion(): void {
+    this.index++;
+    if (this.index >= this.questions.length) return this.podium();
+    this.finds = [];
+    this.tries = new Map();
+    this.questionStartedAt = this.scheduler.now();
+    this.setPhase('question', this.durationMs, () => this.reveal());
+  }
+
+  private reveal(): void {
+    for (const line of this.scores.values()) {
+      if (!this.finds.some((f) => f.id === line.id)) line.streak = 0;
+    }
+    this.setPhase('reveal', TIMINGS.revealMs, () => {
+      const done = this.index + 1;
+      const last = done >= this.questions.length;
+      if (!last && done % TIMINGS.intermissionEvery === 0) {
+        this.setPhase('intermission', TIMINGS.intermissionMs, () => this.nextQuestion());
+      } else this.nextQuestion();
+    });
+  }
+
+  private podium(): void {
+    this.setPhase('podium', null, null);
+  }
+
+  private setPhase(phase: Phase, ms: number | null, then: (() => void) | null): void {
+    if (this.stopped) return;
+    if (this.timer !== null) this.scheduler.clearTimeout(this.timer);
+    this.timer = null;
+    this.phase = phase;
+    this.endsAt = ms === null ? null : this.scheduler.now() + ms;
+    if (ms !== null && then) {
+      this.timer = this.scheduler.setTimeout(() => {
+        this.timer = null;
+        then();
+      }, ms);
+    }
+    this.onChange();
+  }
+
+  /** Classement : points, puis somme des temps de réponse la plus faible, puis ex aequo. */
+  leaderboard() {
+    const connected = new Set(this.roster.connectedIds());
+    const lines = [...this.scores.values()].sort(
+      (a, b) => b.score - a.score || a.totalTimeMs - b.totalTimeMs,
+    );
+    let rank = 0;
+    return lines.map((l, i) => {
+      const prev = lines[i - 1];
+      if (!prev || prev.score !== l.score || prev.totalTimeMs !== l.totalTimeMs) rank = i + 1;
+      return {
+        id: l.id,
+        nickname: l.nickname,
+        avatar: l.avatar,
+        score: l.score,
+        rank,
+        connected: connected.has(l.id),
+      };
+    });
+  }
+
+  private stats() {
+    const lines = [...this.scores.values()];
+    const pick = (score: (l: ScoreLine) => number | null, lowest = false) => {
+      let best: ScoreLine | null = null;
+      let bestValue = 0;
+      for (const l of lines) {
+        const v = score(l);
+        if (v === null || v <= 0) continue;
+        if (!best || (lowest ? v < bestValue : v > bestValue)) {
+          best = l;
+          bestValue = v;
+        }
+      }
+      return best ? { id: best.id, nickname: best.nickname, value: bestValue } : null;
+    };
+    let themeBest: { id: string; nickname: string; value: number; theme: Theme } | null = null;
+    for (const l of lines) {
+      for (const [theme, n] of Object.entries(l.byTheme) as [Theme, number][]) {
+        if (!themeBest || n > themeBest.value) {
+          themeBest = { id: l.id, nickname: l.nickname, value: n, theme };
+        }
+      }
+    }
+    return {
+      fastest: pick((l) => l.fastestMs, true),
+      streak: pick((l) => l.bestStreak),
+      stubborn: pick((l) => l.wrongTries),
+      theme: themeBest,
+    };
+  }
+
+  /** Ce que tout le monde voit. Pendant la question, aucune réponse ni alias. */
+  publicState() {
+    const q = this.current;
+    const showAnswer = this.phase === 'reveal';
+    return {
+      phase: this.phase,
+      endsAt: this.endsAt,
+      now: this.scheduler.now(),
+      round: Math.max(0, this.index + 1),
+      rounds: this.questions.length,
+      durationMs: this.durationMs,
+      settings: this.settings,
+      question:
+        q && (this.phase === 'question' || this.phase === 'reveal')
+          ? { prompt: q.prompt, theme: q.theme, difficulty: q.difficulty }
+          : null,
+      found: this.phase === 'question' ? this.finds.map((f) => ({ id: f.id, rank: f.rank })) : [],
+      reveal:
+        showAnswer && q
+          ? {
+              answer: q.answers[0] ?? '',
+              fact: q.fact ?? null,
+              results: this.finds.map((f) => ({ ...f })),
+            }
+          : null,
+      leaderboard: this.leaderboard(),
+      stats: this.phase === 'podium' ? this.stats() : null,
+    };
+  }
+
+  /** Ce que seul ce joueur voit (pour reprendre après une reconnexion). */
+  privateState(playerId: string) {
+    const tries = this.tries.get(playerId)?.count ?? 0;
+    return {
+      found: this.phase === 'question' && this.finds.some((f) => f.id === playerId),
+      triesLeft: TIMINGS.maxTries - tries,
+    };
+  }
+}
+
+export type PublicGameState = ReturnType<Game['publicState']>;
+
+/**
+ * Tire les questions d'une partie : thèmes et difficulté demandés, en évitant les
+ * questions récentes du salon, en alternant les thèmes pour varier.
+ */
+export function drawQuestions(
+  bank: EclairQuestion[],
+  settings: GameSettings,
+  recent: ReadonlySet<string>,
+  seed: number,
+): EclairQuestion[] {
+  const random = seededRandom(seed);
+  const themes = new Set(settings.themes.length ? settings.themes : bank.map((q) => q.theme));
+  const inThemes = bank.filter((q) => themes.has(q.theme));
+  const level = settings.difficulty === 'melange' ? null : DIFFICULTY_LEVEL[settings.difficulty];
+  const wanted = level === null ? inThemes : inThemes.filter((q) => q.difficulty === level);
+  // Si le filtre est trop strict, on élargit d'abord aux questions récentes puis aux autres difficultés.
+  const pools = [
+    wanted.filter((q) => !recent.has(q.id)),
+    wanted,
+    inThemes.filter((q) => !recent.has(q.id)),
+    inThemes,
+  ];
+  const pool = pools.find((p) => p.length >= settings.rounds) ?? inThemes;
+
+  const byTheme = new Map<Theme, EclairQuestion[]>();
+  for (const q of shuffle(pool, random)) {
+    const list = byTheme.get(q.theme) ?? [];
+    list.push(q);
+    byTheme.set(q.theme, list);
+  }
+  const out: EclairQuestion[] = [];
+  let order = shuffle([...byTheme.keys()], random);
+  while (out.length < settings.rounds && order.length) {
+    for (const theme of order) {
+      const q = byTheme.get(theme)?.pop();
+      if (q && out.length < settings.rounds) out.push(q);
+    }
+    order = shuffle(
+      order.filter((t) => (byTheme.get(t)?.length ?? 0) > 0),
+      random,
+    );
+  }
+  return out;
+}
+
+const DIFFICULTY_LEVEL = { facile: 1, normal: 2, corse: 3 } as const;

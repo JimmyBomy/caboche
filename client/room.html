@@ -22,7 +22,7 @@
     <script type="module" src="/js/room.js"></script>
   </head>
   <body>
-    <main class="page">
+    <main id="page" class="page">
       <header class="masthead masthead--room">
         <a href="/" class="brand" data-i18n="app.name">Caboche</a>
         <div class="code-box">
@@ -51,14 +51,78 @@
         <button type="submit" class="primary" data-i18n="room.enter"></button>
       </form>
 
-      <section id="lobby" class="panel" hidden>
-        <h2>
-          <span data-i18n="room.players"></span>
-          <span id="player-count" class="count"></span>
-        </h2>
-        <ul id="players" class="players"></ul>
-        <p class="hint" data-i18n="room.waiting"></p>
+      <section id="lobby" class="lobby" hidden>
+        <div class="panel">
+          <h2>
+            <span data-i18n="room.players"></span>
+            <span id="player-count" class="count"></span>
+          </h2>
+          <ul id="players" class="players"></ul>
+          <p id="lobby-hint" class="hint"></p>
+        </div>
+
+        <form id="settings" class="panel settings" novalidate>
+          <h2 data-i18n="settings.title"></h2>
+          <div class="settings__row">
+            <div>
+              <label for="set-rounds" data-i18n="settings.rounds"></label>
+              <select id="set-rounds"></select>
+            </div>
+            <div>
+              <label for="set-time" data-i18n="settings.time"></label>
+              <select id="set-time"></select>
+            </div>
+            <div>
+              <label for="set-difficulty" data-i18n="settings.difficulty"></label>
+              <select id="set-difficulty"></select>
+            </div>
+          </div>
+          <fieldset class="themes">
+            <legend data-i18n="settings.themes"></legend>
+            <div id="themes" class="chips"></div>
+          </fieldset>
+          <p id="bank-size" class="hint"></p>
+          <button id="start" type="submit" class="primary" data-i18n="game.start"></button>
+        </form>
+
         <button id="leave" type="button" data-i18n="room.leave"></button>
+      </section>
+
+      <section id="game" class="game" hidden>
+        <div class="game__main">
+          <div class="game__top">
+            <span id="round" class="round"></span>
+            <span id="theme-tag" class="tag"></span>
+            <span id="timer-num" class="timer-num" aria-hidden="true"></span>
+          </div>
+          <div class="timer" aria-hidden="true"><div id="timer-bar" class="timer__bar"></div></div>
+
+          <div id="stage" class="stage" aria-live="polite"></div>
+
+          <form id="answer-form" class="answer" hidden novalidate>
+            <label for="answer" class="sr-only" data-i18n="game.answerPlaceholder"></label>
+            <input
+              id="answer"
+              autocomplete="off"
+              autocapitalize="off"
+              spellcheck="false"
+              maxlength="80"
+              data-i18n-placeholder="game.answerPlaceholder"
+            />
+            <button type="submit" class="primary" data-i18n="game.send"></button>
+          </form>
+          <p id="feedback" class="feedback" role="status" aria-live="polite"></p>
+
+          <div id="host-end" class="host-end" hidden>
+            <button id="replay" type="button" class="primary" data-i18n="game.replay"></button>
+            <button id="back-lobby" type="button" data-i18n="game.backLobby"></button>
+          </div>
+        </div>
+
+        <aside class="game__side">
+          <h2 data-i18n="game.leaderboard"></h2>
+          <ol id="board" class="board"></ol>
+        </aside>
       </section>
 
       <p id="error" class="error" role="alert"></p>
