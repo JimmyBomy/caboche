@@ -158,5 +158,16 @@
   "error.chat_spoiler": "Pas de réponse dans le chat pendant la question.",
   "game.guessHidden": "réponse cachée",
   "game.guessClose": "Presque !",
-  "game.guessFound": "trouvé"
+  "game.guessFound": "trouvé",
+  "room.ticket": "Code du salon",
+  "room.ticketHint": "Tes potes le tapent sur l'accueil, ou ouvrent le lien.",
+  "room.copyInvite": "Copier le lien d'invitation",
+  "room.copiedShort": "Lien copié",
+  "game.stamp": "Trouvé",
+  "game.stampGain": "+{gain}, {rank}",
+  "game.intermissionSub": "{n} questions sur {total}. La suite arrive.",
+  "game.breakUp": "gagne {n} places",
+  "game.breakUpOne": "gagne 1 place",
+  "game.breakDown": "perd {n} places",
+  "game.breakDownOne": "perd 1 place"
 }

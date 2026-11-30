@@ -34,13 +34,22 @@
             >Caboche</span
           ></a
         >
-        <div class="code-box">
+        <div class="masthead__tools">
+          <div class="code-box">
+            <span class="code-box__label" data-i18n="room.code"></span>
+            <strong id="room-code" class="code"></strong>
+            <button id="copy-link" type="button" data-i18n="room.copyLink"></button>
+          </div>
           <button id="text-size" type="button" class="text-size" aria-label="Taille du texte">
             Aa
           </button>
-          <span data-i18n="room.code"></span>
-          <strong id="room-code" class="code"></strong>
-          <button id="copy-link" type="button" data-i18n="room.copyLink"></button>
+          <button id="sound" type="button" class="sound" aria-label="Son">
+            <svg class="glyph" viewBox="0 0 24 24" aria-hidden="true">
+              <path d="M4 9.5h3.5L12 5.5v13l-4.5-4H4z" />
+              <path class="sound__wave" d="M15.5 9a4 4 0 0 1 0 6M18 6.5a7.5 7.5 0 0 1 0 11" />
+              <path class="sound__cross" d="M16 9.5l5 5M21 9.5l-5 5" />
+            </svg>
+          </button>
         </div>
       </header>
 
@@ -55,7 +64,16 @@
       </form>
 
       <section id="lobby" class="lobby" hidden>
-        <div class="panel">
+        <div class="ticket">
+          <div class="ticket__paper">
+            <p class="ticket__label" data-i18n="room.ticket"></p>
+            <strong id="ticket-code" class="ticket__code"></strong>
+            <p class="ticket__hint" data-i18n="room.ticketHint"></p>
+            <button id="ticket-copy" type="button" data-i18n="room.copyInvite"></button>
+          </div>
+        </div>
+
+        <div class="panel panel--players">
           <h2>
             <span data-i18n="room.players"></span>
             <span id="player-count" class="count"></span>
@@ -74,20 +92,18 @@
             </label>
             <p id="public-hint" class="hint"></p>
           </div>
-          <div class="settings__row">
-            <div>
-              <label for="set-rounds" data-i18n="settings.rounds"></label>
-              <select id="set-rounds"></select>
-            </div>
-            <div>
-              <label for="set-time" data-i18n="settings.time"></label>
-              <select id="set-time"></select>
-            </div>
-            <div>
-              <label for="set-difficulty" data-i18n="settings.difficulty"></label>
-              <select id="set-difficulty"></select>
-            </div>
-          </div>
+          <fieldset class="seg">
+            <legend data-i18n="settings.rounds"></legend>
+            <div id="set-rounds" class="seg__options"></div>
+          </fieldset>
+          <fieldset class="seg">
+            <legend data-i18n="settings.time"></legend>
+            <div id="set-time" class="seg__options"></div>
+          </fieldset>
+          <fieldset class="seg">
+            <legend data-i18n="settings.difficulty"></legend>
+            <div id="set-difficulty" class="seg__options"></div>
+          </fieldset>
           <fieldset class="themes">
             <legend data-i18n="settings.themes"></legend>
             <div id="themes" class="chips"></div>
@@ -101,17 +117,20 @@
 
       <section id="game" class="game" hidden>
         <div class="game__main">
-          <article id="card" class="card">
-            <div class="card__head">
-              <span id="theme-tag" class="card__theme"></span>
-              <span id="round" class="card__round"></span>
-            </div>
-            <div id="stage" class="stage" aria-live="polite"></div>
-            <div class="fuse" aria-hidden="true">
-              <div class="fuse__track"><div id="timer-bar" class="fuse__bar"></div></div>
-              <span id="timer-num" class="fuse__num"></span>
-            </div>
-          </article>
+          <div class="pile">
+            <article id="card" class="card">
+              <div class="card__head">
+                <span id="theme-tag" class="card__theme"></span>
+                <span id="round" class="card__round"></span>
+              </div>
+              <div id="stage" class="stage" aria-live="polite"></div>
+              <div class="fuse" aria-hidden="true">
+                <div class="fuse__track"><div id="timer-bar" class="fuse__bar"></div></div>
+                <span id="timer-num" class="fuse__num"></span>
+              </div>
+              <p id="stamp" class="stamp" hidden></p>
+            </article>
+          </div>
 
           <form id="answer-form" class="answer" hidden novalidate>
             <label for="answer" class="sr-only" data-i18n="game.answerPlaceholder"></label>

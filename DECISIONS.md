@@ -85,3 +85,15 @@ Aucun `helmet` : les quatre en têtes de sécurité tiennent en quinze lignes da
 - **Pas de réponse dans le chat** : pendant une question, un message dont un groupe de mots serait accepté comme bonne réponse est refusé (« Pas de réponse dans le chat pendant la question. »). Hors question, tout passe.
 - **Filtre** : la liste d'insultes des pseudos masque les mots fautifs par des points (« ••••••• »), dans le chat et dans les réponses affichées. « Merde » et « putain » restent : c'est un jeu entre potes, on masque les insultes, pas les jurons.
 - **Hôte** : « Couper le chat » d'un joueur depuis la liste du salon ou directement sur un de ses messages, et « Rendre le chat ». Un joueur coupé voit son champ grisé et la raison. Pas de chat spectateurs : les spectateurs n'existent pas encore.
+
+## Deuxième passe de design
+
+- **La partie se joue sur un tapis.** Sur ordinateur, la zone de jeu est un tapis de feutre cousu (couture en pointillés) et la carte est posée sur une pioche de deux dos de carte. L'entracte et le podium se jouent à même le tapis. Avant, la carte flottait en haut d'un grand écran vide.
+- **Téléphone : on voit les autres sans quitter la question.** Le classement devient une rangée de pions au-dessus de la carte (rang, pseudo, dernière réponse, score), qui défile si la table est grande. Avant, il était sous le champ de réponse, donc caché par le clavier. Le bandeau des réponses sous le champ fait doublon et disparaît sur téléphone.
+- **En-tête compact en partie sur téléphone** : marque, code, Aa et Son sur une seule ligne. Le lien se copie depuis le salon.
+- **Tampon « Trouvé »** posé de travers sur la carte, avec les points et le rang. La phrase « Trouvé ! +136 points… » reste pour les lecteurs d'écran.
+- **Scores vivants** : les scores défilent jusqu'à leur nouvelle valeur, le gain s'affiche à côté, les lignes glissent quand le classement change. Rien ne bouge si le système demande moins d'animations.
+- **Entracte** : en plus du podium, chaque joueur voit ce qu'il a pris depuis la dernière pause et les places gagnées ou perdues.
+- **Sons fabriqués dans le navigateur** (Web Audio), sans fichier à charger ni licence à gérer : carte posée, toc du décompte et des 5 dernières secondes, clochette quand on trouve, son sourd quand c'est faux, deux notes hésitantes pour « Presque ! », fanfare à l'entracte et au podium. Son actif par défaut, bouton Son dans l'en-tête, choix gardé sur l'appareil (`caboche.son`). Les navigateurs n'ouvrent le son qu'après un premier geste, ce qui tombe bien : on a forcément cliqué pour entrer.
+- **Salon** : le code est imprimé sur un grand ticket avec le bouton « Copier le lien d'invitation », c'est la chose qu'on partage. Les réglages (questions, temps, difficulté) sont des cases à toucher au lieu de listes déroulantes : un appui au lieu de deux, et l'invité voit d'un coup d'œil le choix de l'hôte. Ce sont de vrais boutons radio, donc clavier et lecteur d'écran fonctionnent d'office.
+- **Accueil sur téléphone** : éventail et aperçu du pion réduits, « Créer un salon » remonte de près d'un écran.

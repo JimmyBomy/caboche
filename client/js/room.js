@@ -2,6 +2,7 @@ import { avatarElement, mountAvatarPicker } from './avatar.js';
 import { themeColor, themeIcon } from './themes.js';
 import { t, translatePage } from './i18n.js';
 import { setupTextSize } from './textsize.js';
+import { setupSoundButton, sound } from './sound.js';
 import { connect, request } from './net.js';
 import {
   loadPlayerId,
@@ -20,7 +21,9 @@ const errorBox = $('error');
 
 translatePage();
 setupTextSize(document.getElementById('text-size'));
+setupSoundButton($('sound'));
 $('room-code').textContent = code;
+$('ticket-code').textContent = code;
 document.title = `${code} · Caboche`;
 
 let socket = null;
@@ -77,6 +80,7 @@ function fail(key) {
 }
 
 function renderPlayers(next) {
+  if (snapshot && next.players.length > snapshot.players.length) sound.join();
   snapshot = next;
   const list = $('players');
   list.replaceChildren();
@@ -161,12 +165,14 @@ function showLobby() {
   game = null;
   $('game').hidden = true;
   $('lobby').hidden = false;
+  $('page').classList.remove('page--playing');
   placeChat();
 }
 
 function showGame() {
   $('lobby').hidden = true;
   $('game').hidden = false;
+  $('page').classList.add('page--playing');
   placeChat();
 }
 
@@ -276,13 +282,28 @@ $('chat-form').addEventListener('submit', async (e) => {
 
 /* ---------- Réglages ---------- */
 
-function fillSelect(select, values, label) {
-  if (select.options.length) return;
+/** Un groupe de boutons radio dessinés en cases : un appui suffit, au doigt comme au clavier. */
+function fillChoices(box, values, label) {
+  if (box.childElementCount) return;
   for (const value of values) {
-    const option = document.createElement('option');
-    option.value = String(value);
-    option.textContent = label(value);
-    select.append(option);
+    const item = document.createElement('label');
+    item.className = 'seg__option';
+    const input = document.createElement('input');
+    input.type = 'radio';
+    input.name = box.id;
+    input.value = String(value);
+    input.className = 'sr-only';
+    const face = document.createElement('span');
+    face.textContent = label(value);
+    item.append(input, face);
+    box.append(item);
+  }
+}
+
+function setChoice(box, value, disabled) {
+  for (const input of box.querySelectorAll('input')) {
+    input.checked = input.value === String(value);
+    input.disabled = disabled;
   }
 }
 
@@ -290,13 +311,12 @@ function renderSettings() {
   if (!snapshot) return;
   const host = isHost();
   const s = draft ?? snapshot.settings;
-  fillSelect($('set-rounds'), ROUNDS, (n) => String(n));
-  fillSelect($('set-time'), TIMES, (n) => t('settings.seconds', { n }));
-  fillSelect($('set-difficulty'), DIFFICULTIES, (d) => t(`difficulty.${d}`));
-  $('set-rounds').value = String(s.rounds);
-  $('set-time').value = String(s.timeSec);
-  $('set-difficulty').value = s.difficulty;
-  for (const id of ['set-rounds', 'set-time', 'set-difficulty']) $(id).disabled = !host;
+  fillChoices($('set-rounds'), ROUNDS, (n) => String(n));
+  fillChoices($('set-time'), TIMES, (n) => t('settings.seconds', { n }));
+  fillChoices($('set-difficulty'), DIFFICULTIES, (d) => t(`difficulty.${d}`));
+  setChoice($('set-rounds'), s.rounds, !host);
+  setChoice($('set-time'), s.timeSec, !host);
+  setChoice($('set-difficulty'), s.difficulty, !host);
   $('set-public').checked = Boolean(snapshot.isPublic);
   $('set-public').disabled = !host;
   $('public-hint').textContent = t(host ? 'room.public.hint' : 'room.public.hintGuest');
@@ -401,17 +421,44 @@ const el = (tag, className, text) => {
 const rankLabel = (n) => (n === 1 ? t('game.rank1') : t('game.rankN', { n }));
 const seconds = (ms) => (ms / 1000).toFixed(1).replace('.', ',');
 
+const reduceMotion = window.matchMedia('(prefers-reduced-motion: reduce)');
+/** Scores affichés à l'écran, pour les faire défiler jusqu'à la nouvelle valeur. */
+const shownScores = new Map();
+
+/** Fait défiler un score de l'ancienne valeur à la nouvelle. */
+function rollScore(node, from, to) {
+  if (from === to || reduceMotion.matches) {
+    node.textContent = String(to);
+    return;
+  }
+  const start = window.performance.now();
+  const step = (now) => {
+    const k = Math.min(1, (now - start) / 700);
+    const eased = 1 - (1 - k) ** 3;
+    node.textContent = String(Math.round(from + (to - from) * eased));
+    if (k < 1 && node.isConnected) requestAnimationFrame(step);
+  };
+  node.textContent = String(from);
+  requestAnimationFrame(step);
+}
+
 function renderBoard() {
   const list = $('board');
+  // Positions avant le nouveau tri, pour faire glisser les lignes qui changent de place.
+  const before = new Map();
+  for (const item of list.children) before.set(item.dataset.id, item.getBoundingClientRect());
   list.replaceChildren();
   const found = new Map(game.found.map((f) => [f.id, f.rank]));
   const guesses = new Map((game.guesses ?? []).map((g) => [g.id, g]));
   for (const line of game.leaderboard) {
     const item = el('li', 'board__line');
+    item.dataset.id = line.id;
     if (line.id === myId) item.classList.add('board__line--me');
     if (!line.connected) item.classList.add('board__line--away');
     item.append(el('span', 'board__rank', String(line.rank)));
-    item.append(avatarElement(line.avatar));
+    const pawn = el('span', 'board__pawn');
+    pawn.append(avatarElement(line.avatar));
+    item.append(pawn);
     const who = el('span', 'board__who');
     who.append(el('span', 'board__name', line.nickname));
     const guess = guesses.get(line.id);
@@ -420,13 +467,39 @@ function renderBoard() {
     if (found.has(line.id)) {
       const mark = el('span', 'board__found');
       mark.append(el('span', 'board__tick', '✓'));
-      mark.append(el('span', null, `${t('game.found')} ${rankLabel(found.get(line.id))}`));
-      item.append(mark);
+      mark.append(el('span', 'sr-only', t('game.found')));
+      mark.append(el('span', null, rankLabel(found.get(line.id))));
+      who.append(mark);
       item.classList.add('board__line--found');
     }
-    item.append(el('span', 'board__score', String(line.score)));
+    const score = el('span', 'board__score');
+    const old = shownScores.get(line.id) ?? line.score;
+    rollScore(score, old, line.score);
+    if (line.score > old) {
+      item.append(el('span', 'board__gain', `+${line.score - old}`));
+      item.classList.add('board__line--up');
+    }
+    shownScores.set(line.id, line.score);
+    item.append(score);
     list.append(item);
   }
+  if (reduceMotion.matches) return;
+  for (const item of list.children) {
+    const prev = before.get(item.dataset.id);
+    if (!prev) continue;
+    const next = item.getBoundingClientRect();
+    const dx = prev.left - next.left;
+    const dy = prev.top - next.top;
+    if (!dx && !dy) continue;
+    item.animate([{ transform: `translate(${dx}px, ${dy}px)` }, { transform: 'translate(0, 0)' }], {
+      duration: 450,
+      easing: 'cubic-bezier(0.3, 0.7, 0.3, 1.1)',
+    });
+  }
+}
+
+function avatarOf(id) {
+  return game.leaderboard.find((l) => l.id === id)?.avatar;
 }
 
 /** Dernière réponse d'un joueur, sous son nom. Rejoue une petite animation quand elle change. */
@@ -484,6 +557,7 @@ function renderStage(fresh) {
   const form = $('answer-form');
   $('host-end').hidden = true;
   stage.className = `stage stage--${game.phase}`;
+  if (game.phase !== 'question') $('stamp').hidden = true;
   const card = $('card');
   const face = { question: 'paper', reveal: 'back', countdown: 'paper' }[game.phase] ?? 'table';
   card.className = `card card--${face}`;
@@ -529,13 +603,15 @@ function renderStage(fresh) {
       }
       parts.push(el('p', 'question', game.question.prompt));
       stage.replaceChildren(...parts);
+      $('stamp').hidden = !myFound;
       $('feedback').textContent = '';
       $('feedback').className = 'feedback';
       $('answer').value = '';
     }
     form.hidden = myFound || triesLeft <= 0;
     // Ne pas voler le clavier à quelqu'un qui écrit dans le chat.
-    if (fresh && !form.hidden && document.activeElement !== $('chat-input')) $('answer').focus();
+    if (fresh && !form.hidden && document.activeElement !== $('chat-input'))
+      $('answer').focus({ preventScroll: true });
     return;
   }
 
@@ -543,6 +619,7 @@ function renderStage(fresh) {
   if (!fresh) return;
 
   if (game.phase === 'reveal') {
+    sound.flip();
     const box = el('div', 'reveal');
     box.append(el('p', 'reveal__question', game.question.prompt));
     box.append(el('p', 'reveal__label', t('game.answerWas')));
@@ -558,7 +635,10 @@ function renderStage(fresh) {
     if (game.reveal.results.length === 0) results.append(el('li', null, t('game.nobody')));
     for (const r of game.reveal.results) {
       const li = el('li');
-      li.append(el('span', 'reveal__who', `${rankLabel(r.rank)} ${nameOf(r.id)}`));
+      li.append(el('span', 'reveal__rank', rankLabel(r.rank)));
+      const avatar = avatarOf(r.id);
+      if (avatar) li.append(avatarElement(avatar));
+      li.append(el('span', 'reveal__who', nameOf(r.id)));
       li.append(el('span', 'reveal__time', t('game.foundIn', { s: seconds(r.ms) })));
       li.append(el('span', 'reveal__gain', `+${r.gain}`));
       results.append(li);
@@ -572,7 +652,14 @@ function renderStage(fresh) {
   }
 
   if (game.phase === 'intermission') {
-    stage.replaceChildren(el('p', 'stage__big', t('game.intermission')), miniPodium());
+    sound.fanfare();
+    stage.replaceChildren(
+      el('p', 'stage__big', t('game.intermission')),
+      el('p', 'stage__sub', t('game.intermissionSub', { n: game.round, total: game.rounds })),
+      miniPodium(),
+      breakTable(),
+    );
+    breakBase = new Map(game.leaderboard.map((l) => [l.id, { score: l.score, rank: l.rank }]));
     return;
   }
 
@@ -615,11 +702,44 @@ function renderStage(fresh) {
     link.href = '/proposer';
     link.target = '_blank';
     suggest.append(link);
+    sound.fanfare(true);
     stage.replaceChildren(miniPodium(true), stats, suggest);
     $('host-end').hidden = !isHost();
     $('feedback').textContent = isHost() ? '' : t('game.waitHost');
     $('feedback').className = 'feedback';
   }
+}
+
+/** Scores et places à la pause précédente (ou au début de la partie). */
+let breakBase = new Map();
+
+/** L'entracte : ce que chacun a pris depuis la dernière pause, et les places gagnées. */
+function breakTable() {
+  const list = el('ol', 'break');
+  for (const line of game.leaderboard) {
+    const base = breakBase.get(line.id);
+    const item = el('li', 'break__line');
+    if (line.id === myId) item.classList.add('break__line--me');
+    item.append(el('span', 'break__rank', String(line.rank)));
+    item.append(avatarElement(line.avatar));
+    item.append(el('span', 'break__name', line.nickname));
+    const gain = line.score - (base?.score ?? 0);
+    item.append(el('span', 'break__gain', gain ? `+${gain}` : '0'));
+    const move = base ? base.rank - line.rank : 0;
+    const moveText =
+      move > 0
+        ? t(move === 1 ? 'game.breakUpOne' : 'game.breakUp', { n: move })
+        : move < 0
+          ? t(-move === 1 ? 'game.breakDownOne' : 'game.breakDown', { n: -move })
+          : '';
+    const moveNode = el('span', 'break__move', moveText);
+    if (move > 0) moveNode.classList.add('break__move--up');
+    if (move < 0) moveNode.classList.add('break__move--down');
+    item.append(moveNode);
+    item.append(el('span', 'break__score', t('game.points', { n: line.score })));
+    list.append(item);
+  }
+  return list;
 }
 
 /** Trois marches : 2e à gauche, 1er au centre, 3e à droite. */
@@ -666,6 +786,16 @@ function onGameState(state) {
     myFound = false;
     triesLeft = 5;
     if (state.question?.id) rememberSeen(state.question.id);
+    sound.deal();
+  }
+  if (fresh && state.phase === 'countdown') {
+    // Nouvelle partie : les scores repartent de zéro, sans défiler à l'envers.
+    breakBase = new Map();
+    shownScores.clear();
+  }
+  if (!fresh && state.phase === 'question' && game) {
+    const others = state.found.filter((f) => f.id !== myId).length;
+    if (others > game.found.filter((f) => f.id !== myId).length) sound.other();
   }
   phaseKey = key;
   game = state;
@@ -679,6 +809,8 @@ function onGameState(state) {
   renderTicker();
   renderStage(fresh);
 }
+
+let lastSecond = -1;
 
 function tick() {
   requestAnimationFrame(tick);
@@ -697,6 +829,11 @@ function tick() {
   const late = game.phase === 'question' && left < 5000;
   bar.classList.toggle('fuse__bar--late', late);
   const secs = Math.ceil(left / 1000);
+  if (secs !== lastSecond) {
+    lastSecond = secs;
+    if (game.phase === 'countdown' && secs > 0) sound.tick(true);
+    if (game.phase === 'question' && secs > 0 && secs <= 5) sound.tick(secs <= 3);
+  }
   num.textContent = game.phase === 'question' ? String(secs) : '';
   num.classList.toggle('fuse__num--late', late);
   if (game.phase === 'countdown') {
@@ -727,6 +864,8 @@ $('answer-form').addEventListener('submit', async (e) => {
   if (response.result === 'correct') {
     myFound = true;
     $('answer-form').hidden = true;
+    sound.found();
+    showStamp(response.gain, response.rank);
     feedback.textContent = t('game.correct', {
       gain: response.gain,
       rank: rankLabel(response.rank),
@@ -735,6 +874,8 @@ $('answer-form').addEventListener('submit', async (e) => {
     return;
   }
   triesLeft = response.triesLeft;
+  if (response.result === 'close') sound.close();
+  else sound.wrong();
   input.value = '';
   input.focus();
   if (triesLeft <= 0) {
@@ -749,6 +890,16 @@ $('answer-form').addEventListener('submit', async (e) => {
   void feedback.offsetWidth;
   feedback.classList.add('shake');
 });
+
+/** Le tampon posé sur la carte quand on trouve. */
+function showStamp(gain, rank) {
+  const stamp = $('stamp');
+  stamp.replaceChildren(el('span', 'stamp__word', t('game.stamp')));
+  if (gain !== undefined) {
+    stamp.append(el('span', 'stamp__gain', t('game.stampGain', { gain, rank: rankLabel(rank) })));
+  }
+  stamp.hidden = false;
+}
 
 $('replay').addEventListener('click', async () => {
   const response = await request(socket, 'game:restart', {});
@@ -798,6 +949,7 @@ async function join(profile) {
     if (response.me) {
       myFound = response.me.found;
       triesLeft = response.me.triesLeft;
+      if (myFound && response.game.phase === 'question') showStamp();
       $('answer-form').hidden = response.game.phase !== 'question' || myFound || triesLeft <= 0;
     }
   }
@@ -843,14 +995,22 @@ function askNickname(profile) {
   };
 }
 
-$('copy-link').addEventListener('click', async () => {
+async function copyInvite(button) {
   try {
     await navigator.clipboard.writeText(`${location.origin}/s/${code}`);
     setStatus('room.copied');
+    if (button) {
+      const label = button.textContent;
+      button.textContent = t('room.copiedShort');
+      setTimeout(() => (button.textContent = label), 1800);
+    }
   } catch {
     setStatus('');
   }
-});
+}
+
+$('copy-link').addEventListener('click', () => copyInvite());
+$('ticket-copy').addEventListener('click', (e) => copyInvite(e.currentTarget));
 
 $('leave').addEventListener('click', async () => {
   left = true;
