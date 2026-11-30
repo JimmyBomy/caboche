@@ -76,3 +76,19 @@ export const HIDDEN_NICKNAME = 'Pseudo masqué';
 export function publicNickname(nickname: string): string {
   return isOffensive(nickname) ? HIDDEN_NICKNAME : nickname;
 }
+
+/** Jurons du quotidien tolérés dans le chat entre potes : seules les insultes sont masquées. */
+const CHAT_TOLERATED = new Set(['merde', 'putain']);
+
+/**
+ * Masque les insultes d'un message (chat ou réponse affichée aux autres) mot par mot :
+ * « t'es un connard » devient « t'es un ••••••• ». Le reste du texte est gardé tel quel.
+ */
+export function censor(text: string): string {
+  return text.replace(/[\p{L}\p{N}]+/gu, (word) => {
+    const folded = fold(word);
+    if (WHOLE.has(folded)) return '•'.repeat(word.length);
+    const hit = GLUED.some((bad) => !CHAT_TOLERATED.has(bad) && folded.includes(bad));
+    return hit ? '•'.repeat(word.length) : word;
+  });
+}

@@ -40,6 +40,8 @@ Depuis un téléphone sur le même wifi : http://IP-DE-TON-PC:3000.
 - Jeton de session 128 bits en `sessionStorage` : recharger la page ou perdre le réseau garde la place 60 s.
 - Salon vide détruit après 60 s. 16 joueurs maximum.
 - Tables ouvertes : l'hôte rend son salon public, l'accueil le liste, on le rejoint en un clic. L'hôte peut sortir un joueur.
+- Chat dans le salon et en partie (200 caractères, débit limité, insultes masquées, pas de réponse pendant une question, l'hôte peut couper le chat d'un joueur).
+- Pendant une question, chacun voit les réponses fausses des autres sous leur nom ; les bonnes et celles trop proches restent cachées jusqu'à la révélation.
 - Classement sur `/classement` (victoires, parties, temps de jeu, bonnes réponses, points), sans compte : un identifiant par appareil, statistiques dans `stats.json`.
 - Tous les événements entrants validés avec Zod, paquets limités à 2 Ko, en têtes de sécurité (CSP stricte, etc.).
 
@@ -48,6 +50,7 @@ Depuis un téléphone sur le même wifi : http://IP-DE-TON-PC:3000.
 Voir la section 15 du cahier des charges. Points clés :
 
 - `server/rooms/Room.ts` : un salon, sans réseau ni minuteur.
+- `server/rooms/chat.ts` : règles du chat (nettoyage, débit, réponse bloquée).
 - `server/rooms/RoomManager.ts` : création, codes, nettoyage (minuteurs injectables pour les tests).
 - `server/net/events.ts` : schémas Zod de tous les événements ; `docs/protocole.md` les décrit.
 - `server/stats/` : classement (stockage, règles anti-triche, pseudos masqués).

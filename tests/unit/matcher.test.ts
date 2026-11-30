@@ -1,5 +1,12 @@
 import { describe, expect, it } from 'vitest';
-import { distance, matchAnswer, normalize, tolerance } from '../../server/game/matcher.js';
+import {
+  distance,
+  matchAnswer,
+  mentionsAnswer,
+  normalize,
+  safeToShow,
+  tolerance,
+} from '../../server/game/matcher.js';
 
 const zidane = { answers: ['Zinédine Zidane'], lastNameOk: true };
 const australie = { answers: ['Australie'], reject: ['Autriche'] };
@@ -91,5 +98,27 @@ describe('matchAnswer', () => {
     expect(matchAnswer('Lunne', { answers: ['Lune'] })).toBe('correct');
     expect(matchAnswer('Luxxe', { answers: ['Lune'] })).toBe('close');
     expect(matchAnswer('Kanbarrra', { answers: ['Canberra'] })).toBe('close');
+  });
+});
+
+describe('réponses visibles et chat', () => {
+  const paris = { answers: ['Paris'] };
+
+  it('repère la réponse au milieu d’une phrase', () => {
+    expect(mentionsAnswer('trop facile, c’est Paris !', paris)).toBe(true);
+    expect(mentionsAnswer('c’est pari', paris)).toBe(true);
+    expect(mentionsAnswer('Zidane évidemment', zidane)).toBe(true);
+    expect(mentionsAnswer('aucune idée, on passe', paris)).toBe(false);
+    expect(mentionsAnswer('', paris)).toBe(false);
+  });
+
+  it('ne montre aux autres que les réponses éloignées de la bonne', () => {
+    expect(safeToShow('Lyon', paris)).toBe(true);
+    expect(safeToShow('Marseille', paris)).toBe(true);
+    expect(safeToShow('Pariss', paris)).toBe(false);
+    expect(safeToShow('Parsi', paris)).toBe(false);
+    expect(safeToShow('Paros', paris)).toBe(false);
+    expect(safeToShow('Paris Texas', paris)).toBe(false);
+    expect(safeToShow('Japon', australie)).toBe(true);
   });
 });

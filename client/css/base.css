@@ -693,16 +693,20 @@ button:disabled {
 @media (min-width: 900px) {
   .lobby {
     grid-template-columns: 20rem minmax(0, 1fr);
-    grid-template-rows: auto 1fr;
+    grid-template-rows: auto auto 1fr;
     align-items: start;
   }
-  .lobby #leave {
+  .lobby .chat {
     grid-column: 1;
     grid-row: 2;
   }
+  .lobby #leave {
+    grid-column: 1;
+    grid-row: 3;
+  }
   .lobby .settings {
     grid-column: 2;
-    grid-row: 1 / span 2;
+    grid-row: 1 / span 3;
   }
 }
 
@@ -853,8 +857,15 @@ button:disabled {
 @media (min-width: 900px) {
   .game {
     grid-template-columns: minmax(0, 1fr) 19rem;
+    grid-template-rows: auto 1fr;
     align-items: start;
-    gap: 2rem;
+    gap: 1.25rem 2rem;
+  }
+  .game__main {
+    grid-row: 1 / span 2;
+  }
+  .game .chat {
+    grid-column: 2;
   }
 }
 
@@ -1916,6 +1927,218 @@ textarea {
   color: var(--texte-carte);
   background: var(--faux);
   border-color: var(--faux);
+}
+
+/* ---------- Réponses des autres ---------- */
+
+.board__who {
+  display: flex;
+  flex-direction: column;
+  min-width: 0;
+}
+
+/* La dernière réponse d'un joueur, comme un mot griffonné sous son pion. */
+.guess {
+  align-self: flex-start;
+  max-width: 100%;
+  overflow: hidden;
+  text-overflow: ellipsis;
+  white-space: nowrap;
+  font-size: 0.9rem;
+  font-weight: 700;
+  line-height: 1.3;
+  color: var(--faux);
+}
+
+.guess--wrong:not(.guess--hidden) {
+  text-decoration: line-through;
+  text-decoration-thickness: 2px;
+  text-decoration-color: rgba(255, 154, 128, 0.7);
+}
+
+.guess--hidden {
+  font-weight: 400;
+  font-style: italic;
+  color: var(--doux);
+}
+
+.guess--close {
+  color: var(--presque);
+}
+
+.guess--correct {
+  color: var(--bon);
+}
+
+.guess--new {
+  animation: scribble 0.35s ease-out;
+}
+
+@keyframes scribble {
+  from {
+    transform: translateY(-0.35rem) rotate(-3deg);
+    opacity: 0;
+  }
+}
+
+.ticker {
+  list-style: none;
+  margin: 0.25rem 0 0;
+  padding: 0;
+  display: flex;
+  flex-wrap: wrap;
+  gap: 0.35rem 1rem;
+  color: var(--doux);
+  font-size: 0.95rem;
+}
+
+.ticker:empty {
+  display: none;
+}
+
+.ticker__item {
+  display: inline-flex;
+  align-items: baseline;
+  gap: 0.25rem;
+  min-width: 0;
+  max-width: 100%;
+}
+
+.ticker__item .guess {
+  font-size: inherit;
+}
+
+@media (min-width: 900px) {
+  .ticker {
+    display: none;
+  }
+}
+
+/* ---------- Chat ---------- */
+
+.chat {
+  margin: 0;
+  display: flex;
+  flex-direction: column;
+  gap: 0.6rem;
+}
+
+.chat h2 {
+  margin: 0;
+  font-size: 1.2rem;
+}
+
+.chat__log {
+  list-style: none;
+  margin: 0;
+  padding: 0.25rem 0.25rem 0.25rem 0;
+  min-height: 4.5rem;
+  max-height: 14rem;
+  overflow-y: auto;
+  overscroll-behavior: contain;
+  scrollbar-color: var(--fil) transparent;
+}
+
+.lobby .chat__log {
+  max-height: 12rem;
+}
+
+.chat__msg {
+  position: relative;
+  display: flex;
+  align-items: flex-start;
+  gap: 0.5rem;
+  padding: 0.3rem 0;
+  animation: land 0.2s ease-out;
+}
+
+.chat__avatar.avatar {
+  flex: none;
+  width: 20px;
+  height: 20px;
+  margin-top: 0.15rem;
+}
+
+.chat__body {
+  margin: 0;
+  min-width: 0;
+  overflow-wrap: anywhere;
+  line-height: 1.4;
+}
+
+.chat__name {
+  margin-right: 0.4rem;
+}
+
+.chat__msg--me .chat__name {
+  color: var(--action);
+}
+
+.chat__empty {
+  color: var(--doux);
+  font-size: 0.95rem;
+}
+
+/* « Chut » pour l'hôte : posé sur le message, visible au survol ou au clavier. */
+.chat__mute {
+  position: absolute;
+  top: 0.1rem;
+  right: 0;
+  min-height: 30px;
+  padding: 0 0.6rem;
+  font-size: 0.8rem;
+  color: var(--doux);
+  background: var(--encre);
+  opacity: 0;
+}
+
+.chat__msg:hover .chat__mute,
+.chat__mute:focus-visible {
+  opacity: 1;
+}
+
+@media (hover: none) {
+  .chat__mute {
+    position: static;
+    flex: none;
+    margin-left: auto;
+    opacity: 1;
+    background: transparent;
+  }
+}
+
+.chat__form {
+  display: flex;
+  gap: 0.4rem;
+}
+
+.chat__form input {
+  flex: 1;
+  min-width: 0;
+}
+
+.chat__form button {
+  flex: none;
+}
+
+.chat__note {
+  margin: 0;
+  min-height: 1.3em;
+  font-size: 0.9rem;
+  font-weight: 700;
+  color: var(--presque);
+}
+
+.chat__note:empty {
+  min-height: 0;
+}
+
+.player__mute {
+  white-space: nowrap;
+}
+
+.player__mute + .player__kick {
+  margin-left: 0.4rem;
 }
 
 /* ---------- Classement ---------- */

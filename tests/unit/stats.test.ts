@@ -2,7 +2,7 @@ import { mkdtempSync, rmSync } from 'node:fs';
 import { tmpdir } from 'node:os';
 import { join } from 'node:path';
 import { afterEach, beforeEach, describe, expect, it } from 'vitest';
-import { isOffensive, publicNickname } from '../../server/stats/moderation.js';
+import { censor, isOffensive, publicNickname } from '../../server/stats/moderation.js';
 import { STATS_RULES, StatsStore, statsKey, type FinishedLine } from '../../server/stats/store.js';
 
 const avatar = { shape: 'rond', color: 'menthe' } as const;
@@ -142,5 +142,14 @@ describe('classement', () => {
     expect(statsKey(secret)).toBe(statsKey(secret));
     expect(statsKey(secret)).not.toContain(secret);
     expect(statsKey(secret)).toMatch(/^[0-9a-f]{20}$/);
+  });
+});
+
+describe('censure du chat', () => {
+  it('masque les insultes mot par mot et garde le reste', () => {
+    expect(censor('espèce de c0nnard !')).toBe('espèce de ••••••• !');
+    expect(censor('ntm frère')).toBe('••• frère');
+    expect(censor('Dickens et Computer')).toBe('Dickens et Computer');
+    expect(censor('putain, merde, raté')).toBe('putain, merde, raté');
   });
 });

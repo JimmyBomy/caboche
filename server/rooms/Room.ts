@@ -2,6 +2,7 @@ import { config } from '../config.js';
 import type { Game } from '../game/Game.js';
 import { DEFAULT_SETTINGS, type GameSettings } from '../game/settings.js';
 import { publicNickname } from '../stats/moderation.js';
+import type { ChatMessage } from './chat.js';
 import { newPublicId, newSessionToken, uniqueNickname, type Avatar } from './identity.js';
 
 export interface Member {
@@ -22,6 +23,8 @@ export interface PublicPlayer {
   avatar: Avatar;
   isHost: boolean;
   connected: boolean;
+  /** L'hôte lui a coupé le chat. */
+  muted: boolean;
 }
 
 /** Instantané public du salon : ne contient jamais de jeton. */
@@ -68,6 +71,13 @@ export class Room {
   readonly statsKeys = new Map<string, string>();
   /** Jetons et clés d'appareil des joueurs expulsés par l'hôte. */
   readonly banned = new Set<string>();
+  /** Derniers messages du chat, du plus ancien au plus récent. */
+  chat: ChatMessage[] = [];
+  chatSeq = 0;
+  /** Heures des derniers messages de chaque joueur, pour limiter le débit. */
+  readonly chatTimes = new Map<string, number[]>();
+  /** Joueurs à qui l'hôte a coupé le chat. */
+  readonly muted = new Set<string>();
 
   constructor(
     readonly code: string,
@@ -113,6 +123,7 @@ export class Room {
 
   removeMember(id: string): boolean {
     if (!this.members.delete(id)) return false;
+    this.chatTimes.delete(id);
     if (this.hostId === id) this.hostId = this.pickNextHost();
     return true;
   }
@@ -182,6 +193,7 @@ export class Room {
           avatar: m.avatar,
           isHost: m.id === this.hostId,
           connected: m.connected,
+          muted: this.muted.has(m.id),
         })),
     };
   }

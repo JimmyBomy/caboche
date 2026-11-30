@@ -4,6 +4,7 @@ import type { Room } from '../rooms/Room.js';
 import { randomInt } from 'node:crypto';
 import { Game, drawQuestions } from '../game/Game.js';
 import type { EclairQuestion } from '../questions/schema.js';
+import { postChat } from '../rooms/chat.js';
 import { cleanNickname, validateNickname } from '../rooms/identity.js';
 import { statsKey, type FinishedLine, type StatsStore } from '../stats/store.js';
 import {
@@ -153,6 +154,7 @@ export function registerHandlers(
         catalog: catalog(bank),
         game: result.room.game?.publicState() ?? null,
         me: result.room.game?.privateState(result.member.id) ?? null,
+        chat: result.room.chat,
       });
       result.room.game?.ensurePlayer(result.member.id);
       broadcastRoom(io, result.room);
@@ -213,6 +215,26 @@ export function registerHandlers(
         delete data.memberId;
       }
       broadcastRoom(io, ctx.room);
+    });
+
+    on(socket, 'room:mute', (payload, ack) => {
+      const ctx = context(true);
+      if (!ctx.ok) return ack({ ok: false, error: ctx.error });
+      if (!ctx.room.members.has(payload.id) || payload.id === ctx.memberId)
+        return ack({ ok: false, error: 'not_found' });
+      if (payload.muted) ctx.room.muted.add(payload.id);
+      else ctx.room.muted.delete(payload.id);
+      ack({ ok: true });
+      io.to(channel(ctx.room.code)).emit('room:state', ctx.room.snapshot());
+    });
+
+    on(socket, 'chat:send', (payload, ack) => {
+      const ctx = context(false);
+      if (!ctx.ok) return ack({ ok: false, error: ctx.error });
+      const result = postChat(ctx.room, ctx.memberId, payload.text, manager.scheduler.now());
+      if (!result.ok) return ack({ ok: false, error: result.error });
+      ack({ ok: true });
+      io.to(channel(ctx.room.code)).emit('chat:message', result.message);
     });
 
     on(socket, 'game:start', (_payload, ack) => {

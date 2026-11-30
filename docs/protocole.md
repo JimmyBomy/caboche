@@ -57,7 +57,27 @@ Ouvre ou ferme la table : un salon ouvert apparaît sur l'accueil (`GET /api/roo
 
 Le joueur reçoit `room:kicked` et ne peut plus revenir (`room:join` répond `kicked`).
 
-`room:join` accepte aussi `player` : identifiant secret de l'appareil (22 caractères), pour le classement.
+`room:join` accepte aussi `player` : identifiant secret de l'appareil (22 caractères), pour le classement. Sa réponse contient `chat` : les 50 derniers messages du salon.
+
+### `room:mute` (hôte)
+
+```ts
+{ id: string, muted: boolean }
+// → { ok: true } | { ok: false, error: 'not_host' | 'not_found' }
+```
+
+Coupe ou rend le chat d'un joueur. `room:state` indique `muted` pour chaque joueur.
+
+### `chat:send`
+
+```ts
+{
+  text: string;
+} // 200 caractères gardés après nettoyage
+// → { ok: true } | { ok: false, error: 'muted' | 'chat_empty' | 'chat_too_fast' | 'chat_spoiler' }
+```
+
+Au plus 5 messages par 10 s, un toutes les 0,6 s. Pendant une question, un message qui contient la bonne réponse est refusé (`chat_spoiler`). Les insultes sont masquées par des points.
 
 ## Serveur vers client
 
@@ -70,9 +90,23 @@ Instantané complet, envoyé à tout le salon à chaque changement.
   code: string,
   hostId: string | null,
   maxPlayers: number,
-  players: { id, nickname, avatar, isHost, connected }[]
+  players: { id, nickname, avatar, isHost, connected, muted }[]
 }
 ```
+
+### `chat:message`
+
+```ts
+{ n: number, from: string, nickname, avatar, text: string, at: number }
+```
+
+Un nouveau message du chat, envoyé à tout le salon.
+
+### `game:state` : `guesses`
+
+Pendant la question et la révélation, le dernier essai de chaque joueur :
+`{ id, text: string | null, verdict: 'wrong' | 'close' | 'correct', tries, at }[]`.
+Pendant la question, `text` vaut `null` pour une bonne réponse, un « Presque ! » et une réponse fausse trop proche de la bonne. À la révélation, tous les textes sont donnés.
 
 ## HTTP
 

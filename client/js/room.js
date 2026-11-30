@@ -65,6 +65,7 @@ function setStatus(key) {
 function fail(key) {
   errorBox.textContent = t(`error.${key}`);
   $('lobby').hidden = true;
+  $('chat').hidden = true;
   $('back-home').hidden = false;
 }
 
@@ -85,17 +86,19 @@ function renderPlayers(next) {
     if (player.id === myId) tags.push(t('room.you'));
     if (player.isHost) tags.push(t('room.host'));
     if (!player.connected) tags.push(t('room.disconnected'));
+    if (player.muted) tags.push(t('chat.mutedTag'));
     if (tags.length) {
       const tag = document.createElement('span');
       tag.className = 'player__tags';
       tag.textContent = tags.join(' · ');
       item.append(tag);
     }
-    if (isHost() && player.id !== myId) item.append(kickButton(player));
+    if (isHost() && player.id !== myId) item.append(muteButton(player), kickButton(player));
     list.append(item);
   }
   $('player-count').textContent = `${snapshot.players.length}/${snapshot.maxPlayers}`;
   renderSettings();
+  renderChatState();
   if (!snapshot.playing && !$('game').hidden) showLobby();
 }
 
@@ -127,16 +130,142 @@ function kickButton(player) {
   return button;
 }
 
+/** Couper le chat d'un joueur, ou le lui rendre. */
+function muteButton(player) {
+  const button = document.createElement('button');
+  button.type = 'button';
+  button.className = 'player__kick player__mute';
+  button.textContent = t(player.muted ? 'chat.unmute' : 'chat.mute');
+  const label = t(player.muted ? 'chat.unmuteLabel' : 'chat.muteLabel', {
+    name: player.nickname,
+  });
+  button.setAttribute('aria-label', label);
+  button.title = label;
+  button.addEventListener('click', () => setMuted(player.id, !player.muted));
+  return button;
+}
+
+async function setMuted(id, muted) {
+  const response = await request(socket, 'room:mute', { id, muted });
+  if (!response.ok) errorBox.textContent = t(`error.${response.error}`);
+}
+
 function showLobby() {
   game = null;
   $('game').hidden = true;
   $('lobby').hidden = false;
+  placeChat();
 }
 
 function showGame() {
   $('lobby').hidden = true;
   $('game').hidden = false;
+  placeChat();
 }
+
+/* ---------- Chat ---------- */
+
+/**
+ * Un seul chat, déplacé entre le salon d'attente et la partie :
+ * le message en cours de frappe et le fil restent en place.
+ */
+function placeChat() {
+  const chat = $('chat');
+  chat.hidden = false;
+  const inGame = !$('game').hidden;
+  const target = inGame ? $('game') : $('lobby');
+  if (chat.parentElement === target) return;
+  if (inGame) target.append(chat);
+  else target.querySelector('.panel').after(chat);
+  scrollChat(true);
+}
+
+let chatMessages = [];
+
+function scrollChat(force = false) {
+  const log = $('chat-log');
+  const nearBottom = log.scrollHeight - log.scrollTop - log.clientHeight < 60;
+  if (force || nearBottom) log.scrollTop = log.scrollHeight;
+}
+
+function chatLine(message) {
+  const item = el('li', 'chat__msg');
+  if (message.from === myId) item.classList.add('chat__msg--me');
+  const avatar = avatarElement(message.avatar);
+  avatar.classList.add('chat__avatar');
+  item.append(avatar);
+  const body = el('p', 'chat__body');
+  body.append(el('strong', 'chat__name', message.nickname), el('span', 'chat__text', message.text));
+  item.append(body);
+  const author = snapshot?.players.find((p) => p.id === message.from);
+  if (isHost() && author && author.id !== myId && !author.muted) {
+    const mute = el('button', 'chat__mute', t('chat.mute'));
+    mute.type = 'button';
+    mute.setAttribute('aria-label', t('chat.muteLabel', { name: author.nickname }));
+    mute.title = t('chat.muteLabel', { name: author.nickname });
+    mute.addEventListener('click', () => setMuted(author.id, true));
+    item.append(mute);
+  }
+  return item;
+}
+
+function renderChat() {
+  const log = $('chat-log');
+  if (chatMessages.length === 0) {
+    log.replaceChildren(el('li', 'chat__empty', t('chat.empty')));
+    return;
+  }
+  log.replaceChildren(...chatMessages.map(chatLine));
+  scrollChat(true);
+}
+
+function addChatMessage(message) {
+  chatMessages = [...chatMessages, message].slice(-50);
+  const log = $('chat-log');
+  log.querySelector('.chat__empty')?.remove();
+  const nearBottom = log.scrollHeight - log.scrollTop - log.clientHeight < 60;
+  log.append(chatLine(message));
+  while (log.children.length > 50) log.firstElementChild?.remove();
+  if (nearBottom || message.from === myId) log.scrollTop = log.scrollHeight;
+}
+
+/** Champ du chat bloqué si l'hôte l'a coupé ; boutons « Couper » à jour pour l'hôte. */
+function renderChatState() {
+  const me = snapshot?.players.find((p) => p.id === myId);
+  const muted = Boolean(me?.muted);
+  $('chat-input').disabled = muted;
+  $('chat-form').querySelector('button').disabled = muted;
+  if (muted) $('chat-note').textContent = t('error.muted');
+  else if ($('chat-note').textContent === t('error.muted')) $('chat-note').textContent = '';
+  // Les boutons « Couper » dépendent de l'hôte et des joueurs muets : on ne redessine que si ça change.
+  const key = `${isHost()}|${snapshot?.players.map((p) => `${p.id}:${p.muted}`).join(',')}`;
+  if (myId && key !== chatKey) {
+    chatKey = key;
+    renderChat();
+  }
+}
+
+let chatKey = '';
+
+let chatNoteTimer = null;
+$('chat-form').addEventListener('submit', async (e) => {
+  e.preventDefault();
+  const input = $('chat-input');
+  const text = input.value.trim();
+  if (!text || !socket) return;
+  const response = await request(socket, 'chat:send', { text });
+  const note = $('chat-note');
+  clearTimeout(chatNoteTimer);
+  if (!response.ok) {
+    note.textContent = t(`error.${response.error}`);
+    chatNoteTimer = setTimeout(() => {
+      if (note.textContent !== t('error.muted')) note.textContent = '';
+    }, 4000);
+    return;
+  }
+  note.textContent = '';
+  input.value = '';
+});
 
 /* ---------- Réglages ---------- */
 
@@ -269,13 +398,18 @@ function renderBoard() {
   const list = $('board');
   list.replaceChildren();
   const found = new Map(game.found.map((f) => [f.id, f.rank]));
+  const guesses = new Map((game.guesses ?? []).map((g) => [g.id, g]));
   for (const line of game.leaderboard) {
     const item = el('li', 'board__line');
     if (line.id === myId) item.classList.add('board__line--me');
     if (!line.connected) item.classList.add('board__line--away');
     item.append(el('span', 'board__rank', String(line.rank)));
     item.append(avatarElement(line.avatar));
-    item.append(el('span', 'board__name', line.nickname));
+    const who = el('span', 'board__who');
+    who.append(el('span', 'board__name', line.nickname));
+    const guess = guesses.get(line.id);
+    if (guess && !(game.phase === 'question' && found.has(line.id))) who.append(guessBubble(guess));
+    item.append(who);
     if (found.has(line.id)) {
       const mark = el('span', 'board__found');
       mark.append(el('span', 'board__tick', '✓'));
@@ -286,6 +420,52 @@ function renderBoard() {
     item.append(el('span', 'board__score', String(line.score)));
     list.append(item);
   }
+}
+
+/** Dernière réponse d'un joueur, sous son nom. Rejoue une petite animation quand elle change. */
+function guessBubble(guess) {
+  const bubble = el('span', `guess guess--${guess.verdict}`);
+  if (guess.text !== null) bubble.textContent = guess.text;
+  else if (guess.verdict === 'close') bubble.textContent = t('game.guessClose');
+  else if (guess.verdict === 'correct') bubble.textContent = t('game.guessFound');
+  else {
+    bubble.textContent = t('game.guessHidden');
+    bubble.classList.add('guess--hidden');
+  }
+  if (newGuesses.has(`${guess.id}:${guess.at}`)) bubble.classList.add('guess--new');
+  return bubble;
+}
+
+/** Essais déjà affichés pendant cette phase, et ceux qui viennent d'arriver. */
+const shownGuesses = new Set();
+let newGuesses = new Set();
+
+function trackGuesses() {
+  newGuesses = new Set();
+  for (const g of game.guesses ?? []) {
+    const key = `${g.id}:${g.at}`;
+    if (shownGuesses.has(key)) continue;
+    shownGuesses.add(key);
+    newGuesses.add(key);
+  }
+}
+
+/** Sur téléphone, le classement est sous la carte : les derniers essais des autres défilent ici. */
+function renderTicker() {
+  const ticker = $('ticker');
+  if (game.phase !== 'question') return void ticker.replaceChildren();
+  const recent = (game.guesses ?? [])
+    .filter((g) => g.id !== myId && g.verdict !== 'correct')
+    .sort((a, b) => b.at - a.at)
+    .slice(0, 3);
+  ticker.replaceChildren(
+    ...recent.map((g) => {
+      const item = el('li', 'ticker__item');
+      item.append(el('strong', null, nameOf(g.id)), document.createTextNode(' '));
+      item.append(guessBubble(g));
+      return item;
+    }),
+  );
 }
 
 function nameOf(id) {
@@ -347,7 +527,8 @@ function renderStage(fresh) {
       $('answer').value = '';
     }
     form.hidden = myFound || triesLeft <= 0;
-    if (fresh && !form.hidden) $('answer').focus();
+    // Ne pas voler le clavier à quelqu'un qui écrit dans le chat.
+    if (fresh && !form.hidden && document.activeElement !== $('chat-input')) $('answer').focus();
     return;
   }
 
@@ -484,8 +665,11 @@ function onGameState(state) {
   clockOffset = state.now - Date.now();
   if (fresh) phaseTotal = state.endsAt ? Math.max(1, state.endsAt - state.now) : 1;
   if (state.phase === 'question') phaseTotal = state.durationMs;
+  if (fresh) shownGuesses.clear();
+  trackGuesses();
   showGame();
   renderBoard();
+  renderTicker();
   renderStage(fresh);
 }
 
@@ -597,7 +781,10 @@ async function join(profile) {
   $('enter-form').hidden = true;
   if (response.catalog) catalog = response.catalog;
   phaseKey = '';
+  chatMessages = response.chat ?? [];
+  chatKey = '';
   $('lobby').hidden = false;
+  placeChat();
   renderPlayers(response.snapshot);
   if (response.game) {
     onGameState(response.game);
@@ -613,11 +800,13 @@ function start(profile) {
   socket = connect();
   socket.on('room:state', renderPlayers);
   socket.on('game:state', onGameState);
+  socket.on('chat:message', addChatMessage);
   socket.on('room:kicked', () => {
     left = true;
     saveToken(code, null);
     socket.disconnect();
     $('game').hidden = true;
+    $('chat').hidden = true;
     fail('kicked');
   });
   socket.on('connect', () => void join(profile));
