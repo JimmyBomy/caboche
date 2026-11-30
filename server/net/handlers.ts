@@ -6,6 +6,7 @@ import { Game, drawQuestions } from '../game/Game.js';
 import type { EclairQuestion } from '../questions/schema.js';
 import { postChat } from '../rooms/chat.js';
 import { cleanNickname, validateNickname } from '../rooms/identity.js';
+import type { SeenStore } from '../rooms/seenStore.js';
 import { statsKey, type FinishedLine, type StatsStore } from '../stats/store.js';
 import {
   clientEvents,
@@ -55,12 +56,17 @@ function startGame(
   bank: EclairQuestion[],
   manager: RoomManager,
   stats: StatsStore | null,
+  memory: SeenStore | null,
 ): boolean {
   const seed = randomInt(2 ** 31);
   const questions = drawQuestions(bank, room.settings, room.seenCounts(), seed);
   if (questions.length === 0) return false;
   room.endGame();
   room.rememberGame(questions.map((q) => q.id));
+  memory?.add(
+    [...room.members.values()].filter((m) => m.connected).map((m) => m.nickname),
+    questions.map((q) => q.id),
+  );
   const game = new Game({
     questions,
     settings: room.settings,
@@ -119,6 +125,7 @@ export function registerHandlers(
   manager: RoomManager,
   bank: EclairQuestion[],
   stats: StatsStore | null = null,
+  memory: SeenStore | null = null,
 ): void {
   io.on('connection', (rawSocket) => {
     const socket = rawSocket as GameSocket;
@@ -141,7 +148,11 @@ export function registerHandlers(
       const key = payload.player ? statsKey(payload.player) : undefined;
       const result = manager.join(payload.code, nickname, payload.avatar, payload.token, key);
       if (!result.ok) return ack({ ok: false, error: result.error });
-      if (payload.seen) result.member.seen = new Set(payload.seen);
+      // Vues sur cet appareil, plus celles que le serveur a gardées pour ce pseudo.
+      const remembered = memory?.get(result.member.nickname) ?? [];
+      if (payload.seen || remembered.length) {
+        result.member.seen = new Set([...(payload.seen ?? []), ...remembered]);
+      }
       if (key) result.room.statsKeys.set(result.member.id, key);
       socket.data.code = result.room.code;
       socket.data.memberId = result.member.id;
@@ -243,7 +254,7 @@ export function registerHandlers(
       if (ctx.room.game && ctx.room.game.phase !== 'podium') {
         return ack({ ok: false, error: 'game_running' });
       }
-      if (!startGame(io, ctx.room, bank, manager, stats))
+      if (!startGame(io, ctx.room, bank, manager, stats, memory))
         return ack({ ok: false, error: 'no_questions' });
       ack({ ok: true });
     });
@@ -252,7 +263,7 @@ export function registerHandlers(
       const ctx = context(true);
       if (!ctx.ok) return ack({ ok: false, error: ctx.error });
       if (ctx.room.game?.phase !== 'podium') return ack({ ok: false, error: 'not_now' });
-      if (!startGame(io, ctx.room, bank, manager, stats))
+      if (!startGame(io, ctx.room, bank, manager, stats, memory))
         return ack({ ok: false, error: 'no_questions' });
       ack({ ok: true });
     });

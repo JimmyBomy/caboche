@@ -180,13 +180,61 @@ describe('partie Éclair en direct', () => {
     expect(JSON.stringify(res)).not.toMatch(/Canberra|Seine/);
   });
 
+  it('accepte une mémoire d’appareil pleine (3 000 questions vues)', async () => {
+    const host = await createAndEnter(t, 'Alice');
+    const bob = await t.client();
+    const seen = Array.from(
+      { length: 3000 },
+      (_, i) => `img-drapeau-question-${String(i).padStart(4, '0')}`,
+    );
+    const res: AnyAck = await bob.emitWithAck('room:join', {
+      code: host.code,
+      nickname: 'Bob',
+      avatar,
+      seen,
+    });
+    expect(res.ok).toBe(true);
+    expect(bob.connected).toBe(true);
+  });
+
+  it('se souvient des questions vues par pseudo, même sans la mémoire de l’appareil', async () => {
+    const many: EclairQuestion[] = Array.from({ length: 30 }, (_, i) => ({
+      ...(questions[1] as EclairQuestion),
+      id: `big-${String(i).padStart(3, '0')}`,
+      prompt: `Question numéro ${i} pour le test ?`,
+    }));
+    const own = await startServer({ questions: many });
+    try {
+      const seen = new Set<string>();
+      for (let round = 0; round < 5; round++) {
+        // Chaque partie dans un nouveau salon, depuis un navigateur sans mémoire.
+        const host = await createAndEnter(own, round % 2 ? 'alice' : 'Alice');
+        await host.socket.emitWithAck('game:settings', {
+          rounds: 5,
+          timeSec: 15,
+          difficulty: 'melange',
+          themes: [],
+        });
+        const q = waitGame(host.socket, (s) => s.phase === 'question' && s.round === 1);
+        await host.socket.emitWithAck('game:start', {});
+        const id = (await q).question.id as string;
+        expect(seen.has(id)).toBe(false);
+        seen.add(id);
+        host.socket.disconnect();
+      }
+    } finally {
+      await own.close();
+    }
+  });
+
   it('ne ressert pas d’abord une question qu’un joueur a déjà vue sur son appareil', async () => {
     for (let round = 0; round < 6; round++) {
-      const host = await createAndEnter(t, 'Alice');
+      // Pseudos neufs à chaque tour : seule la mémoire de l'appareil de Bob joue ici.
+      const host = await createAndEnter(t, `Alice${round}`);
       const bob = await t.client();
       await bob.emitWithAck('room:join', {
         code: host.code,
-        nickname: 'Bob',
+        nickname: `Bob${round}`,
         avatar,
         seen: ['test-001'],
       });

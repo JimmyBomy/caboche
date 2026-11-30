@@ -14,6 +14,7 @@ import type { EclairQuestion } from './questions/schema.js';
 import { SuggestionStore } from './suggestions/store.js';
 import { registerSuggestionRoutes } from './suggestions/routes.js';
 import { StatsStore } from './stats/store.js';
+import { SeenStore } from './rooms/seenStore.js';
 import { registerStatsRoutes } from './stats/routes.js';
 
 /** Le client compilé est dans `dist/client`, que le serveur tourne depuis les sources ou depuis `dist`. */
@@ -81,7 +82,7 @@ export function createCabocheServer(
       else broadcastRoom(io, room);
     },
   });
-  registerHandlers(io, manager, bank, stats);
+  registerHandlers(io, manager, bank, stats, new SeenStore(options.dataDir ?? config.dataDir));
 
   const dir = clientDir();
 

@@ -13,7 +13,12 @@ export const config = {
   port: Number(process.env.PORT ?? 3000),
   host: process.env.HOST ?? '0.0.0.0',
   maxPlayers: 16,
-  maxPacketBytes: 2048,
+  /**
+   * Taille maximale d'un message. L'entrée dans un salon porte la liste des questions déjà
+   * vues sur l'appareil (jusqu'à 3 000 identifiants) : à 2 Ko, la connexion était coupée
+   * dès une quinzaine de parties jouées, et la mémoire anti-répétition ne servait plus.
+   */
+  maxPacketBytes: 160_000,
   /** Délai avant de retirer un joueur déconnecté. */
   disconnectGraceMs: 60_000,
   /** Délai avant de détruire un salon vide. */

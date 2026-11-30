@@ -1,4 +1,7 @@
+import { mkdtempSync } from 'node:fs';
 import type { AddressInfo } from 'node:net';
+import { tmpdir } from 'node:os';
+import { join } from 'node:path';
 import { io as ioClient, type Socket } from 'socket.io-client';
 import { createCabocheServer, type CabocheServer } from '../../server/app.js';
 
@@ -12,7 +15,9 @@ export interface TestServer {
 export async function startServer(
   options: Parameters<typeof createCabocheServer>[0] = {},
 ): Promise<TestServer> {
-  const server = createCabocheServer(options);
+  // Un dossier de données neuf par serveur : rien ne fuit d'un test à l'autre.
+  const dataDir = options.dataDir ?? mkdtempSync(join(tmpdir(), 'caboche-test-'));
+  const server = createCabocheServer({ ...options, dataDir });
   await new Promise<void>((resolve) => server.httpServer.listen(0, '127.0.0.1', resolve));
   const { port } = server.httpServer.address() as AddressInfo;
   const url = `http://127.0.0.1:${port}`;
