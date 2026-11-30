@@ -329,12 +329,85 @@ a {
   height: 2.3rem;
 }
 
+.masthead__tools {
+  display: flex;
+  gap: 0.5rem;
+  align-items: center;
+  flex-wrap: wrap;
+}
+
 .code-box {
   display: flex;
   gap: 0.5rem;
   align-items: center;
   flex-wrap: wrap;
   color: var(--doux);
+}
+
+/* En salon d'attente, le code est sur le grand ticket : inutile de le répéter en haut. */
+.page:has(#lobby:not([hidden])) .code-box {
+  display: none;
+}
+
+.sound {
+  display: grid;
+  place-items: center;
+  min-width: 48px;
+  padding: 0;
+}
+
+.sound .glyph {
+  width: 1.5rem;
+  height: 1.5rem;
+}
+
+.sound__cross,
+.sound--off .sound__wave {
+  display: none;
+}
+
+.sound--off .sound__cross {
+  display: inline;
+}
+
+.sound--off {
+  color: var(--doux);
+}
+
+/* Sur téléphone, pendant la partie, l'en-tête tient sur une ligne pour laisser la place à la carte. */
+@media (max-width: 899px) {
+  .page--playing {
+    padding-top: 0.6rem;
+  }
+  .page--playing .masthead--room {
+    flex-wrap: nowrap;
+    margin-bottom: 0.6rem;
+    gap: 0.5rem;
+  }
+  .page--playing .brand {
+    font-size: 0;
+    text-shadow: none;
+  }
+  .page--playing .brand__mark {
+    width: 2rem;
+    height: 2rem;
+  }
+  .page--playing .code-box__label,
+  .page--playing #copy-link {
+    display: none;
+  }
+  .page--playing .code {
+    font-size: 1.15rem;
+    padding: 0.1rem 0.4rem 0.1rem 0.55rem;
+  }
+  .page--playing .masthead__tools {
+    flex-wrap: nowrap;
+    gap: 0.4rem;
+  }
+  .page--playing .masthead__tools > button {
+    min-height: 40px;
+    min-width: 44px;
+  }
 }
 
 /* Le code du salon, comme un ticket de vestiaire. */
@@ -521,6 +594,11 @@ button:disabled {
   min-height: 1.5em;
 }
 
+.status:empty {
+  min-height: 0;
+  margin: 0;
+}
+
 .count {
   color: var(--doux);
   font-weight: 400;
@@ -692,21 +770,29 @@ button:disabled {
 
 @media (min-width: 900px) {
   .lobby {
-    grid-template-columns: 20rem minmax(0, 1fr);
-    grid-template-rows: auto auto 1fr;
+    grid-template-columns: 21rem minmax(0, 1fr);
+    grid-template-rows: auto auto auto 1fr;
     align-items: start;
   }
-  .lobby .chat {
+  .lobby .ticket {
+    grid-column: 1;
+    grid-row: 1;
+  }
+  .lobby .panel--players {
     grid-column: 1;
     grid-row: 2;
   }
-  .lobby #leave {
+  .lobby .chat {
     grid-column: 1;
     grid-row: 3;
   }
+  .lobby #leave {
+    grid-column: 1;
+    grid-row: 4;
+  }
   .lobby .settings {
     grid-column: 2;
-    grid-row: 1 / span 3;
+    grid-row: 1 / span 4;
   }
 }
 
@@ -762,19 +848,74 @@ button:disabled {
   font-weight: 800;
 }
 
-.settings__row {
+.seg {
+  border: 0;
+  margin: 0 0 0.9rem;
+  padding: 0;
+  min-width: 0;
+}
+
+.seg legend {
+  padding: 0;
+  margin-bottom: 0.4rem;
+  font-weight: 700;
+}
+
+.seg__options {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 0.4rem;
+}
+
+.seg__option {
+  margin: 0;
+  font-weight: 700;
+  cursor: pointer;
+}
+
+.seg__option span {
   display: grid;
-  grid-template-columns: repeat(3, minmax(0, 1fr));
-  gap: 0.6rem;
+  place-items: center;
+  min-width: 3.4rem;
+  min-height: 44px;
+  padding: 0.3rem 0.9rem;
+  border: 2px solid var(--fil);
+  border-radius: 12px;
+  background: var(--encre);
+  color: var(--doux);
+  font-variant-numeric: tabular-nums;
+  transition:
+    border-color 0.15s,
+    transform 0.08s;
 }
 
-.settings__row select {
-  width: 100%;
+.seg__option:hover span {
+  border-color: var(--doux);
 }
 
-.settings select:disabled {
-  opacity: 1;
-  color: var(--texte);
+.seg__option input:checked + span {
+  background: var(--papier);
+  border-color: var(--papier);
+  color: var(--texte-carte);
+  box-shadow: 2px 3px 0 var(--ombre);
+}
+
+.seg__option input:focus-visible + span {
+  outline: 3px solid var(--action);
+  outline-offset: 3px;
+}
+
+.seg__option:active input:not(:disabled) + span {
+  transform: translate(1px, 2px);
+}
+
+/* Les invités voient le choix de l'hôte ; les autres cases s'effacent. */
+.seg__option input:disabled + span {
+  cursor: default;
+}
+
+.seg__option input:disabled:not(:checked) + span {
+  opacity: 0.45;
   border-style: dashed;
 }
 
@@ -1239,7 +1380,7 @@ button:disabled {
 .card__img {
   display: block;
   width: 100%;
-  max-height: min(42vh, 20rem);
+  max-height: min(34vh, 18rem);
   object-fit: contain;
   margin: 0 0 1rem;
   border-radius: 10px;
@@ -1537,12 +1678,6 @@ button:disabled {
 }
 
 @media (max-width: 520px) {
-  .settings__row {
-    grid-template-columns: 1fr 1fr;
-  }
-  .settings__row > div:last-child {
-    grid-column: span 2;
-  }
   .card {
     min-height: 14rem;
   }
@@ -2323,4 +2458,573 @@ textarea {
 .ranking__empty {
   color: var(--doux);
   padding: 1rem 0;
+}
+
+/* ---------- Ticket du salon ---------- */
+
+/*
+ * Le code à partager, imprimé sur un ticket de vestiaire : papier crème, encoches
+ * sur les côtés, pointillés de découpe. C'est la seule chose qu'on donne aux potes.
+ */
+.ticket {
+  /* L'ombre se pose sur l'enveloppe : le masque des encoches couperait celle du papier. */
+  filter: drop-shadow(5px 6px 0 var(--ombre));
+  transform: rotate(-1.2deg);
+  animation: ticket 0.5s cubic-bezier(0.3, 0.7, 0.3, 1.3) backwards;
+}
+
+.ticket__paper {
+  position: relative;
+  padding: 1rem 1.4rem 1.2rem;
+  background: var(--papier);
+  color: var(--texte-carte);
+  border-radius: 10px;
+  text-align: center;
+  -webkit-mask:
+    radial-gradient(circle 0.7rem at 0 50%, transparent 98%, #000) left / 51% 100% no-repeat,
+    radial-gradient(circle 0.7rem at 100% 50%, transparent 98%, #000) right / 51% 100% no-repeat;
+  mask:
+    radial-gradient(circle 0.7rem at 0 50%, transparent 98%, #000) left / 51% 100% no-repeat,
+    radial-gradient(circle 0.7rem at 100% 50%, transparent 98%, #000) right / 51% 100% no-repeat;
+}
+
+.ticket__paper::after {
+  content: '';
+  position: absolute;
+  inset: 0.45rem 0.9rem;
+  border: 2px dashed rgba(20, 38, 46, 0.22);
+  border-radius: 6px;
+  pointer-events: none;
+}
+
+@keyframes ticket {
+  from {
+    transform: translateY(-1rem) rotate(-6deg);
+    opacity: 0;
+  }
+}
+
+.ticket__label {
+  margin: 0.2rem 0 0;
+  font-weight: 700;
+  color: var(--texte-carte-doux);
+}
+
+.ticket__code {
+  display: block;
+  margin: 0.1rem 0 0.15rem;
+  padding-left: 0.22em;
+  font-family: var(--display);
+  font-size: clamp(3rem, 14vw, 3.8rem);
+  font-weight: 800;
+  line-height: 1.05;
+  letter-spacing: 0.22em;
+}
+
+.ticket__hint {
+  margin: 0 auto 0.8rem;
+  max-width: 26ch;
+  font-size: 0.95rem;
+  color: var(--texte-carte-doux);
+}
+
+.ticket button {
+  position: relative;
+  z-index: 1;
+  width: 100%;
+  background: var(--encre);
+  border-color: var(--encre);
+  color: var(--papier);
+}
+
+.ticket button:hover:not(:disabled) {
+  border-color: var(--encre);
+  background: var(--tapis-haut);
+}
+
+/* ---------- Partie : la table ---------- */
+
+/*
+ * Sur grand écran, la partie se joue sur un tapis cousu : feutre un peu plus clair
+ * sous la lampe, couture en pointillés. La carte du moment est posée sur la pioche.
+ */
+@media (min-width: 900px) {
+  .game {
+    grid-template-columns: minmax(0, 1fr) 20rem;
+  }
+  .game__main {
+    max-width: none;
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    min-height: min(42rem, calc(100vh - 12rem));
+    padding: 2.5rem clamp(1.5rem, 4vw, 3.5rem) 2rem;
+    border-radius: 28px;
+    background:
+      radial-gradient(ellipse 70% 60% at 50% 35%, rgba(246, 239, 226, 0.07), transparent 70%),
+      var(--tapis);
+    outline: 2px dashed rgba(246, 239, 226, 0.13);
+    outline-offset: -12px;
+    box-shadow:
+      0 0 0 2px var(--fil),
+      0 18px 40px -20px rgba(0, 0, 0, 0.6);
+  }
+  .game__main > * {
+    width: 100%;
+    max-width: 44rem;
+    margin-left: auto;
+    margin-right: auto;
+  }
+  .card {
+    min-height: 22rem;
+  }
+  /* Entracte et podium : on joue directement sur le tapis, sans cadre dans le cadre. */
+  .game__main .card--table {
+    background: none;
+    border-color: transparent;
+  }
+  .question {
+    font-size: clamp(1.7rem, 2.6vw, 2.6rem);
+  }
+  .stage {
+    padding: 2rem 2.25rem 1.5rem;
+  }
+  .card__head,
+  .fuse {
+    padding-left: 1.6rem;
+    padding-right: 1.6rem;
+  }
+}
+
+/* La pioche : deux dos de carte dépassent sous la carte du moment. */
+.pile {
+  position: relative;
+  isolation: isolate;
+}
+
+.pile::before,
+.pile::after {
+  content: '';
+  position: absolute;
+  inset: 0;
+  z-index: -1;
+  border-radius: var(--rayon);
+  background:
+    repeating-linear-gradient(45deg, rgba(20, 38, 46, 0.07) 0 6px, transparent 6px 12px),
+    var(--papier-fonce);
+  box-shadow: 4px 6px 0 var(--ombre);
+}
+
+.pile::before {
+  transform: rotate(-2.2deg) translate(-6px, 6px);
+}
+
+.pile::after {
+  transform: rotate(1.6deg) translate(8px, 9px);
+  background:
+    repeating-linear-gradient(45deg, rgba(20, 38, 46, 0.07) 0 6px, transparent 6px 12px), #d8ccb4;
+}
+
+/* Pendant l'entracte et le podium, la carte est rangée : pas de pioche dessous. */
+.pile:has(.card--table)::before,
+.pile:has(.card--table)::after {
+  display: none;
+}
+
+/* Le tampon « Trouvé », posé de travers sur la carte. */
+.stamp {
+  position: absolute;
+  top: 3.6rem;
+  right: 1.25rem;
+  z-index: 2;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  margin: 0;
+  padding: 0.35rem 0.9rem 0.45rem;
+  border: 4px solid #1d7a51;
+  border-radius: 10px;
+  color: #1d7a51;
+  background: rgba(246, 239, 226, 0.88);
+  box-shadow:
+    inset 0 0 0 2px rgba(246, 239, 226, 0.9),
+    inset 0 0 0 4px #1d7a51;
+  transform: rotate(-9deg);
+  animation: stamp 0.35s cubic-bezier(0.2, 0.9, 0.3, 1.25);
+  pointer-events: none;
+}
+
+.stamp__word {
+  font-family: var(--display);
+  font-size: 1.9rem;
+  font-weight: 800;
+  line-height: 1;
+  letter-spacing: -0.01em;
+}
+
+.stamp__gain {
+  font-weight: 700;
+  font-variant-numeric: tabular-nums;
+}
+
+@keyframes stamp {
+  from {
+    transform: rotate(-16deg) scale(1.9);
+    opacity: 0;
+  }
+  70% {
+    transform: rotate(-8deg) scale(0.94);
+    opacity: 1;
+  }
+}
+
+/* Le tampon dit déjà tout : la phrase reste pour les lecteurs d'écran. */
+.feedback--good {
+  position: absolute;
+  width: 1px;
+  height: 1px;
+  overflow: hidden;
+  clip: rect(0 0 0 0);
+  white-space: nowrap;
+}
+
+.answer {
+  margin-top: 1.5rem;
+}
+
+/* ---------- Classement vivant ---------- */
+
+.board__line {
+  position: relative;
+}
+
+.board__pawn {
+  display: grid;
+  place-items: center;
+  flex: none;
+}
+
+.board__found {
+  align-self: flex-start;
+  padding: 0 0.45rem;
+  border-radius: 999px;
+  background: rgba(111, 220, 174, 0.14);
+}
+
+.board__gain {
+  margin-left: auto;
+  font-family: var(--display);
+  font-weight: 800;
+  font-size: 0.95rem;
+  color: var(--bon);
+  font-variant-numeric: tabular-nums;
+  animation: gain 2.6s ease-out forwards;
+}
+
+.board__gain + .board__score {
+  margin-left: 0.5rem;
+}
+
+@keyframes gain {
+  0% {
+    transform: translateY(0.6rem);
+    opacity: 0;
+  }
+  12%,
+  75% {
+    transform: translateY(0);
+    opacity: 1;
+  }
+  100% {
+    opacity: 0;
+  }
+}
+
+.board__line--up .board__score {
+  animation: bump 0.7s ease-out;
+}
+
+@keyframes bump {
+  20% {
+    transform: scale(1.25);
+    color: var(--bon);
+  }
+}
+
+/* Sur téléphone, le classement devient une rangée de pions au-dessus de la carte :
+   on voit qui trouve et ce que tentent les autres sans quitter la question des yeux. */
+@media (max-width: 899px) {
+  .game {
+    gap: 0.75rem;
+  }
+  .game__side {
+    order: -1;
+    padding: 0;
+    background: none;
+    border: 0;
+  }
+  .game__side h2 {
+    position: absolute;
+    width: 1px;
+    height: 1px;
+    overflow: hidden;
+    clip: rect(0 0 0 0);
+  }
+  .board {
+    display: flex;
+    gap: 0.4rem;
+    overflow-x: auto;
+    padding: 0.5rem 0.1rem 0.35rem;
+    scrollbar-width: none;
+  }
+  .board::-webkit-scrollbar {
+    display: none;
+  }
+  .board__line {
+    flex: 0 0 auto;
+    flex-direction: column;
+    gap: 0.1rem;
+    width: 5.9rem;
+    padding: 0.45rem 0.35rem 0.4rem;
+    border: 2px solid var(--fil);
+    background: var(--tapis);
+    border-radius: 12px;
+  }
+  .board__line + .board__line {
+    margin-top: 0;
+  }
+  .board__line--me {
+    border-color: var(--doux);
+    box-shadow: none;
+  }
+  .board__line--found {
+    border-color: var(--bon);
+    background: #17463f;
+    box-shadow: none;
+  }
+  .board__rank {
+    position: absolute;
+    top: 0.25rem;
+    left: 0.4rem;
+    width: auto;
+    font-size: 0.8rem;
+  }
+  .board__who {
+    align-items: center;
+    max-width: 100%;
+    text-align: center;
+  }
+  .board__name {
+    max-width: 100%;
+    font-size: 0.88rem;
+  }
+  .board__who .guess {
+    align-self: center;
+    font-size: 0.78rem;
+  }
+  .board__found {
+    position: absolute;
+    top: 0.2rem;
+    right: 0.3rem;
+    margin: 0;
+    padding: 0 0.3rem;
+    font-size: 0.72rem;
+  }
+  .board__score {
+    margin-left: 0;
+    font-size: 1rem;
+  }
+  .board__gain {
+    position: absolute;
+    top: -0.55rem;
+    left: 50%;
+    margin: 0;
+    padding: 0 0.4rem;
+    border-radius: 999px;
+    background: var(--bon);
+    color: var(--encre);
+    font-size: 0.8rem;
+    translate: -50% 0;
+  }
+  .board__gain + .board__score {
+    margin-left: 0;
+  }
+  /* La rangée montre déjà les essais : le bandeau sous la réponse ferait doublon. */
+  .ticker {
+    display: none;
+  }
+  .card {
+    min-height: 13rem;
+  }
+  .card__img {
+    max-height: 30vh;
+  }
+  .stamp {
+    top: 3.1rem;
+    right: 0.8rem;
+  }
+  .stamp__word {
+    font-size: 1.5rem;
+  }
+  .answer {
+    margin-top: 1.1rem;
+  }
+}
+
+/* ---------- Révélation et entracte ---------- */
+
+.reveal__results li {
+  align-items: center;
+}
+
+.reveal__rank {
+  min-width: 2.4ch;
+  font-family: var(--display);
+  font-weight: 800;
+}
+
+.reveal__results .avatar {
+  width: 22px;
+  height: 22px;
+  filter: drop-shadow(1px 2px 0 rgba(20, 38, 46, 0.45));
+}
+
+.stage__sub {
+  margin: 0.3rem 0 1rem;
+  text-align: center;
+  color: var(--doux);
+}
+
+.break {
+  list-style: none;
+  width: 100%;
+  max-width: 34rem;
+  margin: 0.5rem auto 0;
+  padding: 0;
+}
+
+.break__line {
+  display: grid;
+  grid-template-columns: 1.6rem 26px minmax(0, 1fr) 4.5rem 7.5rem;
+  align-items: center;
+  gap: 0.65rem;
+  padding: 0.45rem 0.6rem;
+  border-top: 1px dashed var(--fil);
+  animation: land 0.35s ease-out backwards;
+}
+
+.break__line:nth-child(2) {
+  animation-delay: 0.1s;
+}
+.break__line:nth-child(3) {
+  animation-delay: 0.2s;
+}
+.break__line:nth-child(n + 4) {
+  animation-delay: 0.3s;
+}
+
+.break__line--me {
+  background: rgba(246, 239, 226, 0.06);
+  border-radius: 8px;
+}
+
+.break__rank {
+  font-family: var(--display);
+  font-weight: 800;
+  color: var(--doux);
+}
+
+.break__line .avatar {
+  width: 26px;
+  height: 26px;
+}
+
+.break__name {
+  font-weight: 700;
+  overflow: hidden;
+  text-overflow: ellipsis;
+  white-space: nowrap;
+}
+
+.break__gain {
+  font-family: var(--display);
+  font-weight: 800;
+  font-size: 1.15rem;
+  color: var(--bon);
+  font-variant-numeric: tabular-nums;
+  text-align: right;
+}
+
+.break__move {
+  min-width: 7.5rem;
+  font-size: 0.9rem;
+  color: var(--doux);
+  text-align: right;
+}
+
+.break__move--up {
+  color: var(--bon);
+}
+
+.break__move--down {
+  color: var(--faux);
+}
+
+.break__score {
+  display: none;
+}
+
+@media (max-width: 520px) {
+  .break__line {
+    grid-template-columns: 1.3rem 22px minmax(0, 1fr) auto;
+    gap: 0.5rem;
+  }
+  .break__move {
+    grid-column: 3 / span 2;
+    min-width: 0;
+    text-align: left;
+    margin-top: -0.3rem;
+  }
+  .break__move:empty {
+    display: none;
+  }
+}
+
+/* ---------- Accueil sur téléphone : le bouton Créer remonte ---------- */
+
+@media (max-width: 599px) {
+  .page--home {
+    gap: 1.25rem;
+    padding-top: 1.5rem;
+  }
+  .tagline {
+    font-size: 1.1rem;
+  }
+  .fan {
+    height: 11.5rem;
+    margin-top: 0.75rem;
+  }
+  .fan__card {
+    top: 0.75rem;
+    width: 9.5rem;
+    height: 10.5rem;
+    margin-left: -4.75rem;
+  }
+  .fan__prompt {
+    font-size: 0.9rem;
+    margin: 0.6rem 0.7rem 0;
+  }
+  .fan__band {
+    font-size: 0.75rem;
+    padding: 0.4rem 0.6rem;
+  }
+  .pawns {
+    grid-template-columns: 1fr;
+  }
+  .pawns__preview {
+    display: none;
+  }
+  .home-forms .panel {
+    padding: 1rem;
+  }
 }

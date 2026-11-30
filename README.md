@@ -42,6 +42,8 @@ Depuis un téléphone sur le même wifi : http://IP-DE-TON-PC:3000.
 - Tables ouvertes : l'hôte rend son salon public, l'accueil le liste, on le rejoint en un clic. L'hôte peut sortir un joueur.
 - Chat dans le salon et en partie (200 caractères, débit limité, insultes masquées, pas de réponse pendant une question, l'hôte peut couper le chat d'un joueur).
 - Pendant une question, chacun voit les réponses fausses des autres sous leur nom ; les bonnes et celles trop proches restent cachées jusqu'à la révélation.
+- Partie sur un tapis cousu : pioche, tampon « Trouvé », scores qui défilent, classement qui se réordonne, entracte avec les points pris et les places gagnées. Sur téléphone, rangée de pions au-dessus de la carte.
+- Sons dessinés dans le navigateur (carte posée, décompte, bonne et mauvaise réponse, fanfare), bouton Son mémorisé sur l'appareil.
 - Classement sur `/classement` (victoires, parties, temps de jeu, bonnes réponses, points), sans compte : un identifiant par appareil, statistiques dans `stats.json`.
 - Tous les événements entrants validés avec Zod, paquets limités à 2 Ko, en têtes de sécurité (CSP stricte, etc.).
 
