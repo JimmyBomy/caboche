@@ -45,8 +45,8 @@ describe('banque de questions Éclair', () => {
       difficulty: 'melange',
       themes: ['sport', 'cinema'],
     };
-    const a = drawQuestions(bank, settings, new Set(), 42);
-    const b = drawQuestions(bank, settings, new Set(), 42);
+    const a = drawQuestions(bank, settings, new Map(), 42);
+    const b = drawQuestions(bank, settings, new Map(), 42);
     expect(a.map((q) => q.id)).toEqual(b.map((q) => q.id));
     expect(a).toHaveLength(10);
     expect(new Set(a.map((q) => q.id)).size).toBe(10);
@@ -60,9 +60,44 @@ describe('banque de questions Éclair', () => {
       difficulty: 'melange',
       themes: ['sport'],
     };
-    const first = drawQuestions(bank, settings, new Set(), 1);
-    const second = drawQuestions(bank, settings, new Set(first.map((q) => q.id)), 2);
+    const first = drawQuestions(bank, settings, new Map(), 1);
+    const second = drawQuestions(bank, settings, new Map(first.map((q) => [q.id, 1])), 2);
     expect(second.some((q) => first.includes(q))).toBe(false);
+  });
+
+  it('en enchaînant les parties, aucune question ne revient avant que la banque soit épuisée', () => {
+    const settings: GameSettings = { rounds: 15, timeSec: 15, difficulty: 'melange', themes: [] };
+    const seen = new Map<string, number>();
+    const games = Math.floor(bank.length / settings.rounds);
+    for (let g = 0; g < games; g++) {
+      const drawn = drawQuestions(bank, settings, seen, g + 7);
+      expect(drawn).toHaveLength(15);
+      for (const q of drawn) {
+        expect(seen.has(q.id)).toBe(false);
+        seen.set(q.id, 1);
+      }
+    }
+    // Banque épuisée : la partie suivante est quand même complète.
+    expect(drawQuestions(bank, settings, seen, 99)).toHaveLength(15);
+  });
+
+  it('une question jamais vue passe avant une question du bon niveau déjà vue', () => {
+    const settings: GameSettings = {
+      rounds: 5,
+      timeSec: 15,
+      difficulty: 'facile',
+      themes: ['sport'],
+    };
+    const easy = bank.filter((q) => q.theme === 'sport' && q.difficulty === 1);
+    const seen = new Map(easy.map((q) => [q.id, 1]));
+    const drawn = drawQuestions(bank, settings, seen, 3);
+    expect(drawn.every((q) => !seen.has(q.id))).toBe(true);
+  });
+
+  it('à vue égale, le bon niveau passe en premier', () => {
+    const settings: GameSettings = { rounds: 5, timeSec: 15, difficulty: 'corse', themes: [] };
+    const drawn = drawQuestions(bank, settings, new Map(), 5);
+    expect(drawn.every((q) => q.difficulty === 3)).toBe(true);
   });
 });
 

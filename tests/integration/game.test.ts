@@ -179,4 +179,23 @@ describe('partie Éclair en direct', () => {
     expect(res.me).toEqual({ found: false, triesLeft: 5 });
     expect(JSON.stringify(res)).not.toMatch(/Canberra|Seine/);
   });
+
+  it('ne ressert pas d’abord une question qu’un joueur a déjà vue sur son appareil', async () => {
+    for (let round = 0; round < 6; round++) {
+      const host = await createAndEnter(t, 'Alice');
+      const bob = await t.client();
+      await bob.emitWithAck('room:join', {
+        code: host.code,
+        nickname: 'Bob',
+        avatar,
+        seen: ['test-001'],
+      });
+      const q = waitGame(bob, (s) => s.phase === 'question' && s.round === 1);
+      await host.socket.emitWithAck('game:start', {});
+      const state = await q;
+      expect(state.question.id).toBe('test-002');
+      host.socket.disconnect();
+      bob.disconnect();
+    }
+  });
 });

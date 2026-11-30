@@ -49,7 +49,7 @@ export function catalog(bank: EclairQuestion[]) {
 
 function startGame(io: Server, room: Room, bank: EclairQuestion[], manager: RoomManager): boolean {
   const seed = randomInt(2 ** 31);
-  const questions = drawQuestions(bank, room.settings, room.recentQuestionIds(), seed);
+  const questions = drawQuestions(bank, room.settings, room.seenCounts(), seed);
   if (questions.length === 0) return false;
   room.endGame();
   room.rememberGame(questions.map((q) => q.id));
@@ -118,6 +118,7 @@ export function registerHandlers(io: Server, manager: RoomManager, bank: EclairQ
       const nickname = 'nickname' in check ? check.nickname : '';
       const result = manager.join(payload.code, nickname, payload.avatar, payload.token);
       if (!result.ok) return ack({ ok: false, error: result.error });
+      if (payload.seen) result.member.seen = new Set(payload.seen);
       socket.data.code = result.room.code;
       socket.data.memberId = result.member.id;
       void socket.join(channel(result.room.code));

@@ -294,6 +294,7 @@ export class Game {
       question:
         q && (this.phase === 'question' || this.phase === 'reveal')
           ? {
+              id: q.id,
               prompt: q.prompt,
               theme: q.theme,
               difficulty: q.difficulty,
@@ -328,46 +329,55 @@ export class Game {
 export type PublicGameState = ReturnType<Game['publicState']>;
 
 /**
- * Tire les questions d'une partie : thèmes et difficulté demandés, en évitant les
- * questions récentes du salon, en alternant les thèmes pour varier.
+ * Tire les questions d'une partie. Les questions jamais vues passent avant tout le reste,
+ * puis celles du bon niveau ; à l'intérieur d'un même palier, les thèmes alternent.
+ * `seen` compte combien de fois chaque question a déjà été vue (salon et joueurs présents).
  */
 export function drawQuestions(
   bank: EclairQuestion[],
   settings: GameSettings,
-  recent: ReadonlySet<string>,
+  seen: ReadonlyMap<string, number>,
   seed: number,
 ): EclairQuestion[] {
   const random = seededRandom(seed);
   const themes = new Set(settings.themes.length ? settings.themes : bank.map((q) => q.theme));
   const inThemes = bank.filter((q) => themes.has(q.theme));
   const level = settings.difficulty === 'melange' ? null : DIFFICULTY_LEVEL[settings.difficulty];
-  const wanted = level === null ? inThemes : inThemes.filter((q) => q.difficulty === level);
-  // Si le filtre est trop strict, on élargit d'abord aux questions récentes puis aux autres difficultés.
-  const pools = [
-    wanted.filter((q) => !recent.has(q.id)),
-    wanted,
-    inThemes.filter((q) => !recent.has(q.id)),
-    inThemes,
-  ];
-  const pool = pools.find((p) => p.length >= settings.rounds) ?? inThemes;
+  const tierOf = (q: EclairQuestion) =>
+    (seen.get(q.id) ?? 0) * 2 + (level === null || q.difficulty === level ? 0 : 1);
 
-  const byTheme = new Map<Theme, EclairQuestion[]>();
-  for (const q of shuffle(pool, random)) {
-    const list = byTheme.get(q.theme) ?? [];
+  const tiers = new Map<number, EclairQuestion[]>();
+  for (const q of shuffle(inThemes, random)) {
+    const t = tierOf(q);
+    const list = tiers.get(t) ?? [];
     list.push(q);
-    byTheme.set(q.theme, list);
+    tiers.set(t, list);
   }
+
   const out: EclairQuestion[] = [];
-  let order = shuffle([...byTheme.keys()], random);
-  while (out.length < settings.rounds && order.length) {
-    for (const theme of order) {
-      const q = byTheme.get(theme)?.pop();
-      if (q && out.length < settings.rounds) out.push(q);
+  for (const t of [...tiers.keys()].sort((a, b) => a - b)) {
+    if (out.length >= settings.rounds) break;
+    const byTheme = new Map<Theme, EclairQuestion[]>();
+    for (const q of tiers.get(t) ?? []) {
+      const list = byTheme.get(q.theme) ?? [];
+      list.push(q);
+      byTheme.set(q.theme, list);
     }
-    order = shuffle(
-      order.filter((t) => (byTheme.get(t)?.length ?? 0) > 0),
-      random,
+    // Les thèmes déjà servis dans la partie passent après les autres.
+    const used = new Set(out.map((q) => q.theme));
+    let order = shuffle([...byTheme.keys()], random).sort(
+      (a, b) => Number(used.has(a)) - Number(used.has(b)),
     );
+    while (out.length < settings.rounds && order.length) {
+      for (const theme of order) {
+        const q = byTheme.get(theme)?.pop();
+        if (q && out.length < settings.rounds) out.push(q);
+      }
+      order = shuffle(
+        order.filter((th) => (byTheme.get(th)?.length ?? 0) > 0),
+        random,
+      );
+    }
   }
   return out;
 }
