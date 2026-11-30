@@ -113,6 +113,7 @@
       "prompt": "Quel chef français triplement étoilé était surnommé « le pape de la cuisine » ?",
       "answers": ["Paul Bocuse", "Bocuse"],
       "lastNameOk": true,
+      "person": true,
       "source": "https://fr.wikipedia.org/wiki/Paul_Bocuse"
     },
     {

@@ -112,6 +112,7 @@
       "difficulty": 2,
       "prompt": "Quel personnage de la Bible a construit une arche pour sauver les animaux du Déluge ?",
       "answers": ["Noé", "Noe"],
+      "person": true,
       "source": "https://fr.wikipedia.org/wiki/No%C3%A9"
     },
     {
@@ -133,6 +134,7 @@
       "difficulty": 2,
       "prompt": "Qui est le chef de l'Église catholique ?",
       "answers": ["Pape", "Le pape"],
+      "person": true,
       "source": "https://fr.wikipedia.org/wiki/Pape"
     },
     {
@@ -176,6 +178,7 @@
       "difficulty": 2,
       "prompt": "Quel chef spirituel du bouddhisme tibétain vit en exil en Inde ?",
       "answers": ["Dalaï-lama", "Dalai Lama", "Dalaï Lama", "Dalai-lama"],
+      "person": true,
       "source": "https://fr.wikipedia.org/wiki/Dala%C3%AF-lama"
     },
     {

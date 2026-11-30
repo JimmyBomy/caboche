@@ -990,6 +990,7 @@
       "difficulty": 2,
       "prompt": "Quel grand récif de corail longe la côte nord-est de l'Australie ?",
       "answers": ["Grande Barrière de corail", "Grande barrière", "Grande Barriere de corail"],
+      "person": true,
       "source": "https://fr.wikipedia.org/wiki/Grande_Barri%C3%A8re_de_corail"
     },
     {
@@ -1262,6 +1263,7 @@
       "difficulty": 2,
       "prompt": "Quelle grande île se trouve au large du sud-est de l'Afrique ?",
       "answers": ["Madagascar"],
+      "person": true,
       "source": "https://fr.wikipedia.org/wiki/Madagascar"
     },
     {
@@ -1581,6 +1583,7 @@
       "difficulty": 2,
       "prompt": "Quel grand fleuve africain se jette dans l'Atlantique et a donné son nom à deux pays ?",
       "answers": ["Congo", "Fleuve Congo"],
+      "person": true,
       "source": "https://fr.wikipedia.org/wiki/Congo_%28fleuve%29"
     },
     {

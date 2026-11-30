@@ -7,6 +7,7 @@
       "prompt": "Quel chanteur est surnommé le King of Pop ?",
       "answers": ["Michael Jackson", "Jackson"],
       "lastNameOk": true,
+      "person": true,
       "source": "https://fr.wikipedia.org/wiki/Michael_Jackson"
     },
     {
@@ -22,6 +23,7 @@
       "prompt": "Quel compositeur allemand est devenu sourd et a composé la Neuvième Symphonie ?",
       "answers": ["Ludwig van Beethoven", "Beethoven"],
       "lastNameOk": true,
+      "person": true,
       "source": "https://fr.wikipedia.org/wiki/Ludwig_van_Beethoven"
     },
     {
@@ -37,6 +39,7 @@
       "prompt": "Quelle chanteuse française a interprété « La Vie en rose » ?",
       "answers": ["Édith Piaf", "Piaf", "Edith Piaf"],
       "lastNameOk": true,
+      "person": true,
       "source": "https://fr.wikipedia.org/wiki/%C3%89dith_Piaf"
     },
     {
@@ -65,6 +68,7 @@
       "difficulty": 2,
       "prompt": "Quelle chanteuse a sorti l'album « 21 » avec « Rolling in the Deep » ?",
       "answers": ["Adele"],
+      "person": true,
       "source": "https://fr.wikipedia.org/wiki/Adele"
     },
     {
@@ -79,6 +83,7 @@
       "difficulty": 2,
       "prompt": "Quel chanteur belge a sorti « Alors on danse » en 2010 ?",
       "answers": ["Stromae"],
+      "person": true,
       "source": "https://fr.wikipedia.org/wiki/Stromae"
     },
     {
@@ -94,6 +99,7 @@
       "prompt": "Quel compositeur a écrit « Les Quatre Saisons » ?",
       "answers": ["Antonio Vivaldi", "Vivaldi"],
       "lastNameOk": true,
+      "person": true,
       "source": "https://fr.wikipedia.org/wiki/Antonio_Vivaldi"
     },
     {
@@ -102,6 +108,7 @@
       "prompt": "Quelle chanteuse américaine a fait la tournée « The Eras Tour » ?",
       "answers": ["Taylor Swift", "Swift"],
       "lastNameOk": true,
+      "person": true,
       "source": "https://fr.wikipedia.org/wiki/Taylor_Swift"
     },
     {
@@ -109,6 +116,7 @@
       "difficulty": 1,
       "prompt": "Quelle chanteuse franco-malienne a sorti « Djadja » en 2018 ?",
       "answers": ["Aya Nakamura", "Nakamura", "Aya"],
+      "person": true,
       "source": "https://fr.wikipedia.org/wiki/Aya_Nakamura"
     },
     {
@@ -123,6 +131,7 @@
       "difficulty": 2,
       "prompt": "Quel rappeur américain a sorti l'album « The Marshall Mathers LP » ?",
       "answers": ["Eminem"],
+      "person": true,
       "source": "https://fr.wikipedia.org/wiki/Eminem"
     },
     {
@@ -130,6 +139,7 @@
       "difficulty": 2,
       "prompt": "Quel chanteur français surnommé « le Taulier » est mort en 2017 ?",
       "answers": ["Johnny Hallyday", "Johnny", "Hallyday"],
+      "person": true,
       "source": "https://fr.wikipedia.org/wiki/Johnny_Hallyday"
     },
     {
@@ -144,6 +154,7 @@
       "difficulty": 1,
       "prompt": "Quel rappeur français a sorti « Bande organisée » avec d'autres artistes de Marseille ?",
       "answers": ["Jul"],
+      "person": true,
       "source": "https://fr.wikipedia.org/wiki/Jul_%28rappeur%29"
     },
     {
@@ -152,6 +163,7 @@
       "prompt": "Quel chanteur a sorti « Thriller » en 1982 ?",
       "answers": ["Michael Jackson", "Jackson"],
       "lastNameOk": true,
+      "person": true,
       "source": "https://fr.wikipedia.org/wiki/Thriller_%28album%29"
     },
     {
@@ -166,6 +178,7 @@
       "difficulty": 2,
       "prompt": "Quelle chanteuse a interprété « Single Ladies » ?",
       "answers": ["Beyoncé", "Beyonce"],
+      "person": true,
       "source": "https://fr.wikipedia.org/wiki/Beyonc%C3%A9"
     },
     {
@@ -174,6 +187,7 @@
       "prompt": "Quel compositeur autrichien a écrit « La Flûte enchantée » ?",
       "answers": ["Wolfgang Amadeus Mozart", "Mozart"],
       "lastNameOk": true,
+      "person": true,
       "source": "https://fr.wikipedia.org/wiki/La_Fl%C3%BBte_enchant%C3%A9e"
     },
     {
@@ -181,6 +195,7 @@
       "difficulty": 2,
       "prompt": "Quel rappeur français a sorti l'album « Civilisation » en 2021 ?",
       "answers": ["Orelsan"],
+      "person": true,
       "source": "https://fr.wikipedia.org/wiki/Civilisation_%28album_d%27Orelsan%29"
     },
     {
@@ -195,6 +210,7 @@
       "difficulty": 2,
       "prompt": "Quel grand instrument à cordes pincées, souvent doré, a la forme d'un triangle ?",
       "answers": ["Harpe", "La harpe"],
+      "person": true,
       "source": "https://fr.wikipedia.org/wiki/Harpe"
     },
     {
@@ -202,6 +218,7 @@
       "difficulty": 2,
       "prompt": "Quelle chanteuse colombienne a chanté « Waka Waka » pour la Coupe du monde 2010 ?",
       "answers": ["Shakira"],
+      "person": true,
       "source": "https://fr.wikipedia.org/wiki/Shakira"
     },
     {
@@ -217,6 +234,7 @@
       "prompt": "Quel chanteur français a écrit « La Bohème » ?",
       "answers": ["Charles Aznavour", "Aznavour"],
       "lastNameOk": true,
+      "person": true,
       "source": "https://fr.wikipedia.org/wiki/La_Boh%C3%A8me_%28chanson%29"
     },
     {
@@ -225,6 +243,7 @@
       "prompt": "Quel DJ français a produit « Titanium » avec Sia ?",
       "answers": ["David Guetta", "Guetta"],
       "lastNameOk": true,
+      "person": true,
       "source": "https://fr.wikipedia.org/wiki/Titanium_%28chanson%29"
     },
     {
@@ -232,6 +251,7 @@
       "difficulty": 3,
       "prompt": "Quel rappeur canadien a sorti « Hotline Bling » ?",
       "answers": ["Drake"],
+      "person": true,
       "source": "https://fr.wikipedia.org/wiki/Drake_%28rappeur%29"
     },
     {
@@ -247,6 +267,7 @@
       "prompt": "Quelle chanteuse française a représenté la France à l'Eurovision 2021 avec « Voilà » ?",
       "answers": ["Barbara Pravi", "Pravi"],
       "lastNameOk": true,
+      "person": true,
       "source": "https://fr.wikipedia.org/wiki/Barbara_Pravi"
     },
     {
@@ -254,6 +275,7 @@
       "difficulty": 3,
       "prompt": "Quel rappeur français a sorti « Tchikita » ?",
       "answers": ["Jul"],
+      "person": true,
       "source": "https://fr.wikipedia.org/wiki/Jul_%28rappeur%29"
     },
     {
@@ -282,6 +304,7 @@
       "difficulty": 2,
       "prompt": "Quel chanteur a sorti « Blinding Lights » en 2019 ?",
       "answers": ["The Weeknd", "Weeknd"],
+      "person": true,
       "source": "https://fr.wikipedia.org/wiki/Blinding_Lights"
     },
     {
@@ -368,6 +391,7 @@
       "prompt": "Quel compositeur polonais a écrit de nombreuses mazurkas et nocturnes pour piano ?",
       "answers": ["Frédéric Chopin", "Chopin", "Frederic Chopin"],
       "lastNameOk": true,
+      "person": true,
       "source": "https://fr.wikipedia.org/wiki/Fr%C3%A9d%C3%A9ric_Chopin"
     },
     {
@@ -376,6 +400,7 @@
       "prompt": "Quel compositeur russe a écrit la musique du ballet « Le Lac des cygnes » ?",
       "answers": ["Tchaïkovski", "Tchaikovski", "Piotr Ilitch Tchaïkovski", "Tchaikovsky"],
       "lastNameOk": true,
+      "person": true,
       "source": "https://fr.wikipedia.org/wiki/Le_Lac_des_cygnes"
     },
     {
@@ -385,6 +410,7 @@
       "answers": ["Maurice Ravel", "Ravel"],
       "reject": ["Debussy"],
       "lastNameOk": true,
+      "person": true,
       "source": "https://fr.wikipedia.org/wiki/Bol%C3%A9ro_%28Ravel%29"
     },
     {
@@ -394,6 +420,7 @@
       "answers": ["Claude Debussy", "Debussy"],
       "reject": ["Ravel"],
       "lastNameOk": true,
+      "person": true,
       "source": "https://fr.wikipedia.org/wiki/Clair_de_lune_%28Debussy%29"
     },
     {
@@ -402,6 +429,7 @@
       "prompt": "Quel compositeur allemand a écrit les « Concertos brandebourgeois » ?",
       "answers": ["Jean-Sébastien Bach", "Bach", "Johann Sebastian Bach", "JS Bach"],
       "lastNameOk": true,
+      "person": true,
       "source": "https://fr.wikipedia.org/wiki/Concertos_brandebourgeois"
     },
     {
@@ -410,6 +438,7 @@
       "prompt": "Quel compositeur français a écrit l'opéra « Carmen » ?",
       "answers": ["Georges Bizet", "Bizet"],
       "lastNameOk": true,
+      "person": true,
       "source": "https://fr.wikipedia.org/wiki/Carmen_%28op%C3%A9ra%29"
     },
     {
@@ -419,6 +448,7 @@
       "answers": ["Giuseppe Verdi", "Verdi"],
       "reject": ["Puccini"],
       "lastNameOk": true,
+      "person": true,
       "source": "https://fr.wikipedia.org/wiki/La_traviata"
     },
     {
@@ -427,6 +457,7 @@
       "prompt": "Quel chanteur britannique est le leader de Queen ?",
       "answers": ["Freddie Mercury", "Mercury"],
       "lastNameOk": true,
+      "person": true,
       "source": "https://fr.wikipedia.org/wiki/Freddie_Mercury"
     },
     {
@@ -434,6 +465,7 @@
       "difficulty": 2,
       "prompt": "Quel chanteur américain est surnommé le King, avec ses déhanchés des années 1950 ?",
       "answers": ["Elvis Presley", "Elvis", "Presley"],
+      "person": true,
       "source": "https://fr.wikipedia.org/wiki/Elvis_Presley"
     },
     {
@@ -449,6 +481,7 @@
       "prompt": "Quel chanteur jamaïcain est la grande star du reggae ?",
       "answers": ["Bob Marley", "Marley"],
       "lastNameOk": true,
+      "person": true,
       "source": "https://fr.wikipedia.org/wiki/Bob_Marley"
     },
     {
@@ -456,6 +489,7 @@
       "difficulty": 2,
       "prompt": "Quelle chanteuse américaine est surnommée la reine de la pop ?",
       "answers": ["Madonna"],
+      "person": true,
       "source": "https://fr.wikipedia.org/wiki/Madonna"
     },
     {
@@ -471,6 +505,7 @@
       "prompt": "Quel guitariste américain gaucher a joué l'hymne américain à Woodstock en 1969 ?",
       "answers": ["Jimi Hendrix", "Hendrix"],
       "lastNameOk": true,
+      "person": true,
       "source": "https://fr.wikipedia.org/wiki/Jimi_Hendrix"
     },
     {
@@ -479,6 +514,7 @@
       "prompt": "Quel chanteur britannique a sorti « Shape of You » en 2017 ?",
       "answers": ["Ed Sheeran", "Sheeran"],
       "lastNameOk": true,
+      "person": true,
       "source": "https://fr.wikipedia.org/wiki/Ed_Sheeran"
     },
     {
@@ -487,6 +523,7 @@
       "prompt": "Quel chanteur canadien a sorti « Baby » et « Sorry » ?",
       "answers": ["Justin Bieber", "Bieber"],
       "lastNameOk": true,
+      "person": true,
       "source": "https://fr.wikipedia.org/wiki/Justin_Bieber"
     },
     {
@@ -494,6 +531,7 @@
       "difficulty": 2,
       "prompt": "Quelle chanteuse barbadienne a chanté « Umbrella » ?",
       "answers": ["Rihanna"],
+      "person": true,
       "source": "https://fr.wikipedia.org/wiki/Rihanna"
     },
     {
@@ -502,6 +540,7 @@
       "prompt": "Quel chanteur portoricain a interprété « Despacito » avec Daddy Yankee ?",
       "answers": ["Luis Fonsi", "Fonsi"],
       "lastNameOk": true,
+      "person": true,
       "source": "https://fr.wikipedia.org/wiki/Despacito"
     },
     {
@@ -516,6 +555,7 @@
       "difficulty": 2,
       "prompt": "Quel chanteur sud-coréen a fait danser le monde avec « Gangnam Style » ?",
       "answers": ["Psy"],
+      "person": true,
       "source": "https://fr.wikipedia.org/wiki/Gangnam_Style"
     },
     {
@@ -523,6 +563,7 @@
       "difficulty": 2,
       "prompt": "Quelle chanteuse américaine a sorti « Bad Guy » en 2019 ?",
       "answers": ["Billie Eilish", "Billie Eilish", "Eilish"],
+      "person": true,
       "source": "https://fr.wikipedia.org/wiki/Billie_Eilish"
     },
     {
@@ -531,6 +572,7 @@
       "prompt": "Quel chanteur belge a écrit « Ne me quitte pas » et « Amsterdam » ?",
       "answers": ["Jacques Brel", "Brel"],
       "lastNameOk": true,
+      "person": true,
       "source": "https://fr.wikipedia.org/wiki/Jacques_Brel"
     },
     {
@@ -539,6 +581,7 @@
       "prompt": "Quel chanteur à la pipe a écrit « Le Poinçonneur des Lilas » et « La Javanaise » ?",
       "answers": ["Serge Gainsbourg", "Gainsbourg"],
       "lastNameOk": true,
+      "person": true,
       "source": "https://fr.wikipedia.org/wiki/Serge_Gainsbourg"
     },
     {
@@ -547,6 +590,7 @@
       "prompt": "Quel chanteur sétois a écrit « Les Copains d'abord » ?",
       "answers": ["Georges Brassens", "Brassens"],
       "lastNameOk": true,
+      "person": true,
       "source": "https://fr.wikipedia.org/wiki/Georges_Brassens"
     },
     {
@@ -555,6 +599,7 @@
       "prompt": "Quelle chanteuse a chanté « Je ne regrette rien » ?",
       "answers": ["Édith Piaf", "Edith Piaf", "Piaf"],
       "lastNameOk": true,
+      "person": true,
       "source": "https://fr.wikipedia.org/wiki/Non%2C_je_ne_regrette_rien"
     },
     {
@@ -562,6 +607,7 @@
       "difficulty": 2,
       "prompt": "Quel rappeur belge a sorti « Tout oublier » avec Angèle ?",
       "answers": ["Roméo Elvis", "Romeo Elvis"],
+      "person": true,
       "source": "https://fr.wikipedia.org/wiki/Rom%C3%A9o_Elvis"
     },
     {
@@ -570,6 +616,7 @@
       "prompt": "Quel chanteur français a interprété « Les lacs du Connemara » ?",
       "answers": ["Michel Sardou", "Sardou"],
       "lastNameOk": true,
+      "person": true,
       "source": "https://fr.wikipedia.org/wiki/Les_Lacs_du_Connemara"
     },
     {
@@ -577,6 +624,7 @@
       "difficulty": 2,
       "prompt": "Quel chanteur a sorti « Allumer le feu » en 1998 ?",
       "answers": ["Johnny Hallyday", "Johnny", "Hallyday"],
+      "person": true,
       "source": "https://fr.wikipedia.org/wiki/Allumer_le_feu"
     },
     {
@@ -592,6 +640,7 @@
       "prompt": "Quel chanteur français a chanté « Foule sentimentale » ?",
       "answers": ["Alain Souchon", "Souchon"],
       "lastNameOk": true,
+      "person": true,
       "source": "https://fr.wikipedia.org/wiki/Foule_sentimentale"
     },
     {
@@ -600,6 +649,7 @@
       "prompt": "Quel chanteur a écrit « Je te donne » et « Encore un matin » ?",
       "answers": ["Jean-Jacques Goldman", "Goldman", "JJG"],
       "lastNameOk": true,
+      "person": true,
       "source": "https://fr.wikipedia.org/wiki/Jean-Jacques_Goldman"
     },
     {
@@ -608,6 +658,7 @@
       "prompt": "Quelle chanteuse québécoise a chanté « My Heart Will Go On » ?",
       "answers": ["Céline Dion", "Celine Dion", "Dion"],
       "lastNameOk": true,
+      "person": true,
       "source": "https://fr.wikipedia.org/wiki/My_Heart_Will_Go_On"
     },
     {
@@ -665,6 +716,7 @@
       "prompt": "Quel trompettiste et chanteur américain a chanté « What a Wonderful World » ?",
       "answers": ["Louis Armstrong", "Armstrong"],
       "lastNameOk": true,
+      "person": true,
       "source": "https://fr.wikipedia.org/wiki/Louis_Armstrong"
     },
     {
@@ -674,6 +726,7 @@
       "answers": ["John Williams", "Williams"],
       "reject": ["Hans Zimmer"],
       "lastNameOk": true,
+      "person": true,
       "source": "https://fr.wikipedia.org/wiki/John_Williams_%28compositeur%29"
     },
     {
@@ -682,6 +735,7 @@
       "prompt": "Quel compositeur allemand a signé la musique du « Roi lion » et d'« Inception » ?",
       "answers": ["Hans Zimmer", "Zimmer"],
       "lastNameOk": true,
+      "person": true,
       "source": "https://fr.wikipedia.org/wiki/Hans_Zimmer"
     }
   ]

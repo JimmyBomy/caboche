@@ -3164,3 +3164,10 @@ textarea {
     padding: 1rem;
   }
 }
+
+.reveal__answer sup {
+  font-size: 0.45em;
+  vertical-align: 0.9em;
+  line-height: 0;
+  letter-spacing: 0;
+}

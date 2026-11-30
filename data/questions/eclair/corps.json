@@ -219,6 +219,7 @@
       "prompt": "Quel médecin soigne les dents ?",
       "answers": ["Dentiste", "Chirurgien-dentiste", "Un dentiste"],
       "reject": ["Orthodontiste"],
+      "person": true,
       "source": "https://fr.wikipedia.org/wiki/Chirurgien-dentiste"
     },
     {
@@ -226,6 +227,7 @@
       "difficulty": 2,
       "prompt": "Quel médecin est spécialiste du cœur ?",
       "answers": ["Cardiologue", "Un cardiologue"],
+      "person": true,
       "source": "https://fr.wikipedia.org/wiki/Cardiologie"
     },
     {
@@ -233,6 +235,7 @@
       "difficulty": 2,
       "prompt": "Quel médecin est spécialiste de la peau ?",
       "answers": ["Dermatologue", "Dermato", "Un dermatologue"],
+      "person": true,
       "source": "https://fr.wikipedia.org/wiki/Dermatologie"
     },
     {
@@ -240,6 +243,7 @@
       "difficulty": 2,
       "prompt": "Quel médecin est spécialiste des enfants ?",
       "answers": ["Pédiatre", "Pediatre", "Un pédiatre"],
+      "person": true,
       "source": "https://fr.wikipedia.org/wiki/P%C3%A9diatrie"
     },
     {
@@ -248,6 +252,7 @@
       "prompt": "Quel médecin est spécialiste des yeux ?",
       "answers": ["Ophtalmologue", "Ophtalmologiste", "Ophtalmo"],
       "reject": ["Opticien", "Orthoptiste"],
+      "person": true,
       "source": "https://fr.wikipedia.org/wiki/Ophtalmologie"
     },
     {
@@ -255,6 +260,7 @@
       "difficulty": 2,
       "prompt": "Quel médecin grec de l'Antiquité a donné son nom au serment des médecins ?",
       "answers": ["Hippocrate"],
+      "person": true,
       "source": "https://fr.wikipedia.org/wiki/Serment_d%27Hippocrate"
     },
     {
@@ -264,6 +270,7 @@
       "answers": ["Edward Jenner", "Jenner"],
       "reject": ["Pasteur"],
       "lastNameOk": true,
+      "person": true,
       "source": "https://fr.wikipedia.org/wiki/Edward_Jenner"
     },
     {
@@ -272,6 +279,7 @@
       "prompt": "Quel scientifique allemand a découvert les rayons X en 1895 ?",
       "answers": ["Wilhelm Röntgen", "Röntgen", "Rontgen", "Roentgen"],
       "lastNameOk": true,
+      "person": true,
       "source": "https://fr.wikipedia.org/wiki/Wilhelm_R%C3%B6ntgen"
     },
     {

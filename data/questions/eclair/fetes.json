@@ -243,6 +243,7 @@
       "difficulty": 2,
       "prompt": "Quel personnage apporte des cadeaux aux enfants dans la nuit de Noël ?",
       "answers": ["Père Noël", "Pere Noel", "Le Père Noël", "Santa Claus"],
+      "person": true,
       "source": "https://fr.wikipedia.org/wiki/P%C3%A8re_No%C3%ABl"
     },
     {

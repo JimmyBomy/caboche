@@ -58,16 +58,77 @@ export function normalize(raw: string): string {
     .trim()
     .replace(/\s+/g, ' ');
   // Nombres en lettres (les composés d'abord), puis chiffres romains.
+  s = s.replace(/\bdix (sept|huit|neuv)ieme\b/g, (_m, u: string) => `${DIX[u] ?? ''}e`);
   s = s.replace(/\bdix (sept|huit|neuf)\b/g, (m) => NUMBER_WORDS[m] ?? m);
   let tokens = s.split(' ').filter(Boolean);
   if (tokens.length > 1 && ARTICLES.has(tokens[0] ?? '')) tokens = tokens.slice(1);
-  tokens = tokens.map((tok) => {
+  const several = tokens.length > 1;
+  tokens = tokens.map((tok, i) => {
     const word = tok !== 'un' && tok !== 'une' ? NUMBER_WORDS[tok] : undefined;
     if (word) return word;
+    const abbr = ABBREVIATIONS[tok];
+    if (abbr && several) return abbr;
+    // Ordinaux, seulement dans un nom de plusieurs mots : « François Ier », « François
+    // premier » et « François 1er » s'écrivent tous « francois 1 ».
+    const ordinal = several ? ordinalToNumber(tok) : null;
+    if (ordinal !== null) return String(ordinal);
+    // Une lettre seule après un nom : « Charles V », « Henri I », « Elder Scrolls V ».
+    if (several && i > 0 && /^[ivx]$/.test(tok)) {
+      return String(ROMAN_VALUES[tok]);
+    }
     const roman = romanToNumber(tok);
     return roman === null ? tok : String(roman);
   });
   return tokens.join(' ');
+}
+
+const DIX: Record<string, string> = { sept: '17', huit: '18', neuv: '19' };
+
+const ABBREVIATIONS: Record<string, string> = { st: 'saint', ste: 'sainte', mt: 'mont' };
+
+const ORDINAL_WORDS: Record<string, number> = {
+  premier: 1,
+  premiere: 1,
+  second: 2,
+  seconde: 2,
+  deuxieme: 2,
+  troisieme: 3,
+  quatrieme: 4,
+  cinquieme: 5,
+  sixieme: 6,
+  septieme: 7,
+  huitieme: 8,
+  neuvieme: 9,
+  dixieme: 10,
+  onzieme: 11,
+  douzieme: 12,
+  treizieme: 13,
+  quatorzieme: 14,
+  quinzieme: 15,
+  seizieme: 16,
+  vingtieme: 20,
+};
+
+/** « 1er », « 2e », « 3ème », « Ier », « IIe », « XIVe », « premier », « second »… */
+function ordinalToNumber(tok: string): number | null {
+  const word = ORDINAL_WORDS[tok];
+  if (word !== undefined) return word;
+  const digits = /^(\d+)(er|ere|re|e|eme|nd|nde)$/.exec(tok);
+  if (digits) return Number(digits[1]);
+  const roman = /^([ivxlc]+)(er|ere|re|e|eme)$/.exec(tok);
+  if (!roman?.[1]) return null;
+  if (roman[1].length === 1) return ROMAN_VALUES[roman[1]] ?? null;
+  return romanToNumber(roman[1]);
+}
+
+/** Minuscules, sans accents ni ponctuation, sans toucher aux nombres. */
+function plain(raw: string): string {
+  return raw
+    .normalize('NFD')
+    .replace(/\p{M}/gu, '')
+    .toLowerCase()
+    .replace(/[^\p{L}\p{N}]+/gu, ' ')
+    .trim();
 }
 
 /** Distance de Damerau-Levenshtein restreinte (transposition de deux lettres voisines = 1). */
@@ -92,6 +153,13 @@ export function distance(a: string, b: string): number {
   return at(a.length, b.length);
 }
 
+/** Fautes permises dans un nom de personne : aucune sous 4 lettres, 2 au-delà de 10. */
+export function nameTolerance(expected: string): number {
+  const length = squash(expected).length;
+  if (length < 4) return 0;
+  return length > 10 ? 2 : 1;
+}
+
 /** Écart (en fautes, moins une) qui donne encore « Presque ! », selon la longueur de la réponse. */
 export function tolerance(expected: string): number {
   if (/\d/.test(expected)) return 0;
@@ -105,6 +173,52 @@ export interface Answerable {
   answers: string[];
   reject?: string[];
   lastNameOk?: boolean;
+  person?: boolean;
+  /** L'énoncé : un mot générique qu'il contient déjà (« musée ») devient facultatif. */
+  prompt?: string;
+}
+
+/**
+ * Mots génériques d'un nom de lieu ou d'objet. Si la question le dit déjà (« le musée
+ * consacré au poète »), la partie distinctive suffit : « Arthur Rimbaud » pour
+ * « Musée Arthur Rimbaud ».
+ */
+const GENERIC = new Set(
+  (
+    'musee chateau tour lac mont mont massif ile iles cathedrale basilique eglise abbaye place rue ' +
+    'avenue boulevard pont fleuve riviere mer ocean golfe baie cap desert foret parc jardin palais ' +
+    'stade gare port porte arc colonne statue chaine volcan canal detroit col pic plateau vallee ' +
+    'grotte gorges chutes cascade plage quartier ville village region departement province etat ' +
+    'royaume empire republique ecole universite lycee hopital festival salon prix trophee coupe ' +
+    'championnat tournoi grand prix film serie saga jeu groupe club equipe marque magasin ' +
+    'restaurant journal magazine emission langue dialecte alphabet planete etoile constellation ' +
+    'galaxie satellite mission fusee navire bateau train avion operation bataille guerre traite ' +
+    'loi edit fromage vin plat sauce dessert gateau biscuit boisson biere cocktail'
+  ).split(' '),
+);
+
+const PLACE_WORDS = new Set(['monument', 'monuments', 'batiment', 'edifice', 'lieu', 'site']);
+const MONUMENT_TYPES = new Set(
+  'musee chateau tour cathedrale basilique eglise abbaye place pont palais arc colonne statue porte gare stade'.split(
+    ' ',
+  ),
+);
+
+/** « musée arthur rimbaud » → « arthur rimbaud » si l'énoncé parle déjà d'un musée. */
+function withoutGeneric(form: string, prompt: string): string | null {
+  const tokens = form.split(' ');
+  const head = tokens[0] ?? '';
+  if (tokens.length < 2 || !GENERIC.has(head)) return null;
+  const words = prompt.split(' ');
+  const said = words.some((w) => w === head || singularWord(w) === head);
+  // « Quel est ce monument ? » sur une photo : le type se voit, le lieu suffit.
+  const photoOfPlace = words.some((w) => PLACE_WORDS.has(w)) && MONUMENT_TYPES.has(head);
+  if (!said && !photoOfPlace) return null;
+  let rest = tokens.slice(1);
+  if (['de', 'du', 'des', 'd', 'la', 'le', 'l'].includes(rest[0] ?? '')) rest = rest.slice(1);
+  if (['la', 'le', 'l', 'les'].includes(rest[0] ?? '')) rest = rest.slice(1);
+  const out = rest.join(' ');
+  return out.replace(/ /g, '').length >= 3 ? out : null;
 }
 
 export type MatchResult = 'correct' | 'close' | 'wrong';
@@ -116,6 +230,8 @@ export function acceptedForms(q: Answerable): string[] {
     const n = normalize(answer);
     if (!n) continue;
     forms.add(n);
+    const bare = q.prompt ? withoutGeneric(n, normalize(q.prompt)) : null;
+    if (bare) forms.add(bare);
     if (q.lastNameOk) {
       const tokens = n.split(' ');
       if (tokens.length > 1) {
@@ -127,7 +243,8 @@ export function acceptedForms(q: Answerable): string[] {
   return [...forms];
 }
 
-const squash = (s: string) => s.replace(/ /g, '');
+/** Sans espaces, sauf entre deux nombres : « 1 2 » (un demi) n'est pas « 12 ». */
+const squash = (s: string) => s.replace(/(?<!\d) | (?!\d)/g, '');
 
 /**
  * Toutes les réponses de la banque, normalisées. Une saisie qui est elle-même la réponse
@@ -135,6 +252,8 @@ const squash = (s: string) => s.replace(/ /g, '');
  * frappe : elle ne profite jamais de la tolérance.
  */
 const knownAnswers = new Set<string>();
+
+const singularWord = (w: string) => singular(w);
 
 /** Retire la marque du pluriel d'un mot : « chevaux » → « cheval », « pyramides » → « pyramide ». */
 function singular(word: string): string {
@@ -149,7 +268,7 @@ function base(word: string): string {
   return s.length > 3 && s.endsWith('e') && !/\d/.test(s) ? s.slice(0, -1) : s;
 }
 
-const byWord = (f: string, fn: (w: string) => string) => f.split(' ').map(fn).join('');
+const byWord = (f: string, fn: (w: string) => string) => squash(f.split(' ').map(fn).join(' '));
 
 /**
  * Mots qu'un s, un x ou un e changent en un autre mot. Relevés en comparant toutes les
@@ -194,6 +313,11 @@ export function matchAnswer(guess: string, q: Answerable): MatchResult {
   if (!g) return 'wrong';
   const forms = acceptedForms(q);
   if (forms.includes(g) || forms.some((f) => squash(f) === squash(g))) return 'correct';
+  // « labeille » tapé sans apostrophe pour « l'abeille ».
+  const unglued = g.replace(/^l(?=[aeiouyh]\S{3})/, '');
+  if (unglued !== g && forms.some((f) => squash(f) === squash(unglued))) return 'correct';
+  // Mots collés sans conversion des nombres : « pontneuf » pour « Pont-Neuf ».
+  if (q.answers.some((a) => squash(plain(a)) === squash(plain(guess)))) return 'correct';
 
   const rejects = (q.reject ?? []).map(normalize).filter(Boolean);
   if (rejects.some((r) => squash(r) === squash(g))) return 'wrong';
@@ -202,12 +326,23 @@ export function matchAnswer(guess: string, q: Answerable): MatchResult {
   if (forms.some((f) => sameWord(g, f))) return 'correct';
   if (knownAnswers.has(squash(g))) return 'wrong';
 
-  // Réponse exacte exigée (choix de JIMMY) : une faute de frappe n'est jamais acceptée.
-  // Elle donne seulement « Presque ! », qui compte comme un essai raté.
+  // Réponse exacte exigée (choix de JIMMY), sauf pour les noms de personnes : une petite
+  // faute passe (« carlson » pour Carlsen), à condition de garder la première lettre.
+  // Ailleurs, une faute donne seulement « Presque ! », qui compte comme un essai raté.
+  let best = Infinity;
   let close = false;
   for (const form of forms) {
     if (/\d/.test(form) || /\d/.test(g)) continue;
-    if (distance(squash(g), squash(form)) <= tolerance(form) + 1) close = true;
+    const d = distance(byWord(g, singular), byWord(form, singular));
+    const sameStart = g.charAt(0) === form.charAt(0);
+    if ((q.person || q.lastNameOk) && sameStart && d <= nameTolerance(form))
+      best = Math.min(best, d);
+    else if (distance(squash(g), squash(form)) <= tolerance(form) + 1) close = true;
+  }
+  if (best !== Infinity) {
+    // Une saisie plus proche d'un refus explicite que de la bonne réponse reste fausse.
+    const nearestReject = Math.min(...rejects.map((r) => distance(squash(g), squash(r))));
+    if (nearestReject > best) return 'correct';
   }
   return close ? 'close' : 'wrong';
 }

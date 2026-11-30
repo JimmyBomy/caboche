@@ -340,6 +340,7 @@
       "difficulty": 2,
       "prompt": "Quel grand singe roux vit à Bornéo et Sumatra ?",
       "answers": ["Orang-outan", "Orang outan", "Orang-outang"],
+      "person": true,
       "source": "https://fr.wikipedia.org/wiki/Orang-outan"
     },
     {
@@ -610,6 +611,7 @@
       "difficulty": 3,
       "prompt": "Quel grand oiseau de proie est l'emblème des États-Unis ?",
       "answers": ["Pygargue à tête blanche", "Pygargue", "Aigle à tête blanche"],
+      "person": true,
       "source": "https://fr.wikipedia.org/wiki/Pygargue_%C3%A0_t%C3%AAte_blanche"
     },
     {
@@ -673,6 +675,7 @@
       "difficulty": 3,
       "prompt": "Quel grand animal laineux de l'ère glaciaire est un cousin de l'éléphant ?",
       "answers": ["Mammouth", "Mammouth laineux"],
+      "person": true,
       "source": "https://fr.wikipedia.org/wiki/Mammouth_laineux"
     },
     {

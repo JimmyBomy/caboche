@@ -78,6 +78,7 @@
       "difficulty": 2,
       "prompt": "Quel célèbre train de luxe reliait Paris à Constantinople ?",
       "answers": ["Orient-Express", "Orient Express", "L'Orient-Express"],
+      "person": true,
       "source": "https://fr.wikipedia.org/wiki/Orient-Express"
     },
     {
@@ -123,6 +124,7 @@
       "prompt": "Quel aviateur français a traversé la Manche en avion le premier, en 1909 ?",
       "answers": ["Louis Blériot", "Blériot", "Bleriot"],
       "lastNameOk": true,
+      "person": true,
       "source": "https://fr.wikipedia.org/wiki/Louis_Bl%C3%A9riot"
     },
     {
@@ -131,6 +133,7 @@
       "prompt": "Quel aviateur américain a traversé l'Atlantique seul et sans escale en 1927 ?",
       "answers": ["Charles Lindbergh", "Lindbergh"],
       "lastNameOk": true,
+      "person": true,
       "source": "https://fr.wikipedia.org/wiki/Charles_Lindbergh"
     },
     {
@@ -139,6 +142,7 @@
       "prompt": "Quelle aviatrice américaine a disparu en 1937 en tentant le tour du monde ?",
       "answers": ["Amelia Earhart", "Earhart"],
       "lastNameOk": true,
+      "person": true,
       "source": "https://fr.wikipedia.org/wiki/Amelia_Earhart"
     },
     {
@@ -236,6 +240,7 @@
       "difficulty": 2,
       "prompt": "Quelle célèbre voiture de Volkswagen a la forme d'un insecte ?",
       "answers": ["Coccinelle", "La Coccinelle", "Beetle"],
+      "person": true,
       "source": "https://fr.wikipedia.org/wiki/Volkswagen_Coccinelle"
     },
     {

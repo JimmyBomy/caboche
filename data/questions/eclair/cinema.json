@@ -7,6 +7,7 @@
       "prompt": "Quel réalisateur a signé « Titanic » et « Avatar » ?",
       "answers": ["James Cameron", "Cameron"],
       "lastNameOk": true,
+      "person": true,
       "source": "https://fr.wikipedia.org/wiki/James_Cameron"
     },
     {
@@ -35,6 +36,7 @@
       "difficulty": 2,
       "prompt": "Quel acteur français joue le rôle principal dans « Intouchables » avec François Cluzet ?",
       "answers": ["Omar Sy", "Omar"],
+      "person": true,
       "source": "https://fr.wikipedia.org/wiki/Intouchables"
     },
     {
@@ -86,6 +88,7 @@
       "prompt": "Quel réalisateur français a tourné « Le Fabuleux Destin d'Amélie Poulain » ?",
       "answers": ["Jean-Pierre Jeunet", "Jeunet"],
       "lastNameOk": true,
+      "person": true,
       "source": "https://fr.wikipedia.org/wiki/Jean-Pierre_Jeunet"
     },
     {
@@ -115,6 +118,7 @@
       "prompt": "Qui joue Jack Sparrow dans « Pirates des Caraïbes » ?",
       "answers": ["Johnny Depp", "Depp"],
       "lastNameOk": true,
+      "person": true,
       "source": "https://fr.wikipedia.org/wiki/Johnny_Depp"
     },
     {
@@ -143,6 +147,7 @@
       "difficulty": 1,
       "prompt": "Quel personnage de dessin animé jaune vit dans un ananas sous la mer ?",
       "answers": ["Bob l'éponge", "Bob", "SpongeBob", "Bob l'eponge"],
+      "person": true,
       "source": "https://fr.wikipedia.org/wiki/Bob_l%27%C3%A9ponge"
     },
     {
@@ -151,6 +156,7 @@
       "prompt": "Quel acteur a reçu l'Oscar en 2016 pour « The Revenant » ?",
       "answers": ["Leonardo DiCaprio", "DiCaprio", "Di Caprio"],
       "lastNameOk": true,
+      "person": true,
       "source": "https://fr.wikipedia.org/wiki/Leonardo_DiCaprio"
     },
     {
@@ -200,6 +206,7 @@
       "difficulty": 2,
       "prompt": "Quel acteur incarne Iron Man dans les films Marvel ?",
       "answers": ["Robert Downey Jr.", "Robert Downey Jr", "Robert Downey", "Downey"],
+      "person": true,
       "source": "https://fr.wikipedia.org/wiki/Robert_Downey_Jr."
     },
     {
@@ -238,6 +245,7 @@
       "prompt": "Quel réalisateur a signé « Pulp Fiction » ?",
       "answers": ["Quentin Tarantino", "Tarantino"],
       "lastNameOk": true,
+      "person": true,
       "source": "https://fr.wikipedia.org/wiki/Quentin_Tarantino"
     },
     {
@@ -246,6 +254,7 @@
       "prompt": "Quel acteur joue Forrest Gump ?",
       "answers": ["Tom Hanks", "Hanks"],
       "lastNameOk": true,
+      "person": true,
       "source": "https://fr.wikipedia.org/wiki/Tom_Hanks"
     },
     {
@@ -268,6 +277,7 @@
       "prompt": "Quel réalisateur japonais a créé « Le Voyage de Chihiro » ?",
       "answers": ["Hayao Miyazaki", "Miyazaki"],
       "lastNameOk": true,
+      "person": true,
       "source": "https://fr.wikipedia.org/wiki/Hayao_Miyazaki"
     },
     {
@@ -311,6 +321,7 @@
       "prompt": "Quel acteur français joue Obélix dans « Astérix et Obélix : Mission Cléopâtre » ?",
       "answers": ["Gérard Depardieu", "Depardieu"],
       "lastNameOk": true,
+      "person": true,
       "source": "https://fr.wikipedia.org/wiki/Ast%C3%A9rix_et_Ob%C3%A9lix_%3A_Mission_Cl%C3%A9op%C3%A2tre"
     },
     {
@@ -340,6 +351,7 @@
       "prompt": "Quel réalisateur a signé « E.T. l'extra-terrestre » et « Jurassic Park » ?",
       "answers": ["Steven Spielberg", "Spielberg"],
       "lastNameOk": true,
+      "person": true,
       "source": "https://fr.wikipedia.org/wiki/Steven_Spielberg"
     },
     {
@@ -348,6 +360,7 @@
       "prompt": "Quel réalisateur britannique a signé « Inception » et « Interstellar » ?",
       "answers": ["Christopher Nolan", "Nolan"],
       "lastNameOk": true,
+      "person": true,
       "source": "https://fr.wikipedia.org/wiki/Christopher_Nolan"
     },
     {
@@ -356,6 +369,7 @@
       "prompt": "Quel réalisateur a signé « Psychose » et « Les Oiseaux » ?",
       "answers": ["Alfred Hitchcock", "Hitchcock"],
       "lastNameOk": true,
+      "person": true,
       "source": "https://fr.wikipedia.org/wiki/Alfred_Hitchcock"
     },
     {
@@ -364,6 +378,7 @@
       "prompt": "Quel réalisateur a signé « Le Parrain » ?",
       "answers": ["Francis Ford Coppola", "Coppola"],
       "lastNameOk": true,
+      "person": true,
       "source": "https://fr.wikipedia.org/wiki/Francis_Ford_Coppola"
     },
     {
@@ -372,6 +387,7 @@
       "prompt": "Quel réalisateur a tourné la trilogie « Le Seigneur des anneaux » ?",
       "answers": ["Peter Jackson", "Jackson"],
       "lastNameOk": true,
+      "person": true,
       "source": "https://fr.wikipedia.org/wiki/Peter_Jackson"
     },
     {
@@ -380,6 +396,7 @@
       "prompt": "Quel réalisateur français a signé « Le Grand Bleu » et « Léon » ?",
       "answers": ["Luc Besson", "Besson"],
       "lastNameOk": true,
+      "person": true,
       "source": "https://fr.wikipedia.org/wiki/Luc_Besson"
     },
     {
@@ -388,6 +405,7 @@
       "prompt": "Quel acteur britannique a incarné James Bond le premier au cinéma ?",
       "answers": ["Sean Connery", "Connery"],
       "lastNameOk": true,
+      "person": true,
       "source": "https://fr.wikipedia.org/wiki/Sean_Connery"
     },
     {
@@ -403,6 +421,7 @@
       "prompt": "Quel acteur incarne Jack Dawson dans « Titanic » ?",
       "answers": ["Leonardo DiCaprio", "DiCaprio", "Di Caprio"],
       "lastNameOk": true,
+      "person": true,
       "source": "https://fr.wikipedia.org/wiki/Titanic_%28film%2C_1997%29"
     },
     {
@@ -410,6 +429,7 @@
       "difficulty": 2,
       "prompt": "Quel personnage de « Star Wars » est un Wookiee poilu, copilote de Han Solo ?",
       "answers": ["Chewbacca", "Chewie"],
+      "person": true,
       "source": "https://fr.wikipedia.org/wiki/Chewbacca"
     },
     {
@@ -446,6 +466,7 @@
       "prompt": "Quelle actrice joue Hermione Granger dans les films Harry Potter ?",
       "answers": ["Emma Watson", "Watson"],
       "lastNameOk": true,
+      "person": true,
       "source": "https://fr.wikipedia.org/wiki/Emma_Watson"
     },
     {
@@ -523,6 +544,7 @@
       "difficulty": 2,
       "prompt": "Quel astronaute jouet est le rival puis l'ami de Woody ?",
       "answers": ["Buzz l'Éclair", "Buzz l'Eclair", "Buzz", "Buzz Lightyear"],
+      "person": true,
       "source": "https://fr.wikipedia.org/wiki/Buzz_l%27%C3%89clair"
     },
     {
@@ -623,6 +645,7 @@
       "answers": ["Christian Clavier", "Clavier"],
       "reject": ["Jean Reno"],
       "lastNameOk": true,
+      "person": true,
       "source": "https://fr.wikipedia.org/wiki/Christian_Clavier"
     },
     {
@@ -638,6 +661,7 @@
       "prompt": "Quel humoriste français joue dans « Rien à déclarer » et réalise « Bienvenue chez les Ch'tis » ?",
       "answers": ["Dany Boon", "Boon"],
       "lastNameOk": true,
+      "person": true,
       "source": "https://fr.wikipedia.org/wiki/Dany_Boon"
     },
     {
@@ -645,6 +669,7 @@
       "difficulty": 2,
       "prompt": "Quel acteur français a joué dans « Le Gendarme de Saint-Tropez » ?",
       "answers": ["Louis de Funès", "Louis de Funes", "De Funès", "De Funes"],
+      "person": true,
       "source": "https://fr.wikipedia.org/wiki/Le_Gendarme_de_Saint-Tropez"
     },
     {
@@ -653,6 +678,7 @@
       "prompt": "Quelle actrice française a reçu l'Oscar en 2008 pour son rôle d'Édith Piaf ?",
       "answers": ["Marion Cotillard", "Cotillard"],
       "lastNameOk": true,
+      "person": true,
       "source": "https://fr.wikipedia.org/wiki/Marion_Cotillard"
     },
     {
@@ -717,6 +743,7 @@
       "prompt": "Quel acteur incarne Indiana Jones ?",
       "answers": ["Harrison Ford", "Ford"],
       "lastNameOk": true,
+      "person": true,
       "source": "https://fr.wikipedia.org/wiki/Harrison_Ford"
     },
     {
@@ -725,6 +752,7 @@
       "prompt": "Quel acteur autrichien a joué « Terminator » ?",
       "answers": ["Arnold Schwarzenegger", "Schwarzenegger"],
       "lastNameOk": true,
+      "person": true,
       "source": "https://fr.wikipedia.org/wiki/Arnold_Schwarzenegger"
     },
     {
@@ -740,6 +768,7 @@
       "prompt": "Quel acteur joue Neo dans « Matrix » ?",
       "answers": ["Keanu Reeves", "Reeves"],
       "lastNameOk": true,
+      "person": true,
       "source": "https://fr.wikipedia.org/wiki/Keanu_Reeves"
     },
     {
@@ -748,6 +777,7 @@
       "prompt": "Quelle actrice joue Katniss Everdeen dans « Hunger Games » ?",
       "answers": ["Jennifer Lawrence", "Lawrence"],
       "lastNameOk": true,
+      "person": true,
       "source": "https://fr.wikipedia.org/wiki/Jennifer_Lawrence"
     },
     {
@@ -756,6 +786,7 @@
       "prompt": "Quelle actrice incarne Wonder Woman au cinéma depuis 2017 ?",
       "answers": ["Gal Gadot", "Gadot"],
       "lastNameOk": true,
+      "person": true,
       "source": "https://fr.wikipedia.org/wiki/Gal_Gadot"
     },
     {
@@ -764,6 +795,7 @@
       "prompt": "Quel acteur incarne Wolverine dans les X-Men ?",
       "answers": ["Hugh Jackman", "Jackman"],
       "lastNameOk": true,
+      "person": true,
       "source": "https://fr.wikipedia.org/wiki/Hugh_Jackman"
     },
     {
@@ -773,6 +805,7 @@
       "answers": ["Heath Ledger", "Ledger"],
       "reject": ["Joaquin Phoenix"],
       "lastNameOk": true,
+      "person": true,
       "source": "https://fr.wikipedia.org/wiki/Heath_Ledger"
     },
     {
@@ -782,6 +815,7 @@
       "answers": ["Chris Evans", "Evans"],
       "reject": ["Chris Hemsworth"],
       "lastNameOk": true,
+      "person": true,
       "source": "https://fr.wikipedia.org/wiki/Chris_Evans"
     },
     {
@@ -791,6 +825,7 @@
       "answers": ["Chris Hemsworth", "Hemsworth"],
       "reject": ["Chris Evans"],
       "lastNameOk": true,
+      "person": true,
       "source": "https://fr.wikipedia.org/wiki/Chris_Hemsworth"
     },
     {
@@ -799,6 +834,7 @@
       "prompt": "Quel acteur incarne Harry Potter au cinéma ?",
       "answers": ["Daniel Radcliffe", "Radcliffe"],
       "lastNameOk": true,
+      "person": true,
       "source": "https://fr.wikipedia.org/wiki/Daniel_Radcliffe"
     },
     {
@@ -807,6 +843,7 @@
       "prompt": "Quel acteur britannique incarne Mr. Bean ?",
       "answers": ["Rowan Atkinson", "Atkinson"],
       "lastNameOk": true,
+      "person": true,
       "source": "https://fr.wikipedia.org/wiki/Rowan_Atkinson"
     },
     {
@@ -815,6 +852,7 @@
       "prompt": "Quel acteur a joué Jack Torrance dans « Shining » ?",
       "answers": ["Jack Nicholson", "Nicholson"],
       "lastNameOk": true,
+      "person": true,
       "source": "https://fr.wikipedia.org/wiki/Shining_%28film%29"
     },
     {
@@ -823,6 +861,7 @@
       "prompt": "Quel acteur incarne Rocky Balboa ?",
       "answers": ["Sylvester Stallone", "Stallone"],
       "lastNameOk": true,
+      "person": true,
       "source": "https://fr.wikipedia.org/wiki/Sylvester_Stallone"
     },
     {
@@ -831,6 +870,7 @@
       "prompt": "Quelle actrice joue Ripley dans « Alien » ?",
       "answers": ["Sigourney Weaver", "Weaver"],
       "lastNameOk": true,
+      "person": true,
       "source": "https://fr.wikipedia.org/wiki/Sigourney_Weaver"
     },
     {
@@ -839,6 +879,7 @@
       "prompt": "Quel acteur français joue dans « Le Professionnel » et « À bout de souffle » ?",
       "answers": ["Jean-Paul Belmondo", "Belmondo"],
       "lastNameOk": true,
+      "person": true,
       "source": "https://fr.wikipedia.org/wiki/Jean-Paul_Belmondo"
     },
     {
@@ -847,6 +888,7 @@
       "prompt": "Quel acteur français a joué le samouraï dans le film de Melville en 1967 ?",
       "answers": ["Alain Delon", "Delon"],
       "lastNameOk": true,
+      "person": true,
       "source": "https://fr.wikipedia.org/wiki/Le_Samoura%C3%AF"
     },
     {
@@ -855,6 +897,7 @@
       "prompt": "Quelle actrice française est l'héroïne de « Et Dieu… créa la femme » ?",
       "answers": ["Brigitte Bardot", "Bardot", "BB"],
       "lastNameOk": true,
+      "person": true,
       "source": "https://fr.wikipedia.org/wiki/Et_Dieu%E2%80%A6_cr%C3%A9a_la_femme"
     },
     {

@@ -7,6 +7,7 @@
       "prompt": "Quel orfèvre allemand a mis au point l'imprimerie à caractères mobiles vers 1450 ?",
       "answers": ["Johannes Gutenberg", "Gutenberg"],
       "lastNameOk": true,
+      "person": true,
       "source": "https://fr.wikipedia.org/wiki/Johannes_Gutenberg"
     },
     {
@@ -36,6 +37,7 @@
       "prompt": "Quel Français aveugle a inventé une écriture en relief pour les non-voyants ?",
       "answers": ["Louis Braille", "Braille"],
       "lastNameOk": true,
+      "person": true,
       "source": "https://fr.wikipedia.org/wiki/Louis_Braille"
     },
     {
@@ -45,6 +47,7 @@
       "answers": ["Thomas Edison", "Edison"],
       "reject": ["Tesla"],
       "lastNameOk": true,
+      "person": true,
       "source": "https://fr.wikipedia.org/wiki/Thomas_Edison"
     },
     {
@@ -52,6 +55,7 @@
       "difficulty": 2,
       "prompt": "Quel inventeur est crédité du premier brevet du téléphone, en 1876 ?",
       "answers": ["Graham Bell", "Alexander Graham Bell", "Bell"],
+      "person": true,
       "source": "https://fr.wikipedia.org/wiki/Alexander_Graham_Bell"
     },
     {
@@ -60,6 +64,7 @@
       "prompt": "Quel chimiste suédois, inventeur de la dynamite, a créé des prix célèbres ?",
       "answers": ["Alfred Nobel", "Nobel"],
       "lastNameOk": true,
+      "person": true,
       "source": "https://fr.wikipedia.org/wiki/Alfred_Nobel"
     },
     {
@@ -68,6 +73,7 @@
       "prompt": "Quel ingénieur écossais a donné son nom à l'unité de puissance ?",
       "answers": ["James Watt", "Watt"],
       "lastNameOk": true,
+      "person": true,
       "source": "https://fr.wikipedia.org/wiki/James_Watt"
     },
     {
@@ -76,6 +82,7 @@
       "prompt": "Quel physicien italien a inventé la pile électrique en 1800 ?",
       "answers": ["Alessandro Volta", "Volta"],
       "lastNameOk": true,
+      "person": true,
       "source": "https://fr.wikipedia.org/wiki/Alessandro_Volta"
     },
     {
@@ -84,6 +91,7 @@
       "prompt": "Quel inventeur italien est connu pour la transmission de signaux par radio à la fin du XIXe siècle ?",
       "answers": ["Guglielmo Marconi", "Marconi"],
       "lastNameOk": true,
+      "person": true,
       "source": "https://fr.wikipedia.org/wiki/Guglielmo_Marconi"
     },
     {
@@ -93,6 +101,7 @@
       "answers": ["Nicéphore Niépce", "Niépce", "Niepce", "Nicephore Niepce"],
       "reject": ["Daguerre"],
       "lastNameOk": true,
+      "person": true,
       "source": "https://fr.wikipedia.org/wiki/Nic%C3%A9phore_Ni%C3%A9pce"
     },
     {
@@ -101,6 +110,7 @@
       "prompt": "Quel ingénieur serbo-américain a donné son nom à une marque de voitures électriques ?",
       "answers": ["Nikola Tesla", "Tesla"],
       "lastNameOk": true,
+      "person": true,
       "source": "https://fr.wikipedia.org/wiki/Nikola_Tesla"
     },
     {
@@ -108,6 +118,7 @@
       "difficulty": 2,
       "prompt": "Quel savant grec aurait crié « Eurêka » dans son bain ?",
       "answers": ["Archimède", "Archimede"],
+      "person": true,
       "source": "https://fr.wikipedia.org/wiki/Archim%C3%A8de"
     },
     {
@@ -123,6 +134,7 @@
       "prompt": "Quel Français a inventé une machine à calculer, la Pascaline, en 1642 ?",
       "answers": ["Blaise Pascal", "Pascal"],
       "lastNameOk": true,
+      "person": true,
       "source": "https://fr.wikipedia.org/wiki/Pascaline"
     },
     {
@@ -131,6 +143,7 @@
       "prompt": "Quel chercheur britannique a inventé le World Wide Web au CERN en 1989 ?",
       "answers": ["Tim Berners-Lee", "Berners-Lee", "Berners Lee"],
       "lastNameOk": true,
+      "person": true,
       "source": "https://fr.wikipedia.org/wiki/Tim_Berners-Lee"
     },
     {
@@ -146,6 +159,7 @@
       "prompt": "Quel entrepreneur a fondé Microsoft avec Paul Allen ?",
       "answers": ["Bill Gates", "Gates"],
       "lastNameOk": true,
+      "person": true,
       "source": "https://fr.wikipedia.org/wiki/Microsoft"
     },
     {
@@ -213,6 +227,7 @@
       "prompt": "Quel ingénieur allemand a donné son nom au moteur qu'il a inventé à la fin du XIXe siècle ?",
       "answers": ["Rudolf Diesel", "Diesel"],
       "lastNameOk": true,
+      "person": true,
       "source": "https://fr.wikipedia.org/wiki/Rudolf_Diesel"
     },
     {
@@ -221,6 +236,7 @@
       "prompt": "Quel Français a inventé le stéthoscope en 1816 ?",
       "answers": ["René Laennec", "Laennec", "Laënnec", "Rene Laennec"],
       "lastNameOk": true,
+      "person": true,
       "source": "https://fr.wikipedia.org/wiki/Ren%C3%A9-Th%C3%A9ophile-Hyacinthe_Laennec"
     },
     {
@@ -229,6 +245,7 @@
       "prompt": "Quel officier de marine français a co-inventé le scaphandre autonome en 1943 ?",
       "answers": ["Jacques-Yves Cousteau", "Cousteau", "Commandant Cousteau"],
       "lastNameOk": true,
+      "person": true,
       "source": "https://fr.wikipedia.org/wiki/Jacques-Yves_Cousteau"
     },
     {
@@ -282,6 +299,7 @@
       "prompt": "Quel mathématicien britannique a imaginé un test pour savoir si une machine pense ?",
       "answers": ["Alan Turing", "Turing"],
       "lastNameOk": true,
+      "person": true,
       "source": "https://fr.wikipedia.org/wiki/Alan_Turing"
     },
     {
@@ -369,6 +387,7 @@
       "answers": ["Daniel Gabriel Fahrenheit", "Fahrenheit"],
       "reject": ["Celsius"],
       "lastNameOk": true,
+      "person": true,
       "source": "https://fr.wikipedia.org/wiki/Daniel_Gabriel_Fahrenheit"
     },
     {
@@ -377,6 +396,7 @@
       "prompt": "Quel Français a inventé un métier à tisser programmable avec des cartes perforées ?",
       "answers": ["Joseph-Marie Jacquard", "Jacquard"],
       "lastNameOk": true,
+      "person": true,
       "source": "https://fr.wikipedia.org/wiki/M%C3%A9tier_Jacquard"
     },
     {
@@ -385,6 +405,7 @@
       "prompt": "Quel ingénieur français a construit le premier véhicule automobile, le fardier, en 1769 ?",
       "answers": ["Nicolas-Joseph Cugnot", "Cugnot", "Nicolas Cugnot"],
       "lastNameOk": true,
+      "person": true,
       "source": "https://fr.wikipedia.org/wiki/Fardier_de_Cugnot"
     },
     {

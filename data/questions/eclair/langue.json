@@ -79,6 +79,7 @@
       "prompt": "Quel écrivain a écrit un roman entier sans la lettre E, « La Disparition » ?",
       "answers": ["Georges Perec", "Perec"],
       "lastNameOk": true,
+      "person": true,
       "source": "https://fr.wikipedia.org/wiki/La_Disparition_%28roman%29"
     },
     {

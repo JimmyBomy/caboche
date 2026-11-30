@@ -123,6 +123,7 @@
       "difficulty": 2,
       "prompt": "Quel sorcier veut attraper les Schtroumpfs avec son chat Azraël ?",
       "answers": ["Gargamel"],
+      "person": true,
       "source": "https://fr.wikipedia.org/wiki/Gargamel"
     },
     {
@@ -130,6 +131,7 @@
       "difficulty": 2,
       "prompt": "Quel dessinateur belge a créé les Schtroumpfs ?",
       "answers": ["Peyo"],
+      "person": true,
       "source": "https://fr.wikipedia.org/wiki/Peyo"
     },
     {
@@ -158,6 +160,7 @@
       "difficulty": 3,
       "prompt": "Quel dessinateur suisse a créé Titeuf ?",
       "answers": ["Zep"],
+      "person": true,
       "source": "https://fr.wikipedia.org/wiki/Zep_%28auteur%29"
     },
     {
@@ -222,6 +225,7 @@
       "prompt": "Quel mangaka a créé Dragon Ball ?",
       "answers": ["Akira Toriyama", "Toriyama"],
       "lastNameOk": true,
+      "person": true,
       "source": "https://fr.wikipedia.org/wiki/Akira_Toriyama"
     },
     {
@@ -416,6 +420,7 @@
       "difficulty": 2,
       "prompt": "Quel personnage de Marvel est un milliardaire en armure, Tony Stark ?",
       "answers": ["Iron Man"],
+      "person": true,
       "source": "https://fr.wikipedia.org/wiki/Iron_Man"
     },
     {
@@ -438,6 +443,7 @@
       "difficulty": 2,
       "prompt": "Quel personnage de Goscinny et Sempé est un écolier avec sa bande de copains ?",
       "answers": ["Le Petit Nicolas", "Petit Nicolas", "Nicolas"],
+      "person": true,
       "source": "https://fr.wikipedia.org/wiki/Le_Petit_Nicolas"
     }
   ]

@@ -64,6 +64,7 @@
       "prompt": "Quel ingénieur a donné son nom à la tour de fer construite pour l'Exposition universelle de 1889 ?",
       "answers": ["Gustave Eiffel", "Eiffel"],
       "lastNameOk": true,
+      "person": true,
       "source": "https://fr.wikipedia.org/wiki/Gustave_Eiffel"
     },
     {
@@ -239,6 +240,7 @@
       "difficulty": 2,
       "prompt": "Quel roi de Bavière a fait construire le château de Neuschwanstein ?",
       "answers": ["Louis II", "Louis II de Bavière", "Ludwig II"],
+      "person": true,
       "source": "https://fr.wikipedia.org/wiki/Ch%C3%A2teau_de_Neuschwanstein"
     },
     {
@@ -430,6 +432,7 @@
       "prompt": "Quel architecte a conçu la Casa Batlló et le parc Güell à Barcelone ?",
       "answers": ["Antoni Gaudí", "Gaudí", "Gaudi", "Antoni Gaudi"],
       "lastNameOk": true,
+      "person": true,
       "source": "https://fr.wikipedia.org/wiki/Antoni_Gaud%C3%AD"
     },
     {
@@ -438,6 +441,7 @@
       "prompt": "Quel architecte canado-américain a conçu le musée Guggenheim de Bilbao ?",
       "answers": ["Frank Gehry", "Gehry"],
       "lastNameOk": true,
+      "person": true,
       "source": "https://fr.wikipedia.org/wiki/Mus%C3%A9e_Guggenheim_de_Bilbao"
     },
     {
@@ -445,6 +449,7 @@
       "difficulty": 3,
       "prompt": "Quel architecte d'origine suisse a construit la chapelle de Ronchamp et la Cité radieuse ?",
       "answers": ["Le Corbusier", "Corbusier"],
+      "person": true,
       "source": "https://fr.wikipedia.org/wiki/Le_Corbusier"
     },
     {

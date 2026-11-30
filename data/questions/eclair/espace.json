@@ -181,6 +181,7 @@
       "prompt": "Quelle est la première femme à être allée dans l'espace, en 1963 ?",
       "answers": ["Valentina Terechkova", "Terechkova", "Tereshkova"],
       "lastNameOk": true,
+      "person": true,
       "source": "https://fr.wikipedia.org/wiki/Valentina_Terechkova"
     },
     {
@@ -189,6 +190,7 @@
       "prompt": "Quel astronaute français a vécu deux missions à bord de la Station spatiale internationale, en 2016 et 2021 ?",
       "answers": ["Thomas Pesquet", "Pesquet"],
       "lastNameOk": true,
+      "person": true,
       "source": "https://fr.wikipedia.org/wiki/Thomas_Pesquet"
     },
     {
@@ -331,6 +333,7 @@
       "prompt": "Quel astronome polonais a placé le Soleil au centre de l'Univers au XVIe siècle ?",
       "answers": ["Nicolas Copernic", "Copernic"],
       "lastNameOk": true,
+      "person": true,
       "source": "https://fr.wikipedia.org/wiki/Nicolas_Copernic"
     },
     {

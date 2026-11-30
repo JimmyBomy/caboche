@@ -6,6 +6,7 @@
       "difficulty": 2,
       "prompt": "Quelle créatrice française a popularisé la petite robe noire dans les années 1920 ?",
       "answers": ["Coco Chanel", "Chanel", "Gabrielle Chanel"],
+      "person": true,
       "source": "https://fr.wikipedia.org/wiki/Petite_robe_noire"
     },
     {
@@ -14,6 +15,7 @@
       "prompt": "Quel couturier français a lancé le « New Look » en 1947 ?",
       "answers": ["Christian Dior", "Dior"],
       "lastNameOk": true,
+      "person": true,
       "source": "https://fr.wikipedia.org/wiki/New_Look_%28mode%29"
     },
     {
@@ -21,6 +23,7 @@
       "difficulty": 2,
       "prompt": "Quel couturier français a créé le smoking pour femme en 1966 ?",
       "answers": ["Yves Saint Laurent", "Saint Laurent", "YSL"],
+      "person": true,
       "source": "https://fr.wikipedia.org/wiki/Le_Smoking"
     },
     {
@@ -29,6 +32,7 @@
       "prompt": "Quel couturier allemand à queue de cheval blanche a dirigé Chanel de 1983 à 2019 ?",
       "answers": ["Karl Lagerfeld", "Lagerfeld"],
       "lastNameOk": true,
+      "person": true,
       "source": "https://fr.wikipedia.org/wiki/Karl_Lagerfeld"
     },
     {
@@ -37,6 +41,7 @@
       "prompt": "Quel couturier français a habillé Madonna d'un soutien-gorge conique ?",
       "answers": ["Jean Paul Gaultier", "Jean-Paul Gaultier", "Gaultier"],
       "lastNameOk": true,
+      "person": true,
       "source": "https://fr.wikipedia.org/wiki/Jean_Paul_Gaultier"
     },
     {
@@ -45,6 +50,7 @@
       "prompt": "Quelle styliste britannique a contribué à la mode punk avec les Sex Pistols ?",
       "answers": ["Vivienne Westwood", "Westwood"],
       "lastNameOk": true,
+      "person": true,
       "source": "https://fr.wikipedia.org/wiki/Vivienne_Westwood"
     },
     {
@@ -179,6 +185,7 @@
       "prompt": "Quel créateur français est célèbre pour ses semelles rouges ?",
       "answers": ["Christian Louboutin", "Louboutin"],
       "lastNameOk": true,
+      "person": true,
       "source": "https://fr.wikipedia.org/wiki/Christian_Louboutin"
     },
     {
