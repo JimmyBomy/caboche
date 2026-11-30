@@ -36,3 +36,10 @@ Aucun `helmet` : les quatre en têtes de sécurité tiennent en quinze lignes da
 - **Tirage** : thèmes alternés pour varier, questions des 3 dernières parties du salon évitées tant qu'il en reste assez ; si les filtres sont trop stricts, on élargit d'abord aux questions récentes, puis aux autres difficultés.
 - **Banque** : les questions sont écrites dans `scripts/banque/t_*.py` (une ligne par question, source Wikipédia) puis générées en JSON par `python3 scripts/banque/build.py`. Les tests vérifient que chaque réponse est acceptée, que chaque refus est refusé, et qu'aucune question n'est en double.
 - **Horloge** : chaque état porte `now` (heure serveur) ; le client en déduit l'écart et affiche le minuteur d'après `endsAt`. La correction fine par ping viendra avec l'étape 3.
+
+## Images, propositions, design
+
+- **Drapeaux dessinés en SVG** par `scripts/drapeaux/dessiner.py` (motifs du domaine public). Les noms de fichiers sont opaques (empreinte) pour que l'adresse de l'image ne donne pas la réponse ; un test le vérifie.
+- **Photos (monuments, tableaux, animaux)** : `scripts/images/fetch.py` récupère l'image principale de la page Wikipédia, ne garde que les licences libres et enregistre l'auteur et la licence, affichés à la révélation. Wikimedia limite les robots : le script va lentement.
+- **Propositions de questions** : page `/proposer` (5 envois par 10 minutes et par adresse), relecture sur `/admin`. Le mot de passe n'est pas dans le dépôt, seulement son empreinte scrypt (`config.adminHash`, remplaçable par `CABOCHE_ADMIN_HASH`). Une proposition acceptée entre dans la banque tout de suite. Fichier `suggestions.json` dans `CABOCHE_DATA_DIR` (`/var/lib/caboche` en ligne, via `StateDirectory`).
+- **Design « table de jeu »** : Atkinson Hyperlegible (lisibilité) et Bricolage Grotesque, servies par le serveur, licences OFL dans `client/fonts`.

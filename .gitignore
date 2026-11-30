@@ -3,3 +3,4 @@ dist/
 coverage/
 data/reports.jsonl
 *.log
+var/

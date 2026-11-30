@@ -11,6 +11,10 @@ await mkdir(out, { recursive: true });
 
 await cp('client/og.jpg', `${out}/og.jpg`);
 await cp('client/fonts', `${out}/fonts`, { recursive: true });
+await cp('client/img', `${out}/img`, {
+  recursive: true,
+  filter: (src) => !src.endsWith('.json') && !src.endsWith('.src'),
+});
 
 // Les noms de fichiers portent une empreinte du contenu : un navigateur ou Cloudflare
 // qui garde l'ancienne version en cache charge forcément la nouvelle après une mise à jour.
@@ -20,7 +24,12 @@ await mkdir(`${out}/css`, { recursive: true });
 await writeFile(`${out}/css/${cssName}`, css);
 
 const result = await build({
-  entryPoints: ['client/js/main.js', 'client/js/room.js'],
+  entryPoints: [
+    'client/js/main.js',
+    'client/js/room.js',
+    'client/js/proposer.js',
+    'client/js/admin.js',
+  ],
   outdir: `${out}/js`,
   entryNames: '[name]-[hash]',
   bundle: true,
@@ -39,7 +48,7 @@ for (const [file, meta] of Object.entries(result.metafile.outputs)) {
   renamed[`/js/${basename(meta.entryPoint)}`] = `/js/${basename(file)}`;
 }
 
-for (const page of ['index.html', 'room.html']) {
+for (const page of ['index.html', 'room.html', 'proposer.html', 'admin.html']) {
   let html = await readFile(`client/${page}`, 'utf8');
   for (const [from, to] of Object.entries(renamed)) html = html.replaceAll(`"${from}"`, `"${to}"`);
   await writeFile(`${out}/${page}`, html);

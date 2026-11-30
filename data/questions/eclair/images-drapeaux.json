@@ -1,0 +1,556 @@
+{
+  "theme": "geographie",
+  "questions": [
+    {
+      "id": "img-drapeau-japon",
+      "difficulty": 1,
+      "prompt": "De quel pays est ce drapeau ?",
+      "answers": ["Japon"],
+      "reject": ["Bangladesh"],
+      "image": {
+        "file": "d-94578119addc.svg",
+        "alt": "Un drapeau national",
+        "credit": "Dessin Caboche",
+        "license": "domaine public"
+      },
+      "source": "https://fr.wikipedia.org/wiki/Liste_des_drapeaux_nationaux_des_États_souverains"
+    },
+    {
+      "id": "img-drapeau-suisse",
+      "difficulty": 1,
+      "prompt": "De quel pays est ce drapeau ?",
+      "answers": ["Suisse"],
+      "reject": ["Danemark"],
+      "image": {
+        "file": "d-fde85d636293.svg",
+        "alt": "Un drapeau national",
+        "credit": "Dessin Caboche",
+        "license": "domaine public"
+      },
+      "source": "https://fr.wikipedia.org/wiki/Liste_des_drapeaux_nationaux_des_États_souverains"
+    },
+    {
+      "id": "img-drapeau-italie",
+      "difficulty": 1,
+      "prompt": "De quel pays est ce drapeau ?",
+      "answers": ["Italie"],
+      "reject": ["Irlande", "Mexique"],
+      "image": {
+        "file": "d-c7bc6ad51f00.svg",
+        "alt": "Un drapeau national",
+        "credit": "Dessin Caboche",
+        "license": "domaine public"
+      },
+      "source": "https://fr.wikipedia.org/wiki/Liste_des_drapeaux_nationaux_des_États_souverains"
+    },
+    {
+      "id": "img-drapeau-allemagne",
+      "difficulty": 1,
+      "prompt": "De quel pays est ce drapeau ?",
+      "answers": ["Allemagne"],
+      "reject": ["Belgique"],
+      "image": {
+        "file": "d-844e99fcda61.svg",
+        "alt": "Un drapeau national",
+        "credit": "Dessin Caboche",
+        "license": "domaine public"
+      },
+      "source": "https://fr.wikipedia.org/wiki/Liste_des_drapeaux_nationaux_des_États_souverains"
+    },
+    {
+      "id": "img-drapeau-royaume-uni",
+      "difficulty": 1,
+      "prompt": "De quel pays est ce drapeau ?",
+      "answers": ["Royaume-Uni", "Royaume Uni", "Grande-Bretagne", "Angleterre", "UK"],
+      "image": {
+        "file": "d-390a2030461d.svg",
+        "alt": "Un drapeau national",
+        "credit": "Dessin Caboche",
+        "license": "domaine public"
+      },
+      "source": "https://fr.wikipedia.org/wiki/Liste_des_drapeaux_nationaux_des_États_souverains"
+    },
+    {
+      "id": "img-drapeau-belgique",
+      "difficulty": 2,
+      "prompt": "De quel pays est ce drapeau ?",
+      "answers": ["Belgique"],
+      "reject": ["Allemagne"],
+      "image": {
+        "file": "d-56a771f00997.svg",
+        "alt": "Un drapeau national",
+        "credit": "Dessin Caboche",
+        "license": "domaine public"
+      },
+      "source": "https://fr.wikipedia.org/wiki/Liste_des_drapeaux_nationaux_des_États_souverains"
+    },
+    {
+      "id": "img-drapeau-irlande",
+      "difficulty": 2,
+      "prompt": "De quel pays est ce drapeau ?",
+      "answers": ["Irlande"],
+      "reject": ["Côte d'Ivoire", "Italie"],
+      "image": {
+        "file": "d-55f659cbede2.svg",
+        "alt": "Un drapeau national",
+        "credit": "Dessin Caboche",
+        "license": "domaine public"
+      },
+      "source": "https://fr.wikipedia.org/wiki/Liste_des_drapeaux_nationaux_des_États_souverains"
+    },
+    {
+      "id": "img-drapeau-cote-ivoire",
+      "difficulty": 3,
+      "prompt": "De quel pays est ce drapeau ?",
+      "answers": ["Côte d'Ivoire", "Cote dIvoire", "Cote d Ivoire"],
+      "reject": ["Irlande"],
+      "image": {
+        "file": "d-3d3d9878cbdf.svg",
+        "alt": "Un drapeau national",
+        "credit": "Dessin Caboche",
+        "license": "domaine public"
+      },
+      "source": "https://fr.wikipedia.org/wiki/Liste_des_drapeaux_nationaux_des_États_souverains"
+    },
+    {
+      "id": "img-drapeau-pays-bas",
+      "difficulty": 2,
+      "prompt": "De quel pays est ce drapeau ?",
+      "answers": ["Pays-Bas", "Pays Bas", "Hollande"],
+      "reject": ["Luxembourg", "France"],
+      "image": {
+        "file": "d-677bed5764b3.svg",
+        "alt": "Un drapeau national",
+        "credit": "Dessin Caboche",
+        "license": "domaine public"
+      },
+      "source": "https://fr.wikipedia.org/wiki/Liste_des_drapeaux_nationaux_des_États_souverains"
+    },
+    {
+      "id": "img-drapeau-russie",
+      "difficulty": 2,
+      "prompt": "De quel pays est ce drapeau ?",
+      "answers": ["Russie"],
+      "reject": ["Slovaquie", "Slovénie"],
+      "image": {
+        "file": "d-a6e3287183d5.svg",
+        "alt": "Un drapeau national",
+        "credit": "Dessin Caboche",
+        "license": "domaine public"
+      },
+      "source": "https://fr.wikipedia.org/wiki/Liste_des_drapeaux_nationaux_des_États_souverains"
+    },
+    {
+      "id": "img-drapeau-autriche",
+      "difficulty": 2,
+      "prompt": "De quel pays est ce drapeau ?",
+      "answers": ["Autriche"],
+      "reject": ["Lettonie"],
+      "image": {
+        "file": "d-ca37ee104bd8.svg",
+        "alt": "Un drapeau national",
+        "credit": "Dessin Caboche",
+        "license": "domaine public"
+      },
+      "source": "https://fr.wikipedia.org/wiki/Liste_des_drapeaux_nationaux_des_États_souverains"
+    },
+    {
+      "id": "img-drapeau-hongrie",
+      "difficulty": 3,
+      "prompt": "De quel pays est ce drapeau ?",
+      "answers": ["Hongrie"],
+      "reject": ["Italie"],
+      "image": {
+        "file": "d-8781d7dd1733.svg",
+        "alt": "Un drapeau national",
+        "credit": "Dessin Caboche",
+        "license": "domaine public"
+      },
+      "source": "https://fr.wikipedia.org/wiki/Liste_des_drapeaux_nationaux_des_États_souverains"
+    },
+    {
+      "id": "img-drapeau-bulgarie",
+      "difficulty": 3,
+      "prompt": "De quel pays est ce drapeau ?",
+      "answers": ["Bulgarie"],
+      "reject": ["Hongrie"],
+      "image": {
+        "file": "d-ffd6b2f9633f.svg",
+        "alt": "Un drapeau national",
+        "credit": "Dessin Caboche",
+        "license": "domaine public"
+      },
+      "source": "https://fr.wikipedia.org/wiki/Liste_des_drapeaux_nationaux_des_États_souverains"
+    },
+    {
+      "id": "img-drapeau-estonie",
+      "difficulty": 3,
+      "prompt": "De quel pays est ce drapeau ?",
+      "answers": ["Estonie"],
+      "image": {
+        "file": "d-0a7280dce160.svg",
+        "alt": "Un drapeau national",
+        "credit": "Dessin Caboche",
+        "license": "domaine public"
+      },
+      "source": "https://fr.wikipedia.org/wiki/Liste_des_drapeaux_nationaux_des_États_souverains"
+    },
+    {
+      "id": "img-drapeau-lituanie",
+      "difficulty": 3,
+      "prompt": "De quel pays est ce drapeau ?",
+      "answers": ["Lituanie"],
+      "reject": ["Bolivie"],
+      "image": {
+        "file": "d-c22b15535195.svg",
+        "alt": "Un drapeau national",
+        "credit": "Dessin Caboche",
+        "license": "domaine public"
+      },
+      "source": "https://fr.wikipedia.org/wiki/Liste_des_drapeaux_nationaux_des_États_souverains"
+    },
+    {
+      "id": "img-drapeau-ukraine",
+      "difficulty": 1,
+      "prompt": "De quel pays est ce drapeau ?",
+      "answers": ["Ukraine"],
+      "reject": ["Suède"],
+      "image": {
+        "file": "d-87d822f3b4d3.svg",
+        "alt": "Un drapeau national",
+        "credit": "Dessin Caboche",
+        "license": "domaine public"
+      },
+      "source": "https://fr.wikipedia.org/wiki/Liste_des_drapeaux_nationaux_des_États_souverains"
+    },
+    {
+      "id": "img-drapeau-pologne",
+      "difficulty": 2,
+      "prompt": "De quel pays est ce drapeau ?",
+      "answers": ["Pologne"],
+      "reject": ["Indonésie", "Monaco"],
+      "image": {
+        "file": "d-d3bfdf6a354e.svg",
+        "alt": "Un drapeau national",
+        "credit": "Dessin Caboche",
+        "license": "domaine public"
+      },
+      "source": "https://fr.wikipedia.org/wiki/Liste_des_drapeaux_nationaux_des_États_souverains"
+    },
+    {
+      "id": "img-drapeau-colombie",
+      "difficulty": 2,
+      "prompt": "De quel pays est ce drapeau ?",
+      "answers": ["Colombie"],
+      "reject": ["Équateur", "Venezuela"],
+      "image": {
+        "file": "d-bcac27ddca7c.svg",
+        "alt": "Un drapeau national",
+        "credit": "Dessin Caboche",
+        "license": "domaine public"
+      },
+      "source": "https://fr.wikipedia.org/wiki/Liste_des_drapeaux_nationaux_des_États_souverains"
+    },
+    {
+      "id": "img-drapeau-armenie",
+      "difficulty": 3,
+      "prompt": "De quel pays est ce drapeau ?",
+      "answers": ["Arménie", "Armenie"],
+      "image": {
+        "file": "d-869fe94c9d64.svg",
+        "alt": "Un drapeau national",
+        "credit": "Dessin Caboche",
+        "license": "domaine public"
+      },
+      "source": "https://fr.wikipedia.org/wiki/Liste_des_drapeaux_nationaux_des_États_souverains"
+    },
+    {
+      "id": "img-drapeau-gabon",
+      "difficulty": 3,
+      "prompt": "De quel pays est ce drapeau ?",
+      "answers": ["Gabon"],
+      "image": {
+        "file": "d-d76a508033e2.svg",
+        "alt": "Un drapeau national",
+        "credit": "Dessin Caboche",
+        "license": "domaine public"
+      },
+      "source": "https://fr.wikipedia.org/wiki/Liste_des_drapeaux_nationaux_des_États_souverains"
+    },
+    {
+      "id": "img-drapeau-nigeria",
+      "difficulty": 2,
+      "prompt": "De quel pays est ce drapeau ?",
+      "answers": ["Nigeria", "Nigéria"],
+      "reject": ["Niger"],
+      "image": {
+        "file": "d-555490398523.svg",
+        "alt": "Un drapeau national",
+        "credit": "Dessin Caboche",
+        "license": "domaine public"
+      },
+      "source": "https://fr.wikipedia.org/wiki/Liste_des_drapeaux_nationaux_des_États_souverains"
+    },
+    {
+      "id": "img-drapeau-mali",
+      "difficulty": 3,
+      "prompt": "De quel pays est ce drapeau ?",
+      "answers": ["Mali"],
+      "reject": ["Guinée", "Sénégal"],
+      "image": {
+        "file": "d-c5dd4fc44f10.svg",
+        "alt": "Un drapeau national",
+        "credit": "Dessin Caboche",
+        "license": "domaine public"
+      },
+      "source": "https://fr.wikipedia.org/wiki/Liste_des_drapeaux_nationaux_des_États_souverains"
+    },
+    {
+      "id": "img-drapeau-guinee",
+      "difficulty": 3,
+      "prompt": "De quel pays est ce drapeau ?",
+      "answers": ["Guinée", "Guinee"],
+      "reject": ["Mali"],
+      "image": {
+        "file": "d-6d53ff93e771.svg",
+        "alt": "Un drapeau national",
+        "credit": "Dessin Caboche",
+        "license": "domaine public"
+      },
+      "source": "https://fr.wikipedia.org/wiki/Liste_des_drapeaux_nationaux_des_États_souverains"
+    },
+    {
+      "id": "img-drapeau-yemen",
+      "difficulty": 3,
+      "prompt": "De quel pays est ce drapeau ?",
+      "answers": ["Yémen", "Yemen"],
+      "reject": ["Égypte", "Irak", "Syrie"],
+      "image": {
+        "file": "d-b31dfe8a6293.svg",
+        "alt": "Un drapeau national",
+        "credit": "Dessin Caboche",
+        "license": "domaine public"
+      },
+      "source": "https://fr.wikipedia.org/wiki/Liste_des_drapeaux_nationaux_des_États_souverains"
+    },
+    {
+      "id": "img-drapeau-maurice",
+      "difficulty": 3,
+      "prompt": "De quel pays est ce drapeau ?",
+      "answers": ["Maurice", "Île Maurice", "Ile Maurice"],
+      "image": {
+        "file": "d-249f022e00e5.svg",
+        "alt": "Un drapeau national",
+        "credit": "Dessin Caboche",
+        "license": "domaine public"
+      },
+      "source": "https://fr.wikipedia.org/wiki/Liste_des_drapeaux_nationaux_des_États_souverains"
+    },
+    {
+      "id": "img-drapeau-thailande",
+      "difficulty": 2,
+      "prompt": "De quel pays est ce drapeau ?",
+      "answers": ["Thaïlande", "Thailande"],
+      "reject": ["Costa Rica"],
+      "image": {
+        "file": "d-e3cb36aeab84.svg",
+        "alt": "Un drapeau national",
+        "credit": "Dessin Caboche",
+        "license": "domaine public"
+      },
+      "source": "https://fr.wikipedia.org/wiki/Liste_des_drapeaux_nationaux_des_États_souverains"
+    },
+    {
+      "id": "img-drapeau-laos",
+      "difficulty": 3,
+      "prompt": "De quel pays est ce drapeau ?",
+      "answers": ["Laos"],
+      "image": {
+        "file": "d-668a52fa995d.svg",
+        "alt": "Un drapeau national",
+        "credit": "Dessin Caboche",
+        "license": "domaine public"
+      },
+      "source": "https://fr.wikipedia.org/wiki/Liste_des_drapeaux_nationaux_des_États_souverains"
+    },
+    {
+      "id": "img-drapeau-bangladesh",
+      "difficulty": 2,
+      "prompt": "De quel pays est ce drapeau ?",
+      "answers": ["Bangladesh"],
+      "reject": ["Japon"],
+      "image": {
+        "file": "d-0a1dde6bc4f3.svg",
+        "alt": "Un drapeau national",
+        "credit": "Dessin Caboche",
+        "license": "domaine public"
+      },
+      "source": "https://fr.wikipedia.org/wiki/Liste_des_drapeaux_nationaux_des_États_souverains"
+    },
+    {
+      "id": "img-drapeau-danemark",
+      "difficulty": 2,
+      "prompt": "De quel pays est ce drapeau ?",
+      "answers": ["Danemark"],
+      "reject": ["Suisse", "Norvège"],
+      "image": {
+        "file": "d-5bdbb4c088a0.svg",
+        "alt": "Un drapeau national",
+        "credit": "Dessin Caboche",
+        "license": "domaine public"
+      },
+      "source": "https://fr.wikipedia.org/wiki/Liste_des_drapeaux_nationaux_des_États_souverains"
+    },
+    {
+      "id": "img-drapeau-suede",
+      "difficulty": 1,
+      "prompt": "De quel pays est ce drapeau ?",
+      "answers": ["Suède", "Suede"],
+      "reject": ["Ukraine"],
+      "image": {
+        "file": "d-59255860a6b7.svg",
+        "alt": "Un drapeau national",
+        "credit": "Dessin Caboche",
+        "license": "domaine public"
+      },
+      "source": "https://fr.wikipedia.org/wiki/Liste_des_drapeaux_nationaux_des_États_souverains"
+    },
+    {
+      "id": "img-drapeau-finlande",
+      "difficulty": 2,
+      "prompt": "De quel pays est ce drapeau ?",
+      "answers": ["Finlande"],
+      "reject": ["Grèce"],
+      "image": {
+        "file": "d-ed84c9e02b82.svg",
+        "alt": "Un drapeau national",
+        "credit": "Dessin Caboche",
+        "license": "domaine public"
+      },
+      "source": "https://fr.wikipedia.org/wiki/Liste_des_drapeaux_nationaux_des_États_souverains"
+    },
+    {
+      "id": "img-drapeau-norvege",
+      "difficulty": 2,
+      "prompt": "De quel pays est ce drapeau ?",
+      "answers": ["Norvège", "Norvege"],
+      "reject": ["Islande", "Danemark"],
+      "image": {
+        "file": "d-1a87d408d161.svg",
+        "alt": "Un drapeau national",
+        "credit": "Dessin Caboche",
+        "license": "domaine public"
+      },
+      "source": "https://fr.wikipedia.org/wiki/Liste_des_drapeaux_nationaux_des_États_souverains"
+    },
+    {
+      "id": "img-drapeau-islande",
+      "difficulty": 3,
+      "prompt": "De quel pays est ce drapeau ?",
+      "answers": ["Islande"],
+      "reject": ["Norvège"],
+      "image": {
+        "file": "d-5c288bdf46cc.svg",
+        "alt": "Un drapeau national",
+        "credit": "Dessin Caboche",
+        "license": "domaine public"
+      },
+      "source": "https://fr.wikipedia.org/wiki/Liste_des_drapeaux_nationaux_des_États_souverains"
+    },
+    {
+      "id": "img-drapeau-grece",
+      "difficulty": 2,
+      "prompt": "De quel pays est ce drapeau ?",
+      "answers": ["Grèce", "Grece"],
+      "reject": ["Finlande", "Uruguay"],
+      "image": {
+        "file": "d-75cd6dc4ee7a.svg",
+        "alt": "Un drapeau national",
+        "credit": "Dessin Caboche",
+        "license": "domaine public"
+      },
+      "source": "https://fr.wikipedia.org/wiki/Liste_des_drapeaux_nationaux_des_États_souverains"
+    },
+    {
+      "id": "img-drapeau-turquie",
+      "difficulty": 1,
+      "prompt": "De quel pays est ce drapeau ?",
+      "answers": ["Turquie"],
+      "reject": ["Tunisie"],
+      "image": {
+        "file": "d-cefe6b303ea5.svg",
+        "alt": "Un drapeau national",
+        "credit": "Dessin Caboche",
+        "license": "domaine public"
+      },
+      "source": "https://fr.wikipedia.org/wiki/Liste_des_drapeaux_nationaux_des_États_souverains"
+    },
+    {
+      "id": "img-drapeau-jamaique",
+      "difficulty": 2,
+      "prompt": "De quel pays est ce drapeau ?",
+      "answers": ["Jamaïque", "Jamaique"],
+      "image": {
+        "file": "d-ccc8b2ce2431.svg",
+        "alt": "Un drapeau national",
+        "credit": "Dessin Caboche",
+        "license": "domaine public"
+      },
+      "source": "https://fr.wikipedia.org/wiki/Liste_des_drapeaux_nationaux_des_États_souverains"
+    },
+    {
+      "id": "img-drapeau-panama",
+      "difficulty": 3,
+      "prompt": "De quel pays est ce drapeau ?",
+      "answers": ["Panama"],
+      "image": {
+        "file": "d-9eb0c9152af5.svg",
+        "alt": "Un drapeau national",
+        "credit": "Dessin Caboche",
+        "license": "domaine public"
+      },
+      "source": "https://fr.wikipedia.org/wiki/Liste_des_drapeaux_nationaux_des_États_souverains"
+    },
+    {
+      "id": "img-drapeau-chili",
+      "difficulty": 2,
+      "prompt": "De quel pays est ce drapeau ?",
+      "answers": ["Chili"],
+      "reject": ["Texas"],
+      "image": {
+        "file": "d-1c2e976943e9.svg",
+        "alt": "Un drapeau national",
+        "credit": "Dessin Caboche",
+        "license": "domaine public"
+      },
+      "source": "https://fr.wikipedia.org/wiki/Liste_des_drapeaux_nationaux_des_États_souverains"
+    },
+    {
+      "id": "img-drapeau-tchequie",
+      "difficulty": 3,
+      "prompt": "De quel pays est ce drapeau ?",
+      "answers": ["Tchéquie", "Tchequie", "République tchèque", "Republique tcheque"],
+      "reject": ["Philippines", "Slovaquie"],
+      "image": {
+        "file": "d-4cec9457a95e.svg",
+        "alt": "Un drapeau national",
+        "credit": "Dessin Caboche",
+        "license": "domaine public"
+      },
+      "source": "https://fr.wikipedia.org/wiki/Liste_des_drapeaux_nationaux_des_États_souverains"
+    },
+    {
+      "id": "img-drapeau-france",
+      "difficulty": 1,
+      "prompt": "De quel pays est ce drapeau ?",
+      "answers": ["France"],
+      "image": {
+        "file": "d-135746441d92.svg",
+        "alt": "Un drapeau national",
+        "credit": "Dessin Caboche",
+        "license": "domaine public"
+      },
+      "source": "https://fr.wikipedia.org/wiki/Liste_des_drapeaux_nationaux_des_États_souverains"
+    }
+  ]
+}

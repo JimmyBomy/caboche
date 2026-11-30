@@ -33,6 +33,16 @@ export const eclairQuestionSchema = z
     reject: z.array(z.string().min(1)).optional(),
     lastNameOk: z.boolean().optional(),
     fact: z.string().max(240).optional(),
+    /** Image de la question (photo, drapeau, tableau), toujours libre de droits et créditée. */
+    image: z
+      .object({
+        file: z.string().regex(/^[a-z0-9-]+\.(webp|svg)$/),
+        alt: z.string().min(3).max(120),
+        credit: z.string().min(1).max(160),
+        license: z.string().min(2).max(80),
+      })
+      .strict()
+      .optional(),
     source: z.string().url(),
     lang: z.literal('fr'),
   })

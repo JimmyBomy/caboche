@@ -293,7 +293,12 @@ export class Game {
       settings: this.settings,
       question:
         q && (this.phase === 'question' || this.phase === 'reveal')
-          ? { prompt: q.prompt, theme: q.theme, difficulty: q.difficulty }
+          ? {
+              prompt: q.prompt,
+              theme: q.theme,
+              difficulty: q.difficulty,
+              image: q.image ? { url: `/img/q/${q.image.file}`, alt: q.image.alt } : null,
+            }
           : null,
       found: this.phase === 'question' ? this.finds.map((f) => ({ id: f.id, rank: f.rank })) : [],
       reveal:
@@ -301,6 +306,7 @@ export class Game {
           ? {
               answer: q.answers[0] ?? '',
               fact: q.fact ?? null,
+              credit: q.image ? `${q.image.credit}, ${q.image.license}` : null,
               results: this.finds.map((f) => ({ ...f })),
             }
           : null,

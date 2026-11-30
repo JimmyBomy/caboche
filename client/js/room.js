@@ -270,7 +270,16 @@ function renderStage(fresh) {
 
   if (game.phase === 'question') {
     if (fresh) {
-      stage.replaceChildren(el('p', 'question', game.question.prompt));
+      const parts = [];
+      if (game.question.image) {
+        const img = el('img', 'card__img');
+        img.src = game.question.image.url;
+        img.alt = game.question.image.alt;
+        img.decoding = 'async';
+        parts.push(img);
+      }
+      parts.push(el('p', 'question', game.question.prompt));
+      stage.replaceChildren(...parts);
       $('feedback').textContent = '';
       $('feedback').className = 'feedback';
       $('answer').value = '';
@@ -289,6 +298,12 @@ function renderStage(fresh) {
     box.append(el('p', 'reveal__label', t('game.answerWas')));
     box.append(el('p', 'reveal__answer', game.reveal.answer));
     if (game.reveal.fact) box.append(el('p', 'reveal__fact', game.reveal.fact));
+    if (game.question.image) {
+      const img = el('img', 'reveal__img');
+      img.src = game.question.image.url;
+      img.alt = '';
+      box.prepend(img);
+    }
     const results = el('ol', 'reveal__results');
     if (game.reveal.results.length === 0) results.append(el('li', null, t('game.nobody')));
     for (const r of game.reveal.results) {
@@ -299,8 +314,10 @@ function renderStage(fresh) {
       results.append(li);
     }
     box.append(results);
+    if (game.reveal.credit) box.append(el('p', 'reveal__credit', game.reveal.credit));
     stage.replaceChildren(box);
     $('feedback').textContent = '';
+    $('feedback').className = 'feedback';
     return;
   }
 
@@ -343,7 +360,12 @@ function renderStage(fresh) {
         t('stats.themeValue', { name: st.theme.nickname, theme: t(`theme.${st.theme.theme}`) }),
       );
     }
-    stage.replaceChildren(miniPodium(true), stats);
+    const suggest = el('p', 'podium__suggest');
+    const link = el('a', null, 'Proposer une question pour la prochaine partie');
+    link.href = '/proposer';
+    link.target = '_blank';
+    suggest.append(link);
+    stage.replaceChildren(miniPodium(true), stats, suggest);
     $('host-end').hidden = !isHost();
     $('feedback').textContent = isHost() ? '' : t('game.waitHost');
     $('feedback').className = 'feedback';

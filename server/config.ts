@@ -1,4 +1,15 @@
+import { fileURLToPath } from 'node:url';
+
 export const config = {
+  /** Dossier où le serveur peut écrire (propositions de questions). */
+  dataDir: process.env.CABOCHE_DATA_DIR ?? fileURLToPath(new URL('../var/', import.meta.url)),
+  /**
+   * Empreinte scrypt (« sel:empreinte ») du mot de passe de la page /admin.
+   * Le mot de passe lui-même n'est nulle part dans le dépôt.
+   */
+  adminHash:
+    process.env.CABOCHE_ADMIN_HASH ??
+    'e84fd504ad7c6d607273db82a6a1e531:6383e04ba650c253c11174cbe6b4c6611f047304fce74aed46bfe0cade353ff9',
   port: Number(process.env.PORT ?? 3000),
   host: process.env.HOST ?? '0.0.0.0',
   maxPlayers: 16,
