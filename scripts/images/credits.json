@@ -1,0 +1,485 @@
+{
+  "img-mon-001": {
+    "page": "Tour Eiffel",
+    "commons": "Tour_Eiffel_Wikimedia_Commons.jpg",
+    "credit": "Benh LIEU SONG",
+    "license": "Public domain",
+    "source": "https://commons.wikimedia.org/wiki/File:Tour_Eiffel_Wikimedia_Commons.jpg"
+  },
+  "img-mon-002": {
+    "page": "Colisée",
+    "commons": "Colosseo_2020.jpg",
+    "credit": "FeaturedPics",
+    "license": "CC BY-SA 4.0",
+    "source": "https://commons.wikimedia.org/wiki/File:Colosseo_2020.jpg"
+  },
+  "img-mon-003": {
+    "page": "Statue de la Liberté",
+    "commons": "Statue_of_Liberty,_statue,_Liberty_Island,_New_York.jpg",
+    "credit": "Christian David",
+    "license": "CC BY-SA 4.0",
+    "source": "https://commons.wikimedia.org/wiki/File:Statue_of_Liberty%2C_statue%2C_Liberty_Island%2C_New_York.jpg"
+  },
+  "img-mon-004": {
+    "page": "Taj Mahal",
+    "commons": "Taj_Mahal,_Agra,_India_edit3.jpg",
+    "credit": "Taj_Mahal,_Agra,_India_edit2.jpg : Yann ; edited by King of Hearts derivative work: Jbarta ( talk )",
+    "license": "CC BY-SA 3.0",
+    "source": "https://commons.wikimedia.org/wiki/File:Taj_Mahal%2C_Agra%2C_India_edit3.jpg"
+  },
+  "img-mon-005": {
+    "page": "Sagrada Família",
+    "commons": "SF_maig_2026.jpg",
+    "credit": "Canaan",
+    "license": "CC BY-SA 4.0",
+    "source": "https://commons.wikimedia.org/wiki/File:SF_maig_2026.jpg"
+  },
+  "img-mon-006": {
+    "page": "Machu Picchu",
+    "commons": "Before_Machu_Picchu.jpg",
+    "credit": "icelight from Boston, MA, US",
+    "license": "CC BY 2.0",
+    "source": "https://commons.wikimedia.org/wiki/File:Before_Machu_Picchu.jpg"
+  },
+  "img-mon-007": {
+    "page": "Big Ben",
+    "commons": "Elizabeth_Tower_and_the_north_front_of_the_Palace_of_Westminster,_London.jpg",
+    "credit": "Christian David",
+    "license": "CC BY-SA 4.0",
+    "source": "https://commons.wikimedia.org/wiki/File:Elizabeth_Tower_and_the_north_front_of_the_Palace_of_Westminster%2C_London.jpg"
+  },
+  "img-mon-009": {
+    "page": "Opéra de Sydney",
+    "commons": "Sydney_Opera_House_from_Circular_Quay,_2023,_10.jpg",
+    "credit": "Kgbo",
+    "license": "CC BY-SA 4.0",
+    "source": "https://commons.wikimedia.org/wiki/File:Sydney_Opera_House_from_Circular_Quay%2C_2023%2C_10.jpg"
+  },
+  "img-mon-010": {
+    "page": "Arc de triomphe de l'Étoile",
+    "commons": "Arc_de_Triomphe_-_Août_2026.jpg",
+    "credit": "ZeusUpsistos",
+    "license": "CC BY-SA 4.0",
+    "source": "https://commons.wikimedia.org/wiki/File:Arc_de_Triomphe_-_Ao%C3%BBt_2026.jpg"
+  },
+  "img-mon-011": {
+    "page": "Mont-Saint-Michel",
+    "commons": "Mont_St_Michel_in_the_afternoon.jpg",
+    "credit": "Lynx1211",
+    "license": "CC BY-SA 4.0",
+    "source": "https://commons.wikimedia.org/wiki/File:Mont_St_Michel_in_the_afternoon.jpg"
+  },
+  "img-mon-012": {
+    "page": "Tour de Pise",
+    "commons": "Exterior_of_the_Leaning_Tower_(Pisa)_in_April_2024.jpg",
+    "credit": "PaestumPaestum",
+    "license": "CC BY 4.0",
+    "source": "https://commons.wikimedia.org/wiki/File:Exterior_of_the_Leaning_Tower_%28Pisa%29_in_April_2024.jpg"
+  },
+  "img-mon-013": {
+    "page": "Stonehenge",
+    "commons": "Stonehenge2007_07_30.jpg",
+    "credit": "garethwiscombe",
+    "license": "CC BY 2.0",
+    "source": "https://commons.wikimedia.org/wiki/File:Stonehenge2007_07_30.jpg"
+  },
+  "img-mon-014": {
+    "page": "Golden Gate Bridge",
+    "commons": "GG-ftpoint-bridge-2.jpg",
+    "credit": "David Ball",
+    "license": "CC BY 2.5",
+    "source": "https://commons.wikimedia.org/wiki/File:GG-ftpoint-bridge-2.jpg"
+  },
+  "img-mon-015": {
+    "page": "Burj Khalifa",
+    "commons": "Vue_du_haut_Burj.jpg",
+    "credit": "Mguil13",
+    "license": "CC BY-SA 4.0",
+    "source": "https://commons.wikimedia.org/wiki/File:Vue_du_haut_Burj.jpg"
+  },
+  "img-mon-016": {
+    "page": "Porte de Brandebourg",
+    "commons": "Berlin_-_0266_-_16052015_-_Brandenburger_Tor.jpg",
+    "credit": "Pierre-Selim Huard",
+    "license": "CC BY 4.0",
+    "source": "https://commons.wikimedia.org/wiki/File:Berlin_-_0266_-_16052015_-_Brandenburger_Tor.jpg"
+  },
+  "img-mon-017": {
+    "page": "Alhambra (Grenade)",
+    "commons": "Dawn_Charles_V_Palace_Alhambra_Granada_Andalusia_Spain.jpg",
+    "credit": "Jebulon",
+    "license": "CC0",
+    "source": "https://commons.wikimedia.org/wiki/File:Dawn_Charles_V_Palace_Alhambra_Granada_Andalusia_Spain.jpg"
+  },
+  "img-mon-018": {
+    "page": "Pont du Gard",
+    "commons": "Pont_du_Gard_BLS.jpg",
+    "credit": "Benh LIEU SONG ( Flickr )",
+    "license": "CC BY-SA 3.0",
+    "source": "https://commons.wikimedia.org/wiki/File:Pont_du_Gard_BLS.jpg"
+  },
+  "img-mon-019": {
+    "page": "Pyramides de Gizeh",
+    "commons": "All_Gizah_Pyramids.jpg",
+    "credit": "Ricardo Liberato",
+    "license": "CC BY-SA 2.0",
+    "source": "https://commons.wikimedia.org/wiki/File:All_Gizah_Pyramids.jpg"
+  },
+  "img-mon-020": {
+    "page": "Angkor Vat",
+    "commons": "Angkor_wat_2025_reflet.jpg",
+    "credit": "Ambralina",
+    "license": "CC0",
+    "source": "https://commons.wikimedia.org/wiki/File:Angkor_wat_2025_reflet.jpg"
+  },
+  "img-mon-021": {
+    "page": "Château de Versailles",
+    "commons": "Vue_aérienne_du_domaine_de_Versailles_par_ToucanWings_-_Creative_Commons_By_Sa_3.0_-_083.jpg",
+    "credit": "ToucanWings",
+    "license": "CC BY-SA 3.0",
+    "source": "https://commons.wikimedia.org/wiki/File:Vue_a%C3%A9rienne_du_domaine_de_Versailles_par_ToucanWings_-_Creative_Commons_By_Sa_3.0_-_083.jpg"
+  },
+  "img-mon-022": {
+    "page": "Château de Chambord",
+    "commons": "Chambord_Castle_Northwest_facade.jpg",
+    "credit": "Benh LIEU SONG",
+    "license": "CC BY-SA 3.0",
+    "source": "https://commons.wikimedia.org/wiki/File:Chambord_Castle_Northwest_facade.jpg"
+  },
+  "img-mon-023": {
+    "page": "Cathédrale Notre-Dame de Paris",
+    "commons": "Notre-Dame_de_Paris_2013-07-24.jpg",
+    "credit": "P e z i",
+    "license": "CC BY-SA 3.0",
+    "source": "https://commons.wikimedia.org/wiki/File:Notre-Dame_de_Paris_2013-07-24.jpg"
+  },
+  "img-mon-024": {
+    "page": "Pétra",
+    "commons": "View_of_Petra.jpg",
+    "credit": "Bernard Gagnon",
+    "license": "CC BY-SA 3.0",
+    "source": "https://commons.wikimedia.org/wiki/File:View_of_Petra.jpg"
+  },
+  "img-mon-025": {
+    "page": "Grande Muraille",
+    "commons": "Great_Wall_of_China_July_2006.JPG",
+    "credit": "Velatrix",
+    "license": "CC0",
+    "source": "https://commons.wikimedia.org/wiki/File:Great_Wall_of_China_July_2006.JPG"
+  },
+  "img-mon-026": {
+    "page": "Château de Sedan",
+    "commons": "Château_de_Sedan_-_Vue_aérienne_2_©_Pierre_Holley.jpg",
+    "credit": "Château fort de Sedan",
+    "license": "CC BY-SA 4.0",
+    "source": "https://commons.wikimedia.org/wiki/File:Ch%C3%A2teau_de_Sedan_-_Vue_a%C3%A9rienne_2_%C2%A9_Pierre_Holley.jpg"
+  },
+  "img-mon-028": {
+    "page": "Cathédrale Saint-Basile-le-Bienheureux",
+    "commons": "Moscow_05-2012_StBasilCathedral.jpg",
+    "credit": "A.Savin",
+    "license": "CC BY-SA 3.0",
+    "source": "https://commons.wikimedia.org/wiki/File:Moscow_05-2012_StBasilCathedral.jpg"
+  },
+  "img-mon-029": {
+    "page": "Atomium",
+    "commons": "The_Atomium_during_civil_twilight_(DSCF1135).jpg",
+    "credit": "Trougnouf (Benoit Brummer)",
+    "license": "CC BY 4.0",
+    "source": "https://commons.wikimedia.org/wiki/File:The_Atomium_during_civil_twilight_%28DSCF1135%29.jpg"
+  },
+  "img-mon-030": {
+    "page": "Parthénon",
+    "commons": "The_Parthenon_in_Athens.jpg",
+    "credit": "Steve Swayne",
+    "license": "CC BY 2.0",
+    "source": "https://commons.wikimedia.org/wiki/File:The_Parthenon_in_Athens.jpg"
+  },
+  "img-tab-001": {
+    "page": "La Joconde",
+    "commons": "Mona_Lisa,_by_Leonardo_da_Vinci,_from_C2RMF_natural_color.jpg",
+    "credit": "Léonard de Vinci",
+    "license": "Public domain",
+    "source": "https://commons.wikimedia.org/wiki/File:Mona_Lisa%2C_by_Leonardo_da_Vinci%2C_from_C2RMF_natural_color.jpg"
+  },
+  "img-tab-003": {
+    "page": "Le Cri",
+    "commons": "Edvard_Munch_-_The_Scream.jpg",
+    "credit": "Edvard Munch",
+    "license": "Public domain",
+    "source": "https://commons.wikimedia.org/wiki/File:Edvard_Munch_-_The_Scream.jpg"
+  },
+  "img-tab-004": {
+    "page": "La Jeune Fille à la perle",
+    "commons": "1665_Girl_with_a_Pearl_Earring.jpg",
+    "credit": "Johannes Vermeer",
+    "license": "Public domain",
+    "source": "https://commons.wikimedia.org/wiki/File:1665_Girl_with_a_Pearl_Earring.jpg"
+  },
+  "img-tab-005": {
+    "page": "La Liberté guidant le peuple",
+    "commons": "La_Liberté_guidant_le_peuple_-_Eugène_Delacroix_-_Musée_du_Louvre_Peintures_RF_129_-_après_restauration_2024.jpg",
+    "credit": "Eugène Delacroix",
+    "license": "Public domain",
+    "source": "https://commons.wikimedia.org/wiki/File:La_Libert%C3%A9_guidant_le_peuple_-_Eug%C3%A8ne_Delacroix_-_Mus%C3%A9e_du_Louvre_Peintures_RF_129_-_apr%C3%A8s_restauration_2024.jpg"
+  },
+  "img-tab-006": {
+    "page": "La Naissance de Vénus (Botticelli)",
+    "commons": "Sandro_Botticelli_-_La_nascita_di_Venere_-_Google_Art_Project_-_edited.jpg",
+    "credit": "Sandro Botticelli",
+    "license": "Public domain",
+    "source": "https://commons.wikimedia.org/wiki/File:Sandro_Botticelli_-_La_nascita_di_Venere_-_Google_Art_Project_-_edited.jpg"
+  },
+  "img-tab-007": {
+    "page": "Impression, soleil levant",
+    "commons": "Claude_Monet,_Impression,_soleil_levant.jpg",
+    "credit": "Claude Monet",
+    "license": "Public domain",
+    "source": "https://commons.wikimedia.org/wiki/File:Claude_Monet%2C_Impression%2C_soleil_levant.jpg"
+  },
+  "img-tab-008": {
+    "page": "La Grande Vague de Kanagawa",
+    "commons": "Tsunami_by_hokusai_19th_century.jpg",
+    "credit": "Hokusai",
+    "license": "Public domain",
+    "source": "https://commons.wikimedia.org/wiki/File:Tsunami_by_hokusai_19th_century.jpg"
+  },
+  "img-tab-009": {
+    "page": "Un dimanche après-midi à l'Île de la Grande Jatte",
+    "commons": "A_Sunday_on_La_Grande_Jatte,_Georges_Seurat,_1884.jpg",
+    "credit": "Georges Seurat",
+    "license": "Public domain",
+    "source": "https://commons.wikimedia.org/wiki/File:A_Sunday_on_La_Grande_Jatte%2C_Georges_Seurat%2C_1884.jpg"
+  },
+  "img-tab-010": {
+    "page": "Le Baiser (Klimt)",
+    "commons": "The_Kiss_-_Gustav_Klimt_-_Google_Cultural_Institute.jpg",
+    "credit": "Gustav Klimt",
+    "license": "Public domain",
+    "source": "https://commons.wikimedia.org/wiki/File:The_Kiss_-_Gustav_Klimt_-_Google_Cultural_Institute.jpg"
+  },
+  "img-ani-001": {
+    "page": "Ornithorynque",
+    "commons": "Ornithorhynchus.jpg",
+    "credit": "Dr. Philip Bethge",
+    "license": "CC BY-SA 4.0",
+    "source": "https://commons.wikimedia.org/wiki/File:Ornithorhynchus.jpg"
+  },
+  "img-ani-002": {
+    "page": "Panda roux",
+    "commons": "Ailurus_mosaic.jpg",
+    "credit": "Auteur inconnu Unknown author",
+    "license": "CC BY 4.0",
+    "source": "https://commons.wikimedia.org/wiki/File:Ailurus_mosaic.jpg"
+  },
+  "img-ani-003": {
+    "page": "Axolotl",
+    "commons": "Leucistic.png",
+    "credit": "Axolotover",
+    "license": "CC0",
+    "source": "https://commons.wikimedia.org/wiki/File:Leucistic.png"
+  },
+  "img-ani-004": {
+    "page": "Dasypodidae",
+    "commons": "Dasypus_novemcinctus.jpg",
+    "credit": "Hollingsworth, John and Karen",
+    "license": "Public domain",
+    "source": "https://commons.wikimedia.org/wiki/File:Dasypus_novemcinctus.jpg"
+  },
+  "img-ani-005": {
+    "page": "Okapi",
+    "commons": "Okapi2.jpg",
+    "credit": "Raul654",
+    "license": "CC BY-SA 3.0",
+    "source": "https://commons.wikimedia.org/wiki/File:Okapi2.jpg"
+  },
+  "img-ani-006": {
+    "page": "Flamant rose",
+    "commons": "Flamant_Rose_Villeneuve-lès-Maguelone.jpg",
+    "credit": "Alexandre Benbrik",
+    "license": "CC BY-SA 4.0",
+    "source": "https://commons.wikimedia.org/wiki/File:Flamant_Rose_Villeneuve-l%C3%A8s-Maguelone.jpg"
+  },
+  "img-ani-007": {
+    "page": "Folivora",
+    "commons": "Bradypus.jpg",
+    "credit": "Stefan Laube ( Tauchgurke )",
+    "license": "Public domain",
+    "source": "https://commons.wikimedia.org/wiki/File:Bradypus.jpg"
+  },
+  "img-ani-008": {
+    "page": "Suricate",
+    "commons": "Suricata_suricatta18082009b.jpg",
+    "credit": "Sylfred1977",
+    "license": "CC BY-SA 3.0",
+    "source": "https://commons.wikimedia.org/wiki/File:Suricata_suricatta18082009b.jpg"
+  },
+  "img-ani-009": {
+    "page": "Tapirus",
+    "commons": "Flachlandtapir.jpg",
+    "credit": "de:User:Bradypus",
+    "license": "CC BY-SA 3.0",
+    "source": "https://commons.wikimedia.org/wiki/File:Flachlandtapir.jpg"
+  },
+  "img-ani-010": {
+    "page": "Pangolin",
+    "commons": "Manidae.jpg",
+    "credit": "derivative work: user:The Explaner",
+    "license": "CC BY-SA 4.0",
+    "source": "https://commons.wikimedia.org/wiki/File:Manidae.jpg"
+  },
+  "img-ani-011": {
+    "page": "Koala",
+    "commons": "Koala_climbing_tree.jpg",
+    "credit": "Diliff",
+    "license": "CC BY-SA 3.0",
+    "source": "https://commons.wikimedia.org/wiki/File:Koala_climbing_tree.jpg"
+  },
+  "img-ani-012": {
+    "page": "Hippocampe (poisson)",
+    "commons": "Hippocampus_barbouri_01.JPG",
+    "credit": "H. Zell",
+    "license": "CC BY-SA 3.0",
+    "source": "https://commons.wikimedia.org/wiki/File:Hippocampus_barbouri_01.JPG"
+  },
+  "img-ani-013": {
+    "page": "Fennec",
+    "commons": "Fennec_Fox_Vulpes_zerda.jpg",
+    "credit": "Drew Avery",
+    "license": "CC BY 2.0",
+    "source": "https://commons.wikimedia.org/wiki/File:Fennec_Fox_Vulpes_zerda.jpg"
+  },
+  "img-ani-014": {
+    "page": "Ramphastidae",
+    "commons": "Edinburgh_journal_of_natural_history_and_of_the_physical_sciences_(1839)_(21173936461).jpg",
+    "credit": "Macgillivray, William, 1796-1852, ed; Cuvier, Georges, baron, 1769-1832. Animal kingdom of the…",
+    "license": "No restrictions",
+    "source": "https://commons.wikimedia.org/wiki/File:Edinburgh_journal_of_natural_history_and_of_the_physical_sciences_%281839%29_%2821173936461%29.jpg"
+  },
+  "img-ani-015": {
+    "page": "Narval",
+    "commons": "Pod_Monodon_monoceros.jpg",
+    "credit": "Dr. Kristin Laidre, Polar Science Center, UW NOAA/OAR/OER",
+    "license": "Public domain",
+    "source": "https://commons.wikimedia.org/wiki/File:Pod_Monodon_monoceros.jpg"
+  },
+  "img-mon-031": {
+    "page": "Mont Rushmore",
+    "commons": "Mount_Rushmore_detail_view_(100MP).jpg",
+    "credit": "Thomas Wolf , www.foto-tw.de",
+    "license": "CC BY-SA 3.0",
+    "source": "https://commons.wikimedia.org/wiki/File:Mount_Rushmore_detail_view_%28100MP%29.jpg"
+  },
+  "img-mon-032": {
+    "page": "Tower Bridge",
+    "commons": "Tower_Bridge_at_dawn_24-01-2015.jpg",
+    "credit": "Colin",
+    "license": "CC BY-SA 4.0",
+    "source": "https://commons.wikimedia.org/wiki/File:Tower_Bridge_at_dawn_24-01-2015.jpg"
+  },
+  "img-mon-033": {
+    "page": "Château de Neuschwanstein",
+    "commons": "Schloss_Neuschwanstein_(45_mm).jpg",
+    "credit": "AuHaidhausen",
+    "license": "CC BY 4.0",
+    "source": "https://commons.wikimedia.org/wiki/File:Schloss_Neuschwanstein_%2845_mm%29.jpg"
+  },
+  "img-mon-034": {
+    "page": "Cathédrale Notre-Dame de Reims",
+    "commons": "Exterior_view_of_the_west_facade_of_Notre-Dame_Cathedral_in_Reims.jpg",
+    "credit": "Gennadii Saus i Segura",
+    "license": "CC BY-SA 4.0",
+    "source": "https://commons.wikimedia.org/wiki/File:Exterior_view_of_the_west_facade_of_Notre-Dame_Cathedral_in_Reims.jpg"
+  },
+  "img-mon-035": {
+    "page": "Chichén Itzá",
+    "commons": "El_Castillo_Stitch_2008_Edit_1.jpg",
+    "credit": "Fcb981",
+    "license": "CC BY-SA 3.0",
+    "source": "https://commons.wikimedia.org/wiki/File:El_Castillo_Stitch_2008_Edit_1.jpg"
+  },
+  "img-mon-036": {
+    "page": "Moaï",
+    "commons": "Ahu_Tongariki.jpg",
+    "credit": "Rivi",
+    "license": "CC BY-SA 3.0",
+    "source": "https://commons.wikimedia.org/wiki/File:Ahu_Tongariki.jpg"
+  },
+  "img-mon-038": {
+    "page": "Basilique Saint-Pierre",
+    "commons": "Basilica_di_San_Pietro_in_Vaticano_September_2015-1a.jpg",
+    "credit": "Alvesgaspar",
+    "license": "CC BY-SA 4.0",
+    "source": "https://commons.wikimedia.org/wiki/File:Basilica_di_San_Pietro_in_Vaticano_September_2015-1a.jpg"
+  },
+  "img-tab-011": {
+    "page": "Le Radeau de La Méduse",
+    "commons": "JEAN_LOUIS_THÉODORE_GÉRICAULT_-_La_Balsa_de_la_Medusa_(Museo_del_Louvre,_1818-19).jpg",
+    "credit": "Théodore Géricault",
+    "license": "Public domain",
+    "source": "https://commons.wikimedia.org/wiki/File:JEAN_LOUIS_TH%C3%89ODORE_G%C3%89RICAULT_-_La_Balsa_de_la_Medusa_%28Museo_del_Louvre%2C_1818-19%29.jpg"
+  },
+  "img-tab-012": {
+    "page": "La Création d'Adam",
+    "commons": "Creación_de_Adán.jpg",
+    "credit": "Michel-Ange Buronarroti",
+    "license": "Public domain",
+    "source": "https://commons.wikimedia.org/wiki/File:Creaci%C3%B3n_de_Ad%C3%A1n.jpg"
+  },
+  "img-tab-013": {
+    "page": "Le Déjeuner sur l'herbe",
+    "commons": "Édouard_Manet_-_Le_Déjeuner_sur_l'herbe.jpg",
+    "credit": "Édouard Manet",
+    "license": "Public domain",
+    "source": "https://commons.wikimedia.org/wiki/File:%C3%89douard_Manet_-_Le_D%C3%A9jeuner_sur_l%27herbe.jpg"
+  },
+  "img-tab-014": {
+    "page": "Les Ménines",
+    "commons": "Las_Meninas,_by_Diego_Velázquez,_from_Prado_in_Google_Earth.jpg",
+    "credit": "Diego Vélasquez",
+    "license": "Public domain",
+    "source": "https://commons.wikimedia.org/wiki/File:Las_Meninas%2C_by_Diego_Vel%C3%A1zquez%2C_from_Prado_in_Google_Earth.jpg"
+  },
+  "img-tab-015": {
+    "page": "La Ronde de nuit",
+    "commons": "La_ronda_de_noche,_por_Rembrandt_van_Rijn.jpg",
+    "credit": "Rembrandt",
+    "license": "Public domain",
+    "source": "https://commons.wikimedia.org/wiki/File:La_ronda_de_noche%2C_por_Rembrandt_van_Rijn.jpg"
+  },
+  "img-ani-016": {
+    "page": "Capybara",
+    "commons": "Familiepark_Harry_Malter_-_Capibara_-_13-07-2010_11-15-57.JPG",
+    "credit": "Paul Hermans",
+    "license": "CC BY-SA 3.0",
+    "source": "https://commons.wikimedia.org/wiki/File:Familiepark_Harry_Malter_-_Capibara_-_13-07-2010_11-15-57.JPG"
+  },
+  "img-ani-017": {
+    "page": "Tarsiidae",
+    "commons": "Handbook_to_the_Primates_Plate_02.jpg",
+    "credit": "Henry Ogg Forbes (1851-1932). Species Plates by John Gerrard Keulemans (1842–1912).",
+    "license": "Public domain",
+    "source": "https://commons.wikimedia.org/wiki/File:Handbook_to_the_Primates_Plate_02.jpg"
+  },
+  "img-ani-018": {
+    "page": "Quokka",
+    "commons": "RottnestQuokka.jpg",
+    "credit": "Ena Music",
+    "license": "CC BY-SA 4.0",
+    "source": "https://commons.wikimedia.org/wiki/File:RottnestQuokka.jpg"
+  },
+  "img-ani-019": {
+    "page": "Harfang des neiges",
+    "commons": "Bubo_scandiacus_Delta_3.jpg",
+    "credit": "David Syzdek",
+    "license": "CC BY-SA 2.0",
+    "source": "https://commons.wikimedia.org/wiki/File:Bubo_scandiacus_Delta_3.jpg"
+  },
+  "img-ani-020": {
+    "page": "Chamaeleonidae",
+    "commons": "Chameleon02.jpg",
+    "credit": "Anne97432",
+    "license": "CC BY 2.5",
+    "source": "https://commons.wikimedia.org/wiki/File:Chameleon02.jpg"
+  }
+}

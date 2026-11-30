@@ -1,0 +1,461 @@
+{
+  "theme": "monuments",
+  "questions": [
+    {
+      "id": "img-mon-001",
+      "difficulty": 1,
+      "prompt": "Quel est ce monument ?",
+      "answers": ["Tour Eiffel"],
+      "image": {
+        "file": "p-99f928d4ad3a.webp",
+        "alt": "Photo d'un monument",
+        "credit": "Benh LIEU SONG",
+        "license": "Public domain"
+      },
+      "source": "https://commons.wikimedia.org/wiki/File:Tour_Eiffel_Wikimedia_Commons.jpg"
+    },
+    {
+      "id": "img-mon-002",
+      "difficulty": 1,
+      "prompt": "Quel est ce monument ?",
+      "answers": ["Colisée", "Colosseum"],
+      "image": {
+        "file": "p-248b17a00c6f.webp",
+        "alt": "Photo d'un monument",
+        "credit": "FeaturedPics",
+        "license": "CC BY-SA 4.0"
+      },
+      "source": "https://commons.wikimedia.org/wiki/File:Colosseo_2020.jpg"
+    },
+    {
+      "id": "img-mon-003",
+      "difficulty": 1,
+      "prompt": "Quel est ce monument ?",
+      "answers": ["Statue de la Liberté", "Liberty"],
+      "image": {
+        "file": "p-b7f8b2e1920a.webp",
+        "alt": "Photo d'un monument",
+        "credit": "Christian David",
+        "license": "CC BY-SA 4.0"
+      },
+      "source": "https://commons.wikimedia.org/wiki/File:Statue_of_Liberty%2C_statue%2C_Liberty_Island%2C_New_York.jpg"
+    },
+    {
+      "id": "img-mon-004",
+      "difficulty": 1,
+      "prompt": "Quel est ce monument ?",
+      "answers": ["Taj Mahal"],
+      "image": {
+        "file": "p-f509864588f1.webp",
+        "alt": "Photo d'un monument",
+        "credit": "Taj_Mahal,_Agra,_India_edit2.jpg : Yann ; edited by King of Hearts derivative work: Jbarta ( talk )",
+        "license": "CC BY-SA 3.0"
+      },
+      "source": "https://commons.wikimedia.org/wiki/File:Taj_Mahal%2C_Agra%2C_India_edit3.jpg"
+    },
+    {
+      "id": "img-mon-005",
+      "difficulty": 2,
+      "prompt": "Quel est ce monument ?",
+      "answers": ["Sagrada Família"],
+      "image": {
+        "file": "p-bdf88d630bba.webp",
+        "alt": "Photo d'un monument",
+        "credit": "Canaan",
+        "license": "CC BY-SA 4.0"
+      },
+      "source": "https://commons.wikimedia.org/wiki/File:SF_maig_2026.jpg"
+    },
+    {
+      "id": "img-mon-006",
+      "difficulty": 2,
+      "prompt": "Quel est ce monument ?",
+      "answers": ["Machu Picchu"],
+      "image": {
+        "file": "p-17f049112b73.webp",
+        "alt": "Photo d'un site",
+        "credit": "icelight from Boston, MA, US",
+        "license": "CC BY 2.0"
+      },
+      "source": "https://commons.wikimedia.org/wiki/File:Before_Machu_Picchu.jpg"
+    },
+    {
+      "id": "img-mon-007",
+      "difficulty": 1,
+      "prompt": "Quel est ce monument ?",
+      "answers": ["Big Ben", "Elizabeth Tower", "Tour Elizabeth"],
+      "image": {
+        "file": "p-fa59a104e621.webp",
+        "alt": "Photo d'un monument",
+        "credit": "Christian David",
+        "license": "CC BY-SA 4.0"
+      },
+      "source": "https://commons.wikimedia.org/wiki/File:Elizabeth_Tower_and_the_north_front_of_the_Palace_of_Westminster%2C_London.jpg"
+    },
+    {
+      "id": "img-mon-009",
+      "difficulty": 2,
+      "prompt": "Quel est ce monument ?",
+      "answers": ["Opéra de Sydney", "Sydney Opera House"],
+      "image": {
+        "file": "p-b537c992a4b3.webp",
+        "alt": "Photo d'un monument",
+        "credit": "Kgbo",
+        "license": "CC BY-SA 4.0"
+      },
+      "source": "https://commons.wikimedia.org/wiki/File:Sydney_Opera_House_from_Circular_Quay%2C_2023%2C_10.jpg"
+    },
+    {
+      "id": "img-mon-010",
+      "difficulty": 1,
+      "prompt": "Quel est ce monument ?",
+      "answers": ["Arc de triomphe", "Arc de triomphe de l'Étoile"],
+      "image": {
+        "file": "p-d8423350f77d.webp",
+        "alt": "Photo d'un monument",
+        "credit": "ZeusUpsistos",
+        "license": "CC BY-SA 4.0"
+      },
+      "source": "https://commons.wikimedia.org/wiki/File:Arc_de_Triomphe_-_Ao%C3%BBt_2026.jpg"
+    },
+    {
+      "id": "img-mon-011",
+      "difficulty": 2,
+      "prompt": "Quel est ce monument ?",
+      "answers": ["Mont-Saint-Michel"],
+      "image": {
+        "file": "p-f078c6a78559.webp",
+        "alt": "Photo d'un site",
+        "credit": "Lynx1211",
+        "license": "CC BY-SA 4.0"
+      },
+      "source": "https://commons.wikimedia.org/wiki/File:Mont_St_Michel_in_the_afternoon.jpg"
+    },
+    {
+      "id": "img-mon-012",
+      "difficulty": 2,
+      "prompt": "Quel est ce monument ?",
+      "answers": ["Tour de Pise", "Tour penchée de Pise"],
+      "image": {
+        "file": "p-3ddd3be24b92.webp",
+        "alt": "Photo d'un monument",
+        "credit": "PaestumPaestum",
+        "license": "CC BY 4.0"
+      },
+      "source": "https://commons.wikimedia.org/wiki/File:Exterior_of_the_Leaning_Tower_%28Pisa%29_in_April_2024.jpg"
+    },
+    {
+      "id": "img-mon-013",
+      "difficulty": 2,
+      "prompt": "Quel est ce monument ?",
+      "answers": ["Stonehenge"],
+      "image": {
+        "file": "p-2ce3d274f2dc.webp",
+        "alt": "Photo d'un site",
+        "credit": "garethwiscombe",
+        "license": "CC BY 2.0"
+      },
+      "source": "https://commons.wikimedia.org/wiki/File:Stonehenge2007_07_30.jpg"
+    },
+    {
+      "id": "img-mon-014",
+      "difficulty": 2,
+      "prompt": "Quel est ce monument ?",
+      "answers": ["Golden Gate", "Golden Gate Bridge", "Pont du Golden Gate"],
+      "image": {
+        "file": "p-9e3b3eec7cad.webp",
+        "alt": "Photo d'un pont",
+        "credit": "David Ball",
+        "license": "CC BY 2.5"
+      },
+      "source": "https://commons.wikimedia.org/wiki/File:GG-ftpoint-bridge-2.jpg"
+    },
+    {
+      "id": "img-mon-015",
+      "difficulty": 3,
+      "prompt": "Quel est ce monument ?",
+      "answers": ["Burj Khalifa"],
+      "image": {
+        "file": "p-d30e0b593217.webp",
+        "alt": "Photo d'une tour",
+        "credit": "Mguil13",
+        "license": "CC BY-SA 4.0"
+      },
+      "source": "https://commons.wikimedia.org/wiki/File:Vue_du_haut_Burj.jpg"
+    },
+    {
+      "id": "img-mon-016",
+      "difficulty": 2,
+      "prompt": "Quel est ce monument ?",
+      "answers": ["Porte de Brandebourg", "Brandenburger Tor"],
+      "image": {
+        "file": "p-9eb50a504e55.webp",
+        "alt": "Photo d'un monument",
+        "credit": "Pierre-Selim Huard",
+        "license": "CC BY 4.0"
+      },
+      "source": "https://commons.wikimedia.org/wiki/File:Berlin_-_0266_-_16052015_-_Brandenburger_Tor.jpg"
+    },
+    {
+      "id": "img-mon-017",
+      "difficulty": 3,
+      "prompt": "Quel est ce monument ?",
+      "answers": ["Alhambra"],
+      "image": {
+        "file": "p-4f6920edb65b.webp",
+        "alt": "Photo d'un palais",
+        "credit": "Jebulon",
+        "license": "CC0"
+      },
+      "source": "https://commons.wikimedia.org/wiki/File:Dawn_Charles_V_Palace_Alhambra_Granada_Andalusia_Spain.jpg"
+    },
+    {
+      "id": "img-mon-018",
+      "difficulty": 2,
+      "prompt": "Quel est ce monument ?",
+      "answers": ["Pont du Gard"],
+      "image": {
+        "file": "p-14e98fbe7595.webp",
+        "alt": "Photo d'un ouvrage",
+        "credit": "Benh LIEU SONG ( Flickr )",
+        "license": "CC BY-SA 3.0"
+      },
+      "source": "https://commons.wikimedia.org/wiki/File:Pont_du_Gard_BLS.jpg"
+    },
+    {
+      "id": "img-mon-019",
+      "difficulty": 2,
+      "prompt": "Quel est ce monument ?",
+      "answers": ["Pyramides de Gizeh", "Pyramides", "Pyramide de Khéops", "Gizeh"],
+      "image": {
+        "file": "p-5afc03161381.webp",
+        "alt": "Photo d'un site",
+        "credit": "Ricardo Liberato",
+        "license": "CC BY-SA 2.0"
+      },
+      "source": "https://commons.wikimedia.org/wiki/File:All_Gizah_Pyramids.jpg"
+    },
+    {
+      "id": "img-mon-020",
+      "difficulty": 3,
+      "prompt": "Quel est ce monument ?",
+      "answers": ["Angkor Vat", "Angkor Wat", "Angkor"],
+      "image": {
+        "file": "p-4435d40ebcb3.webp",
+        "alt": "Photo d'un temple",
+        "credit": "Ambralina",
+        "license": "CC0"
+      },
+      "source": "https://commons.wikimedia.org/wiki/File:Angkor_wat_2025_reflet.jpg"
+    },
+    {
+      "id": "img-mon-021",
+      "difficulty": 2,
+      "prompt": "Quel est ce monument ?",
+      "answers": ["Château de Versailles", "Versailles"],
+      "image": {
+        "file": "p-e8b13e050ade.webp",
+        "alt": "Photo d'un château",
+        "credit": "ToucanWings",
+        "license": "CC BY-SA 3.0"
+      },
+      "source": "https://commons.wikimedia.org/wiki/File:Vue_a%C3%A9rienne_du_domaine_de_Versailles_par_ToucanWings_-_Creative_Commons_By_Sa_3.0_-_083.jpg"
+    },
+    {
+      "id": "img-mon-022",
+      "difficulty": 3,
+      "prompt": "Quel est ce monument ?",
+      "answers": ["Château de Chambord", "Chambord"],
+      "image": {
+        "file": "p-4dec1b8d4ee3.webp",
+        "alt": "Photo d'un château",
+        "credit": "Benh LIEU SONG",
+        "license": "CC BY-SA 3.0"
+      },
+      "source": "https://commons.wikimedia.org/wiki/File:Chambord_Castle_Northwest_facade.jpg"
+    },
+    {
+      "id": "img-mon-023",
+      "difficulty": 2,
+      "prompt": "Quel est ce monument ?",
+      "answers": ["Notre-Dame de Paris", "Notre-Dame"],
+      "image": {
+        "file": "p-210da1375a85.webp",
+        "alt": "Photo d'une cathédrale",
+        "credit": "P e z i",
+        "license": "CC BY-SA 3.0"
+      },
+      "source": "https://commons.wikimedia.org/wiki/File:Notre-Dame_de_Paris_2013-07-24.jpg"
+    },
+    {
+      "id": "img-mon-024",
+      "difficulty": 3,
+      "prompt": "Quel est ce monument ?",
+      "answers": ["Pétra"],
+      "image": {
+        "file": "p-ed7a59e8710b.webp",
+        "alt": "Photo d'un site",
+        "credit": "Bernard Gagnon",
+        "license": "CC BY-SA 3.0"
+      },
+      "source": "https://commons.wikimedia.org/wiki/File:View_of_Petra.jpg"
+    },
+    {
+      "id": "img-mon-025",
+      "difficulty": 2,
+      "prompt": "Quel est ce monument ?",
+      "answers": ["Grande Muraille", "Grande Muraille de Chine", "Muraille de Chine"],
+      "image": {
+        "file": "p-f47b825a21c1.webp",
+        "alt": "Photo d'un ouvrage",
+        "credit": "Velatrix",
+        "license": "CC0"
+      },
+      "source": "https://commons.wikimedia.org/wiki/File:Great_Wall_of_China_July_2006.JPG"
+    },
+    {
+      "id": "img-mon-026",
+      "difficulty": 3,
+      "prompt": "Quel est ce monument ?",
+      "answers": ["Château de Sedan", "Château fort de Sedan", "Sedan"],
+      "image": {
+        "file": "p-24eb5d5af534.webp",
+        "alt": "Photo d'un château",
+        "credit": "Château fort de Sedan",
+        "license": "CC BY-SA 4.0"
+      },
+      "source": "https://commons.wikimedia.org/wiki/File:Ch%C3%A2teau_de_Sedan_-_Vue_a%C3%A9rienne_2_%C2%A9_Pierre_Holley.jpg"
+    },
+    {
+      "id": "img-mon-028",
+      "difficulty": 2,
+      "prompt": "Quel est ce monument ?",
+      "answers": ["Cathédrale Saint-Basile", "Saint-Basile", "Basile-le-Bienheureux"],
+      "image": {
+        "file": "p-b7a17a6c7223.webp",
+        "alt": "Photo d'une cathédrale",
+        "credit": "A.Savin",
+        "license": "CC BY-SA 3.0"
+      },
+      "source": "https://commons.wikimedia.org/wiki/File:Moscow_05-2012_StBasilCathedral.jpg"
+    },
+    {
+      "id": "img-mon-029",
+      "difficulty": 3,
+      "prompt": "Quel est ce monument ?",
+      "answers": ["Atomium"],
+      "image": {
+        "file": "p-a32a8c92f736.webp",
+        "alt": "Photo d'un monument",
+        "credit": "Trougnouf (Benoit Brummer)",
+        "license": "CC BY 4.0"
+      },
+      "source": "https://commons.wikimedia.org/wiki/File:The_Atomium_during_civil_twilight_%28DSCF1135%29.jpg"
+    },
+    {
+      "id": "img-mon-030",
+      "difficulty": 3,
+      "prompt": "Quel est ce monument ?",
+      "answers": ["Parthénon", "Acropole"],
+      "image": {
+        "file": "p-3decac25a96f.webp",
+        "alt": "Photo d'un temple",
+        "credit": "Steve Swayne",
+        "license": "CC BY 2.0"
+      },
+      "source": "https://commons.wikimedia.org/wiki/File:The_Parthenon_in_Athens.jpg"
+    },
+    {
+      "id": "img-mon-031",
+      "difficulty": 2,
+      "prompt": "Quel est ce monument ?",
+      "answers": ["Mont Rushmore"],
+      "image": {
+        "file": "p-0b3b8195ee6c.webp",
+        "alt": "Photo d'un monument",
+        "credit": "Thomas Wolf , www.foto-tw.de",
+        "license": "CC BY-SA 3.0"
+      },
+      "source": "https://commons.wikimedia.org/wiki/File:Mount_Rushmore_detail_view_%28100MP%29.jpg"
+    },
+    {
+      "id": "img-mon-032",
+      "difficulty": 2,
+      "prompt": "Quel est ce monument ?",
+      "answers": ["Tower Bridge"],
+      "reject": ["London Bridge"],
+      "image": {
+        "file": "p-d26135ff9cb1.webp",
+        "alt": "Photo d'un pont",
+        "credit": "Colin",
+        "license": "CC BY-SA 4.0"
+      },
+      "source": "https://commons.wikimedia.org/wiki/File:Tower_Bridge_at_dawn_24-01-2015.jpg"
+    },
+    {
+      "id": "img-mon-033",
+      "difficulty": 2,
+      "prompt": "Quel est ce monument ?",
+      "answers": ["Château de Neuschwanstein", "Neuschwanstein"],
+      "image": {
+        "file": "p-40610537cc5f.webp",
+        "alt": "Photo d'un château",
+        "credit": "AuHaidhausen",
+        "license": "CC BY 4.0"
+      },
+      "source": "https://commons.wikimedia.org/wiki/File:Schloss_Neuschwanstein_%2845_mm%29.jpg"
+    },
+    {
+      "id": "img-mon-034",
+      "difficulty": 3,
+      "prompt": "Quel est ce monument ?",
+      "answers": ["Cathédrale de Reims", "Cathédrale Notre-Dame de Reims", "Notre-Dame de Reims"],
+      "image": {
+        "file": "p-cba88afc0203.webp",
+        "alt": "Photo d'une cathédrale",
+        "credit": "Gennadii Saus i Segura",
+        "license": "CC BY-SA 4.0"
+      },
+      "source": "https://commons.wikimedia.org/wiki/File:Exterior_view_of_the_west_facade_of_Notre-Dame_Cathedral_in_Reims.jpg"
+    },
+    {
+      "id": "img-mon-035",
+      "difficulty": 3,
+      "prompt": "Quel est ce monument ?",
+      "answers": ["Chichén Itzá", "Chichen Itza"],
+      "image": {
+        "file": "p-e80162bba81d.webp",
+        "alt": "Photo d'un site",
+        "credit": "Fcb981",
+        "license": "CC BY-SA 3.0"
+      },
+      "source": "https://commons.wikimedia.org/wiki/File:El_Castillo_Stitch_2008_Edit_1.jpg"
+    },
+    {
+      "id": "img-mon-036",
+      "difficulty": 2,
+      "prompt": "Quel est ce monument ?",
+      "answers": ["Moaï", "Moai", "Moaïs"],
+      "image": {
+        "file": "p-d7450ac793db.webp",
+        "alt": "Photo de statues",
+        "credit": "Rivi",
+        "license": "CC BY-SA 3.0"
+      },
+      "source": "https://commons.wikimedia.org/wiki/File:Ahu_Tongariki.jpg"
+    },
+    {
+      "id": "img-mon-038",
+      "difficulty": 2,
+      "prompt": "Quel est ce monument ?",
+      "answers": ["Basilique Saint-Pierre", "Saint-Pierre de Rome"],
+      "image": {
+        "file": "p-ba9991a3907b.webp",
+        "alt": "Photo d'une basilique",
+        "credit": "Alvesgaspar",
+        "license": "CC BY-SA 4.0"
+      },
+      "source": "https://commons.wikimedia.org/wiki/File:Basilica_di_San_Pietro_in_Vaticano_September_2015-1a.jpg"
+    }
+  ]
+}
