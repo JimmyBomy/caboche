@@ -192,7 +192,7 @@ describe('HTTP', () => {
   it('sert la page salon sur /s/ABCD avec les en têtes de sécurité', async () => {
     const res = await fetch(`${t.url}/s/ABCD`);
     expect(res.status).toBe(200);
-    expect(await res.text()).toContain('room.js');
+    expect(await res.text()).toMatch(/\/js\/room(-\w+)?\.js/);
     expect(res.headers.get('content-security-policy')).toContain("default-src 'self'");
     expect(res.headers.get('x-content-type-options')).toBe('nosniff');
     expect(res.headers.get('referrer-policy')).toBe('no-referrer');
