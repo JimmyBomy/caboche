@@ -1,4 +1,5 @@
-import { avatarElement, fillAvatarSelects } from './avatar.js';
+import { avatarElement, mountAvatarPicker } from './avatar.js';
+import { themeColor, themeIcon } from './themes.js';
 import { t, translatePage } from './i18n.js';
 import { setupTextSize } from './textsize.js';
 import { connect, request } from './net.js';
@@ -141,7 +142,11 @@ function renderSettings() {
     b.dataset.theme = key;
     b.setAttribute('aria-pressed', String(pressed));
     b.disabled = !host;
-    b.textContent = label;
+    if (key) {
+      b.style.setProperty('--famille', themeColor(key));
+      b.append(themeIcon(key, 'glyph chip__glyph'));
+    }
+    b.append(document.createTextNode(label));
     if (count !== undefined) {
       const c = document.createElement('span');
       c.className = 'chip__count';
@@ -261,8 +266,16 @@ function renderStage(fresh) {
   $('round').textContent = game.round
     ? t('game.round', { n: game.round, total: game.rounds })
     : t('game.getReady');
-  $('theme-tag').textContent = game.question ? t(`theme.${game.question.theme}`) : '';
-  $('theme-tag').hidden = !game.question;
+  const theme = game.question?.theme;
+  if (theme) card.style.setProperty('--famille', themeColor(theme));
+  else card.style.removeProperty('--famille');
+  card.classList.toggle('card--famille', Boolean(theme));
+  if (theme) {
+    $('theme-tag').replaceChildren(themeIcon(theme), document.createTextNode(t(`theme.${theme}`)));
+  } else {
+    $('theme-tag').replaceChildren();
+  }
+  $('theme-tag').hidden = !theme;
   $('round').textContent = game.round ? `${game.round}/${game.rounds}` : '';
   $('round').setAttribute(
     'aria-label',
@@ -387,6 +400,7 @@ function miniPodium(final = false) {
   order.forEach((line, i) => {
     const step = el('div', `podium__step podium__step--${[2, 1, 3][i]}`);
     if (line) {
+      if (final && line.rank === 1) step.append(el('span', 'podium__crown'));
       step.append(avatarElement(line.avatar));
       step.append(el('span', 'podium__name', line.nickname));
       step.append(el('span', 'podium__score', t('game.points', { n: line.score })));
@@ -394,7 +408,24 @@ function miniPodium(final = false) {
     }
     wrap.append(step);
   });
+  if (final) wrap.append(confetti());
   return wrap;
+}
+
+/** Une seule pluie de confettis aux couleurs des pions, coupée si le mouvement est réduit. */
+function confetti() {
+  const box = el('div', 'confetti');
+  box.setAttribute('aria-hidden', 'true');
+  const colors = ['braise', 'moutarde', 'menthe', 'lagon', 'prune', 'craie'];
+  for (let i = 0; i < 48; i++) {
+    const bit = el('span', `confetti__bit avatar--${colors[i % colors.length]}`);
+    bit.style.setProperty('--x', `${(i * 37) % 100}%`);
+    bit.style.setProperty('--delay', `${((i * 13) % 24) / 20}s`);
+    bit.style.setProperty('--drift', `${((i * 29) % 80) - 40}px`);
+    bit.style.setProperty('--turn', `${(i * 47) % 360}deg`);
+    box.append(bit);
+  }
+  return box;
 }
 
 function onGameState(state) {
@@ -420,19 +451,21 @@ function tick() {
   requestAnimationFrame(tick);
   if (!game) return;
   const bar = $('timer-bar');
-  const fuse = bar.parentElement;
+  const fuse = bar.closest('.fuse');
   fuse.hidden = !(game.phase === 'question' || game.phase === 'countdown');
   const num = $('timer-num');
   if (!game.endsAt) {
-    bar.style.transform = 'scaleX(0)';
+    bar.style.width = '0%';
     num.textContent = '';
     return;
   }
   const left = Math.max(0, game.endsAt - (Date.now() + clockOffset));
-  bar.style.transform = `scaleX(${Math.min(1, left / phaseTotal)})`;
-  bar.classList.toggle('fuse__bar--late', game.phase === 'question' && left < 5000);
+  bar.style.width = `${Math.min(1, left / phaseTotal) * 100}%`;
+  const late = game.phase === 'question' && left < 5000;
+  bar.classList.toggle('fuse__bar--late', late);
   const secs = Math.ceil(left / 1000);
   num.textContent = game.phase === 'question' ? String(secs) : '';
+  num.classList.toggle('fuse__num--late', late);
   if (game.phase === 'countdown') {
     const count = $('stage').querySelector('.stage__count');
     if (count) count.textContent = String(Math.max(1, secs));
@@ -548,14 +581,14 @@ function start(profile) {
 function askNickname(profile) {
   const form = $('enter-form');
   $('nickname').value = profile.nickname;
-  fillAvatarSelects($('shape'), $('color'), profile.avatar);
+  const readAvatar = mountAvatarPicker($('pawn-picker-room'), profile.avatar);
   form.hidden = false;
   $('nickname').focus();
   form.onsubmit = (event) => {
     event.preventDefault();
     const next = {
       nickname: $('nickname').value.trim().replace(/\s+/g, ' '),
-      avatar: { shape: $('shape').value, color: $('color').value },
+      avatar: readAvatar(),
     };
     saveProfile(next);
     form.hidden = true;
