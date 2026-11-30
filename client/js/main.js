@@ -1,37 +1,49 @@
-import { fillAvatarSelects, avatarElement } from './avatar.js';
+import { mountAvatarPicker } from './avatar.js';
 import { t, translatePage } from './i18n.js';
 import { setupTextSize } from './textsize.js';
 import { connect, request } from './net.js';
 import { loadProfile, saveProfile, saveToken } from './profile.js';
+import { themeColor, themeIcon } from './themes.js';
 
 const CODE_PATTERN = /^[ABCDEFGHJKMNPQRSTUVWXYZ]{4}$/;
 
 const $ = (id) => document.getElementById(id);
 const nicknameInput = $('nickname');
-const shapeSelect = $('shape');
-const colorSelect = $('color');
 const codeInput = $('code');
 const errorBox = $('error');
 
 translatePage();
+
+/** Trois vraies cartes de la banque, en éventail, pour montrer le jeu dès l'arrivée. */
+const FAN = [
+  ['ardennes', 'Quel poète est né à Charleville en 1854 ?'],
+  ['monuments', 'Dans quel pays se trouve le Machu Picchu ?'],
+  ['musique', 'Quel groupe britannique a chanté «\u00a0Bohemian Rhapsody\u00a0» ?'],
+];
+for (const [theme, prompt] of FAN) {
+  const card = document.createElement('div');
+  card.className = 'fan__card';
+  card.style.setProperty('--famille', themeColor(theme));
+  const band = document.createElement('div');
+  band.className = 'fan__band';
+  band.append(themeIcon(theme), document.createTextNode(t(`theme.${theme}`)));
+  const text = document.createElement('p');
+  text.className = 'fan__prompt';
+  text.textContent = prompt;
+  card.append(band, text, themeIcon(theme, 'glyph fan__corner'));
+  $('fan').append(card);
+}
 setupTextSize(document.getElementById('text-size'));
 const profile = loadProfile();
 nicknameInput.value = profile.nickname;
-fillAvatarSelects(shapeSelect, colorSelect, profile.avatar);
+const readAvatar = mountAvatarPicker($('pawn-picker'), profile.avatar);
 
 function currentProfile() {
   return {
     nickname: nicknameInput.value.trim().replace(/\s+/g, ' '),
-    avatar: { shape: shapeSelect.value, color: colorSelect.value },
+    avatar: readAvatar(),
   };
 }
-
-function renderPreview() {
-  $('avatar-preview').replaceChildren(avatarElement(currentProfile().avatar));
-}
-shapeSelect.addEventListener('change', renderPreview);
-colorSelect.addEventListener('change', renderPreview);
-renderPreview();
 
 function showError(key) {
   errorBox.textContent = key ? t(`error.${key}`) : '';

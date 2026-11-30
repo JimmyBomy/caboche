@@ -41,16 +41,7 @@
         <p data-i18n="room.askNickname"></p>
         <label for="nickname" data-i18n="home.nickname"></label>
         <input id="nickname" name="nickname" autocomplete="nickname" maxlength="16" required />
-        <div class="row">
-          <div>
-            <label for="shape" data-i18n="home.avatar.shape"></label>
-            <select id="shape"></select>
-          </div>
-          <div>
-            <label for="color" data-i18n="home.avatar.color"></label>
-            <select id="color"></select>
-          </div>
-        </div>
+        <div id="pawn-picker-room" class="pawn-picker"></div>
         <button type="submit" class="primary" data-i18n="room.enter"></button>
       </form>
 
@@ -100,7 +91,7 @@
             </div>
             <div id="stage" class="stage" aria-live="polite"></div>
             <div class="fuse" aria-hidden="true">
-              <div id="timer-bar" class="fuse__bar"></div>
+              <div class="fuse__track"><div id="timer-bar" class="fuse__bar"></div></div>
               <span id="timer-num" class="fuse__num"></span>
             </div>
           </article>

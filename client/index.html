@@ -24,60 +24,59 @@
     <script type="module" src="/js/main.js"></script>
   </head>
   <body>
-    <main class="page">
-      <header class="masthead masthead--home">
-        <button id="text-size" type="button" class="text-size" aria-label="Taille du texte">
-          Aa
-        </button>
+    <button
+      id="text-size"
+      type="button"
+      class="text-size text-size--corner"
+      aria-label="Taille du texte"
+    >
+      Aa
+    </button>
+    <main class="page page--home">
+      <header class="hero">
         <h1 class="logo" data-i18n="app.name">Caboche</h1>
         <p class="tagline" data-i18n="app.tagline"></p>
+        <div id="fan" class="fan" aria-hidden="true"></div>
       </header>
 
-      <form id="profile" class="panel" novalidate>
-        <label for="nickname" data-i18n="home.nickname"></label>
-        <input
-          id="nickname"
-          name="nickname"
-          autocomplete="nickname"
-          maxlength="16"
-          required
-          aria-describedby="nickname-hint"
-        />
-        <p id="nickname-hint" class="hint" data-i18n="home.nickname.hint"></p>
-        <div class="row">
-          <div>
-            <label for="shape" data-i18n="home.avatar.shape"></label>
-            <select id="shape"></select>
-          </div>
-          <div>
-            <label for="color" data-i18n="home.avatar.color"></label>
-            <select id="color"></select>
-          </div>
-          <span id="avatar-preview" class="avatar-preview"></span>
-        </div>
-      </form>
-
-      <section class="panel actions">
-        <button id="create" type="button" class="primary" data-i18n="home.create"></button>
-        <p class="or" data-i18n="home.or"></p>
-        <form id="join-form" class="row" novalidate>
-          <label for="code" class="sr-only" data-i18n="home.code"></label>
+      <div class="home-forms">
+        <form id="profile" class="panel" novalidate>
+          <h2 class="panel__title">Ton pion</h2>
+          <label for="nickname" data-i18n="home.nickname"></label>
           <input
-            id="code"
-            name="code"
-            data-i18n-placeholder="home.code"
-            maxlength="4"
-            autocomplete="off"
-            autocapitalize="characters"
-            spellcheck="false"
-            inputmode="text"
+            id="nickname"
+            name="nickname"
+            autocomplete="nickname"
+            maxlength="16"
+            required
+            aria-describedby="nickname-hint"
           />
-          <button id="join" type="submit" data-i18n="home.join"></button>
+          <p id="nickname-hint" class="hint" data-i18n="home.nickname.hint"></p>
+          <div id="pawn-picker" class="pawn-picker"></div>
         </form>
-      </section>
 
-      <p id="error" class="error" role="alert"></p>
-      <p class="home-links"><a href="/proposer">Proposer une question</a></p>
+        <section class="panel actions">
+          <button id="create" type="button" class="primary" data-i18n="home.create"></button>
+          <p class="or" data-i18n="home.or"></p>
+          <form id="join-form" class="row" novalidate>
+            <label for="code" class="sr-only" data-i18n="home.code"></label>
+            <input
+              id="code"
+              name="code"
+              data-i18n-placeholder="home.code"
+              maxlength="4"
+              autocomplete="off"
+              autocapitalize="characters"
+              spellcheck="false"
+              inputmode="text"
+            />
+            <button id="join" type="submit" data-i18n="home.join"></button>
+          </form>
+        </section>
+
+        <p id="error" class="error" role="alert"></p>
+        <p class="home-links"><a href="/proposer">Proposer une question</a></p>
+      </div>
     </main>
   </body>
 </html>

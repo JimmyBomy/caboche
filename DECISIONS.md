@@ -49,3 +49,10 @@ Aucun `helmet` : les quatre en têtes de sécurité tiennent en quinze lignes da
 - Chaque appareil garde la liste des questions déjà vues (localStorage, 3 000 au plus) et l'envoie en rejoignant un salon. Les identifiants ne disent rien des réponses.
 - Le salon garde toutes les questions jouées depuis sa création.
 - Le tirage classe les questions par paliers : jamais vues d'abord, puis vues par un joueur, puis jouées dans le salon ; à vue égale, le bon niveau passe avant. Les thèmes alternent dans chaque palier. Une partie reste complète même quand la banque est épuisée.
+
+## Refonte visuelle « table de jeu »
+
+- Chaque thème est une famille de cartes : une couleur et un pictogramme dessinés pour Caboche (`client/js/themes.js`). La couleur n'est jamais seule : le nom et le pictogramme l'accompagnent. Le texte reste encre foncée sur ces couleurs claires (contraste AAA).
+- Accueil : trois vraies cartes de la banque en éventail, distribuées une seule fois. Choix du pion par de vrais boutons radio dessinés en cases (clavier et lecteur d'écran d'office).
+- Carte question : bandeau de la famille, mèche qui se consume avec une étincelle, rouge sur les 5 dernières secondes (chiffre compris). Révélation : verso dans la couleur de la famille.
+- Podium centré, couronne pour le premier, une seule pluie de confettis aux couleurs des pions. Tout mouvement est coupé si le système demande moins d'animations.
