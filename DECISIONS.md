@@ -121,3 +121,8 @@ Chaque réponse de la banque a été retapée de plusieurs façons naturelles pa
 - **Abréviations** : St = Saint, Ste = Sainte, Mt = Mont. Apostrophe oubliée (« labeille ») et mots collés (« pontneuf ») passent. Deux nombres ne se collent jamais (« 12 » n'est pas « 1/2 »).
 - **Noms de personnes** : une petite faute passe (1 lettre, 2 pour un nom complet de plus de 10 lettres), avec la première lettre juste, sauf si la saisie est la réponse d'une autre question ou plus proche d'un refus. Une question est marquée `person` si elle a `lastNameOk` ou si son énoncé demande une personne (« Qui… », « Quel peintre… »). Le reste reste exact (choix de JIMMY).
 - **Mot générique facultatif** : si l'énoncé dit déjà « musée », « château », « lac »…, la partie distinctive suffit (« Arthur Rimbaud » pour « Musée Arthur Rimbaud »). Sur une photo « Quel est ce monument ? », le lieu suffit (« Reims » pour « Cathédrale de Reims »). Vérifié sans doublon entre deux monuments.
+
+## Questions déjà vues qui revenaient
+
+- **Cause** : le serveur coupait tout message de plus de 2 Ko. Or l'entrée dans un salon envoie la liste des questions vues sur l'appareil (environ 10 octets par question). Après une quinzaine de parties, la liste dépassait 2 Ko : la connexion était coupée et reprise en boucle. La mémoire anti-répétition ne servait donc plus au moment où elle comptait. Limite portée à 160 Ko (3 000 identifiants au plus).
+- **Mémoire côté serveur par pseudo** (`vues.json` dans le dossier de données), en plus de celle de l'appareil : un autre navigateur, la navigation privée ou une source de stream retrouvent quand même des questions neuves. Deux joueurs au même pseudo partagent cette mémoire ; au pire, ils voient d'autres questions.

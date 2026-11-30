@@ -121,6 +121,29 @@ describe('banque de questions Éclair', () => {
   });
 });
 
+describe('plusieurs parties d’affilée avec les mêmes appareils', () => {
+  it.each(['melange', 'facile', 'normal', 'corse'] as const)(
+    'aucune question déjà vue ne revient (%s)',
+    (difficulty) => {
+      // Quatre appareils ; le premier a déjà joué ailleurs (300 questions vues seul).
+      const devices = [0, 1, 2, 3].map(() => new Set<string>());
+      for (const q of bank.slice(0, 300)) devices[0]?.add(q.id);
+      const settings: GameSettings = { rounds: 15, timeSec: 15, difficulty, themes: [] };
+      for (let g = 0; g < 60; g++) {
+        // Ce que le salon envoie au tirage : combien d'appareils présents ont vu chaque question.
+        const seen = new Map<string, number>();
+        for (const d of devices) for (const id of d) seen.set(id, (seen.get(id) ?? 0) + 1);
+        const drawn = drawQuestions(bank, settings, seen, 500 + g);
+        expect(drawn).toHaveLength(15);
+        for (const q of drawn) {
+          expect(devices.some((d) => d.has(q.id))).toBe(false);
+          for (const d of devices) d.add(q.id);
+        }
+      }
+    },
+  );
+});
+
 describe('images', () => {
   it('le nom du fichier image ne contient jamais la réponse', () => {
     for (const q of bank) {

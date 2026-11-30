@@ -197,10 +197,10 @@ describe('salons en direct', () => {
     for (const packet of seen) expect(packet).not.toContain(res.token);
   });
 
-  it('coupe un paquet trop gros (> 2 Ko)', async () => {
+  it('coupe un paquet trop gros (> 160 Ko)', async () => {
     const c = await t.client();
     const closed = nextEvent(c, 'disconnect');
-    c.emit('room:create', { nickname: 'x'.repeat(4000), avatar });
+    c.emit('room:create', { nickname: 'x'.repeat(200_000), avatar });
     expect(await closed).toBeTruthy();
   });
 });
