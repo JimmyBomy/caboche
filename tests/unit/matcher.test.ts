@@ -62,14 +62,14 @@ describe('tolerance', () => {
 describe('matchAnswer', () => {
   it.each([
     ['Zidane', zidane, 'correct'],
-    ['zinedine zidan', zidane, 'correct'],
+    ['zinedine zidan', zidane, 'close'],
     ['Zinédine Zidane', zidane, 'correct'],
     ['ZIDANE', zidane, 'correct'],
-    ['Zidone', zidane, 'correct'],
+    ['Zidone', zidane, 'close'],
     ['Zinedine', zidane, 'wrong'],
     ['Autriche', australie, 'wrong'],
     ['Australie', australie, 'correct'],
-    ['Austalie', australie, 'correct'],
+    ['Austalie', australie, 'close'],
     ['autrichie', australie, 'wrong'],
     ['1789', { answers: ['1789'] }, 'correct'],
     ['1788', { answers: ['1789'] }, 'wrong'],
@@ -82,40 +82,40 @@ describe('matchAnswer', () => {
     ['Non', { answers: ['Oui'] }, 'wrong'],
     ['huit', { answers: ['8'] }, 'correct'],
     ['8', { answers: ['huit'] }, 'correct'],
-    ['Canbera', { answers: ['Canberra'], reject: ['Sydney'] }, 'correct'],
+    ['Canbera', { answers: ['Canberra'], reject: ['Sydney'] }, 'close'],
     ['Sydney', { answers: ['Canberra'], reject: ['Sydney'] }, 'wrong'],
     ['', { answers: ['Canberra'] }, 'wrong'],
     ['!!!', { answers: ['Canberra'] }, 'wrong'],
-    ['Picaso', { answers: ['Pablo Picasso'], lastNameOk: true }, 'correct'],
+    ['Picaso', { answers: ['Pablo Picasso'], lastNameOk: true }, 'close'],
     ['Pablo', { answers: ['Pablo Picasso'], lastNameOk: true }, 'wrong'],
     ['Monet', { answers: ['Claude Monet'], reject: ['Manet'], lastNameOk: true }, 'correct'],
     ['Manet', { answers: ['Claude Monet'], reject: ['Manet'], lastNameOk: true }, 'wrong'],
     ['de gaulle', { answers: ['Charles de Gaulle'], lastNameOk: true }, 'correct'],
-    ['Pikachou', { answers: ['Pikachu'] }, 'correct'],
+    ['Pikachou', { answers: ['Pikachu'] }, 'close'],
   ])('« %s » → %s', (guess, q, expected) => {
     expect(matchAnswer(guess, q)).toBe(expected);
   });
 
-  it('« Presque ! » quand on est juste au delà du seuil', () => {
-    expect(matchAnswer('Lunne', { answers: ['Lune'] })).toBe('correct');
+  it('réponse exacte exigée : une faute donne « Presque ! », jamais un point', () => {
+    expect(matchAnswer('Lunne', { answers: ['Lune'] })).toBe('close');
     expect(matchAnswer('Luxxe', { answers: ['Lune'] })).toBe('close');
     expect(matchAnswer('Kanbarrra', { answers: ['Canberra'] })).toBe('close');
   });
 
-  it("une faute tolérée garde la première lettre : « triathlon » n'est pas « biathlon »", () => {
+  it("« triathlon » n'est pas « biathlon »", () => {
     const biathlon = { answers: ['Biathlon'] };
-    expect(matchAnswer('Biatlon', biathlon)).toBe('correct');
+    expect(matchAnswer('Biatlon', biathlon)).toBe('close');
     expect(matchAnswer('triathlon', biathlon)).not.toBe('correct');
     expect(matchAnswer('Kanbera', { answers: ['Canberra'] })).toBe('close');
   });
 
-  it("une saisie qui est la réponse d'une autre question n'est jamais une faute de frappe", () => {
+  it("une saisie qui est la réponse d'une autre question n'est jamais « Presque ! »", () => {
     rememberAnswers([{ answers: ['Pluton'] }, { answers: ['Basketball'] }, { answers: ['Bleu'] }]);
     expect(matchAnswer('Pluton', { answers: ['Platon'] })).toBe('wrong');
-    expect(matchAnswer('Plton', { answers: ['Platon'] })).toBe('correct');
+    expect(matchAnswer('Plton', { answers: ['Platon'] })).toBe('close');
     expect(matchAnswer('basketball', { answers: ['Baseball'] })).toBe('wrong');
-    // Un pluriel reste une faute de frappe acceptable.
-    expect(matchAnswer('Bleu', { answers: ['Les Bleus'] })).toBe('correct');
+    // Un pluriel n'est pas un autre mot : « Presque ! ».
+    expect(matchAnswer('Bleu', { answers: ['Les Bleus'] })).toBe('close');
   });
 });
 

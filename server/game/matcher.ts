@@ -1,6 +1,6 @@
 /**
  * Validation des réponses libres (Éclair) : normalisation, alias, refus explicites,
- * tolérance aux fautes de frappe et « Presque ! ». Module pur, sans état.
+ * réponse exacte exigée, « Presque ! » quand on n'est pas loin. Module pur, sans état.
  */
 
 const ARTICLES = new Set(['le', 'la', 'les', 'l', 'un', 'une', 'des', 'the', 'a', 'an']);
@@ -92,7 +92,7 @@ export function distance(a: string, b: string): number {
   return at(a.length, b.length);
 }
 
-/** Fautes tolérées selon la longueur de la réponse attendue (espaces exclus). */
+/** Écart (en fautes, moins une) qui donne encore « Presque ! », selon la longueur de la réponse. */
 export function tolerance(expected: string): number {
   if (/\d/.test(expected)) return 0;
   const length = expected.replace(/ /g, '').length;
@@ -161,29 +161,19 @@ export function matchAnswer(guess: string, q: Answerable): MatchResult {
     return 'wrong';
   }
 
-  let best = Infinity;
+  // Réponse exacte exigée (choix de JIMMY) : une faute de frappe n'est jamais acceptée.
+  // Elle donne seulement « Presque ! », qui compte comme un essai raté.
   let close = false;
   for (const form of forms) {
-    const tol = tolerance(form);
-    const d = distance(squash(g), squash(form));
     if (/\d/.test(form) || /\d/.test(g)) continue;
-    // Une faute tolérée garde la première lettre : « triathlon » n'est pas « biathlon ».
-    // Sinon, au mieux « Presque ! ».
-    const sameStart = squash(g).charAt(0) === squash(form).charAt(0);
-    if (d <= tol && sameStart) best = Math.min(best, d);
-    else if (d <= tol + 1) close = true;
-  }
-  if (best !== Infinity) {
-    // Une réponse plus proche d'un refus explicite que de la bonne reste fausse.
-    const nearestReject = Math.min(...rejects.map((r) => distance(squash(g), squash(r))));
-    return nearestReject < best ? 'wrong' : 'correct';
+    if (distance(squash(g), squash(form)) <= tolerance(form) + 1) close = true;
   }
   return close ? 'close' : 'wrong';
 }
 
 /**
  * Le texte donne-t-il la réponse ? Vrai si un groupe de mots du texte serait accepté comme
- * bonne réponse. Sert à bloquer un message du chat pendant une question.
+ * bonne réponse, ou en serait tout proche. Sert à bloquer un message du chat pendant une question.
  */
 export function mentionsAnswer(text: string, q: Answerable): boolean {
   const tokens = normalize(text).split(' ').filter(Boolean);
@@ -191,7 +181,8 @@ export function mentionsAnswer(text: string, q: Answerable): boolean {
   const longest = Math.max(1, ...acceptedForms(q).map((f) => f.split(' ').length));
   for (let size = 1; size <= Math.min(tokens.length, longest + 1); size++) {
     for (let i = 0; i + size <= tokens.length; i++) {
-      if (matchAnswer(tokens.slice(i, i + size).join(' '), q) === 'correct') return true;
+      // « Presque ! » compte aussi : « c'est pari » donne la réponse aux autres.
+      if (matchAnswer(tokens.slice(i, i + size).join(' '), q) !== 'wrong') return true;
     }
   }
   return false;
