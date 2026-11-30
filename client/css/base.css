@@ -1,0 +1,287 @@
+/* Habillage provisoire de l'étape 1. La vraie direction visuelle arrive avec docs/design.md (étape 5). */
+:root {
+  --bg: #15130f;
+  --panel: #211e18;
+  --line: #3a352c;
+  --text: #f1ebe0;
+  --muted: #b5ab98;
+  --accent: #ff6b2c;
+  --danger: #ff8a80;
+  --braise: #ff6b2c;
+  --moutarde: #e8b931;
+  --menthe: #5fd3a5;
+  --lagon: #3fa9f5;
+  --prune: #b46ad8;
+  --craie: #ece6da;
+  color-scheme: dark;
+}
+
+* {
+  box-sizing: border-box;
+}
+
+body {
+  margin: 0;
+  background: var(--bg);
+  color: var(--text);
+  font:
+    16px/1.5 system-ui,
+    sans-serif;
+}
+
+.page {
+  max-width: 34rem;
+  margin: 0 auto;
+  padding: 1.5rem 1rem 3rem;
+}
+
+h1 {
+  margin: 0;
+  font-size: 2.5rem;
+  letter-spacing: -0.02em;
+}
+
+h2 {
+  margin: 0 0 0.75rem;
+  font-size: 1.25rem;
+}
+
+.masthead {
+  margin-bottom: 1.5rem;
+}
+
+.masthead p {
+  margin: 0.25rem 0 0;
+  color: var(--muted);
+}
+
+.masthead--room {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 0.75rem;
+  align-items: center;
+  justify-content: space-between;
+}
+
+.brand {
+  color: var(--text);
+  font-weight: 700;
+  font-size: 1.5rem;
+  text-decoration: none;
+}
+
+.panel {
+  background: var(--panel);
+  border: 1px solid var(--line);
+  border-radius: 6px;
+  padding: 1rem;
+  margin-bottom: 1rem;
+}
+
+label {
+  display: block;
+  margin-bottom: 0.25rem;
+  font-weight: 600;
+}
+
+input,
+select,
+button {
+  font: inherit;
+  min-height: 44px;
+  border-radius: 4px;
+  border: 1px solid var(--line);
+  background: var(--bg);
+  color: var(--text);
+  padding: 0.5rem 0.75rem;
+}
+
+input {
+  width: 100%;
+}
+
+button {
+  cursor: pointer;
+  background: var(--panel);
+}
+
+button.primary {
+  width: 100%;
+  background: var(--accent);
+  border-color: var(--accent);
+  color: #1a0d05;
+  font-weight: 700;
+}
+
+:focus-visible {
+  outline: 3px solid var(--moutarde);
+  outline-offset: 2px;
+}
+
+.row {
+  display: flex;
+  gap: 0.5rem;
+  align-items: flex-end;
+  margin-top: 0.75rem;
+}
+
+.row > div {
+  flex: 1;
+}
+
+.row select {
+  width: 100%;
+}
+
+#code {
+  text-transform: uppercase;
+  letter-spacing: 0.2em;
+  font-weight: 700;
+}
+
+.or {
+  text-align: center;
+  color: var(--muted);
+  margin: 0.75rem 0 0;
+}
+
+.hint {
+  color: var(--muted);
+  font-size: 0.875rem;
+  margin: 0.25rem 0 0;
+}
+
+.error {
+  color: var(--danger);
+  min-height: 1.5em;
+}
+
+.status {
+  color: var(--muted);
+  min-height: 1.5em;
+}
+
+.code-box {
+  display: flex;
+  gap: 0.5rem;
+  align-items: center;
+}
+
+.code {
+  font-size: 1.5rem;
+  letter-spacing: 0.15em;
+}
+
+.count {
+  color: var(--muted);
+  font-weight: 400;
+  margin-left: 0.5rem;
+}
+
+.players {
+  list-style: none;
+  margin: 0 0 1rem;
+  padding: 0;
+}
+
+.player {
+  display: flex;
+  align-items: center;
+  gap: 0.75rem;
+  padding: 0.5rem 0;
+  border-bottom: 1px solid var(--line);
+}
+
+.player__name {
+  font-weight: 600;
+}
+
+.player__tags {
+  margin-left: auto;
+  color: var(--muted);
+  font-size: 0.875rem;
+}
+
+.player--away {
+  opacity: 0.55;
+}
+
+.avatar-preview {
+  display: flex;
+  align-items: center;
+  min-height: 44px;
+}
+
+.avatar {
+  display: inline-block;
+  width: 28px;
+  height: 28px;
+  flex: none;
+  background: var(--avatar, var(--craie));
+}
+
+.avatar--rond {
+  border-radius: 50%;
+}
+.avatar--carre {
+  border-radius: 4px;
+}
+.avatar--triangle {
+  clip-path: polygon(50% 4%, 96% 92%, 4% 92%);
+}
+.avatar--losange {
+  clip-path: polygon(50% 0, 100% 50%, 50% 100%, 0 50%);
+}
+.avatar--etoile {
+  clip-path: polygon(
+    50% 0,
+    61% 35%,
+    98% 35%,
+    68% 57%,
+    79% 91%,
+    50% 70%,
+    21% 91%,
+    32% 57%,
+    2% 35%,
+    39% 35%
+  );
+}
+.avatar--goutte {
+  border-radius: 50% 0 50% 50%;
+}
+
+.avatar--braise {
+  --avatar: var(--braise);
+}
+.avatar--moutarde {
+  --avatar: var(--moutarde);
+}
+.avatar--menthe {
+  --avatar: var(--menthe);
+}
+.avatar--lagon {
+  --avatar: var(--lagon);
+}
+.avatar--prune {
+  --avatar: var(--prune);
+}
+.avatar--craie {
+  --avatar: var(--craie);
+}
+
+.sr-only {
+  position: absolute;
+  width: 1px;
+  height: 1px;
+  overflow: hidden;
+  clip: rect(0 0 0 0);
+  white-space: nowrap;
+}
+
+[hidden] {
+  display: none !important;
+}
+
+#leave {
+  margin-top: 1rem;
+}

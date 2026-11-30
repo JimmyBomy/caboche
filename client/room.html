@@ -1,0 +1,54 @@
+<!doctype html>
+<html lang="fr">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <title>Salon · Caboche</title>
+    <link rel="stylesheet" href="/css/base.css" />
+    <script type="module" src="/js/room.js"></script>
+  </head>
+  <body>
+    <main class="page">
+      <header class="masthead masthead--room">
+        <a href="/" class="brand" data-i18n="app.name">Caboche</a>
+        <div class="code-box">
+          <span data-i18n="room.code"></span>
+          <strong id="room-code" class="code"></strong>
+          <button id="copy-link" type="button" data-i18n="room.copyLink"></button>
+        </div>
+      </header>
+
+      <p id="status" class="status" role="status" aria-live="polite"></p>
+
+      <form id="enter-form" class="panel" hidden novalidate>
+        <p data-i18n="room.askNickname"></p>
+        <label for="nickname" data-i18n="home.nickname"></label>
+        <input id="nickname" name="nickname" autocomplete="nickname" maxlength="16" required />
+        <div class="row">
+          <div>
+            <label for="shape" data-i18n="home.avatar.shape"></label>
+            <select id="shape"></select>
+          </div>
+          <div>
+            <label for="color" data-i18n="home.avatar.color"></label>
+            <select id="color"></select>
+          </div>
+        </div>
+        <button type="submit" class="primary" data-i18n="room.enter"></button>
+      </form>
+
+      <section id="lobby" class="panel" hidden>
+        <h2>
+          <span data-i18n="room.players"></span>
+          <span id="player-count" class="count"></span>
+        </h2>
+        <ul id="players" class="players"></ul>
+        <p class="hint" data-i18n="room.waiting"></p>
+        <button id="leave" type="button" data-i18n="room.leave"></button>
+      </section>
+
+      <p id="error" class="error" role="alert"></p>
+      <a id="back-home" href="/" hidden data-i18n="room.backHome"></a>
+    </main>
+  </body>
+</html>

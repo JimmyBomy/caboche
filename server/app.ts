@@ -1,0 +1,98 @@
+import { existsSync } from 'node:fs';
+import { createServer, type Server as HttpServer } from 'node:http';
+import { join } from 'node:path';
+import { fileURLToPath } from 'node:url';
+import express, { type Request, type Response, type NextFunction } from 'express';
+import { Server } from 'socket.io';
+import { config } from './config.js';
+import { CODE_PATTERN } from './rooms/codes.js';
+import { RoomManager, type RoomManagerOptions } from './rooms/RoomManager.js';
+import { broadcastRoom, channel, registerHandlers } from './net/handlers.js';
+
+/** Le client compilé est dans `dist/client`, que le serveur tourne depuis les sources ou depuis `dist`. */
+function clientDir(): string {
+  const root = fileURLToPath(new URL('../', import.meta.url));
+  const fromSources = join(root, 'dist', 'client');
+  return existsSync(fromSources) ? fromSources : join(root, 'client');
+}
+
+function securityHeaders(_req: Request, res: Response, next: NextFunction): void {
+  res.setHeader(
+    'Content-Security-Policy',
+    [
+      "default-src 'self'",
+      "script-src 'self'",
+      "style-src 'self'",
+      "img-src 'self' data:",
+      "font-src 'self'",
+      "connect-src 'self'",
+      "object-src 'none'",
+      "base-uri 'none'",
+      "frame-ancestors 'none'",
+      "form-action 'self'",
+    ].join('; '),
+  );
+  res.setHeader('X-Content-Type-Options', 'nosniff');
+  res.setHeader('Referrer-Policy', 'no-referrer');
+  res.setHeader('Permissions-Policy', 'camera=(), microphone=(), geolocation=(), payment=()');
+  next();
+}
+
+export interface CabocheServer {
+  httpServer: HttpServer;
+  io: Server;
+  manager: RoomManager;
+  close(): Promise<void>;
+}
+
+export function createCabocheServer(
+  options: Omit<RoomManagerOptions, 'onRoomChanged'> = {},
+): CabocheServer {
+  const app = express();
+  app.disable('x-powered-by');
+  app.use(securityHeaders);
+
+  const httpServer = createServer(app);
+  const io = new Server(httpServer, {
+    maxHttpBufferSize: config.maxPacketBytes,
+    serveClient: false,
+  });
+
+  const manager = new RoomManager({
+    ...options,
+    onRoomChanged: (room, destroyed) => {
+      if (destroyed) io.in(channel(room.code)).disconnectSockets(true);
+      else broadcastRoom(io, room);
+    },
+  });
+  registerHandlers(io, manager);
+
+  const dir = clientDir();
+
+  app.get('/api/rooms/:code', (req, res) => {
+    const code = req.params.code.toUpperCase();
+    const room = CODE_PATTERN.test(code) ? manager.get(code) : undefined;
+    if (!room) {
+      res.status(404).json({ exists: false });
+      return;
+    }
+    res.json({ exists: true, players: room.size, maxPlayers: room.maxPlayers });
+  });
+
+  app.get('/s/:code', (req, res, next) => {
+    if (!CODE_PATTERN.test(req.params.code.toUpperCase())) return next();
+    res.sendFile(join(dir, 'room.html'));
+  });
+
+  app.use(express.static(dir, { index: 'index.html', maxAge: '1h' }));
+
+  return {
+    httpServer,
+    io,
+    manager,
+    close: async () => {
+      manager.destroyAll();
+      await io.close();
+    },
+  };
+}
