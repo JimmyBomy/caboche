@@ -115,7 +115,7 @@ function fillSelect(select, values, label) {
 function renderSettings() {
   if (!snapshot) return;
   const host = isHost();
-  const s = snapshot.settings;
+  const s = draft ?? snapshot.settings;
   fillSelect($('set-rounds'), ROUNDS, (n) => String(n));
   fillSelect($('set-time'), TIMES, (n) => t('settings.seconds', { n }));
   fillSelect($('set-difficulty'), DIFFICULTIES, (d) => t(`difficulty.${d}`));
@@ -156,10 +156,17 @@ function renderSettings() {
   $('lobby-hint').textContent = t(host ? 'room.waiting' : 'room.waitingGuest');
 }
 
+// Réglages en cours d'envoi : deux changements rapides ne doivent pas s'écraser.
+let draft = null;
+let pending = 0;
+
 async function pushSettings(change) {
   if (!isHost()) return;
-  const next = { ...snapshot.settings, ...change };
-  const response = await request(socket, 'game:settings', next);
+  draft = { ...(draft ?? snapshot.settings), ...change };
+  pending++;
+  const response = await request(socket, 'game:settings', draft);
+  pending--;
+  if (pending === 0) draft = null;
   if (!response.ok) errorBox.textContent = t(`error.${response.error}`);
 }
 
@@ -171,7 +178,7 @@ $('themes').addEventListener('click', (e) => {
   if (!button || !snapshot) return;
   const theme = button.dataset.theme;
   if (!theme) return void pushSettings({ themes: [] });
-  const current = new Set(snapshot.settings.themes);
+  const current = new Set((draft ?? snapshot.settings).themes);
   if (current.has(theme)) current.delete(theme);
   else current.add(theme);
   // Tout cocher revient à « tous les thèmes ».
