@@ -1,0 +1,181 @@
+{
+  "theme": "histoire",
+  "questions": [
+    {
+      "id": "his-001",
+      "difficulty": 1,
+      "prompt": "En quelle année a eu lieu la prise de la Bastille ?",
+      "answers": ["1789"],
+      "source": "https://fr.wikipedia.org/wiki/Prise_de_la_Bastille"
+    },
+    {
+      "id": "his-002",
+      "difficulty": 1,
+      "prompt": "Quel empereur français a été exilé sur l'île de Sainte-Hélène ?",
+      "answers": ["Napoléon", "Napoléon Ier", "Napoléon Bonaparte", "Bonaparte"],
+      "source": "https://fr.wikipedia.org/wiki/Napol%C3%A9on_Ier"
+    },
+    {
+      "id": "his-003",
+      "difficulty": 1,
+      "prompt": "En quelle année l'homme a-t-il marché sur la Lune pour la première fois ?",
+      "answers": ["1969"],
+      "source": "https://fr.wikipedia.org/wiki/Apollo_11"
+    },
+    {
+      "id": "his-004",
+      "difficulty": 2,
+      "prompt": "Quel roi de France était surnommé le Roi-Soleil ?",
+      "answers": ["Louis XIV", "Louis 14"],
+      "reject": ["Louis XV", "Louis XVI", "Louis XIII"],
+      "source": "https://fr.wikipedia.org/wiki/Louis_XIV"
+    },
+    {
+      "id": "his-005",
+      "difficulty": 1,
+      "prompt": "En quelle année est tombé le mur de Berlin ?",
+      "answers": ["1989"],
+      "source": "https://fr.wikipedia.org/wiki/Chute_du_mur_de_Berlin"
+    },
+    {
+      "id": "his-006",
+      "difficulty": 2,
+      "prompt": "Quelle jeune femme a mené les troupes françaises à Orléans en 1429 ?",
+      "answers": ["Jeanne d'Arc"],
+      "source": "https://fr.wikipedia.org/wiki/Jeanne_d%27Arc"
+    },
+    {
+      "id": "his-007",
+      "difficulty": 2,
+      "prompt": "Qui était le premier président de la Ve République ?",
+      "answers": ["Charles de Gaulle", "De Gaulle"],
+      "lastNameOk": true,
+      "source": "https://fr.wikipedia.org/wiki/Charles_de_Gaulle"
+    },
+    {
+      "id": "his-008",
+      "difficulty": 1,
+      "prompt": "En quelle année a commencé la Première Guerre mondiale ?",
+      "answers": ["1914"],
+      "source": "https://fr.wikipedia.org/wiki/Premi%C3%A8re_Guerre_mondiale"
+    },
+    {
+      "id": "his-009",
+      "difficulty": 2,
+      "prompt": "Quel navire a coulé lors de son voyage inaugural en avril 1912 ?",
+      "answers": ["Titanic", "Le Titanic"],
+      "source": "https://fr.wikipedia.org/wiki/Titanic"
+    },
+    {
+      "id": "his-010",
+      "difficulty": 2,
+      "prompt": "Quel jour de juin 1944 a eu lieu le débarquement en Normandie ?",
+      "answers": ["6 juin", "6", "6 juin 1944"],
+      "source": "https://fr.wikipedia.org/wiki/D%C3%A9barquement_de_Normandie"
+    },
+    {
+      "id": "his-011",
+      "difficulty": 2,
+      "prompt": "Quel pharaon est célèbre pour son tombeau retrouvé presque intact en 1922 ?",
+      "answers": ["Toutânkhamon", "Toutankhamon"],
+      "source": "https://fr.wikipedia.org/wiki/Tout%C3%A2nkhamon"
+    },
+    {
+      "id": "his-012",
+      "difficulty": 3,
+      "prompt": "Quelle bataille de 1815 marque la défaite finale de Napoléon ?",
+      "answers": ["Waterloo"],
+      "source": "https://fr.wikipedia.org/wiki/Bataille_de_Waterloo"
+    },
+    {
+      "id": "his-013",
+      "difficulty": 2,
+      "prompt": "Quel mur a été construit par les Chinois pour se protéger des invasions du nord ?",
+      "answers": ["Grande Muraille", "La Grande Muraille", "Grande Muraille de Chine"],
+      "source": "https://fr.wikipedia.org/wiki/Grande_Muraille"
+    },
+    {
+      "id": "his-014",
+      "difficulty": 2,
+      "prompt": "En quelle année Christophe Colomb a-t-il atteint l'Amérique ?",
+      "answers": ["1492"],
+      "source": "https://fr.wikipedia.org/wiki/Christophe_Colomb"
+    },
+    {
+      "id": "his-015",
+      "difficulty": 3,
+      "prompt": "Quel roi des Francs a été baptisé à Reims ?",
+      "answers": ["Clovis", "Clovis Ier"],
+      "source": "https://fr.wikipedia.org/wiki/Clovis_Ier"
+    },
+    {
+      "id": "his-016",
+      "difficulty": 2,
+      "prompt": "Quelle ville a été frappée par la première bombe atomique utilisée en guerre ?",
+      "answers": ["Hiroshima"],
+      "reject": ["Nagasaki"],
+      "source": "https://fr.wikipedia.org/wiki/Bombardements_atomiques_d%27Hiroshima_et_Nagasaki"
+    },
+    {
+      "id": "his-017",
+      "difficulty": 3,
+      "prompt": "Quel président américain a aboli l'esclavage en 1865 ?",
+      "answers": ["Abraham Lincoln", "Lincoln"],
+      "lastNameOk": true,
+      "source": "https://fr.wikipedia.org/wiki/Abraham_Lincoln"
+    },
+    {
+      "id": "his-018",
+      "difficulty": 2,
+      "prompt": "Quelle reine de France a été guillotinée en 1793 ?",
+      "answers": ["Marie-Antoinette", "Marie Antoinette"],
+      "source": "https://fr.wikipedia.org/wiki/Marie-Antoinette_d%27Autriche"
+    },
+    {
+      "id": "his-019",
+      "difficulty": 3,
+      "prompt": "En quelle année les femmes ont-elles voté pour la première fois en France ?",
+      "answers": ["1945"],
+      "fact": "Le droit est accordé en 1944, le premier vote a lieu en avril 1945.",
+      "source": "https://fr.wikipedia.org/wiki/Droit_de_vote_des_femmes_en_France"
+    },
+    {
+      "id": "his-020",
+      "difficulty": 2,
+      "prompt": "Quel empereur romain aurait dit « Veni, vidi, vici » ?",
+      "answers": ["Jules César", "César"],
+      "lastNameOk": true,
+      "fact": "Techniquement César n'a jamais porté le titre d'empereur.",
+      "source": "https://fr.wikipedia.org/wiki/Veni%2C_vidi%2C_vici"
+    },
+    {
+      "id": "his-021",
+      "difficulty": 1,
+      "prompt": "Quel peuple scandinave a navigué sur des drakkars ?",
+      "answers": ["Vikings", "Viking", "Les Vikings"],
+      "source": "https://fr.wikipedia.org/wiki/Vikings"
+    },
+    {
+      "id": "his-022",
+      "difficulty": 3,
+      "prompt": "Quel traité signé en 1919 a mis fin à la Première Guerre mondiale avec l'Allemagne ?",
+      "answers": ["Traité de Versailles", "Versailles"],
+      "source": "https://fr.wikipedia.org/wiki/Trait%C3%A9_de_Versailles"
+    },
+    {
+      "id": "his-023",
+      "difficulty": 2,
+      "prompt": "Qui a été la première femme à recevoir un prix Nobel ?",
+      "answers": ["Marie Curie", "Curie"],
+      "lastNameOk": true,
+      "source": "https://fr.wikipedia.org/wiki/Marie_Curie"
+    },
+    {
+      "id": "his-024",
+      "difficulty": 3,
+      "prompt": "En quelle année la France a-t-elle adopté l'euro en pièces et billets ?",
+      "answers": ["2002"],
+      "source": "https://fr.wikipedia.org/wiki/Euro"
+    }
+  ]
+}

@@ -1,0 +1,26 @@
+THEME = 'jeux-video'
+PREFIX = 'jv'
+Q = [
+ (1, "Quel plombier moustachu est la mascotte de Nintendo ?", ["Mario", "Super Mario"], "Mario (personnage)"),
+ (1, "Dans quel jeu construit-on avec des blocs dans un monde cubique ?", ["Minecraft"], "Minecraft"),
+ (2, "Quel hérisson bleu est la mascotte de Sega ?", ["Sonic"], "Sonic (personnage)"),
+ (1, "Quel Pokémon jaune est le compagnon de Sacha ?", ["Pikachu"], "Pikachu"),
+ (2, "Comment s'appelle la princesse de la série « The Legend of Zelda » ?", ["Zelda"], "Princesse Zelda", "Le héros, lui, s'appelle Link.", ["Link"]),
+ (2, "Quel jeu de Epic Games popularise le battle royale avec des danses ?", ["Fortnite"], "Fortnite"),
+ (2, "Quel studio français a créé la série « Assassin's Creed » ?", ["Ubisoft"], "Ubisoft"),
+ (2, "Dans « Among Us », comment appelle-t-on le traître ?", ["Imposteur", "L'imposteur", "Impostor"], "Among Us"),
+ (1, "Quelle entreprise fabrique la PlayStation ?", ["Sony"], "PlayStation"),
+ (3, "En quelle année est sortie la Nintendo Switch ?", ["2017"], "Nintendo Switch"),
+ (2, "Quel jeu de Riot Games oppose deux équipes de cinq champions ?", ["League of Legends", "LoL"], "League of Legends"),
+ (3, "Quel est le nom du héros de la série « Halo » ?", ["Master Chief", "John-117", "Chief"], "Master Chief"),
+ (2, "Dans quelle ville fictive se déroule « GTA V » ?", ["Los Santos"], "Grand Theft Auto V"),
+ (1, "Quel jeu des années 1980 met en scène une boule jaune qui mange des pac-gommes ?", ["Pac-Man", "Pacman", "Pac Man"], "Pac-Man"),
+ (2, "Comment s'appelle le frère de Mario ?", ["Luigi"], "Luigi"),
+ (3, "Quel jeu de 1984 créé par Alekseï Pajitnov utilise des pièces qui tombent ?", ["Tetris"], "Tetris"),
+ (2, "Quel jeu de FromSoftware de 2022 se déroule dans l'Entre-terre ?", ["Elden Ring"], "Elden Ring"),
+ (2, "Quelle console portable de Nintendo à deux écrans est sortie en 2004 ?", ["Nintendo DS", "DS"], "Nintendo DS"),
+ (3, "Quel est le nom du créateur de Mario et Zelda chez Nintendo ?", ["Shigeru Miyamoto", "Miyamoto"], "Shigeru Miyamoto", None, None, True),
+ (2, "Dans Minecraft, quelle créature verte explose près du joueur ?", ["Creeper"], "Creeper"),
+ (3, "Quel jeu de football de Konami s'appelait autrefois « Pro Evolution Soccer » ?", ["eFootball", "PES"], "eFootball"),
+ (2, "Quel jeu de Valve oppose terroristes et antiterroristes ?", ["Counter-Strike", "Counter Strike", "CS", "CS2", "CSGO"], "Counter-Strike"),
+]

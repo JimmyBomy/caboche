@@ -1,0 +1,133 @@
+{
+  "theme": "marques",
+  "questions": [
+    {
+      "id": "mar-001",
+      "difficulty": 1,
+      "prompt": "Quelle marque a pour logo une pomme croquée ?",
+      "answers": ["Apple"],
+      "source": "https://fr.wikipedia.org/wiki/Apple"
+    },
+    {
+      "id": "mar-002",
+      "difficulty": 1,
+      "prompt": "Quelle marque de sport a pour logo une virgule appelée « swoosh » ?",
+      "answers": ["Nike"],
+      "source": "https://fr.wikipedia.org/wiki/Nike"
+    },
+    {
+      "id": "mar-003",
+      "difficulty": 2,
+      "prompt": "Quelle marque automobile a un logo en forme de losange ?",
+      "answers": ["Renault"],
+      "source": "https://fr.wikipedia.org/wiki/Renault"
+    },
+    {
+      "id": "mar-004",
+      "difficulty": 2,
+      "prompt": "Quelle marque de voitures a pour emblème un lion ?",
+      "answers": ["Peugeot"],
+      "source": "https://fr.wikipedia.org/wiki/Peugeot"
+    },
+    {
+      "id": "mar-005",
+      "difficulty": 1,
+      "prompt": "Quelle chaîne de fast-food a un grand M jaune pour logo ?",
+      "answers": ["McDonald's", "McDonalds", "Mcdo", "MacDo", "Macdonald"],
+      "source": "https://fr.wikipedia.org/wiki/McDonald%27s"
+    },
+    {
+      "id": "mar-006",
+      "difficulty": 2,
+      "prompt": "Quelle marque de sport a pour logo trois bandes ?",
+      "answers": ["Adidas"],
+      "source": "https://fr.wikipedia.org/wiki/Adidas"
+    },
+    {
+      "id": "mar-007",
+      "difficulty": 2,
+      "prompt": "Quelle marque italienne de voitures de sport a un cheval cabré pour emblème ?",
+      "answers": ["Ferrari"],
+      "reject": ["Porsche"],
+      "source": "https://fr.wikipedia.org/wiki/Ferrari"
+    },
+    {
+      "id": "mar-008",
+      "difficulty": 2,
+      "prompt": "Quelle marque de pâte à tartiner aux noisettes a été créée par Ferrero en 1964 ?",
+      "answers": ["Nutella"],
+      "source": "https://fr.wikipedia.org/wiki/Nutella"
+    },
+    {
+      "id": "mar-009",
+      "difficulty": 2,
+      "prompt": "Quelle marque suédoise vend des meubles à monter soi-même ?",
+      "answers": ["Ikea"],
+      "source": "https://fr.wikipedia.org/wiki/IKEA"
+    },
+    {
+      "id": "mar-010",
+      "difficulty": 3,
+      "prompt": "Quelle marque de luxe française a pour logo deux C entrelacés ?",
+      "answers": ["Chanel"],
+      "source": "https://fr.wikipedia.org/wiki/Chanel"
+    },
+    {
+      "id": "mar-011",
+      "difficulty": 2,
+      "prompt": "Quelle marque de boisson gazeuse a été créée à Atlanta en 1886 ?",
+      "answers": ["Coca-Cola", "Coca Cola", "Coca"],
+      "reject": ["Pepsi"],
+      "source": "https://fr.wikipedia.org/wiki/Coca-Cola"
+    },
+    {
+      "id": "mar-012",
+      "difficulty": 2,
+      "prompt": "Quelle marque de chaussures et vêtements a un puma bondissant pour logo ?",
+      "answers": ["Puma"],
+      "source": "https://fr.wikipedia.org/wiki/Puma_%28entreprise%29"
+    },
+    {
+      "id": "mar-013",
+      "difficulty": 3,
+      "prompt": "Quelle marque de voitures allemande a un logo composé de quatre anneaux ?",
+      "answers": ["Audi"],
+      "source": "https://fr.wikipedia.org/wiki/Audi"
+    },
+    {
+      "id": "mar-014",
+      "difficulty": 2,
+      "prompt": "Quelle marque de jouets danoise fabrique des briques en plastique ?",
+      "answers": ["Lego"],
+      "source": "https://fr.wikipedia.org/wiki/Lego"
+    },
+    {
+      "id": "mar-015",
+      "difficulty": 2,
+      "prompt": "Quelle marque de café a pour logo une sirène verte ?",
+      "answers": ["Starbucks"],
+      "source": "https://fr.wikipedia.org/wiki/Starbucks"
+    },
+    {
+      "id": "mar-016",
+      "difficulty": 3,
+      "prompt": "Quelle marque de pneus a pour mascotte un bonhomme blanc appelé Bibendum ?",
+      "answers": ["Michelin"],
+      "source": "https://fr.wikipedia.org/wiki/Bibendum"
+    },
+    {
+      "id": "mar-017",
+      "difficulty": 2,
+      "prompt": "Quelle marque de stylos à bille française vend le Cristal ?",
+      "answers": ["Bic"],
+      "source": "https://fr.wikipedia.org/wiki/Bic_%28entreprise%29"
+    },
+    {
+      "id": "mar-018",
+      "difficulty": 3,
+      "prompt": "Quelle marque japonaise d'automobiles a un logo à six étoiles, l'amas des Pléiades ?",
+      "answers": ["Subaru"],
+      "source": "https://fr.wikipedia.org/wiki/Subaru"
+    }
+  ]
+}

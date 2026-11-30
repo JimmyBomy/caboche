@@ -1,0 +1,150 @@
+{
+  "theme": "musique",
+  "questions": [
+    {
+      "id": "mus-001",
+      "difficulty": 1,
+      "prompt": "Quel chanteur est surnommé le King of Pop ?",
+      "answers": ["Michael Jackson", "Jackson"],
+      "lastNameOk": true,
+      "source": "https://fr.wikipedia.org/wiki/Michael_Jackson"
+    },
+    {
+      "id": "mus-002",
+      "difficulty": 1,
+      "prompt": "Quel groupe britannique a chanté « Bohemian Rhapsody » ?",
+      "answers": ["Queen"],
+      "source": "https://fr.wikipedia.org/wiki/Queen_%28groupe%29"
+    },
+    {
+      "id": "mus-003",
+      "difficulty": 2,
+      "prompt": "Quel compositeur allemand est devenu sourd et a composé la Neuvième Symphonie ?",
+      "answers": ["Ludwig van Beethoven", "Beethoven"],
+      "lastNameOk": true,
+      "source": "https://fr.wikipedia.org/wiki/Ludwig_van_Beethoven"
+    },
+    {
+      "id": "mus-004",
+      "difficulty": 1,
+      "prompt": "Combien de cordes a une guitare classique ?",
+      "answers": ["6", "six"],
+      "source": "https://fr.wikipedia.org/wiki/Guitare"
+    },
+    {
+      "id": "mus-005",
+      "difficulty": 2,
+      "prompt": "Quelle chanteuse française a interprété « La Vie en rose » ?",
+      "answers": ["Édith Piaf", "Piaf", "Edith Piaf"],
+      "lastNameOk": true,
+      "source": "https://fr.wikipedia.org/wiki/%C3%89dith_Piaf"
+    },
+    {
+      "id": "mus-006",
+      "difficulty": 2,
+      "prompt": "Quel duo français casqué a sorti « Get Lucky » en 2013 ?",
+      "answers": ["Daft Punk"],
+      "source": "https://fr.wikipedia.org/wiki/Daft_Punk"
+    },
+    {
+      "id": "mus-007",
+      "difficulty": 1,
+      "prompt": "De quel pays vient le groupe ABBA ?",
+      "answers": ["Suède"],
+      "source": "https://fr.wikipedia.org/wiki/ABBA"
+    },
+    {
+      "id": "mus-008",
+      "difficulty": 2,
+      "prompt": "Quel instrument joue principalement Frédéric Chopin ?",
+      "answers": ["Piano", "Le piano"],
+      "source": "https://fr.wikipedia.org/wiki/Fr%C3%A9d%C3%A9ric_Chopin"
+    },
+    {
+      "id": "mus-009",
+      "difficulty": 2,
+      "prompt": "Quelle chanteuse a sorti l'album « 21 » avec « Rolling in the Deep » ?",
+      "answers": ["Adele"],
+      "source": "https://fr.wikipedia.org/wiki/Adele"
+    },
+    {
+      "id": "mus-010",
+      "difficulty": 3,
+      "prompt": "Quel groupe de Liverpool a enregistré « Abbey Road » ?",
+      "answers": ["The Beatles", "Beatles", "Les Beatles"],
+      "source": "https://fr.wikipedia.org/wiki/The_Beatles"
+    },
+    {
+      "id": "mus-011",
+      "difficulty": 2,
+      "prompt": "Quel chanteur belge a sorti « Alors on danse » en 2010 ?",
+      "answers": ["Stromae"],
+      "source": "https://fr.wikipedia.org/wiki/Stromae"
+    },
+    {
+      "id": "mus-012",
+      "difficulty": 2,
+      "prompt": "Combien de touches compte un piano standard ?",
+      "answers": ["88"],
+      "source": "https://fr.wikipedia.org/wiki/Piano"
+    },
+    {
+      "id": "mus-013",
+      "difficulty": 3,
+      "prompt": "Quel compositeur a écrit « Les Quatre Saisons » ?",
+      "answers": ["Antonio Vivaldi", "Vivaldi"],
+      "lastNameOk": true,
+      "source": "https://fr.wikipedia.org/wiki/Antonio_Vivaldi"
+    },
+    {
+      "id": "mus-014",
+      "difficulty": 2,
+      "prompt": "Quelle chanteuse américaine a fait la tournée « The Eras Tour » ?",
+      "answers": ["Taylor Swift", "Swift"],
+      "lastNameOk": true,
+      "source": "https://fr.wikipedia.org/wiki/Taylor_Swift"
+    },
+    {
+      "id": "mus-015",
+      "difficulty": 1,
+      "prompt": "Quelle chanteuse franco-malienne a sorti « Djadja » en 2018 ?",
+      "answers": ["Aya Nakamura", "Nakamura", "Aya"],
+      "source": "https://fr.wikipedia.org/wiki/Aya_Nakamura"
+    },
+    {
+      "id": "mus-016",
+      "difficulty": 3,
+      "prompt": "Quel groupe français a sorti l'album « Random Access Memories » ?",
+      "answers": ["Daft Punk"],
+      "source": "https://fr.wikipedia.org/wiki/Random_Access_Memories"
+    },
+    {
+      "id": "mus-017",
+      "difficulty": 2,
+      "prompt": "Quel rappeur américain a sorti l'album « The Marshall Mathers LP » ?",
+      "answers": ["Eminem"],
+      "source": "https://fr.wikipedia.org/wiki/Eminem"
+    },
+    {
+      "id": "mus-018",
+      "difficulty": 2,
+      "prompt": "Quel chanteur français surnommé « le Taulier » est mort en 2017 ?",
+      "answers": ["Johnny Hallyday", "Johnny", "Hallyday"],
+      "source": "https://fr.wikipedia.org/wiki/Johnny_Hallyday"
+    },
+    {
+      "id": "mus-019",
+      "difficulty": 3,
+      "prompt": "Quel est l'hymne national de la France ?",
+      "answers": ["La Marseillaise", "Marseillaise"],
+      "source": "https://fr.wikipedia.org/wiki/La_Marseillaise"
+    },
+    {
+      "id": "mus-020",
+      "difficulty": 1,
+      "prompt": "Quel rappeur français a sorti « Bande organisée » avec d'autres artistes de Marseille ?",
+      "answers": ["Jul"],
+      "source": "https://fr.wikipedia.org/wiki/Jul_%28rappeur%29"
+    }
+  ]
+}

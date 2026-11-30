@@ -27,3 +27,12 @@ Aucun `helmet` : les quatre en têtes de sécurité tiennent en quinze lignes da
 - **Déconnexion** : le joueur reste grisé 60 s puis est retiré. Le transfert d'hôte après 30 s d'absence arrive à l'étape 3 ; pour l'instant l'hôte change seulement quand il quitte vraiment ou est retiré.
 - **Salons publics** : la liste publique sur l'accueil viendra avec les paramètres de l'hôte (étape 8). Tous les salons sont privés pour l'instant.
 - **Un seul serveur.** Les salons vivent en mémoire d'un seul processus. Pour passer à plusieurs serveurs, il faudrait un adaptateur Socket.IO (Redis) et un routage par code de salon. Pas utile pour un jeu entre potes, donc non fait.
+
+## Étape 2 (Éclair jouable)
+
+- **Partie lancée par l'hôte** avec ses réglages : nombre de questions (5 à 30), temps (10 à 30 s), difficulté, thèmes (aucun coché = tous). Les réglages sont validés par Zod et seuls les choix du tableau 4.4 passent. 5 questions est ajouté aux choix pour une partie éclair.
+- **Arrivée en cours de partie** : le joueur entre avec 0 point et joue dès la question suivante. Plus simple qu'un statut spectateur, qui viendra avec l'étape 7.
+- **Fin de question** quand tous les joueurs connectés ont trouvé, ou au temps écoulé. Un joueur déconnecté ne bloque pas.
+- **Tirage** : thèmes alternés pour varier, questions des 3 dernières parties du salon évitées tant qu'il en reste assez ; si les filtres sont trop stricts, on élargit d'abord aux questions récentes, puis aux autres difficultés.
+- **Banque** : les questions sont écrites dans `scripts/banque/t_*.py` (une ligne par question, source Wikipédia) puis générées en JSON par `python3 scripts/banque/build.py`. Les tests vérifient que chaque réponse est acceptée, que chaque refus est refusé, et qu'aucune question n'est en double.
+- **Horloge** : chaque état porte `now` (heure serveur) ; le client en déduit l'écart et affiche le minuteur d'après `endsAt`. La correction fine par ping viendra avec l'étape 3.

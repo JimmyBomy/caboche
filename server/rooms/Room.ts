@@ -1,4 +1,6 @@
 import { config } from '../config.js';
+import type { Game } from '../game/Game.js';
+import { DEFAULT_SETTINGS, type GameSettings } from '../game/settings.js';
 import { newPublicId, newSessionToken, uniqueNickname, type Avatar } from './identity.js';
 
 export interface Member {
@@ -25,6 +27,8 @@ export interface RoomSnapshot {
   hostId: string | null;
   maxPlayers: number;
   players: PublicPlayer[];
+  settings: GameSettings;
+  playing: boolean;
 }
 
 export type AddMemberResult = { ok: true; member: Member } | { ok: false; error: 'room_full' };
@@ -36,6 +40,10 @@ export type AddMemberResult = { ok: true; member: Member } | { ok: false; error:
 export class Room {
   readonly members = new Map<string, Member>();
   hostId: string | null = null;
+  settings: GameSettings = { ...DEFAULT_SETTINGS, themes: [] };
+  game: Game | null = null;
+  /** Questions des 3 dernières parties, pour ne pas les resservir tout de suite. */
+  recentGames: string[][] = [];
 
   constructor(
     readonly code: string,
@@ -91,11 +99,30 @@ export class Room {
     return (byAge.find((m) => m.connected) ?? byAge[0])?.id ?? null;
   }
 
+  connectedIds(): string[] {
+    return [...this.members.values()].filter((m) => m.connected).map((m) => m.id);
+  }
+
+  recentQuestionIds(): Set<string> {
+    return new Set(this.recentGames.flat());
+  }
+
+  rememberGame(ids: string[]): void {
+    this.recentGames = [...this.recentGames, ids].slice(-3);
+  }
+
+  endGame(): void {
+    this.game?.stop();
+    this.game = null;
+  }
+
   snapshot(): RoomSnapshot {
     return {
       code: this.code,
       hostId: this.hostId,
       maxPlayers: this.maxPlayers,
+      settings: this.settings,
+      playing: this.game !== null,
       players: [...this.members.values()]
         .sort((a, b) => a.joinedAt - b.joinedAt)
         .map((m) => ({

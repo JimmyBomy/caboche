@@ -20,6 +20,7 @@ const browserGlobals = Object.fromEntries(
     'HTMLElement',
     'HTMLInputElement',
     'Event',
+    'requestAnimationFrame',
   ].map((name) => [name, 'readonly']),
 );
 

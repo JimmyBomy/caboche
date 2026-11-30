@@ -1,0 +1,26 @@
+THEME = 'sport'
+PREFIX = 'spo'
+Q = [
+ (1, "Combien de joueurs compte une équipe de football sur le terrain ?", ["11", "onze"], "Football"),
+ (1, "Quel pays a remporté la Coupe du monde de football 2018 ?", ["France"], "Coupe du monde de football 2018", None, ["Croatie"]),
+ (2, "Quel joueur français a donné un coup de tête à Materazzi en finale de la Coupe du monde 2006 ?", ["Zinédine Zidane", "Zidane", "Zizou"], "Zinédine Zidane", None, None, True),
+ (1, "Dans quel sport utilise-t-on un volant ?", ["Badminton"], "Badminton"),
+ (2, "Combien de points vaut un essai au rugby à XV ?", ["5", "cinq"], "Essai (rugby)"),
+ (2, "Quelle course cycliste se termine traditionnellement sur les Champs-Élysées ?", ["Tour de France", "Le Tour de France"], "Tour de France"),
+ (2, "Quel joueur de tennis espagnol a gagné Roland-Garros 14 fois ?", ["Rafael Nadal", "Nadal", "Rafa Nadal"], "Rafael Nadal", None, None, True),
+ (1, "Tous les combien d'années ont lieu les Jeux olympiques d'été ?", ["4", "quatre", "4 ans"], "Jeux olympiques d'été"),
+ (2, "Quelle ville a accueilli les Jeux olympiques d'été de 2024 ?", ["Paris"], "Jeux olympiques d'été de 2024"),
+ (2, "Quel sprinteur jamaïcain détient le record du monde du 100 m ?", ["Usain Bolt", "Bolt"], "Usain Bolt", "9,58 secondes à Berlin en 2009.", None, True),
+ (3, "Quelle est la distance officielle d'un marathon en kilomètres, arrondie à l'entier ?", ["42"], "Marathon (sport)", "Exactement 42,195 km."),
+ (2, "Dans quel sport s'illustre Teddy Riner ?", ["Judo"], "Teddy Riner"),
+ (2, "Quel nageur français a remporté 4 médailles d'or individuelles aux JO de Paris 2024 ?", ["Léon Marchand", "Marchand"], "Léon Marchand", None, None, True),
+ (1, "Combien de joueurs a une équipe de basket sur le terrain ?", ["5", "cinq"], "Basket-ball"),
+ (3, "Quel club de football a remporté le plus de Ligues des champions ?", ["Real Madrid", "Real"], "Real Madrid Club de Fútbol"),
+ (2, "Quel joueur argentin a gagné la Coupe du monde 2022 en tant que capitaine ?", ["Lionel Messi", "Messi", "Leo Messi"], "Lionel Messi", None, None, True),
+ (2, "Quel joueur français de basket a été choisi en premier à la draft NBA 2023 ?", ["Victor Wembanyama", "Wembanyama", "Wemby"], "Victor Wembanyama", None, None, True),
+ (3, "Quel est le nom du tournoi de tennis du Grand Chelem joué sur gazon ?", ["Wimbledon"], "Tournoi de Wimbledon"),
+ (2, "Dans quel sport parle-t-on de « strike » et de « spare » ?", ["Bowling"], "Bowling"),
+ (3, "Quelle course automobile d'endurance a lieu chaque année dans la Sarthe ?", ["24 Heures du Mans", "24 heures du Mans", "Le Mans"], "24 Heures du Mans"),
+ (2, "Quel attaquant français est passé du PSG au Real Madrid en 2024 ?", ["Kylian Mbappé", "Mbappé", "Mbappe"], "Kylian Mbappé", None, None, True),
+ (1, "Combien de trous compte un parcours de golf standard ?", ["18", "dix huit"], "Golf"),
+]

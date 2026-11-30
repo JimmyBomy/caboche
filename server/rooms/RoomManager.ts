@@ -32,7 +32,7 @@ export class RoomManager {
   private readonly rooms = new Map<string, Room>();
   private readonly memberTimers = new Map<string, unknown>();
   private readonly roomTimers = new Map<string, unknown>();
-  private readonly scheduler: Scheduler;
+  readonly scheduler: Scheduler;
   private readonly random: RandomInt | undefined;
   private readonly disconnectGraceMs: number;
   private readonly emptyRoomTtlMs: number;
@@ -105,6 +105,7 @@ export class RoomManager {
     }
     this.memberTimers.clear();
     this.roomTimers.clear();
+    for (const room of this.rooms.values()) room.endGame();
     this.rooms.clear();
   }
 
@@ -131,6 +132,7 @@ export class RoomManager {
       this.roomTimers.delete(room.code);
       if (room.connectedCount > 0) return;
       for (const id of room.members.keys()) this.cancel(this.memberTimers, id);
+      room.endGame();
       this.rooms.delete(room.code);
       this.onRoomChanged(room, true);
     }, this.emptyRoomTtlMs);

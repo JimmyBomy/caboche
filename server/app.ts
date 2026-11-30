@@ -7,7 +7,9 @@ import { Server } from 'socket.io';
 import { config } from './config.js';
 import { CODE_PATTERN } from './rooms/codes.js';
 import { RoomManager, type RoomManagerOptions } from './rooms/RoomManager.js';
-import { broadcastRoom, channel, registerHandlers } from './net/handlers.js';
+import { broadcastRoom, catalog, channel, registerHandlers } from './net/handlers.js';
+import { loadEclairQuestions } from './questions/loader.js';
+import type { EclairQuestion } from './questions/schema.js';
 
 /** Le client compilé est dans `dist/client`, que le serveur tourne depuis les sources ou depuis `dist`. */
 function clientDir(): string {
@@ -46,8 +48,9 @@ export interface CabocheServer {
 }
 
 export function createCabocheServer(
-  options: Omit<RoomManagerOptions, 'onRoomChanged'> = {},
+  options: Omit<RoomManagerOptions, 'onRoomChanged'> & { questions?: EclairQuestion[] } = {},
 ): CabocheServer {
+  const bank = options.questions ?? loadEclairQuestions();
   const app = express();
   app.disable('x-powered-by');
   app.use(securityHeaders);
@@ -65,7 +68,7 @@ export function createCabocheServer(
       else broadcastRoom(io, room);
     },
   });
-  registerHandlers(io, manager);
+  registerHandlers(io, manager, bank);
 
   const dir = clientDir();
 
@@ -77,6 +80,10 @@ export function createCabocheServer(
       return;
     }
     res.json({ exists: true, players: room.size, maxPlayers: room.maxPlayers });
+  });
+
+  app.get('/api/catalog', (_req, res) => {
+    res.json(catalog(bank));
   });
 
   app.get('/s/:code', (req, res, next) => {

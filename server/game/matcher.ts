@@ -1,0 +1,156 @@
+/**
+ * Validation des réponses libres (Éclair) : normalisation, alias, refus explicites,
+ * tolérance aux fautes de frappe et « Presque ! ». Module pur, sans état.
+ */
+
+const ARTICLES = new Set(['le', 'la', 'les', 'l', 'un', 'une', 'des', 'the', 'a', 'an']);
+
+const NUMBER_WORDS: Record<string, string> = {
+  zero: '0',
+  un: '1',
+  une: '1',
+  deux: '2',
+  trois: '3',
+  quatre: '4',
+  cinq: '5',
+  six: '6',
+  sept: '7',
+  huit: '8',
+  neuf: '9',
+  dix: '10',
+  onze: '11',
+  douze: '12',
+  treize: '13',
+  quatorze: '14',
+  quinze: '15',
+  seize: '16',
+  'dix sept': '17',
+  'dix huit': '18',
+  'dix neuf': '19',
+  vingt: '20',
+};
+
+const ROMAN_PATTERN = /^(c{0,3})(xc|xl|l?x{0,3})(ix|iv|v?i{0,3})$/;
+const ROMAN_VALUES: Record<string, number> = { i: 1, v: 5, x: 10, l: 50, c: 100 };
+
+function romanToNumber(token: string): number | null {
+  if (token.length < 2 || !ROMAN_PATTERN.test(token)) return null;
+  let total = 0;
+  for (let i = 0; i < token.length; i++) {
+    const value = ROMAN_VALUES[token.charAt(i)] ?? 0;
+    const next = ROMAN_VALUES[token.charAt(i + 1)] ?? 0;
+    total += value < next ? -value : value;
+  }
+  return total;
+}
+
+/** Forme comparable d'un texte : minuscules, sans accents, sans ponctuation ni article en tête. */
+export function normalize(raw: string): string {
+  let s = raw
+    .normalize('NFD')
+    .replace(/\p{M}/gu, '')
+    .toLowerCase()
+    .replace(/œ/g, 'oe')
+    .replace(/æ/g, 'ae')
+    .replace(/ß/g, 'ss')
+    .replace(/&/g, ' et ')
+    .replace(/[^\p{L}\p{N}]+/gu, ' ')
+    .trim()
+    .replace(/\s+/g, ' ');
+  // Nombres en lettres (les composés d'abord), puis chiffres romains.
+  s = s.replace(/\bdix (sept|huit|neuf)\b/g, (m) => NUMBER_WORDS[m] ?? m);
+  let tokens = s.split(' ').filter(Boolean);
+  if (tokens.length > 1 && ARTICLES.has(tokens[0] ?? '')) tokens = tokens.slice(1);
+  tokens = tokens.map((tok) => {
+    const word = tok !== 'un' && tok !== 'une' ? NUMBER_WORDS[tok] : undefined;
+    if (word) return word;
+    const roman = romanToNumber(tok);
+    return roman === null ? tok : String(roman);
+  });
+  return tokens.join(' ');
+}
+
+/** Distance de Damerau-Levenshtein restreinte (transposition de deux lettres voisines = 1). */
+export function distance(a: string, b: string): number {
+  if (a === b) return 0;
+  const cols = b.length + 1;
+  // Tableau à plat : d[i * cols + j] = distance entre a[0..i] et b[0..j].
+  const d = new Array<number>((a.length + 1) * cols).fill(0);
+  const at = (i: number, j: number) => d[i * cols + j] ?? 0;
+  for (let i = 0; i <= a.length; i++) d[i * cols] = i;
+  for (let j = 0; j < cols; j++) d[j] = j;
+  for (let i = 1; i <= a.length; i++) {
+    for (let j = 1; j <= b.length; j++) {
+      const cost = a[i - 1] === b[j - 1] ? 0 : 1;
+      let v = Math.min(at(i - 1, j) + 1, at(i, j - 1) + 1, at(i - 1, j - 1) + cost);
+      if (i > 1 && j > 1 && a[i - 1] === b[j - 2] && a[i - 2] === b[j - 1]) {
+        v = Math.min(v, at(i - 2, j - 2) + 1);
+      }
+      d[i * cols + j] = v;
+    }
+  }
+  return at(a.length, b.length);
+}
+
+/** Fautes tolérées selon la longueur de la réponse attendue (espaces exclus). */
+export function tolerance(expected: string): number {
+  if (/\d/.test(expected)) return 0;
+  const length = expected.replace(/ /g, '').length;
+  if (length < 4) return 0;
+  if (length <= 7) return 1;
+  return 2;
+}
+
+export interface Answerable {
+  answers: string[];
+  reject?: string[];
+  lastNameOk?: boolean;
+}
+
+export type MatchResult = 'correct' | 'close' | 'wrong';
+
+/** Toutes les formes acceptées, normalisées (avec le nom de famille seul si autorisé). */
+export function acceptedForms(q: Answerable): string[] {
+  const forms = new Set<string>();
+  for (const answer of q.answers) {
+    const n = normalize(answer);
+    if (!n) continue;
+    forms.add(n);
+    if (q.lastNameOk) {
+      const tokens = n.split(' ');
+      if (tokens.length > 1) {
+        forms.add(tokens.slice(1).join(' '));
+        forms.add(tokens.at(-1) ?? n);
+      }
+    }
+  }
+  return [...forms];
+}
+
+const squash = (s: string) => s.replace(/ /g, '');
+
+export function matchAnswer(guess: string, q: Answerable): MatchResult {
+  const g = normalize(guess);
+  if (!g) return 'wrong';
+  const forms = acceptedForms(q);
+  if (forms.includes(g) || forms.some((f) => squash(f) === squash(g))) return 'correct';
+
+  const rejects = (q.reject ?? []).map(normalize).filter(Boolean);
+  if (rejects.some((r) => squash(r) === squash(g))) return 'wrong';
+
+  let best = Infinity;
+  let close = false;
+  for (const form of forms) {
+    const tol = tolerance(form);
+    const d = distance(squash(g), squash(form));
+    if (/\d/.test(form) || /\d/.test(g)) continue;
+    if (d <= tol) best = Math.min(best, d);
+    else if (d === tol + 1) close = true;
+  }
+  if (best !== Infinity) {
+    // Une réponse plus proche d'un refus explicite que de la bonne reste fausse.
+    const nearestReject = Math.min(...rejects.map((r) => distance(squash(g), squash(r))));
+    return nearestReject < best ? 'wrong' : 'correct';
+  }
+  return close ? 'close' : 'wrong';
+}

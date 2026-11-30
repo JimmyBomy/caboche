@@ -1,5 +1,6 @@
 import { z } from 'zod';
 import { AVATAR_COLORS, AVATAR_SHAPES } from '../rooms/identity.js';
+import { settingsSchema } from '../game/settings.js';
 import { CODE_PATTERN } from '../rooms/codes.js';
 
 /**
@@ -30,6 +31,11 @@ export const clientEvents = {
     })
     .strict(),
   'room:leave': z.object({}).strict(),
+  'game:settings': settingsSchema,
+  'game:start': z.object({}).strict(),
+  'game:answer': z.object({ text: z.string().max(80) }).strict(),
+  'game:restart': z.object({}).strict(),
+  'game:lobby': z.object({}).strict(),
 } as const;
 
 export type ClientEventName = keyof typeof clientEvents;
@@ -42,6 +48,14 @@ export type ErrorCode =
   | 'room_not_found'
   | 'room_full'
   | 'not_in_room'
-  | 'already_in_room';
+  | 'already_in_room'
+  | 'not_host'
+  | 'game_running'
+  | 'no_game'
+  | 'no_questions'
+  | 'not_now'
+  | 'already_found'
+  | 'no_tries_left'
+  | 'too_fast';
 
 export type Ack<T> = (response: ({ ok: true } & T) | { ok: false; error: ErrorCode }) => void;

@@ -1,0 +1,187 @@
+{
+  "theme": "monuments",
+  "questions": [
+    {
+      "id": "mon-001",
+      "difficulty": 1,
+      "prompt": "Dans quelle ville se trouve la tour Eiffel ?",
+      "answers": ["Paris"],
+      "source": "https://fr.wikipedia.org/wiki/Tour_Eiffel"
+    },
+    {
+      "id": "mon-002",
+      "difficulty": 1,
+      "prompt": "Dans quelle ville se trouve le Colisée ?",
+      "answers": ["Rome"],
+      "source": "https://fr.wikipedia.org/wiki/Colis%C3%A9e"
+    },
+    {
+      "id": "mon-003",
+      "difficulty": 1,
+      "prompt": "Dans quel pays se trouvent les pyramides de Gizeh ?",
+      "answers": ["Égypte", "Egypte"],
+      "source": "https://fr.wikipedia.org/wiki/Pyramides_de_Gizeh"
+    },
+    {
+      "id": "mon-004",
+      "difficulty": 2,
+      "prompt": "Dans quelle ville se trouve la Statue de la Liberté ?",
+      "answers": ["New York", "New York City"],
+      "fact": "Elle a été offerte par la France et inaugurée en 1886.",
+      "source": "https://fr.wikipedia.org/wiki/Statue_de_la_Libert%C3%A9"
+    },
+    {
+      "id": "mon-005",
+      "difficulty": 2,
+      "prompt": "Dans quel pays se trouve le Taj Mahal ?",
+      "answers": ["Inde"],
+      "source": "https://fr.wikipedia.org/wiki/Taj_Mahal"
+    },
+    {
+      "id": "mon-006",
+      "difficulty": 2,
+      "prompt": "Dans quelle ville se trouve la Sagrada Família de Gaudí ?",
+      "answers": ["Barcelone"],
+      "source": "https://fr.wikipedia.org/wiki/Sagrada_Fam%C3%ADlia"
+    },
+    {
+      "id": "mon-007",
+      "difficulty": 2,
+      "prompt": "Quel monument de Londres abrite la cloche Big Ben ?",
+      "answers": ["Elizabeth Tower", "Tour Elizabeth", "Palais de Westminster", "Westminster"],
+      "source": "https://fr.wikipedia.org/wiki/Big_Ben"
+    },
+    {
+      "id": "mon-008",
+      "difficulty": 2,
+      "prompt": "Dans quel pays se trouve le Machu Picchu ?",
+      "answers": ["Pérou", "Perou"],
+      "source": "https://fr.wikipedia.org/wiki/Machu_Picchu"
+    },
+    {
+      "id": "mon-009",
+      "difficulty": 2,
+      "prompt": "Quel ingénieur a donné son nom à la tour de fer construite pour l'Exposition universelle de 1889 ?",
+      "answers": ["Gustave Eiffel", "Eiffel"],
+      "lastNameOk": true,
+      "source": "https://fr.wikipedia.org/wiki/Gustave_Eiffel"
+    },
+    {
+      "id": "mon-010",
+      "difficulty": 3,
+      "prompt": "Dans quelle ville se trouve la tour penchée la plus célèbre du monde ?",
+      "answers": ["Pise"],
+      "source": "https://fr.wikipedia.org/wiki/Tour_de_Pise"
+    },
+    {
+      "id": "mon-011",
+      "difficulty": 2,
+      "prompt": "Quel monument mégalithique britannique est formé de grandes pierres dressées en cercle ?",
+      "answers": ["Stonehenge"],
+      "source": "https://fr.wikipedia.org/wiki/Stonehenge"
+    },
+    {
+      "id": "mon-012",
+      "difficulty": 2,
+      "prompt": "Quelle ville australienne possède un célèbre opéra aux toits en forme de voiles ?",
+      "answers": ["Sydney"],
+      "source": "https://fr.wikipedia.org/wiki/Op%C3%A9ra_de_Sydney"
+    },
+    {
+      "id": "mon-013",
+      "difficulty": 2,
+      "prompt": "Quelle statue géante domine Rio de Janeiro du haut du Corcovado ?",
+      "answers": [
+        "Christ Rédempteur",
+        "Le Christ Rédempteur",
+        "Christ Redempteur",
+        "Cristo Redentor"
+      ],
+      "source": "https://fr.wikipedia.org/wiki/Christ_R%C3%A9dempteur"
+    },
+    {
+      "id": "mon-014",
+      "difficulty": 3,
+      "prompt": "Dans quelle ville se trouve l'Alhambra ?",
+      "answers": ["Grenade"],
+      "source": "https://fr.wikipedia.org/wiki/Alhambra_%28Grenade%29"
+    },
+    {
+      "id": "mon-015",
+      "difficulty": 2,
+      "prompt": "Quel château fut la résidence de Louis XIV à partir de 1682 ?",
+      "answers": ["Versailles", "Château de Versailles"],
+      "source": "https://fr.wikipedia.org/wiki/Ch%C3%A2teau_de_Versailles"
+    },
+    {
+      "id": "mon-016",
+      "difficulty": 2,
+      "prompt": "Quel îlot rocheux normand est couronné d'une abbaye ?",
+      "answers": ["Mont-Saint-Michel", "Mont Saint-Michel", "Mont Saint Michel"],
+      "source": "https://fr.wikipedia.org/wiki/Mont-Saint-Michel"
+    },
+    {
+      "id": "mon-017",
+      "difficulty": 3,
+      "prompt": "Dans quelle ville se trouve la porte de Brandebourg ?",
+      "answers": ["Berlin"],
+      "source": "https://fr.wikipedia.org/wiki/Porte_de_Brandebourg"
+    },
+    {
+      "id": "mon-018",
+      "difficulty": 2,
+      "prompt": "Quel monument parisien a été inauguré en 1836 en haut des Champs-Élysées ?",
+      "answers": ["Arc de triomphe", "Arc de Triomphe de l'Étoile", "L'Arc de triomphe"],
+      "source": "https://fr.wikipedia.org/wiki/Arc_de_triomphe_de_l%27%C3%89toile"
+    },
+    {
+      "id": "mon-019",
+      "difficulty": 3,
+      "prompt": "Dans quel pays se trouve la cité antique de Petra ?",
+      "answers": ["Jordanie"],
+      "source": "https://fr.wikipedia.org/wiki/P%C3%A9tra"
+    },
+    {
+      "id": "mon-020",
+      "difficulty": 2,
+      "prompt": "Quelle cathédrale parisienne a été touchée par un incendie en avril 2019 ?",
+      "answers": ["Notre-Dame de Paris", "Notre-Dame", "Notre Dame"],
+      "source": "https://fr.wikipedia.org/wiki/Cath%C3%A9drale_Notre-Dame_de_Paris"
+    },
+    {
+      "id": "mon-021",
+      "difficulty": 3,
+      "prompt": "Dans quel pays se trouve le temple d'Angkor Vat ?",
+      "answers": ["Cambodge"],
+      "source": "https://fr.wikipedia.org/wiki/Angkor_Vat"
+    },
+    {
+      "id": "mon-022",
+      "difficulty": 2,
+      "prompt": "Quel pont rouge de San Francisco est l'un des plus photographiés au monde ?",
+      "answers": ["Golden Gate", "Golden Gate Bridge", "Pont du Golden Gate"],
+      "source": "https://fr.wikipedia.org/wiki/Golden_Gate_Bridge"
+    },
+    {
+      "id": "mon-023",
+      "difficulty": 3,
+      "prompt": "Dans quelle ville se trouvent le Kremlin et la place Rouge ?",
+      "answers": ["Moscou"],
+      "source": "https://fr.wikipedia.org/wiki/Kremlin_de_Moscou"
+    },
+    {
+      "id": "mon-024",
+      "difficulty": 3,
+      "prompt": "Quel monument de Dubaï est la plus haute tour du monde ?",
+      "answers": ["Burj Khalifa", "Burj Khalifa Bin Zayid"],
+      "source": "https://fr.wikipedia.org/wiki/Burj_Khalifa"
+    },
+    {
+      "id": "mon-025",
+      "difficulty": 2,
+      "prompt": "Quel aqueduc romain du Gard enjambe le Gardon ?",
+      "answers": ["Pont du Gard"],
+      "source": "https://fr.wikipedia.org/wiki/Pont_du_Gard"
+    }
+  ]
+}
