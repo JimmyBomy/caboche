@@ -136,11 +136,51 @@ const squash = (s: string) => s.replace(/ /g, '');
  */
 const knownAnswers = new Set<string>();
 
-/** « bleus » et « bleu », « chevaux » et « cheval » ne sont pas deux mots différents. */
-function pluralOf(a: string, b: string): boolean {
-  const [short, long] = a.length <= b.length ? [a, b] : [b, a];
-  if (long === short + 's' || long === short + 'x') return true;
-  return short.endsWith('al') && long === short.slice(0, -2) + 'aux';
+/** Retire la marque du pluriel d'un mot : « chevaux » → « cheval », « pyramides » → « pyramide ». */
+function singular(word: string): string {
+  if (word.length <= 3 || /\d/.test(word)) return word;
+  if (word.endsWith('aux')) return word.slice(0, -3) + 'al';
+  return /[sx]$/.test(word) ? word.slice(0, -1) : word;
+}
+
+/** Retire aussi le e du féminin : « bleues » → « bleu ». */
+function base(word: string): string {
+  const s = singular(word);
+  return s.length > 3 && s.endsWith('e') && !/\d/.test(s) ? s.slice(0, -1) : s;
+}
+
+const byWord = (f: string, fn: (w: string) => string) => f.split(' ').map(fn).join('');
+
+/**
+ * Mots qu'un s, un x ou un e changent en un autre mot. Relevés en comparant toutes les
+ * réponses de la banque entre elles : à revoir quand on ajoute des réponses.
+ */
+const FAUX_AMIS: [string, string][] = [
+  ['rein', 'reine'],
+  ['amazon', 'amazone'],
+  ['franc', 'france'],
+  ['grec', 'grece'],
+  ['mars', 'marx'],
+  ['mai', 'mais'],
+  ['mare', 'maree'],
+  ['athene', 'athenes'],
+  ['renne', 'rennes'],
+];
+
+/**
+ * Même mot au pluriel ou à un autre accord près (« pyramides » = « pyramide »,
+ * « bleue » = « bleu », « chevaux » = « cheval »), sauf faux amis (« reine » ≠ « rein »).
+ */
+export function sameWord(guess: string, answer: string): boolean {
+  const [a, b] = [guess, answer];
+  const [sa, sb] = [byWord(a, singular), byWord(b, singular)];
+  // Le e du féminin peut être ajouté, pas oublié : « zidan » n'est pas « zidane ».
+  if (sa !== sb && (sa.length < sb.length || byWord(a, base) !== byWord(b, base))) return false;
+  for (const [x, y] of FAUX_AMIS) {
+    if ((squash(a) === x && squash(b) === y) || (squash(a) === y && squash(b) === x)) return false;
+    if (sa !== sb && ((sa === x && sb === y) || (sa === y && sb === x))) return false;
+  }
+  return true;
 }
 
 export function rememberAnswers(questions: Iterable<Answerable>): void {
@@ -157,9 +197,10 @@ export function matchAnswer(guess: string, q: Answerable): MatchResult {
 
   const rejects = (q.reject ?? []).map(normalize).filter(Boolean);
   if (rejects.some((r) => squash(r) === squash(g))) return 'wrong';
-  if (knownAnswers.has(squash(g)) && !forms.some((f) => pluralOf(squash(g), squash(f)))) {
-    return 'wrong';
-  }
+  if (rejects.some((r) => sameWord(g, r))) return 'wrong';
+  // Pluriels et accords ne sont pas des fautes (choix de JIMMY).
+  if (forms.some((f) => sameWord(g, f))) return 'correct';
+  if (knownAnswers.has(squash(g))) return 'wrong';
 
   // Réponse exacte exigée (choix de JIMMY) : une faute de frappe n'est jamais acceptée.
   // Elle donne seulement « Presque ! », qui compte comme un essai raté.
