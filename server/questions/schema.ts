@@ -24,6 +24,14 @@ export const THEMES = [
   'inventions',
   'bd',
   'transports',
+  'nature',
+  'jeux',
+  'fetes',
+  'langues',
+  'maths',
+  'philo',
+  'religions',
+  'mode',
 ] as const;
 export type Theme = (typeof THEMES)[number];
 

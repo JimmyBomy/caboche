@@ -909,6 +909,453 @@
       "prompt": "Quel premier empereur de Chine a été enterré avec une armée de soldats en terre cuite ?",
       "answers": ["Qin Shi Huang", "Qin Shi Huangdi", "Qin Shihuang"],
       "source": "https://fr.wikipedia.org/wiki/Qin_Shi_Huang"
+    },
+    {
+      "id": "his4-001",
+      "difficulty": 2,
+      "prompt": "Comment appelle-t-on la période de la préhistoire où l'homme taille la pierre, avant l'agriculture ?",
+      "answers": ["Paléolithique", "Paleolithique"],
+      "reject": ["Néolithique"],
+      "source": "https://fr.wikipedia.org/wiki/Pal%C3%A9olithique"
+    },
+    {
+      "id": "his4-002",
+      "difficulty": 2,
+      "prompt": "Comment appelle-t-on la période où l'homme invente l'agriculture et l'élevage ?",
+      "answers": ["Néolithique", "Neolithique"],
+      "reject": ["Paléolithique"],
+      "source": "https://fr.wikipedia.org/wiki/N%C3%A9olithique"
+    },
+    {
+      "id": "his4-003",
+      "difficulty": 2,
+      "prompt": "Quel homme préhistorique, disparu il y a environ 40 000 ans, doit son nom à une vallée allemande ?",
+      "answers": ["Néandertal", "Neandertal", "Homme de Néandertal", "Neanderthal"],
+      "source": "https://fr.wikipedia.org/wiki/Homme_de_N%C3%A9andertal"
+    },
+    {
+      "id": "his4-004",
+      "difficulty": 2,
+      "prompt": "Comment s'appelle le squelette d'australopithèque célèbre, découvert en Éthiopie en 1974 ?",
+      "answers": ["Lucy"],
+      "source": "https://fr.wikipedia.org/wiki/Lucy_%28australopith%C3%A8que%29"
+    },
+    {
+      "id": "his4-005",
+      "difficulty": 2,
+      "prompt": "Quelle civilisation a inventé l'écriture cunéiforme en Mésopotamie ?",
+      "answers": ["Sumériens", "Sumeriens", "Les Sumériens", "Sumer"],
+      "source": "https://fr.wikipedia.org/wiki/Sumer"
+    },
+    {
+      "id": "his4-006",
+      "difficulty": 2,
+      "prompt": "Quel roi de Babylone a fait graver l'un des plus anciens codes de lois ?",
+      "answers": ["Hammourabi", "Hammurabi"],
+      "source": "https://fr.wikipedia.org/wiki/Code_de_Hammurabi"
+    },
+    {
+      "id": "his4-007",
+      "difficulty": 2,
+      "prompt": "Comment s'appelaient les rois de l'Égypte ancienne ?",
+      "answers": ["Pharaons", "Pharaon", "Les pharaons"],
+      "source": "https://fr.wikipedia.org/wiki/Pharaon"
+    },
+    {
+      "id": "his4-008",
+      "difficulty": 2,
+      "prompt": "Quel pharaon a régné plus de 60 ans et fait bâtir Abou Simbel ?",
+      "answers": ["Ramsès II", "Ramses II", "Ramsès 2", "Ramsès"],
+      "source": "https://fr.wikipedia.org/wiki/Rams%C3%A8s_II"
+    },
+    {
+      "id": "his4-009",
+      "difficulty": 2,
+      "prompt": "En quelle année est située traditionnellement la fondation de Rome, av. J.-C. ?",
+      "answers": ["753"],
+      "source": "https://fr.wikipedia.org/wiki/Fondation_de_Rome"
+    },
+    {
+      "id": "his4-010",
+      "difficulty": 2,
+      "prompt": "Quel était le titre des magistrats qui dirigeaient la République romaine, élus par deux ?",
+      "answers": ["Consuls", "Consul", "Les consuls"],
+      "source": "https://fr.wikipedia.org/wiki/Consul_romain"
+    },
+    {
+      "id": "his4-011",
+      "difficulty": 2,
+      "prompt": "Quel premier empereur romain a pris le nom d'Auguste ?",
+      "answers": ["Octave", "Auguste", "Octavien"],
+      "source": "https://fr.wikipedia.org/wiki/Auguste"
+    },
+    {
+      "id": "his4-012",
+      "difficulty": 2,
+      "prompt": "Quel ancien nom portait la France à l'époque romaine ?",
+      "answers": ["Gaule", "La Gaule"],
+      "source": "https://fr.wikipedia.org/wiki/Gaule"
+    },
+    {
+      "id": "his4-013",
+      "difficulty": 2,
+      "prompt": "Quel ancien nom portait Paris à l'époque gallo-romaine ?",
+      "answers": ["Lutèce", "Lutece", "Lutetia"],
+      "source": "https://fr.wikipedia.org/wiki/Lut%C3%A8ce"
+    },
+    {
+      "id": "his4-014",
+      "difficulty": 2,
+      "prompt": "En quelle année l'Empire romain d'Occident a-t-il pris fin ?",
+      "answers": ["476"],
+      "source": "https://fr.wikipedia.org/wiki/Chute_de_l%27Empire_romain_d%27Occident"
+    },
+    {
+      "id": "his4-015",
+      "difficulty": 2,
+      "prompt": "Quel peuple germanique a donné son nom à la France ?",
+      "answers": ["Francs", "Les Francs"],
+      "source": "https://fr.wikipedia.org/wiki/Francs"
+    },
+    {
+      "id": "his4-016",
+      "difficulty": 2,
+      "prompt": "Quelle dynastie de rois francs a commencé avec Clovis ?",
+      "answers": ["Mérovingiens", "Merovingiens", "Les Mérovingiens"],
+      "reject": ["Carolingiens"],
+      "source": "https://fr.wikipedia.org/wiki/M%C3%A9rovingiens"
+    },
+    {
+      "id": "his4-017",
+      "difficulty": 2,
+      "prompt": "Quelle dynastie porte le nom de Charlemagne ?",
+      "answers": ["Carolingiens", "Les Carolingiens", "Carolingienne"],
+      "source": "https://fr.wikipedia.org/wiki/Carolingiens"
+    },
+    {
+      "id": "his4-018",
+      "difficulty": 2,
+      "prompt": "Quelle dynastie a régné sur la France de 987 à 1328 ?",
+      "answers": ["Capétiens", "Capetiens", "Capétiens directs"],
+      "source": "https://fr.wikipedia.org/wiki/Cap%C3%A9tiens_directs"
+    },
+    {
+      "id": "his4-019",
+      "difficulty": 2,
+      "prompt": "Quel roi de France a été élu en 987, fondant une dynastie ?",
+      "answers": ["Hugues Capet", "Capet"],
+      "source": "https://fr.wikipedia.org/wiki/Hugues_Capet"
+    },
+    {
+      "id": "his4-020",
+      "difficulty": 2,
+      "prompt": "Comment appelle-t-on le système de liens entre seigneurs et vassaux au Moyen Âge ?",
+      "answers": ["Féodalité", "Feodalite", "Système féodal", "Féodalisme"],
+      "source": "https://fr.wikipedia.org/wiki/F%C3%A9odalit%C3%A9"
+    },
+    {
+      "id": "his4-021",
+      "difficulty": 2,
+      "prompt": "Quel paysan dépendait d'un seigneur sans pouvoir quitter sa terre ?",
+      "answers": ["Serf", "Un serf"],
+      "source": "https://fr.wikipedia.org/wiki/Servage"
+    },
+    {
+      "id": "his4-022",
+      "difficulty": 2,
+      "prompt": "Quel roi anglais surnommé « Cœur de Lion » a mené la troisième croisade ?",
+      "answers": ["Richard Cœur de Lion", "Richard Ier", "Richard Coeur de Lion", "Richard"],
+      "source": "https://fr.wikipedia.org/wiki/Richard_C%C5%93ur_de_Lion"
+    },
+    {
+      "id": "his4-023",
+      "difficulty": 2,
+      "prompt": "Quelle reine a été mariée à Louis VII puis à Henri II d'Angleterre ?",
+      "answers": ["Aliénor d'Aquitaine", "Alienor d'Aquitaine", "Aliénor"],
+      "source": "https://fr.wikipedia.org/wiki/Ali%C3%A9nor_d%27Aquitaine"
+    },
+    {
+      "id": "his4-024",
+      "difficulty": 2,
+      "prompt": "Quelle bataille de 1415 a vu la chevalerie française écrasée par les archers anglais ?",
+      "answers": ["Azincourt", "Bataille d'Azincourt"],
+      "reject": ["Crécy"],
+      "source": "https://fr.wikipedia.org/wiki/Bataille_d%27Azincourt"
+    },
+    {
+      "id": "his4-025",
+      "difficulty": 2,
+      "prompt": "Dans quelle ville Jeanne d'Arc a-t-elle été brûlée en 1431 ?",
+      "answers": ["Rouen"],
+      "reject": ["Orléans"],
+      "source": "https://fr.wikipedia.org/wiki/Jeanne_d%27Arc"
+    },
+    {
+      "id": "his4-026",
+      "difficulty": 2,
+      "prompt": "Quel roi de France Jeanne d'Arc a-t-elle fait sacrer à Reims ?",
+      "answers": ["Charles VII", "Charles 7"],
+      "source": "https://fr.wikipedia.org/wiki/Charles_VII"
+    },
+    {
+      "id": "his4-027",
+      "difficulty": 2,
+      "prompt": "Quelle famille de banquiers a dominé Florence à la Renaissance ?",
+      "answers": ["Médicis", "Medicis", "Les Médicis"],
+      "source": "https://fr.wikipedia.org/wiki/Famille_de_M%C3%A9dicis"
+    },
+    {
+      "id": "his4-028",
+      "difficulty": 2,
+      "prompt": "Quelle reine de France d'origine italienne était la mère de trois rois ?",
+      "answers": ["Catherine de Médicis", "Catherine de Medicis"],
+      "source": "https://fr.wikipedia.org/wiki/Catherine_de_M%C3%A9dicis"
+    },
+    {
+      "id": "his4-029",
+      "difficulty": 2,
+      "prompt": "Quelle reine d'Angleterre, fille d'Henri VIII, a régné de 1558 à 1603 ?",
+      "answers": ["Élisabeth Ire", "Elisabeth Ire", "Elizabeth I", "Élisabeth 1re", "Élisabeth"],
+      "source": "https://fr.wikipedia.org/wiki/%C3%89lisabeth_Ire"
+    },
+    {
+      "id": "his4-030",
+      "difficulty": 2,
+      "prompt": "Quel navigateur a découvert le Canada et remonté le Saint-Laurent pour la France ?",
+      "answers": ["Jacques Cartier", "Cartier"],
+      "lastNameOk": true,
+      "source": "https://fr.wikipedia.org/wiki/Jacques_Cartier"
+    },
+    {
+      "id": "his4-031",
+      "difficulty": 2,
+      "prompt": "Quel explorateur français a fondé la ville de Québec en 1608 ?",
+      "answers": ["Samuel de Champlain", "Champlain"],
+      "source": "https://fr.wikipedia.org/wiki/Samuel_de_Champlain"
+    },
+    {
+      "id": "his4-032",
+      "difficulty": 2,
+      "prompt": "Quel ministre de Louis XIV a lancé les manufactures royales ?",
+      "answers": ["Colbert", "Jean-Baptiste Colbert"],
+      "source": "https://fr.wikipedia.org/wiki/Jean-Baptiste_Colbert"
+    },
+    {
+      "id": "his4-033",
+      "difficulty": 2,
+      "prompt": "Quel cardinal était le principal ministre de Louis XIII ?",
+      "answers": ["Richelieu", "Cardinal de Richelieu"],
+      "reject": ["Mazarin"],
+      "source": "https://fr.wikipedia.org/wiki/Armand_Jean_du_Plessis_de_Richelieu"
+    },
+    {
+      "id": "his4-034",
+      "difficulty": 2,
+      "prompt": "Quelle révolte de nobles a secoué la France pendant l'enfance de Louis XIV ?",
+      "answers": ["Fronde", "La Fronde"],
+      "source": "https://fr.wikipedia.org/wiki/Fronde_%28histoire%29"
+    },
+    {
+      "id": "his4-035",
+      "difficulty": 2,
+      "prompt": "Quel roi a révoqué l'édit de Nantes en 1685 ?",
+      "answers": ["Louis XIV", "Louis 14"],
+      "source": "https://fr.wikipedia.org/wiki/%C3%89dit_de_Fontainebleau_%281685%29"
+    },
+    {
+      "id": "his4-036",
+      "difficulty": 2,
+      "prompt": "Comment appelait-on les trois ordres de la société d'Ancien Régime ? Donne celui qui payait l'impôt, sans clergé ni noblesse.",
+      "answers": ["Tiers état", "Tiers-état", "Le tiers état"],
+      "source": "https://fr.wikipedia.org/wiki/Tiers_%C3%A9tat"
+    },
+    {
+      "id": "his4-037",
+      "difficulty": 2,
+      "prompt": "Quel serment de 1789 a réuni les députés dans une salle de sport à Versailles ?",
+      "answers": ["Serment du Jeu de paume", "Jeu de paume"],
+      "source": "https://fr.wikipedia.org/wiki/Serment_du_Jeu_de_paume"
+    },
+    {
+      "id": "his4-038",
+      "difficulty": 2,
+      "prompt": "Quelle nuit de 1789 a aboli les privilèges ?",
+      "answers": ["4 août", "Nuit du 4 août", "4 aout"],
+      "source": "https://fr.wikipedia.org/wiki/Nuit_du_4_ao%C3%BBt_1789"
+    },
+    {
+      "id": "his4-039",
+      "difficulty": 2,
+      "prompt": "Quel calendrier a remplacé le calendrier grégorien pendant la Révolution ?",
+      "answers": ["Calendrier républicain", "Republicain", "Calendrier révolutionnaire"],
+      "source": "https://fr.wikipedia.org/wiki/Calendrier_r%C3%A9publicain"
+    },
+    {
+      "id": "his4-040",
+      "difficulty": 2,
+      "prompt": "Quel code de lois Napoléon a-t-il fait adopter en 1804 ?",
+      "answers": ["Code civil", "Code Napoléon", "Code civil des Français"],
+      "source": "https://fr.wikipedia.org/wiki/Code_civil_des_Fran%C3%A7ais"
+    },
+    {
+      "id": "his4-041",
+      "difficulty": 2,
+      "prompt": "Quel système d'unités est né en France pendant la Révolution ?",
+      "answers": ["Système métrique", "Metrique", "Système métrique décimal"],
+      "source": "https://fr.wikipedia.org/wiki/Syst%C3%A8me_m%C3%A9trique"
+    },
+    {
+      "id": "his4-042",
+      "difficulty": 2,
+      "prompt": "Quelle guerre de Napoléon s'est terminée par une terrible retraite en 1812 ?",
+      "answers": ["Campagne de Russie", "Russie"],
+      "source": "https://fr.wikipedia.org/wiki/Campagne_de_Russie"
+    },
+    {
+      "id": "his4-043",
+      "difficulty": 2,
+      "prompt": "Quelle guerre civile américaine a eu lieu de 1861 à 1865 ?",
+      "answers": ["Guerre de Sécession", "Guerre de Secession", "Sécession"],
+      "source": "https://fr.wikipedia.org/wiki/Guerre_de_S%C3%A9cession"
+    },
+    {
+      "id": "his4-044",
+      "difficulty": 2,
+      "prompt": "Quel chancelier a réalisé l'unité allemande en 1871 ?",
+      "answers": ["Otto von Bismarck", "Bismarck"],
+      "lastNameOk": true,
+      "source": "https://fr.wikipedia.org/wiki/Otto_von_Bismarck"
+    },
+    {
+      "id": "his4-045",
+      "difficulty": 2,
+      "prompt": "Quelle région la France a-t-elle perdue en 1871 avec une partie de la Lorraine ?",
+      "answers": ["Alsace", "L'Alsace"],
+      "source": "https://fr.wikipedia.org/wiki/Alsace-Lorraine"
+    },
+    {
+      "id": "his4-046",
+      "difficulty": 2,
+      "prompt": "Quel traité de 1919 a créé la Société des Nations ?",
+      "answers": ["Traité de Versailles", "Versailles"],
+      "source": "https://fr.wikipedia.org/wiki/Soci%C3%A9t%C3%A9_des_Nations"
+    },
+    {
+      "id": "his4-047",
+      "difficulty": 2,
+      "prompt": "Quelle organisation, ancêtre de l'ONU, a été créée après la Première Guerre mondiale ?",
+      "answers": ["Société des Nations", "SDN"],
+      "source": "https://fr.wikipedia.org/wiki/Soci%C3%A9t%C3%A9_des_Nations"
+    },
+    {
+      "id": "his4-048",
+      "difficulty": 2,
+      "prompt": "Quel front politique a gagné les élections de 1936 en France, apportant les congés payés ?",
+      "answers": ["Front populaire", "Le Front populaire"],
+      "source": "https://fr.wikipedia.org/wiki/Front_populaire_%28France%29"
+    },
+    {
+      "id": "his4-049",
+      "difficulty": 2,
+      "prompt": "Quel dirigeant du Front populaire a été président du Conseil en 1936 ?",
+      "answers": ["Léon Blum", "Blum", "Leon Blum"],
+      "lastNameOk": true,
+      "source": "https://fr.wikipedia.org/wiki/L%C3%A9on_Blum"
+    },
+    {
+      "id": "his4-050",
+      "difficulty": 2,
+      "prompt": "Quelle bataille de 1942-1943 en Russie a marqué un tournant de la Seconde Guerre mondiale ?",
+      "answers": ["Stalingrad", "Bataille de Stalingrad"],
+      "source": "https://fr.wikipedia.org/wiki/Bataille_de_Stalingrad"
+    },
+    {
+      "id": "his4-051",
+      "difficulty": 2,
+      "prompt": "Quelle base américaine du Pacifique a été attaquée par le Japon le 7 décembre 1941 ?",
+      "answers": ["Pearl Harbor"],
+      "source": "https://fr.wikipedia.org/wiki/Attaque_de_Pearl_Harbor"
+    },
+    {
+      "id": "his4-052",
+      "difficulty": 2,
+      "prompt": "Quel plan américain a aidé à reconstruire l'Europe après 1945 ?",
+      "answers": ["Plan Marshall", "Marshall"],
+      "source": "https://fr.wikipedia.org/wiki/Plan_Marshall"
+    },
+    {
+      "id": "his4-053",
+      "difficulty": 2,
+      "prompt": "Quelle alliance militaire a été fondée en 1949 autour des États-Unis ?",
+      "answers": ["OTAN", "NATO"],
+      "reject": ["Pacte de Varsovie"],
+      "source": "https://fr.wikipedia.org/wiki/Organisation_du_trait%C3%A9_de_l%27Atlantique_nord"
+    },
+    {
+      "id": "his4-054",
+      "difficulty": 2,
+      "prompt": "Quel leader communiste a proclamé la République populaire de Chine en 1949 ?",
+      "answers": ["Mao Zedong", "Mao", "Mao Tsé-toung"],
+      "source": "https://fr.wikipedia.org/wiki/Mao_Zedong"
+    },
+    {
+      "id": "his4-055",
+      "difficulty": 2,
+      "prompt": "Quel révolutionnaire argentin, compagnon de Fidel Castro, est devenu une icône ?",
+      "answers": ["Che Guevara", "Ernesto Guevara", "Le Che", "Che"],
+      "source": "https://fr.wikipedia.org/wiki/Ernesto_Guevara"
+    },
+    {
+      "id": "his4-056",
+      "difficulty": 2,
+      "prompt": "Quel dirigeant soviétique a lancé la perestroïka ?",
+      "answers": ["Mikhaïl Gorbatchev", "Gorbatchev", "Mikhail Gorbatchev"],
+      "lastNameOk": true,
+      "source": "https://fr.wikipedia.org/wiki/Mikha%C3%AFl_Gorbatchev"
+    },
+    {
+      "id": "his4-057",
+      "difficulty": 2,
+      "prompt": "Quel politique sud-africain a reçu le prix Nobel de la paix avec Nelson Mandela en 1993 ?",
+      "answers": ["Frederik de Klerk", "De Klerk", "F. W. de Klerk"],
+      "source": "https://fr.wikipedia.org/wiki/Frederik_de_Klerk"
+    },
+    {
+      "id": "his4-058",
+      "difficulty": 2,
+      "prompt": "Comment s'appelait le régime de ségrégation raciale en Afrique du Sud ?",
+      "answers": ["Apartheid", "L'apartheid"],
+      "source": "https://fr.wikipedia.org/wiki/Apartheid"
+    },
+    {
+      "id": "his4-059",
+      "difficulty": 2,
+      "prompt": "Quel président américain a démissionné après le scandale du Watergate ?",
+      "answers": ["Richard Nixon", "Nixon"],
+      "lastNameOk": true,
+      "source": "https://fr.wikipedia.org/wiki/Richard_Nixon"
+    },
+    {
+      "id": "his4-060",
+      "difficulty": 2,
+      "prompt": "Quel président des États-Unis, premier Afro-Américain à ce poste, a été élu en 2008 ?",
+      "answers": ["Barack Obama", "Obama"],
+      "lastNameOk": true,
+      "source": "https://fr.wikipedia.org/wiki/Barack_Obama"
+    },
+    {
+      "id": "his4-061",
+      "difficulty": 2,
+      "prompt": "En quelle année le Royaume-Uni a-t-il voté pour quitter l'Union européenne ?",
+      "answers": ["2016"],
+      "source": "https://fr.wikipedia.org/wiki/Brexit"
+    },
+    {
+      "id": "his4-062",
+      "difficulty": 2,
+      "prompt": "Quelle pandémie a confiné une grande partie du monde en 2020 ?",
+      "answers": ["Covid-19", "Covid", "Coronavirus", "Covid 19"],
+      "source": "https://fr.wikipedia.org/wiki/Pand%C3%A9mie_de_Covid-19"
     }
   ]
 }

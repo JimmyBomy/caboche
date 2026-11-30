@@ -1,0 +1,402 @@
+{
+  "theme": "nature",
+  "questions": [
+    {
+      "id": "nat-001",
+      "difficulty": 2,
+      "prompt": "Quel arbre produit les glands ?",
+      "answers": ["Chêne", "Chene", "Le chêne"],
+      "source": "https://fr.wikipedia.org/wiki/Ch%C3%AAne"
+    },
+    {
+      "id": "nat-002",
+      "difficulty": 2,
+      "prompt": "Quel arbre produit les marrons ?",
+      "answers": ["Marronnier", "Châtaignier", "Marronnier d'Inde"],
+      "source": "https://fr.wikipedia.org/wiki/Marronnier_commun"
+    },
+    {
+      "id": "nat-003",
+      "difficulty": 2,
+      "prompt": "Quel arbre aux feuilles en éventail, surnommé arbre aux quarante écus, existait déjà au temps des dinosaures ?",
+      "answers": ["Ginkgo", "Ginkgo biloba"],
+      "source": "https://fr.wikipedia.org/wiki/Ginkgo_biloba"
+    },
+    {
+      "id": "nat-004",
+      "difficulty": 2,
+      "prompt": "Quel arbre géant de Californie peut dépasser 110 mètres de haut ?",
+      "answers": ["Séquoia", "Sequoia", "Séquoia à feuilles d'if", "Redwood"],
+      "source": "https://fr.wikipedia.org/wiki/Sequoia_sempervirens"
+    },
+    {
+      "id": "nat-005",
+      "difficulty": 2,
+      "prompt": "Quel arbre au tronc énorme pousse dans la savane africaine et à Madagascar ?",
+      "answers": ["Baobab", "Le baobab"],
+      "source": "https://fr.wikipedia.org/wiki/Baobab"
+    },
+    {
+      "id": "nat-006",
+      "difficulty": 2,
+      "prompt": "Quel arbre résineux garde ses aiguilles et sert de sapin de Noël ?",
+      "answers": ["Sapin", "Épicéa", "Epicea", "Le sapin"],
+      "source": "https://fr.wikipedia.org/wiki/Sapin_de_No%C3%ABl"
+    },
+    {
+      "id": "nat-007",
+      "difficulty": 2,
+      "prompt": "Quel arbre est représenté sur le drapeau du Canada ?",
+      "answers": ["Érable", "Erable", "L'érable"],
+      "source": "https://fr.wikipedia.org/wiki/Drapeau_du_Canada"
+    },
+    {
+      "id": "nat-008",
+      "difficulty": 2,
+      "prompt": "Quel arbre au bois blanc a des feuilles qui tremblent au moindre vent ?",
+      "answers": ["Tremble", "Peuplier tremble", "Peuplier"],
+      "source": "https://fr.wikipedia.org/wiki/Peuplier_tremble"
+    },
+    {
+      "id": "nat-009",
+      "difficulty": 2,
+      "prompt": "Quel arbre méditerranéen donne des fruits dont on tire une huile ?",
+      "answers": ["Olivier", "L'olivier"],
+      "source": "https://fr.wikipedia.org/wiki/Olivier"
+    },
+    {
+      "id": "nat-010",
+      "difficulty": 2,
+      "prompt": "Quel arbre produit les noix de coco ?",
+      "answers": ["Cocotier", "Le cocotier"],
+      "source": "https://fr.wikipedia.org/wiki/Cocotier"
+    },
+    {
+      "id": "nat-011",
+      "difficulty": 2,
+      "prompt": "Comment appelle-t-on un arbre qui perd ses feuilles en hiver ?",
+      "answers": ["Caduc", "À feuilles caduques", "Feuillu", "Caduque"],
+      "reject": ["Persistant"],
+      "source": "https://fr.wikipedia.org/wiki/Feuillage_caduc"
+    },
+    {
+      "id": "nat-012",
+      "difficulty": 2,
+      "prompt": "Comment appelle-t-on l'étude de l'âge d'un arbre par ses cernes ?",
+      "answers": ["Dendrochronologie"],
+      "source": "https://fr.wikipedia.org/wiki/Dendrochronologie"
+    },
+    {
+      "id": "nat-013",
+      "difficulty": 2,
+      "prompt": "Quelle fleur est le symbole de la royauté française ?",
+      "answers": ["Lys", "Fleur de lys", "Lis", "Fleur de lis"],
+      "source": "https://fr.wikipedia.org/wiki/Fleur_de_lys"
+    },
+    {
+      "id": "nat-014",
+      "difficulty": 2,
+      "prompt": "Quelle fleur jaune suit la course du soleil ?",
+      "answers": ["Tournesol", "Le tournesol"],
+      "source": "https://fr.wikipedia.org/wiki/Tournesol"
+    },
+    {
+      "id": "nat-015",
+      "difficulty": 2,
+      "prompt": "Quelle fleur des Alpes, blanche et laineuse, est l'emblème de la Suisse ?",
+      "answers": ["Edelweiss", "Édelweiss"],
+      "source": "https://fr.wikipedia.org/wiki/Edelweiss"
+    },
+    {
+      "id": "nat-016",
+      "difficulty": 2,
+      "prompt": "Quelle fleur offre-t-on traditionnellement le 1er mai en France ?",
+      "answers": ["Muguet", "Le muguet"],
+      "source": "https://fr.wikipedia.org/wiki/Muguet"
+    },
+    {
+      "id": "nat-017",
+      "difficulty": 2,
+      "prompt": "Quelle fleur rouge est portée au Royaume-Uni en souvenir des soldats morts ?",
+      "answers": ["Coquelicot", "Le coquelicot"],
+      "reject": ["Bleuet"],
+      "source": "https://fr.wikipedia.org/wiki/Coquelicot_du_souvenir"
+    },
+    {
+      "id": "nat-018",
+      "difficulty": 2,
+      "prompt": "Quelle fleur bleue est le symbole du souvenir des soldats en France ?",
+      "answers": ["Bleuet", "Bleuet de France"],
+      "reject": ["Coquelicot"],
+      "source": "https://fr.wikipedia.org/wiki/Bleuet_de_France"
+    },
+    {
+      "id": "nat-019",
+      "difficulty": 2,
+      "prompt": "Quelle fleur de bulbe est associée aux Pays-Bas ?",
+      "answers": ["Tulipe", "La tulipe"],
+      "source": "https://fr.wikipedia.org/wiki/Tulipe"
+    },
+    {
+      "id": "nat-020",
+      "difficulty": 2,
+      "prompt": "Quel arbre, appelé sakura au Japon, est fêté chaque printemps pour sa floraison ?",
+      "answers": ["Cerisier", "Cerisier du Japon", "Fleur de cerisier"],
+      "source": "https://fr.wikipedia.org/wiki/Sakura"
+    },
+    {
+      "id": "nat-021",
+      "difficulty": 2,
+      "prompt": "Quelle fleur aquatique pousse dans la boue et est sacrée en Asie ?",
+      "answers": ["Lotus", "Le lotus"],
+      "source": "https://fr.wikipedia.org/wiki/Lotus_%28plante%29"
+    },
+    {
+      "id": "nat-022",
+      "difficulty": 2,
+      "prompt": "Quelle plante carnivore referme ses feuilles sur les insectes ?",
+      "answers": ["Dionée", "Dionee", "Dionée attrape-mouche", "Attrape-mouche"],
+      "source": "https://fr.wikipedia.org/wiki/Dion%C3%A9e_attrape-mouche"
+    },
+    {
+      "id": "nat-023",
+      "difficulty": 2,
+      "prompt": "Quelle plante du désert stocke l'eau dans ses tiges épineuses ?",
+      "answers": ["Cactus", "Le cactus"],
+      "source": "https://fr.wikipedia.org/wiki/Cactus"
+    },
+    {
+      "id": "nat-024",
+      "difficulty": 2,
+      "prompt": "Quelle plante pique quand on la touche, et pousse partout dans les jardins ?",
+      "answers": ["Ortie", "L'ortie", "Orties"],
+      "source": "https://fr.wikipedia.org/wiki/Ortie"
+    },
+    {
+      "id": "nat-025",
+      "difficulty": 2,
+      "prompt": "Quelle plante géante de la famille des herbes est mangée par le panda ?",
+      "answers": ["Bambou", "Le bambou"],
+      "source": "https://fr.wikipedia.org/wiki/Bambou"
+    },
+    {
+      "id": "nat-026",
+      "difficulty": 2,
+      "prompt": "Quelle petite plante à trois feuilles porte bonheur quand elle en a quatre ?",
+      "answers": ["Trèfle", "Trefle", "Trèfle à quatre feuilles"],
+      "source": "https://fr.wikipedia.org/wiki/Tr%C3%A8fle_%C3%A0_quatre_feuilles"
+    },
+    {
+      "id": "nat-027",
+      "difficulty": 2,
+      "prompt": "Quel champignon rouge à points blancs est toxique ?",
+      "answers": ["Amanite tue-mouches", "Amanite", "Tue-mouches"],
+      "source": "https://fr.wikipedia.org/wiki/Amanite_tue-mouches"
+    },
+    {
+      "id": "nat-028",
+      "difficulty": 3,
+      "prompt": "Quel champignon est responsable de la plupart des intoxications mortelles en France ?",
+      "answers": ["Amanite phalloïde", "Amanite phalloide", "Phalloïde"],
+      "reject": ["Amanite tue-mouches"],
+      "source": "https://fr.wikipedia.org/wiki/Amanite_phallo%C3%AFde"
+    },
+    {
+      "id": "nat-029",
+      "difficulty": 2,
+      "prompt": "Quelle est la plus grande forêt tropicale du monde ?",
+      "answers": ["Amazonie", "Forêt amazonienne", "L'Amazonie"],
+      "source": "https://fr.wikipedia.org/wiki/For%C3%AAt_amazonienne"
+    },
+    {
+      "id": "nat-030",
+      "difficulty": 2,
+      "prompt": "Quelle grande forêt de conifères couvre le nord de la Russie et du Canada ?",
+      "answers": ["Taïga", "Taiga", "Forêt boréale"],
+      "source": "https://fr.wikipedia.org/wiki/Ta%C3%AFga"
+    },
+    {
+      "id": "nat-031",
+      "difficulty": 2,
+      "prompt": "Comment appelle-t-on les plaines herbeuses d'Afrique, avec quelques arbres ?",
+      "answers": ["Savane", "La savane"],
+      "source": "https://fr.wikipedia.org/wiki/Savane"
+    },
+    {
+      "id": "nat-032",
+      "difficulty": 2,
+      "prompt": "Comment appelle-t-on le sol gelé en permanence des régions froides ?",
+      "answers": ["Pergélisol", "Pergelisol", "Permafrost"],
+      "source": "https://fr.wikipedia.org/wiki/Perg%C3%A9lisol"
+    },
+    {
+      "id": "nat-033",
+      "difficulty": 2,
+      "prompt": "Quel phénomène météo est une colonne d'air qui tourne violemment sous un orage ?",
+      "answers": ["Tornade", "Une tornade"],
+      "source": "https://fr.wikipedia.org/wiki/Tornade"
+    },
+    {
+      "id": "nat-034",
+      "difficulty": 2,
+      "prompt": "Comment appelle-t-on un cyclone tropical dans l'Atlantique nord ?",
+      "answers": ["Ouragan", "Un ouragan"],
+      "reject": ["Typhon"],
+      "source": "https://fr.wikipedia.org/wiki/Cyclone_tropical"
+    },
+    {
+      "id": "nat-035",
+      "difficulty": 2,
+      "prompt": "Comment appelle-t-on un cyclone tropical dans le Pacifique nord-ouest ?",
+      "answers": ["Typhon", "Un typhon"],
+      "reject": ["Ouragan"],
+      "source": "https://fr.wikipedia.org/wiki/Cyclone_tropical"
+    },
+    {
+      "id": "nat-036",
+      "difficulty": 2,
+      "prompt": "Quel instrument mesure la vitesse du vent ?",
+      "answers": ["Anémomètre", "Anemometre"],
+      "source": "https://fr.wikipedia.org/wiki/An%C3%A9mom%C3%A8tre"
+    },
+    {
+      "id": "nat-037",
+      "difficulty": 2,
+      "prompt": "Quel vent froid et violent souffle dans la vallée du Rhône ?",
+      "answers": ["Mistral", "Le mistral"],
+      "reject": ["Tramontane"],
+      "source": "https://fr.wikipedia.org/wiki/Mistral_%28vent%29"
+    },
+    {
+      "id": "nat-038",
+      "difficulty": 2,
+      "prompt": "Quel vent chaud du Sahara peut apporter du sable jusqu'en France ?",
+      "answers": ["Sirocco", "Siroco"],
+      "source": "https://fr.wikipedia.org/wiki/Sirocco"
+    },
+    {
+      "id": "nat-039",
+      "difficulty": 2,
+      "prompt": "Comment appelle-t-on les gouttes d'eau déposées le matin sur l'herbe ?",
+      "answers": ["Rosée", "Rosee", "La rosée"],
+      "source": "https://fr.wikipedia.org/wiki/Ros%C3%A9e"
+    },
+    {
+      "id": "nat-040",
+      "difficulty": 2,
+      "prompt": "Comment appelle-t-on la glace qui tombe en billes pendant un orage ?",
+      "answers": ["Grêle", "Grele", "La grêle", "Grêlons"],
+      "source": "https://fr.wikipedia.org/wiki/Gr%C3%AAle"
+    },
+    {
+      "id": "nat-041",
+      "difficulty": 2,
+      "prompt": "Comment appelle-t-on la vague géante provoquée par un séisme sous la mer ?",
+      "answers": ["Tsunami", "Raz-de-marée", "Raz de maree"],
+      "source": "https://fr.wikipedia.org/wiki/Tsunami"
+    },
+    {
+      "id": "nat-042",
+      "difficulty": 2,
+      "prompt": "Comment appelle-t-on le mouvement de la mer qui monte et descend deux fois par jour ?",
+      "answers": ["Marée", "Maree", "Les marées"],
+      "source": "https://fr.wikipedia.org/wiki/Mar%C3%A9e"
+    },
+    {
+      "id": "nat-043",
+      "difficulty": 2,
+      "prompt": "Quel astre est principalement responsable des marées ?",
+      "answers": ["Lune", "La Lune"],
+      "reject": ["Soleil"],
+      "source": "https://fr.wikipedia.org/wiki/Mar%C3%A9e"
+    },
+    {
+      "id": "nat-044",
+      "difficulty": 2,
+      "prompt": "Comment appelle-t-on la longue période de pluies en Asie du Sud ?",
+      "answers": ["Mousson", "La mousson"],
+      "source": "https://fr.wikipedia.org/wiki/Mousson"
+    },
+    {
+      "id": "nat-045",
+      "difficulty": 2,
+      "prompt": "Comment appelle-t-on une grosse masse de glace qui avance lentement en montagne ?",
+      "answers": ["Glacier", "Un glacier"],
+      "source": "https://fr.wikipedia.org/wiki/Glacier"
+    },
+    {
+      "id": "nat-046",
+      "difficulty": 2,
+      "prompt": "Comment appelle-t-on un bloc de glace détaché qui flotte dans la mer ?",
+      "answers": ["Iceberg", "Un iceberg"],
+      "source": "https://fr.wikipedia.org/wiki/Iceberg"
+    },
+    {
+      "id": "nat-047",
+      "difficulty": 2,
+      "prompt": "Quelle partie d'un iceberg est cachée sous l'eau, environ ?",
+      "answers": ["90 %", "90", "Neuf dixièmes", "90%"],
+      "source": "https://fr.wikipedia.org/wiki/Iceberg"
+    },
+    {
+      "id": "nat-048",
+      "difficulty": 2,
+      "prompt": "Comment appelle-t-on la concrétion qui pend du plafond d'une grotte ?",
+      "answers": ["Stalactite", "Une stalactite"],
+      "reject": ["Stalagmite"],
+      "source": "https://fr.wikipedia.org/wiki/Stalactite"
+    },
+    {
+      "id": "nat-049",
+      "difficulty": 2,
+      "prompt": "Quelle célèbre grotte ornée de Dordogne a été découverte en 1940 ?",
+      "answers": ["Lascaux", "Grotte de Lascaux"],
+      "reject": ["Chauvet"],
+      "source": "https://fr.wikipedia.org/wiki/Grotte_de_Lascaux"
+    },
+    {
+      "id": "nat-050",
+      "difficulty": 2,
+      "prompt": "Comment appelle-t-on une source d'eau chaude qui jaillit par intermittence ?",
+      "answers": ["Geyser", "Un geyser"],
+      "source": "https://fr.wikipedia.org/wiki/Geyser"
+    },
+    {
+      "id": "nat-051",
+      "difficulty": 2,
+      "prompt": "Quel parc national américain, le premier au monde, est célèbre pour ses geysers ?",
+      "answers": ["Yellowstone", "Parc national de Yellowstone"],
+      "source": "https://fr.wikipedia.org/wiki/Parc_national_de_Yellowstone"
+    },
+    {
+      "id": "nat-052",
+      "difficulty": 2,
+      "prompt": "Quel est le plus haut volcan actif d'Europe, en Sicile ?",
+      "answers": ["Etna", "L'Etna"],
+      "reject": ["Vésuve"],
+      "source": "https://fr.wikipedia.org/wiki/Etna"
+    },
+    {
+      "id": "nat-053",
+      "difficulty": 2,
+      "prompt": "Comment appelle-t-on la ceinture de volcans qui entoure le Pacifique ?",
+      "answers": ["Ceinture de feu", "Ceinture de feu du Pacifique", "Cercle de feu"],
+      "source": "https://fr.wikipedia.org/wiki/Ceinture_de_feu_du_Pacifique"
+    },
+    {
+      "id": "nat-054",
+      "difficulty": 2,
+      "prompt": "Quel jour du mois de juin marque à peu près le début de l'été ?",
+      "answers": ["21", "20", "21 juin", "20 juin"],
+      "source": "https://fr.wikipedia.org/wiki/Solstice_d%27%C3%A9t%C3%A9"
+    },
+    {
+      "id": "nat-055",
+      "difficulty": 2,
+      "prompt": "Comment appelle-t-on le jour où la nuit et le jour ont la même durée ?",
+      "answers": ["Équinoxe", "Equinoxe", "L'équinoxe"],
+      "reject": ["Solstice"],
+      "source": "https://fr.wikipedia.org/wiki/%C3%89quinoxe"
+    }
+  ]
+}

@@ -205,6 +205,320 @@
       "prompt": "Que veut dire « IRL » ?",
       "answers": ["In real life", "Dans la vraie vie", "Vie réelle"],
       "source": "https://fr.wikipedia.org/wiki/IRL"
+    },
+    {
+      "id": "int3-001",
+      "difficulty": 2,
+      "prompt": "Que signifie « PDF », le format de documents ? Donne le premier mot anglais.",
+      "answers": ["Portable"],
+      "source": "https://fr.wikipedia.org/wiki/Portable_Document_Format"
+    },
+    {
+      "id": "int3-002",
+      "difficulty": 2,
+      "prompt": "Quelle extension de nom de domaine est associée à la France ?",
+      "answers": [".fr", "fr"],
+      "source": "https://fr.wikipedia.org/wiki/.fr"
+    },
+    {
+      "id": "int3-003",
+      "difficulty": 2,
+      "prompt": "Quelle extension de nom de domaine est la plus répandue au monde ?",
+      "answers": [".com", "com"],
+      "source": "https://fr.wikipedia.org/wiki/.com"
+    },
+    {
+      "id": "int3-004",
+      "difficulty": 2,
+      "prompt": "Que signifie le « s » de « https » ?",
+      "answers": ["Secure", "Sécurisé", "Securise"],
+      "source": "https://fr.wikipedia.org/wiki/HyperText_Transfer_Protocol_Secure"
+    },
+    {
+      "id": "int3-005",
+      "difficulty": 2,
+      "prompt": "Comment appelle-t-on les petits fichiers que les sites déposent dans le navigateur ?",
+      "answers": ["Cookies", "Cookie"],
+      "source": "https://fr.wikipedia.org/wiki/Cookie_%28informatique%29"
+    },
+    {
+      "id": "int3-006",
+      "difficulty": 2,
+      "prompt": "Comment appelle-t-on un logiciel malveillant qui chiffre les fichiers et demande une rançon ?",
+      "answers": ["Rançongiciel", "Rancongiciel", "Ransomware"],
+      "source": "https://fr.wikipedia.org/wiki/Ran%C3%A7ongiciel"
+    },
+    {
+      "id": "int3-007",
+      "difficulty": 2,
+      "prompt": "Comment appelle-t-on un courrier électronique indésirable envoyé en masse ?",
+      "answers": ["Spam", "Pourriel"],
+      "source": "https://fr.wikipedia.org/wiki/Spam"
+    },
+    {
+      "id": "int3-008",
+      "difficulty": 2,
+      "prompt": "Quel mot de passe, très courant, est le plus mauvais choix possible avec « password » ?",
+      "answers": ["123456"],
+      "source": "https://fr.wikipedia.org/wiki/Mot_de_passe"
+    },
+    {
+      "id": "int3-009",
+      "difficulty": 2,
+      "prompt": "Comment appelle-t-on la connexion qui demande un code en plus du mot de passe ?",
+      "answers": [
+        "Double authentification",
+        "Authentification à deux facteurs",
+        "2FA",
+        "A2F",
+        "Authentification forte"
+      ],
+      "source": "https://fr.wikipedia.org/wiki/Authentification_forte"
+    },
+    {
+      "id": "int3-010",
+      "difficulty": 2,
+      "prompt": "Quel réseau social de Meta est concurrent de X, lancé en 2023 ?",
+      "answers": ["Threads"],
+      "source": "https://fr.wikipedia.org/wiki/Threads_%28application%29"
+    },
+    {
+      "id": "int3-011",
+      "difficulty": 2,
+      "prompt": "Quel réseau social a un papillon bleu pour logo et se présente comme décentralisé ?",
+      "answers": ["Bluesky", "Blue Sky"],
+      "source": "https://fr.wikipedia.org/wiki/Bluesky"
+    },
+    {
+      "id": "int3-012",
+      "difficulty": 2,
+      "prompt": "Quel réseau social d'images permet d'épingler des idées sur des tableaux ?",
+      "answers": ["Pinterest"],
+      "source": "https://fr.wikipedia.org/wiki/Pinterest"
+    },
+    {
+      "id": "int3-013",
+      "difficulty": 2,
+      "prompt": "Quel forum américain est organisé en communautés commençant par « r/ » ?",
+      "answers": ["Reddit"],
+      "source": "https://fr.wikipedia.org/wiki/Reddit"
+    },
+    {
+      "id": "int3-014",
+      "difficulty": 2,
+      "prompt": "Quel réseau social français demande de poster une photo par jour au même moment pour tout le monde ?",
+      "answers": ["BeReal", "Be Real"],
+      "source": "https://fr.wikipedia.org/wiki/BeReal"
+    },
+    {
+      "id": "int3-015",
+      "difficulty": 2,
+      "prompt": "Quelle application de rencontres fonctionne en faisant glisser les profils à droite ou à gauche ?",
+      "answers": ["Tinder"],
+      "source": "https://fr.wikipedia.org/wiki/Tinder"
+    },
+    {
+      "id": "int3-016",
+      "difficulty": 2,
+      "prompt": "Quel site de petites annonces français a été lancé en 2006 ?",
+      "answers": ["Leboncoin", "Le bon coin", "Le Bon Coin"],
+      "source": "https://fr.wikipedia.org/wiki/Leboncoin"
+    },
+    {
+      "id": "int3-017",
+      "difficulty": 2,
+      "prompt": "Quelle plateforme de vente de vêtements d'occasion est lituanienne ?",
+      "answers": ["Vinted"],
+      "source": "https://fr.wikipedia.org/wiki/Vinted"
+    },
+    {
+      "id": "int3-018",
+      "difficulty": 2,
+      "prompt": "Quel géant du commerce en ligne a été fondé par Jeff Bezos ?",
+      "answers": ["Amazon"],
+      "source": "https://fr.wikipedia.org/wiki/Amazon_%28entreprise%29"
+    },
+    {
+      "id": "int3-019",
+      "difficulty": 2,
+      "prompt": "Quel service de vidéo à la demande au N rouge a été fondé en 1997 en louant des DVD ?",
+      "answers": ["Netflix"],
+      "source": "https://fr.wikipedia.org/wiki/Netflix"
+    },
+    {
+      "id": "int3-020",
+      "difficulty": 2,
+      "prompt": "Quel service de musique en ligne français a été fondé en 2007 ?",
+      "answers": ["Deezer"],
+      "reject": ["Spotify"],
+      "source": "https://fr.wikipedia.org/wiki/Deezer"
+    },
+    {
+      "id": "int3-021",
+      "difficulty": 2,
+      "prompt": "Quel moteur de recherche de Microsoft concurrence Google ?",
+      "answers": ["Bing"],
+      "source": "https://fr.wikipedia.org/wiki/Microsoft_Bing"
+    },
+    {
+      "id": "int3-022",
+      "difficulty": 2,
+      "prompt": "Quel navigateur web a un logo de renard roux ?",
+      "answers": ["Firefox", "Mozilla Firefox"],
+      "source": "https://fr.wikipedia.org/wiki/Mozilla_Firefox"
+    },
+    {
+      "id": "int3-023",
+      "difficulty": 2,
+      "prompt": "Quel navigateur web d'Apple est installé sur les iPhone ?",
+      "answers": ["Safari"],
+      "source": "https://fr.wikipedia.org/wiki/Safari_%28navigateur_web%29"
+    },
+    {
+      "id": "int3-024",
+      "difficulty": 2,
+      "prompt": "Quel système d'exploitation pour téléphones est développé par Google ?",
+      "answers": ["Android"],
+      "source": "https://fr.wikipedia.org/wiki/Android"
+    },
+    {
+      "id": "int3-025",
+      "difficulty": 2,
+      "prompt": "Quel système d'exploitation équipe les iPhone ?",
+      "answers": ["iOS", "IOS"],
+      "source": "https://fr.wikipedia.org/wiki/iOS"
+    },
+    {
+      "id": "int3-026",
+      "difficulty": 2,
+      "prompt": "Quel système d'exploitation libre a pour mascotte un manchot nommé Tux ?",
+      "answers": ["Linux", "GNU/Linux"],
+      "source": "https://fr.wikipedia.org/wiki/Linux"
+    },
+    {
+      "id": "int3-027",
+      "difficulty": 2,
+      "prompt": "Quel informaticien finlandais a créé le noyau Linux en 1991 ?",
+      "answers": ["Linus Torvalds", "Torvalds"],
+      "lastNameOk": true,
+      "source": "https://fr.wikipedia.org/wiki/Linus_Torvalds"
+    },
+    {
+      "id": "int3-028",
+      "difficulty": 2,
+      "prompt": "Quel mème montre un homme qui se retourne vers une autre femme sous le regard de sa compagne ?",
+      "answers": ["Distracted Boyfriend", "Petit ami distrait", "Distracted boyfriend"],
+      "source": "https://fr.wikipedia.org/wiki/Distracted_Boyfriend"
+    },
+    {
+      "id": "int3-029",
+      "difficulty": 2,
+      "prompt": "Quel mème met en scène une grenouille verte dessinée par Matt Furie ?",
+      "answers": ["Pepe", "Pepe the Frog", "Pépé"],
+      "source": "https://fr.wikipedia.org/wiki/Pepe_the_Frog"
+    },
+    {
+      "id": "int3-030",
+      "difficulty": 2,
+      "prompt": "Quel chat au visage grincheux est devenu un mème mondial en 2012 ?",
+      "answers": ["Grumpy Cat"],
+      "source": "https://fr.wikipedia.org/wiki/Grumpy_Cat"
+    },
+    {
+      "id": "int3-031",
+      "difficulty": 2,
+      "prompt": "Quel chat volant à corps de biscuit laisse un arc-en-ciel derrière lui ?",
+      "answers": ["Nyan Cat", "Nyancat"],
+      "source": "https://fr.wikipedia.org/wiki/Nyan_Cat"
+    },
+    {
+      "id": "int3-032",
+      "difficulty": 2,
+      "prompt": "Que veut dire « TL;DR » ?",
+      "answers": [
+        "Too long didn't read",
+        "Too long; didn't read",
+        "Trop long pas lu",
+        "Too long, didn't read"
+      ],
+      "source": "https://fr.wikipedia.org/wiki/TL%3BDR"
+    },
+    {
+      "id": "int3-033",
+      "difficulty": 2,
+      "prompt": "Que signifie « FOMO » ? Donne la traduction en français ou l'anglais.",
+      "answers": ["Fear of missing out", "Peur de rater quelque chose", "Peur de manquer"],
+      "source": "https://fr.wikipedia.org/wiki/Peur_de_manquer_quelque_chose"
+    },
+    {
+      "id": "int3-034",
+      "difficulty": 2,
+      "prompt": "Comment appelle-t-on une personne qui poste des messages pour provoquer les autres en ligne ?",
+      "answers": ["Troll", "Un troll"],
+      "source": "https://fr.wikipedia.org/wiki/Troll_%28Internet%29"
+    },
+    {
+      "id": "int3-035",
+      "difficulty": 2,
+      "prompt": "Comment appelle-t-on une fausse information qui circule sur internet ?",
+      "answers": ["Fake news", "Infox", "Canular", "Hoax"],
+      "source": "https://fr.wikipedia.org/wiki/Fake_news"
+    },
+    {
+      "id": "int3-036",
+      "difficulty": 2,
+      "prompt": "Comment appelle-t-on une personne qui a beaucoup d'abonnés et fait de la publicité sur les réseaux ?",
+      "answers": ["Influenceur", "Influenceuse", "Influenceur ou influenceuse"],
+      "source": "https://fr.wikipedia.org/wiki/Influenceur"
+    },
+    {
+      "id": "int3-037",
+      "difficulty": 2,
+      "prompt": "Comment s'appelle le symbole # utilisé sur les réseaux sociaux ?",
+      "answers": ["Hashtag", "Mot-dièse", "Dièse", "Croisillon"],
+      "source": "https://fr.wikipedia.org/wiki/Hashtag"
+    },
+    {
+      "id": "int3-038",
+      "difficulty": 2,
+      "prompt": "Combien d'octets y a-t-il dans un kilo-octet, selon le Système international ?",
+      "answers": ["1000", "mille"],
+      "source": "https://fr.wikipedia.org/wiki/Octet"
+    },
+    {
+      "id": "int3-039",
+      "difficulty": 2,
+      "prompt": "Que signifie l'acronyme « URL » ? Donne le premier mot anglais.",
+      "answers": ["Uniform"],
+      "source": "https://fr.wikipedia.org/wiki/Uniform_Resource_Locator"
+    },
+    {
+      "id": "int3-040",
+      "difficulty": 2,
+      "prompt": "Quelle invention de 1971 a permis d'envoyer le premier courrier électronique avec un @ ?",
+      "answers": ["E-mail", "Email", "Courriel", "Courrier électronique"],
+      "source": "https://fr.wikipedia.org/wiki/Courrier_%C3%A9lectronique"
+    },
+    {
+      "id": "int3-041",
+      "difficulty": 2,
+      "prompt": "Quel était l'ancêtre militaire et universitaire d'Internet, créé aux États-Unis en 1969 ?",
+      "answers": ["ARPANET", "Arpanet"],
+      "source": "https://fr.wikipedia.org/wiki/ARPANET"
+    },
+    {
+      "id": "int3-042",
+      "difficulty": 2,
+      "prompt": "Quelle touche de clavier permet d'annuler la dernière action avec Ctrl ? Donne la lettre.",
+      "answers": ["Z"],
+      "source": "https://fr.wikipedia.org/wiki/Raccourci_clavier"
+    },
+    {
+      "id": "int3-043",
+      "difficulty": 2,
+      "prompt": "Quel raccourci clavier copie un texte sous Windows ? Donne la lettre avec Ctrl.",
+      "answers": ["C"],
+      "source": "https://fr.wikipedia.org/wiki/Raccourci_clavier"
     }
   ]
 }

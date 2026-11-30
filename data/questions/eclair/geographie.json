@@ -1183,6 +1183,554 @@
       "answers": ["Ukraine"],
       "reject": ["France", "Russie"],
       "source": "https://fr.wikipedia.org/wiki/Ukraine"
+    },
+    {
+      "id": "geo4-001",
+      "difficulty": 2,
+      "prompt": "Quel pays a la plus longue côte du monde ?",
+      "answers": ["Canada"],
+      "source": "https://fr.wikipedia.org/wiki/Canada"
+    },
+    {
+      "id": "geo4-002",
+      "difficulty": 2,
+      "prompt": "Quel pays d'Afrique est le plus peuplé ?",
+      "answers": ["Nigeria", "Nigéria"],
+      "reject": ["Éthiopie", "Égypte"],
+      "source": "https://fr.wikipedia.org/wiki/Nigeria"
+    },
+    {
+      "id": "geo4-003",
+      "difficulty": 2,
+      "prompt": "Quel est le plus grand pays d'Asie entièrement en Asie, par la superficie ?",
+      "answers": ["Chine"],
+      "reject": ["Russie", "Inde"],
+      "source": "https://fr.wikipedia.org/wiki/Chine"
+    },
+    {
+      "id": "geo4-004",
+      "difficulty": 2,
+      "prompt": "Quel pays est entièrement entouré par l'Afrique du Sud ?",
+      "answers": ["Lesotho"],
+      "source": "https://fr.wikipedia.org/wiki/Lesotho"
+    },
+    {
+      "id": "geo4-005",
+      "difficulty": 2,
+      "prompt": "Quel État européen est entièrement entouré par l'Italie, avec le Vatican ?",
+      "answers": ["Saint-Marin", "Saint Marin"],
+      "source": "https://fr.wikipedia.org/wiki/Saint-Marin"
+    },
+    {
+      "id": "geo4-006",
+      "difficulty": 2,
+      "prompt": "Quelle principauté se trouve dans les Pyrénées, entre la France et l'Espagne ?",
+      "answers": ["Andorre"],
+      "source": "https://fr.wikipedia.org/wiki/Andorre"
+    },
+    {
+      "id": "geo4-007",
+      "difficulty": 2,
+      "prompt": "Quel petit pays alpin se trouve entre la Suisse et l'Autriche ?",
+      "answers": ["Liechtenstein"],
+      "source": "https://fr.wikipedia.org/wiki/Liechtenstein"
+    },
+    {
+      "id": "geo4-008",
+      "difficulty": 2,
+      "prompt": "Quelle île-État de la Méditerranée a pour capitale La Valette ?",
+      "answers": ["Malte"],
+      "source": "https://fr.wikipedia.org/wiki/Malte"
+    },
+    {
+      "id": "geo4-009",
+      "difficulty": 2,
+      "prompt": "Quelle île de la Méditerranée est divisée entre une partie grecque et une partie turque ?",
+      "answers": ["Chypre"],
+      "source": "https://fr.wikipedia.org/wiki/Chypre"
+    },
+    {
+      "id": "geo4-010",
+      "difficulty": 2,
+      "prompt": "Quelle est la plus grande île de la Méditerranée ?",
+      "answers": ["Sicile", "La Sicile"],
+      "reject": ["Sardaigne", "Corse"],
+      "source": "https://fr.wikipedia.org/wiki/Sicile"
+    },
+    {
+      "id": "geo4-011",
+      "difficulty": 2,
+      "prompt": "Quelle grande île se trouve au large du sud-est de l'Afrique ?",
+      "answers": ["Madagascar"],
+      "source": "https://fr.wikipedia.org/wiki/Madagascar"
+    },
+    {
+      "id": "geo4-012",
+      "difficulty": 2,
+      "prompt": "Quel pays est formé de deux grandes îles principales, Nord et Sud, dans le Pacifique ?",
+      "answers": ["Nouvelle-Zélande", "Nouvelle Zelande"],
+      "source": "https://fr.wikipedia.org/wiki/Nouvelle-Z%C3%A9lande"
+    },
+    {
+      "id": "geo4-013",
+      "difficulty": 2,
+      "prompt": "Quel pays d'Asie du Sud-Est compte le plus d'îles, avec plus de 17 000 ?",
+      "answers": ["Indonésie", "Indonesie"],
+      "reject": ["Philippines"],
+      "source": "https://fr.wikipedia.org/wiki/Indon%C3%A9sie"
+    },
+    {
+      "id": "geo4-014",
+      "difficulty": 2,
+      "prompt": "Sur quelle île se trouve la ville de Palerme ?",
+      "answers": ["Sicile"],
+      "source": "https://fr.wikipedia.org/wiki/Palerme"
+    },
+    {
+      "id": "geo4-015",
+      "difficulty": 2,
+      "prompt": "Quelle île espagnole des Baléares est célèbre pour ses fêtes ?",
+      "answers": ["Ibiza"],
+      "reject": ["Majorque"],
+      "source": "https://fr.wikipedia.org/wiki/Ibiza"
+    },
+    {
+      "id": "geo4-016",
+      "difficulty": 2,
+      "prompt": "Quel archipel espagnol se trouve au large du Maroc, avec Tenerife ?",
+      "answers": ["Canaries", "Îles Canaries", "Iles Canaries"],
+      "source": "https://fr.wikipedia.org/wiki/%C3%8Eles_Canaries"
+    },
+    {
+      "id": "geo4-017",
+      "difficulty": 2,
+      "prompt": "Quel archipel portugais de l'Atlantique a pour île principale São Miguel ?",
+      "answers": ["Açores", "Acores"],
+      "reject": ["Madère"],
+      "source": "https://fr.wikipedia.org/wiki/A%C3%A7ores"
+    },
+    {
+      "id": "geo4-018",
+      "difficulty": 2,
+      "prompt": "Quelle île portugaise est la terre natale de Cristiano Ronaldo ?",
+      "answers": ["Madère", "Madere"],
+      "source": "https://fr.wikipedia.org/wiki/Mad%C3%A8re"
+    },
+    {
+      "id": "geo4-019",
+      "difficulty": 2,
+      "prompt": "Quel archipel de l'Équateur a inspiré Darwin ?",
+      "answers": ["Galápagos", "Galapagos", "Îles Galápagos"],
+      "source": "https://fr.wikipedia.org/wiki/%C3%8Eles_Gal%C3%A1pagos"
+    },
+    {
+      "id": "geo4-020",
+      "difficulty": 2,
+      "prompt": "Quel pays a pour capitale Kaboul ?",
+      "answers": ["Afghanistan"],
+      "source": "https://fr.wikipedia.org/wiki/Kaboul"
+    },
+    {
+      "id": "geo4-021",
+      "difficulty": 2,
+      "prompt": "Quel pays a pour capitale Damas ?",
+      "answers": ["Syrie"],
+      "source": "https://fr.wikipedia.org/wiki/Damas"
+    },
+    {
+      "id": "geo4-022",
+      "difficulty": 2,
+      "prompt": "Quel pays a pour capitale Amman ?",
+      "answers": ["Jordanie"],
+      "source": "https://fr.wikipedia.org/wiki/Amman"
+    },
+    {
+      "id": "geo4-023",
+      "difficulty": 2,
+      "prompt": "Quel pays a pour capitale Doha ?",
+      "answers": ["Qatar"],
+      "source": "https://fr.wikipedia.org/wiki/Doha"
+    },
+    {
+      "id": "geo4-024",
+      "difficulty": 2,
+      "prompt": "Quel pays a pour capitale Katmandou ?",
+      "answers": ["Népal", "Nepal"],
+      "source": "https://fr.wikipedia.org/wiki/Katmandou"
+    },
+    {
+      "id": "geo4-025",
+      "difficulty": 2,
+      "prompt": "Quel pays a pour capitale Erevan ?",
+      "answers": ["Arménie", "Armenie"],
+      "source": "https://fr.wikipedia.org/wiki/Erevan"
+    },
+    {
+      "id": "geo4-026",
+      "difficulty": 2,
+      "prompt": "Quel pays a pour capitale Bakou ?",
+      "answers": ["Azerbaïdjan", "Azerbaidjan"],
+      "source": "https://fr.wikipedia.org/wiki/Bakou"
+    },
+    {
+      "id": "geo4-027",
+      "difficulty": 2,
+      "prompt": "Quel pays a pour capitale Tachkent ?",
+      "answers": ["Ouzbékistan", "Ouzbekistan"],
+      "source": "https://fr.wikipedia.org/wiki/Tachkent"
+    },
+    {
+      "id": "geo4-028",
+      "difficulty": 2,
+      "prompt": "Quel pays a pour capitale Kuala Lumpur ?",
+      "answers": ["Malaisie"],
+      "source": "https://fr.wikipedia.org/wiki/Kuala_Lumpur"
+    },
+    {
+      "id": "geo4-029",
+      "difficulty": 2,
+      "prompt": "Quel pays a pour capitale Asuncion ?",
+      "answers": ["Paraguay"],
+      "source": "https://fr.wikipedia.org/wiki/Asuncion"
+    },
+    {
+      "id": "geo4-030",
+      "difficulty": 2,
+      "prompt": "Quel pays a pour capitale La Paz, siège du gouvernement ?",
+      "answers": ["Bolivie"],
+      "source": "https://fr.wikipedia.org/wiki/La_Paz"
+    },
+    {
+      "id": "geo4-031",
+      "difficulty": 2,
+      "prompt": "Quel pays a pour capitale Panama ?",
+      "answers": ["Panama"],
+      "source": "https://fr.wikipedia.org/wiki/Panama_%28ville%29"
+    },
+    {
+      "id": "geo4-032",
+      "difficulty": 2,
+      "prompt": "Quel pays a pour capitale Kingston ?",
+      "answers": ["Jamaïque", "Jamaique"],
+      "source": "https://fr.wikipedia.org/wiki/Kingston_%28Jama%C3%AFque%29"
+    },
+    {
+      "id": "geo4-033",
+      "difficulty": 2,
+      "prompt": "Quel pays a pour capitale Port-au-Prince ?",
+      "answers": ["Haïti", "Haiti"],
+      "source": "https://fr.wikipedia.org/wiki/Port-au-Prince"
+    },
+    {
+      "id": "geo4-034",
+      "difficulty": 2,
+      "prompt": "Quel pays a pour capitale Niamey ?",
+      "answers": ["Niger"],
+      "reject": ["Nigeria"],
+      "source": "https://fr.wikipedia.org/wiki/Niamey"
+    },
+    {
+      "id": "geo4-035",
+      "difficulty": 2,
+      "prompt": "Quel pays a pour capitale Ouagadougou ?",
+      "answers": ["Burkina Faso", "Burkina"],
+      "source": "https://fr.wikipedia.org/wiki/Ouagadougou"
+    },
+    {
+      "id": "geo4-036",
+      "difficulty": 2,
+      "prompt": "Quel pays a pour capitale Libreville ?",
+      "answers": ["Gabon"],
+      "source": "https://fr.wikipedia.org/wiki/Libreville"
+    },
+    {
+      "id": "geo4-037",
+      "difficulty": 2,
+      "prompt": "Quel pays a pour capitale Lomé ?",
+      "answers": ["Togo"],
+      "source": "https://fr.wikipedia.org/wiki/Lom%C3%A9"
+    },
+    {
+      "id": "geo4-038",
+      "difficulty": 2,
+      "prompt": "Quel pays a pour capitale Kigali ?",
+      "answers": ["Rwanda"],
+      "source": "https://fr.wikipedia.org/wiki/Kigali"
+    },
+    {
+      "id": "geo4-039",
+      "difficulty": 2,
+      "prompt": "Quel pays a pour capitale Tripoli ?",
+      "answers": ["Libye"],
+      "reject": ["Liban"],
+      "source": "https://fr.wikipedia.org/wiki/Tripoli"
+    },
+    {
+      "id": "geo4-040",
+      "difficulty": 2,
+      "prompt": "Quel pays a pour capitale Khartoum ?",
+      "answers": ["Soudan"],
+      "source": "https://fr.wikipedia.org/wiki/Khartoum"
+    },
+    {
+      "id": "geo4-041",
+      "difficulty": 2,
+      "prompt": "Quel pays a pour capitale Luanda ?",
+      "answers": ["Angola"],
+      "source": "https://fr.wikipedia.org/wiki/Luanda"
+    },
+    {
+      "id": "geo4-042",
+      "difficulty": 2,
+      "prompt": "Quel pays a pour capitale Harare ?",
+      "answers": ["Zimbabwe"],
+      "source": "https://fr.wikipedia.org/wiki/Harare"
+    },
+    {
+      "id": "geo4-043",
+      "difficulty": 2,
+      "prompt": "Quel pays a pour capitale Nouakchott ?",
+      "answers": ["Mauritanie"],
+      "source": "https://fr.wikipedia.org/wiki/Nouakchott"
+    },
+    {
+      "id": "geo4-044",
+      "difficulty": 2,
+      "prompt": "Quel pays a pour capitale Conakry ?",
+      "answers": ["Guinée", "Guinee"],
+      "source": "https://fr.wikipedia.org/wiki/Conakry"
+    },
+    {
+      "id": "geo4-045",
+      "difficulty": 2,
+      "prompt": "Quel pays a pour capitale Bujumbura jusqu'en 2019, puis Gitega ?",
+      "answers": ["Burundi"],
+      "source": "https://fr.wikipedia.org/wiki/Gitega"
+    },
+    {
+      "id": "geo4-046",
+      "difficulty": 2,
+      "prompt": "Quelle ville est la plus peuplée du Canada ?",
+      "answers": ["Toronto"],
+      "reject": ["Montréal", "Ottawa"],
+      "source": "https://fr.wikipedia.org/wiki/Toronto"
+    },
+    {
+      "id": "geo4-047",
+      "difficulty": 2,
+      "prompt": "Quelle ville est la plus peuplée de Turquie ?",
+      "answers": ["Istanbul"],
+      "reject": ["Ankara"],
+      "source": "https://fr.wikipedia.org/wiki/Istanbul"
+    },
+    {
+      "id": "geo4-048",
+      "difficulty": 2,
+      "prompt": "Quelle ville est la plus peuplée du Brésil ?",
+      "answers": ["São Paulo", "Sao Paulo"],
+      "reject": ["Rio de Janeiro", "Brasilia"],
+      "source": "https://fr.wikipedia.org/wiki/S%C3%A3o_Paulo"
+    },
+    {
+      "id": "geo4-049",
+      "difficulty": 2,
+      "prompt": "Quelle ville du Maroc est la plus peuplée ?",
+      "answers": ["Casablanca"],
+      "reject": ["Rabat"],
+      "source": "https://fr.wikipedia.org/wiki/Casablanca"
+    },
+    {
+      "id": "geo4-050",
+      "difficulty": 2,
+      "prompt": "Quelle ville suisse est la plus peuplée ?",
+      "answers": ["Zurich", "Zürich"],
+      "reject": ["Berne", "Genève"],
+      "source": "https://fr.wikipedia.org/wiki/Zurich"
+    },
+    {
+      "id": "geo4-051",
+      "difficulty": 2,
+      "prompt": "Quel détroit sépare l'Asie de l'Amérique ?",
+      "answers": ["Détroit de Béring", "Bering", "Béring"],
+      "source": "https://fr.wikipedia.org/wiki/D%C3%A9troit_de_B%C3%A9ring"
+    },
+    {
+      "id": "geo4-052",
+      "difficulty": 2,
+      "prompt": "Quel cap, au sud de l'Amérique du Sud, est redouté des marins ?",
+      "answers": ["Cap Horn", "Horn"],
+      "source": "https://fr.wikipedia.org/wiki/Cap_Horn"
+    },
+    {
+      "id": "geo4-053",
+      "difficulty": 2,
+      "prompt": "Quel cap au sud de l'Afrique a été franchi par Bartolomeu Dias ?",
+      "answers": ["Cap de Bonne-Espérance", "Bonne-Espérance", "Cap de Bonne Esperance"],
+      "source": "https://fr.wikipedia.org/wiki/Cap_de_Bonne-Esp%C3%A9rance"
+    },
+    {
+      "id": "geo4-054",
+      "difficulty": 2,
+      "prompt": "Quel fleuve traverse Bagdad ?",
+      "answers": ["Tigre", "Le Tigre"],
+      "reject": ["Euphrate"],
+      "source": "https://fr.wikipedia.org/wiki/Tigre_%28fleuve%29"
+    },
+    {
+      "id": "geo4-055",
+      "difficulty": 2,
+      "prompt": "Quel grand fleuve africain se jette dans l'Atlantique et a donné son nom à deux pays ?",
+      "answers": ["Congo", "Fleuve Congo"],
+      "source": "https://fr.wikipedia.org/wiki/Congo_%28fleuve%29"
+    },
+    {
+      "id": "geo4-056",
+      "difficulty": 2,
+      "prompt": "Quel fleuve américain traverse La Nouvelle-Orléans ?",
+      "answers": ["Mississippi"],
+      "source": "https://fr.wikipedia.org/wiki/Mississippi_%28fleuve%29"
+    },
+    {
+      "id": "geo4-057",
+      "difficulty": 2,
+      "prompt": "Quel est le plus long fleuve d'Asie ?",
+      "answers": ["Yangzi Jiang", "Yangtsé", "Yangzi", "Yang-tsé", "Fleuve Bleu"],
+      "source": "https://fr.wikipedia.org/wiki/Yangzi_Jiang"
+    },
+    {
+      "id": "geo4-058",
+      "difficulty": 2,
+      "prompt": "Quel fleuve forme la frontière entre les États-Unis et le Mexique ?",
+      "answers": ["Rio Grande", "Río Grande", "Rio Bravo"],
+      "source": "https://fr.wikipedia.org/wiki/Rio_Grande"
+    },
+    {
+      "id": "geo4-059",
+      "difficulty": 2,
+      "prompt": "Quel lac d'Amérique du Sud, à 3 800 mètres, est partagé entre le Pérou et la Bolivie ?",
+      "answers": ["Titicaca", "Lac Titicaca"],
+      "source": "https://fr.wikipedia.org/wiki/Lac_Titicaca"
+    },
+    {
+      "id": "geo4-060",
+      "difficulty": 2,
+      "prompt": "Quel est le plus grand lac d'Afrique ?",
+      "answers": ["Lac Victoria", "Victoria"],
+      "source": "https://fr.wikipedia.org/wiki/Lac_Victoria"
+    },
+    {
+      "id": "geo4-061",
+      "difficulty": 2,
+      "prompt": "Quel est le plus grand des Grands Lacs d'Amérique du Nord ?",
+      "answers": ["Supérieur", "Lac Supérieur", "Superieur"],
+      "source": "https://fr.wikipedia.org/wiki/Lac_Sup%C3%A9rieur"
+    },
+    {
+      "id": "geo4-062",
+      "difficulty": 2,
+      "prompt": "Quel désert couvre une grande partie du Botswana ?",
+      "answers": ["Kalahari", "Désert du Kalahari"],
+      "source": "https://fr.wikipedia.org/wiki/D%C3%A9sert_du_Kalahari"
+    },
+    {
+      "id": "geo4-063",
+      "difficulty": 2,
+      "prompt": "Quel désert de l'ouest des États-Unis abrite la Vallée de la Mort ?",
+      "answers": ["Mojave", "Désert des Mojaves", "Mojaves"],
+      "source": "https://fr.wikipedia.org/wiki/D%C3%A9sert_des_Mojaves"
+    },
+    {
+      "id": "geo4-064",
+      "difficulty": 2,
+      "prompt": "Quel canyon creusé par le Colorado se trouve en Arizona ?",
+      "answers": ["Grand Canyon", "Le Grand Canyon"],
+      "source": "https://fr.wikipedia.org/wiki/Grand_Canyon"
+    },
+    {
+      "id": "geo4-065",
+      "difficulty": 2,
+      "prompt": "Quel gros rocher rouge sacré se dresse au centre de l'Australie ?",
+      "answers": ["Uluru", "Ayers Rock"],
+      "source": "https://fr.wikipedia.org/wiki/Uluru"
+    },
+    {
+      "id": "geo4-066",
+      "difficulty": 2,
+      "prompt": "Quelle chaîne de montagnes sépare l'Europe de l'Asie en Russie ?",
+      "answers": ["Oural", "Monts Oural", "L'Oural"],
+      "source": "https://fr.wikipedia.org/wiki/Oural"
+    },
+    {
+      "id": "geo4-067",
+      "difficulty": 2,
+      "prompt": "Quelle chaîne de montagnes traverse le Maroc et l'Algérie ?",
+      "answers": ["Atlas"],
+      "source": "https://fr.wikipedia.org/wiki/Atlas_%28massif%29"
+    },
+    {
+      "id": "geo4-068",
+      "difficulty": 2,
+      "prompt": "Quelle chaîne de montagnes longe l'ouest de l'Amérique du Nord ?",
+      "answers": ["Rocheuses", "Montagnes Rocheuses", "Les Rocheuses"],
+      "source": "https://fr.wikipedia.org/wiki/Montagnes_Rocheuses"
+    },
+    {
+      "id": "geo4-069",
+      "difficulty": 2,
+      "prompt": "Quel est le plus haut sommet d'Europe, dans le Caucase russe ?",
+      "answers": ["Elbrouz", "Elbrus", "Mont Elbrouz"],
+      "reject": ["Mont Blanc"],
+      "source": "https://fr.wikipedia.org/wiki/Elbrouz"
+    },
+    {
+      "id": "geo4-070",
+      "difficulty": 2,
+      "prompt": "Quel volcan est le plus haut sommet du Japon ?",
+      "answers": ["Mont Fuji", "Fuji", "Fujiyama", "Fuji-san"],
+      "source": "https://fr.wikipedia.org/wiki/Mont_Fuji"
+    },
+    {
+      "id": "geo4-071",
+      "difficulty": 2,
+      "prompt": "Quelle mer sépare l'Arabie de l'Afrique ?",
+      "answers": ["Mer Rouge", "Rouge"],
+      "source": "https://fr.wikipedia.org/wiki/Mer_Rouge"
+    },
+    {
+      "id": "geo4-072",
+      "difficulty": 2,
+      "prompt": "Quelle mer borde la Suède, la Finlande et les pays baltes ?",
+      "answers": ["Baltique", "Mer Baltique"],
+      "source": "https://fr.wikipedia.org/wiki/Mer_Baltique"
+    },
+    {
+      "id": "geo4-073",
+      "difficulty": 2,
+      "prompt": "Quelle mer des Antilles borde la Jamaïque et Cuba ?",
+      "answers": ["Mer des Caraïbes", "Caraïbes", "Mer des Antilles"],
+      "source": "https://fr.wikipedia.org/wiki/Mer_des_Cara%C3%AFbes"
+    },
+    {
+      "id": "geo4-074",
+      "difficulty": 2,
+      "prompt": "Quel océan est le plus petit ?",
+      "answers": ["Arctique", "Océan Arctique", "Ocean Arctique"],
+      "source": "https://fr.wikipedia.org/wiki/Oc%C3%A9an_Arctique"
+    },
+    {
+      "id": "geo4-075",
+      "difficulty": 2,
+      "prompt": "Combien de fuseaux horaires couvre la Russie ?",
+      "answers": ["11", "onze"],
+      "source": "https://fr.wikipedia.org/wiki/Heure_en_Russie"
+    },
+    {
+      "id": "geo4-076",
+      "difficulty": 2,
+      "prompt": "Quel pays a le plus de fuseaux horaires en comptant ses territoires d'outre-mer ?",
+      "answers": ["France"],
+      "fact": "Douze fuseaux grâce à ses territoires.",
+      "source": "https://fr.wikipedia.org/wiki/Fuseau_horaire"
     }
   ]
 }

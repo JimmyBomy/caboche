@@ -1,6 +1,7 @@
 import { scryptSync, timingSafeEqual } from 'node:crypto';
 import express, { type Express, type Request } from 'express';
 import { config } from '../config.js';
+import { rememberAnswers } from '../game/matcher.js';
 import type { EclairQuestion } from '../questions/schema.js';
 import { reviewSchema, suggestionInputSchema, type SuggestionStore } from './store.js';
 
@@ -55,6 +56,7 @@ export function registerSuggestionRoutes(
       if (bank[i]?.id.startsWith('prop-')) bank.splice(i, 1);
     }
     bank.push(...store.accepted());
+    rememberAnswers(bank);
   };
   syncBank();
 

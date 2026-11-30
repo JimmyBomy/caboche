@@ -688,6 +688,330 @@
       "prompt": "Quel dinosaure herbivore avait trois cornes sur la tête ?",
       "answers": ["Tricératops", "Triceratops"],
       "source": "https://fr.wikipedia.org/wiki/Triceratops"
+    },
+    {
+      "id": "ani4-001",
+      "difficulty": 2,
+      "prompt": "Comment appelle-t-on le petit du loup ?",
+      "answers": ["Louveteau"],
+      "source": "https://fr.wikipedia.org/wiki/Loup_gris"
+    },
+    {
+      "id": "ani4-002",
+      "difficulty": 2,
+      "prompt": "Comment appelle-t-on le petit du renard ?",
+      "answers": ["Renardeau"],
+      "source": "https://fr.wikipedia.org/wiki/Renard_roux"
+    },
+    {
+      "id": "ani4-003",
+      "difficulty": 2,
+      "prompt": "Comment appelle-t-on le petit de l'oie ?",
+      "answers": ["Oison"],
+      "source": "https://fr.wikipedia.org/wiki/Oie"
+    },
+    {
+      "id": "ani4-004",
+      "difficulty": 2,
+      "prompt": "Comment appelle-t-on le petit du lion ?",
+      "answers": ["Lionceau"],
+      "source": "https://fr.wikipedia.org/wiki/Lion"
+    },
+    {
+      "id": "ani4-005",
+      "difficulty": 2,
+      "prompt": "Comment appelle-t-on la femelle du mouton ?",
+      "answers": ["Brebis"],
+      "source": "https://fr.wikipedia.org/wiki/Mouton"
+    },
+    {
+      "id": "ani4-006",
+      "difficulty": 2,
+      "prompt": "Comment appelle-t-on le mâle de la chèvre ?",
+      "answers": ["Bouc"],
+      "source": "https://fr.wikipedia.org/wiki/Ch%C3%A8vre"
+    },
+    {
+      "id": "ani4-007",
+      "difficulty": 2,
+      "prompt": "Comment appelle-t-on le mâle de la vache ?",
+      "answers": ["Taureau", "Bœuf", "Boeuf"],
+      "source": "https://fr.wikipedia.org/wiki/Taureau"
+    },
+    {
+      "id": "ani4-008",
+      "difficulty": 2,
+      "prompt": "Comment appelle-t-on le cri du loup ?",
+      "answers": ["Hurlement", "Hurler"],
+      "source": "https://fr.wikipedia.org/wiki/Loup_gris"
+    },
+    {
+      "id": "ani4-009",
+      "difficulty": 2,
+      "prompt": "Comment appelle-t-on le cri du cochon ?",
+      "answers": ["Grognement", "Grogner"],
+      "source": "https://fr.wikipedia.org/wiki/Cochon"
+    },
+    {
+      "id": "ani4-010",
+      "difficulty": 2,
+      "prompt": "Comment appelle-t-on le cri de la poule ?",
+      "answers": ["Caquètement", "Caqueter", "Gloussement", "Glousser"],
+      "source": "https://fr.wikipedia.org/wiki/Poule"
+    },
+    {
+      "id": "ani4-011",
+      "difficulty": 2,
+      "prompt": "Comment appelle-t-on le cri du corbeau ?",
+      "answers": ["Croassement", "Croasser"],
+      "source": "https://fr.wikipedia.org/wiki/Corbeau"
+    },
+    {
+      "id": "ani4-012",
+      "difficulty": 2,
+      "prompt": "Comment appelle-t-on le cri de la grenouille ?",
+      "answers": ["Coassement", "Coasser"],
+      "source": "https://fr.wikipedia.org/wiki/Grenouille"
+    },
+    {
+      "id": "ani4-013",
+      "difficulty": 2,
+      "prompt": "Comment appelle-t-on le cri de l'éléphant ?",
+      "answers": ["Barrissement", "Barrir"],
+      "source": "https://fr.wikipedia.org/wiki/%C3%89l%C3%A9phant"
+    },
+    {
+      "id": "ani4-014",
+      "difficulty": 2,
+      "prompt": "Quel crustacé à grosses pinces devient rouge à la cuisson ?",
+      "answers": ["Homard", "Le homard"],
+      "source": "https://fr.wikipedia.org/wiki/Homard"
+    },
+    {
+      "id": "ani4-015",
+      "difficulty": 2,
+      "prompt": "Quel mollusque produit des perles ?",
+      "answers": ["Huître", "Huitre", "Huître perlière"],
+      "source": "https://fr.wikipedia.org/wiki/Perle"
+    },
+    {
+      "id": "ani4-016",
+      "difficulty": 2,
+      "prompt": "Quel crustacé s'abrite dans des coquilles vides d'escargots de mer ?",
+      "answers": ["Bernard-l'ermite", "Bernard l'hermite", "Bernard-l'hermite", "Pagure"],
+      "source": "https://fr.wikipedia.org/wiki/Pagure"
+    },
+    {
+      "id": "ani4-017",
+      "difficulty": 2,
+      "prompt": "Quel petit poisson orange et blanc vit dans les anémones ?",
+      "answers": ["Poisson-clown", "Poisson clown"],
+      "source": "https://fr.wikipedia.org/wiki/Poisson-clown"
+    },
+    {
+      "id": "ani4-018",
+      "difficulty": 2,
+      "prompt": "Quel poisson est capable de produire des décharges électriques ?",
+      "answers": ["Anguille électrique", "Gymnote", "Torpille"],
+      "source": "https://fr.wikipedia.org/wiki/Anguille_%C3%A9lectrique"
+    },
+    {
+      "id": "ani4-019",
+      "difficulty": 2,
+      "prompt": "Quel mammifère marin chante pendant des heures, avec de longues nageoires ?",
+      "answers": ["Baleine à bosse", "Baleine a bosse", "Mégaptère"],
+      "source": "https://fr.wikipedia.org/wiki/Baleine_%C3%A0_bosse"
+    },
+    {
+      "id": "ani4-020",
+      "difficulty": 2,
+      "prompt": "Quel mammifère marin à moustaches, gros et lent, est appelé vache de mer ?",
+      "answers": ["Lamantin", "Dugong"],
+      "source": "https://fr.wikipedia.org/wiki/Lamantin"
+    },
+    {
+      "id": "ani4-021",
+      "difficulty": 2,
+      "prompt": "Quel phoque à trompe est le plus gros des phoques ?",
+      "answers": ["Éléphant de mer", "Elephant de mer"],
+      "source": "https://fr.wikipedia.org/wiki/%C3%89l%C3%A9phant_de_mer"
+    },
+    {
+      "id": "ani4-022",
+      "difficulty": 2,
+      "prompt": "Quel oiseau rose doit sa couleur aux crevettes qu'il mange ?",
+      "answers": ["Flamant rose", "Flamant"],
+      "source": "https://fr.wikipedia.org/wiki/Flamant"
+    },
+    {
+      "id": "ani4-023",
+      "difficulty": 2,
+      "prompt": "Quel oiseau a la plus longue migration, du pôle Nord au pôle Sud ?",
+      "answers": ["Sterne arctique", "Sterne"],
+      "source": "https://fr.wikipedia.org/wiki/Sterne_arctique"
+    },
+    {
+      "id": "ani4-024",
+      "difficulty": 2,
+      "prompt": "Quel oiseau de Nouvelle-Zélande ne vole pas et a donné son surnom aux Néo-Zélandais ?",
+      "answers": ["Kiwi"],
+      "source": "https://fr.wikipedia.org/wiki/Kiwi_%28oiseau%29"
+    },
+    {
+      "id": "ani4-025",
+      "difficulty": 2,
+      "prompt": "Quel oiseau fait la roue avec sa queue colorée ?",
+      "answers": ["Paon", "Le paon"],
+      "source": "https://fr.wikipedia.org/wiki/Paon"
+    },
+    {
+      "id": "ani4-026",
+      "difficulty": 2,
+      "prompt": "Quel oiseau est le symbole de la paix ?",
+      "answers": ["Colombe", "La colombe"],
+      "source": "https://fr.wikipedia.org/wiki/Colombe"
+    },
+    {
+      "id": "ani4-027",
+      "difficulty": 2,
+      "prompt": "Quel oiseau dépose ses œufs dans le nid des autres ?",
+      "answers": ["Coucou", "Le coucou"],
+      "source": "https://fr.wikipedia.org/wiki/Coucou_gris"
+    },
+    {
+      "id": "ani4-028",
+      "difficulty": 2,
+      "prompt": "Quel rapace nocturne est blanc et a un visage en forme de cœur ?",
+      "answers": ["Effraie", "Chouette effraie", "Effraie des clochers"],
+      "source": "https://fr.wikipedia.org/wiki/Effraie_des_clochers"
+    },
+    {
+      "id": "ani4-029",
+      "difficulty": 2,
+      "prompt": "Quel vautour des Andes est l'un des plus grands oiseaux volants ?",
+      "answers": ["Condor", "Condor des Andes"],
+      "source": "https://fr.wikipedia.org/wiki/Condor_des_Andes"
+    },
+    {
+      "id": "ani4-030",
+      "difficulty": 2,
+      "prompt": "Quel insecte construit des termitières géantes ?",
+      "answers": ["Termite", "Termites"],
+      "source": "https://fr.wikipedia.org/wiki/Termite"
+    },
+    {
+      "id": "ani4-031",
+      "difficulty": 2,
+      "prompt": "Combien d'ailes a une abeille ?",
+      "answers": ["4", "quatre"],
+      "source": "https://fr.wikipedia.org/wiki/Abeille"
+    },
+    {
+      "id": "ani4-032",
+      "difficulty": 2,
+      "prompt": "Comment s'appelle la seule femelle qui pond dans une ruche ?",
+      "answers": ["Reine", "La reine"],
+      "source": "https://fr.wikipedia.org/wiki/Abeille_domestique"
+    },
+    {
+      "id": "ani4-033",
+      "difficulty": 2,
+      "prompt": "Comment appelle-t-on le mâle de l'abeille ?",
+      "answers": ["Faux bourdon", "Faux-bourdon"],
+      "source": "https://fr.wikipedia.org/wiki/Faux_bourdon"
+    },
+    {
+      "id": "ani4-034",
+      "difficulty": 2,
+      "prompt": "Quel papillon orange migre du Canada au Mexique ?",
+      "answers": ["Monarque", "Le monarque"],
+      "source": "https://fr.wikipedia.org/wiki/Monarque_%28papillon%29"
+    },
+    {
+      "id": "ani4-035",
+      "difficulty": 2,
+      "prompt": "Quel insecte se déguise en brindille pour se cacher ?",
+      "answers": ["Phasme", "Le phasme"],
+      "source": "https://fr.wikipedia.org/wiki/Phasmopt%C3%A8re"
+    },
+    {
+      "id": "ani4-036",
+      "difficulty": 2,
+      "prompt": "Quel serpent est le plus long du monde ?",
+      "answers": ["Python réticulé", "Python reticule", "Python"],
+      "reject": ["Anaconda"],
+      "source": "https://fr.wikipedia.org/wiki/Python_r%C3%A9ticul%C3%A9"
+    },
+    {
+      "id": "ani4-037",
+      "difficulty": 2,
+      "prompt": "Quel serpent est le plus venimeux du monde, en Australie ?",
+      "answers": ["Taïpan", "Taipan", "Taïpan du désert"],
+      "source": "https://fr.wikipedia.org/wiki/Ta%C3%AFpan_du_d%C3%A9sert"
+    },
+    {
+      "id": "ani4-038",
+      "difficulty": 2,
+      "prompt": "Quel amphibien a une peau toxique et des couleurs vives en Amazonie ?",
+      "answers": ["Dendrobate", "Grenouille dard", "Dendrobates"],
+      "source": "https://fr.wikipedia.org/wiki/Dendrobatidae"
+    },
+    {
+      "id": "ani4-039",
+      "difficulty": 2,
+      "prompt": "Quel singe a un nez énorme et vit à Bornéo ?",
+      "answers": ["Nasique", "Le nasique"],
+      "source": "https://fr.wikipedia.org/wiki/Nasique"
+    },
+    {
+      "id": "ani4-040",
+      "difficulty": 2,
+      "prompt": "Quel singe d'Afrique a un visage bleu et rouge très coloré ?",
+      "answers": ["Mandrill", "Le mandrill"],
+      "source": "https://fr.wikipedia.org/wiki/Mandrill"
+    },
+    {
+      "id": "ani4-041",
+      "difficulty": 2,
+      "prompt": "Quel lémurien de Madagascar à queue rayée est star du film « Madagascar » ?",
+      "answers": ["Maki catta", "Lémur catta", "Maki"],
+      "source": "https://fr.wikipedia.org/wiki/Maki_catta"
+    },
+    {
+      "id": "ani4-042",
+      "difficulty": 2,
+      "prompt": "Quel félin a le pelage tacheté et chasse souvent dans les arbres en Afrique ?",
+      "answers": ["Léopard", "Leopard", "Panthère"],
+      "reject": ["Guépard"],
+      "source": "https://fr.wikipedia.org/wiki/L%C3%A9opard"
+    },
+    {
+      "id": "ani4-043",
+      "difficulty": 2,
+      "prompt": "Quel félin des neiges vit dans l'Himalaya ?",
+      "answers": ["Panthère des neiges", "Once", "Léopard des neiges"],
+      "source": "https://fr.wikipedia.org/wiki/Panth%C3%A8re_des_neiges"
+    },
+    {
+      "id": "ani4-044",
+      "difficulty": 2,
+      "prompt": "Combien de doigts a un cheval à chaque patte ?",
+      "answers": ["1", "un"],
+      "source": "https://fr.wikipedia.org/wiki/Cheval"
+    },
+    {
+      "id": "ani4-045",
+      "difficulty": 2,
+      "prompt": "Combien d'estomacs, ou poches, compte celui d'une vache ?",
+      "answers": ["4", "quatre"],
+      "source": "https://fr.wikipedia.org/wiki/Ruminant"
+    },
+    {
+      "id": "ani4-046",
+      "difficulty": 2,
+      "prompt": "Quel animal produit la laine angora ?",
+      "answers": ["Lapin angora", "Lapin"],
+      "source": "https://fr.wikipedia.org/wiki/Angora"
     }
   ]
 }

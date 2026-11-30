@@ -1,6 +1,7 @@
 import { readdirSync, readFileSync } from 'node:fs';
 import { join } from 'node:path';
 import { fileURLToPath } from 'node:url';
+import { rememberAnswers } from '../game/matcher.js';
 import { eclairFileSchema, type EclairQuestion } from './schema.js';
 
 /** Dossier `data/questions`, que le serveur tourne depuis les sources ou depuis `dist`. */
@@ -35,5 +36,6 @@ export function loadEclairQuestions(dir = join(questionsDir(), 'eclair')): Eclai
       all.push({ ...q, mode: 'eclair', theme: parsed.data.theme, lang: 'fr' });
     }
   }
+  rememberAnswers(all);
   return all;
 }

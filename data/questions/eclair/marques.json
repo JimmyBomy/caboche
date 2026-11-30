@@ -212,6 +212,344 @@
       "prompt": "Quelle marque de soda a pour mascotte un ours polaire à Noël ?",
       "answers": ["Coca-Cola", "Coca Cola", "Coca"],
       "source": "https://fr.wikipedia.org/wiki/Coca-Cola"
+    },
+    {
+      "id": "mar3-001",
+      "difficulty": 2,
+      "prompt": "Quelle marque de voitures a pour logo une étoile à trois branches dans un cercle ?",
+      "answers": ["Mercedes-Benz", "Mercedes", "Mercedes Benz"],
+      "source": "https://fr.wikipedia.org/wiki/Mercedes-Benz"
+    },
+    {
+      "id": "mar3-002",
+      "difficulty": 2,
+      "prompt": "Quelle marque bavaroise de voitures a un logo bleu et blanc en quatre quartiers ?",
+      "answers": ["BMW"],
+      "source": "https://fr.wikipedia.org/wiki/BMW"
+    },
+    {
+      "id": "mar3-003",
+      "difficulty": 2,
+      "prompt": "Quelle marque de voitures a pour logo trois losanges rouges, en japonais « trois diamants » ?",
+      "answers": ["Mitsubishi"],
+      "source": "https://fr.wikipedia.org/wiki/Mitsubishi_Motors"
+    },
+    {
+      "id": "mar3-004",
+      "difficulty": 2,
+      "prompt": "Quelle marque automobile japonaise a pour logo trois ellipses entrelacées ?",
+      "answers": ["Toyota"],
+      "source": "https://fr.wikipedia.org/wiki/Toyota"
+    },
+    {
+      "id": "mar3-005",
+      "difficulty": 2,
+      "prompt": "Quelle marque de luxe française a pour logo un monogramme LV ?",
+      "answers": ["Louis Vuitton", "Vuitton", "LV"],
+      "source": "https://fr.wikipedia.org/wiki/Louis_Vuitton"
+    },
+    {
+      "id": "mar3-006",
+      "difficulty": 2,
+      "prompt": "Quelle marque de luxe italienne a pour logo une tête de Méduse ?",
+      "answers": ["Versace"],
+      "source": "https://fr.wikipedia.org/wiki/Versace"
+    },
+    {
+      "id": "mar3-007",
+      "difficulty": 2,
+      "prompt": "Quelle marque de vêtements a pour logo un crocodile vert ?",
+      "answers": ["Lacoste"],
+      "source": "https://fr.wikipedia.org/wiki/Lacoste"
+    },
+    {
+      "id": "mar3-008",
+      "difficulty": 2,
+      "prompt": "Quel joueur de tennis français, surnommé le Crocodile, a fondé la marque Lacoste ?",
+      "answers": ["René Lacoste", "Lacoste", "Rene Lacoste"],
+      "source": "https://fr.wikipedia.org/wiki/Ren%C3%A9_Lacoste"
+    },
+    {
+      "id": "mar3-009",
+      "difficulty": 2,
+      "prompt": "Quelle marque de vêtements américaine a pour logo un joueur de polo à cheval ?",
+      "answers": ["Ralph Lauren", "Polo Ralph Lauren"],
+      "source": "https://fr.wikipedia.org/wiki/Ralph_Lauren"
+    },
+    {
+      "id": "mar3-010",
+      "difficulty": 2,
+      "prompt": "Quelle marque de chaussures de sport a pour logo un N sur le côté ? Donne la marque.",
+      "answers": ["New Balance"],
+      "source": "https://fr.wikipedia.org/wiki/New_Balance"
+    },
+    {
+      "id": "mar3-011",
+      "difficulty": 2,
+      "prompt": "Quelle marque de baskets a pour modèle star la « Chuck Taylor All Star » ?",
+      "answers": ["Converse"],
+      "source": "https://fr.wikipedia.org/wiki/Converse_%28entreprise%29"
+    },
+    {
+      "id": "mar3-012",
+      "difficulty": 2,
+      "prompt": "Quelle marque de sport, née en 1882 à Romilly-sur-Seine dans l'Aube, a pour logo un coq ?",
+      "answers": ["Le Coq Sportif", "Coq sportif"],
+      "source": "https://fr.wikipedia.org/wiki/Le_Coq_sportif"
+    },
+    {
+      "id": "mar3-013",
+      "difficulty": 2,
+      "prompt": "Quelle marque de sport italienne a pour logo deux personnes assises dos à dos ?",
+      "answers": ["Kappa"],
+      "source": "https://fr.wikipedia.org/wiki/Kappa_%28entreprise%29"
+    },
+    {
+      "id": "mar3-014",
+      "difficulty": 2,
+      "prompt": "Quelle marque de jeans a été fondée à San Francisco par Levi Strauss ? Donne la marque.",
+      "answers": ["Levi's", "Levis", "Levi Strauss"],
+      "source": "https://fr.wikipedia.org/wiki/Levi_Strauss_%26_Co."
+    },
+    {
+      "id": "mar3-015",
+      "difficulty": 2,
+      "prompt": "Quelle marque de chaussures est reconnaissable à la couture jaune autour de sa semelle ?",
+      "answers": ["Dr. Martens", "Dr Martens", "Doc Martens", "Doc Martens"],
+      "source": "https://fr.wikipedia.org/wiki/Dr._Martens"
+    },
+    {
+      "id": "mar3-016",
+      "difficulty": 2,
+      "prompt": "Quelle chaîne de sandwichs a pour logo deux flèches, une à chaque bout ?",
+      "answers": ["Subway"],
+      "source": "https://fr.wikipedia.org/wiki/Subway_%28restaurant%29"
+    },
+    {
+      "id": "mar3-017",
+      "difficulty": 2,
+      "prompt": "Quelle chaîne de pizzas a pour logo un domino ?",
+      "answers": ["Domino's", "Dominos", "Domino's Pizza"],
+      "source": "https://fr.wikipedia.org/wiki/Domino%27s_Pizza"
+    },
+    {
+      "id": "mar3-018",
+      "difficulty": 2,
+      "prompt": "Quelle marque de soda a pour logo un cercle rouge, blanc et bleu ?",
+      "answers": ["Pepsi"],
+      "source": "https://fr.wikipedia.org/wiki/Pepsi"
+    },
+    {
+      "id": "mar3-019",
+      "difficulty": 2,
+      "prompt": "Quelle boisson énergisante a pour logo deux taureaux rouges ?",
+      "answers": ["Red Bull", "Redbull"],
+      "source": "https://fr.wikipedia.org/wiki/Red_Bull"
+    },
+    {
+      "id": "mar3-020",
+      "difficulty": 2,
+      "prompt": "Quelle boisson énergisante a pour logo trois griffures vertes ?",
+      "answers": ["Monster", "Monster Energy"],
+      "source": "https://fr.wikipedia.org/wiki/Monster_Energy"
+    },
+    {
+      "id": "mar3-021",
+      "difficulty": 2,
+      "prompt": "Quelle marque d'eau minérale vient d'une source des Alpes, à côté du lac Léman ?",
+      "answers": ["Évian", "Evian"],
+      "source": "https://fr.wikipedia.org/wiki/%C3%89vian_%28eau_min%C3%A9rale%29"
+    },
+    {
+      "id": "mar3-022",
+      "difficulty": 2,
+      "prompt": "Quelle eau gazeuse du Gard est vendue dans une bouteille verte en forme de quille ?",
+      "answers": ["Perrier"],
+      "source": "https://fr.wikipedia.org/wiki/Perrier"
+    },
+    {
+      "id": "mar3-023",
+      "difficulty": 2,
+      "prompt": "Quelle marque de bonbons a pour mascotte un ours d'or, avec des oursons gélifiés ?",
+      "answers": ["Haribo"],
+      "source": "https://fr.wikipedia.org/wiki/Haribo"
+    },
+    {
+      "id": "mar3-024",
+      "difficulty": 2,
+      "prompt": "Quelle marque de chocolat a pour mascotte une vache violette ?",
+      "answers": ["Milka"],
+      "source": "https://fr.wikipedia.org/wiki/Milka"
+    },
+    {
+      "id": "mar3-025",
+      "difficulty": 2,
+      "prompt": "Quels petits bonbons au chocolat colorés portent un m sur leur coque ?",
+      "answers": ["M&M's", "M&Ms", "MMs", "M and M's"],
+      "source": "https://fr.wikipedia.org/wiki/M%26M%27s"
+    },
+    {
+      "id": "mar3-026",
+      "difficulty": 2,
+      "prompt": "Quelle marque de céréales a pour mascotte un tigre nommé Tony ?",
+      "answers": ["Kellogg's", "Kelloggs", "Frosties"],
+      "source": "https://fr.wikipedia.org/wiki/Frosties"
+    },
+    {
+      "id": "mar3-027",
+      "difficulty": 2,
+      "prompt": "Quelle marque de chips a pour logo le visage d'un homme moustachu ?",
+      "answers": ["Pringles"],
+      "source": "https://fr.wikipedia.org/wiki/Pringles"
+    },
+    {
+      "id": "mar3-028",
+      "difficulty": 2,
+      "prompt": "Quelle marque de ketchup est la plus connue au monde, avec une bouteille en verre ?",
+      "answers": ["Heinz"],
+      "source": "https://fr.wikipedia.org/wiki/Heinz"
+    },
+    {
+      "id": "mar3-029",
+      "difficulty": 2,
+      "prompt": "Quelle marque de fromage fondu a pour logo une vache rouge qui rit ?",
+      "answers": ["La Vache qui rit", "Vache qui rit"],
+      "source": "https://fr.wikipedia.org/wiki/La_Vache_qui_rit"
+    },
+    {
+      "id": "mar3-030",
+      "difficulty": 2,
+      "prompt": "Quelle marque a pour logo une coquille Saint-Jacques jaune et rouge ?",
+      "answers": ["Shell"],
+      "source": "https://fr.wikipedia.org/wiki/Shell_%28entreprise%29"
+    },
+    {
+      "id": "mar3-031",
+      "difficulty": 2,
+      "prompt": "Quelle marque informatique américaine fabrique le système Windows ?",
+      "answers": ["Microsoft"],
+      "source": "https://fr.wikipedia.org/wiki/Microsoft_Windows"
+    },
+    {
+      "id": "mar3-032",
+      "difficulty": 2,
+      "prompt": "Quelle marque de figurines a des personnages à grosse tête appelés « Funko Pop » ?",
+      "answers": ["Funko"],
+      "source": "https://fr.wikipedia.org/wiki/Funko"
+    },
+    {
+      "id": "mar3-033",
+      "difficulty": 2,
+      "prompt": "Quelle marque de jouets fabrique les petites voitures Hot Wheels ?",
+      "answers": ["Mattel"],
+      "reject": ["Hasbro"],
+      "source": "https://fr.wikipedia.org/wiki/Hot_Wheels"
+    },
+    {
+      "id": "mar3-034",
+      "difficulty": 2,
+      "prompt": "Quelle marque de jouets fabrique le Monopoly ?",
+      "answers": ["Hasbro"],
+      "reject": ["Mattel"],
+      "source": "https://fr.wikipedia.org/wiki/Monopoly"
+    },
+    {
+      "id": "mar3-035",
+      "difficulty": 2,
+      "prompt": "Quelle marque d'appareils photo instantanés est célèbre pour ses photos carrées à cadre blanc ?",
+      "answers": ["Polaroid"],
+      "source": "https://fr.wikipedia.org/wiki/Polaroid"
+    },
+    {
+      "id": "mar3-036",
+      "difficulty": 2,
+      "prompt": "Quelle marque de cosmétiques a pour slogan « Parce que vous le valez bien » ?",
+      "answers": ["L'Oréal", "L'Oreal", "Loreal"],
+      "source": "https://fr.wikipedia.org/wiki/L%27Or%C3%A9al"
+    },
+    {
+      "id": "mar3-037",
+      "difficulty": 2,
+      "prompt": "Quelle marque de sport a pour slogan « Just Do It » ?",
+      "answers": ["Nike"],
+      "source": "https://fr.wikipedia.org/wiki/Nike"
+    },
+    {
+      "id": "mar3-038",
+      "difficulty": 2,
+      "prompt": "Quelle marque de sport a pour slogan « Impossible is Nothing » ?",
+      "answers": ["Adidas"],
+      "source": "https://fr.wikipedia.org/wiki/Adidas"
+    },
+    {
+      "id": "mar3-039",
+      "difficulty": 2,
+      "prompt": "Quelle chaîne de restauration rapide a pour slogan « I'm lovin' it » ?",
+      "answers": ["McDonald's", "McDonalds", "Mcdo"],
+      "source": "https://fr.wikipedia.org/wiki/McDonald%27s"
+    },
+    {
+      "id": "mar3-040",
+      "difficulty": 2,
+      "prompt": "Quelle marque de bière irlandaise est noire avec une mousse crème et une harpe pour logo ?",
+      "answers": ["Guinness"],
+      "source": "https://fr.wikipedia.org/wiki/Guinness"
+    },
+    {
+      "id": "mar3-041",
+      "difficulty": 2,
+      "prompt": "Quelle marque de motos américaine est célèbre pour ses grosses cylindrées et son logo en écusson ?",
+      "answers": ["Harley-Davidson", "Harley Davidson", "Harley"],
+      "source": "https://fr.wikipedia.org/wiki/Harley-Davidson"
+    },
+    {
+      "id": "mar3-042",
+      "difficulty": 2,
+      "prompt": "Quelle marque de scooters italienne fabrique la Vespa ?",
+      "answers": ["Piaggio"],
+      "source": "https://fr.wikipedia.org/wiki/Vespa"
+    },
+    {
+      "id": "mar3-043",
+      "difficulty": 2,
+      "prompt": "Quelle marque de montres suisse a pour logo une couronne ?",
+      "answers": ["Rolex"],
+      "source": "https://fr.wikipedia.org/wiki/Rolex"
+    },
+    {
+      "id": "mar3-044",
+      "difficulty": 2,
+      "prompt": "Quelle marque française de luxe a pour parfum emblématique le N° 5 ?",
+      "answers": ["Chanel"],
+      "source": "https://fr.wikipedia.org/wiki/Chanel_N%C2%B0_5"
+    },
+    {
+      "id": "mar3-045",
+      "difficulty": 2,
+      "prompt": "Quelle marque de prêt-à-porter espagnole appartient au groupe Inditex ?",
+      "answers": ["Zara"],
+      "source": "https://fr.wikipedia.org/wiki/Zara_%28entreprise%29"
+    },
+    {
+      "id": "mar3-046",
+      "difficulty": 2,
+      "prompt": "Quelle enseigne suédoise de vêtements a pour nom deux initiales ?",
+      "answers": ["H&M", "HM", "H et M", "Hennes & Mauritz"],
+      "source": "https://fr.wikipedia.org/wiki/H%26M"
+    },
+    {
+      "id": "mar3-047",
+      "difficulty": 2,
+      "prompt": "Quelle enseigne française de bricolage a pour couleur le vert et un nom en trois mots ?",
+      "answers": ["Leroy Merlin"],
+      "source": "https://fr.wikipedia.org/wiki/Leroy_Merlin"
+    },
+    {
+      "id": "mar3-048",
+      "difficulty": 2,
+      "prompt": "Quelle enseigne de supermarchés française a pour logo un C bleu et rouge ? Donne le nom.",
+      "answers": ["Carrefour"],
+      "source": "https://fr.wikipedia.org/wiki/Carrefour_%28entreprise%29"
     }
   ]
 }

@@ -1,0 +1,312 @@
+{
+  "theme": "jeux",
+  "questions": [
+    {
+      "id": "jeu-001",
+      "difficulty": 2,
+      "prompt": "Combien de cases compte un échiquier ?",
+      "answers": ["64", "soixante-quatre"],
+      "source": "https://fr.wikipedia.org/wiki/%C3%89chiquier"
+    },
+    {
+      "id": "jeu-002",
+      "difficulty": 2,
+      "prompt": "Combien de pions chaque joueur a-t-il au début d'une partie d'échecs ?",
+      "answers": ["8", "huit"],
+      "source": "https://fr.wikipedia.org/wiki/%C3%89checs"
+    },
+    {
+      "id": "jeu-003",
+      "difficulty": 2,
+      "prompt": "Quelle pièce des échecs se déplace uniquement en diagonale ?",
+      "answers": ["Fou", "Le fou"],
+      "source": "https://fr.wikipedia.org/wiki/Fou_%28%C3%A9checs%29"
+    },
+    {
+      "id": "jeu-004",
+      "difficulty": 2,
+      "prompt": "Quelle est la pièce la plus puissante du jeu d'échecs ?",
+      "answers": ["Dame", "La dame", "Reine"],
+      "source": "https://fr.wikipedia.org/wiki/Dame_%28%C3%A9checs%29"
+    },
+    {
+      "id": "jeu-005",
+      "difficulty": 2,
+      "prompt": "Comment appelle-t-on le coup spécial où le roi et une tour bougent ensemble aux échecs ?",
+      "answers": ["Roque", "Le roque"],
+      "source": "https://fr.wikipedia.org/wiki/Roque"
+    },
+    {
+      "id": "jeu-006",
+      "difficulty": 3,
+      "prompt": "Quel champion norvégien a été champion du monde d'échecs de 2013 à 2023 ?",
+      "answers": ["Magnus Carlsen", "Carlsen"],
+      "lastNameOk": true,
+      "source": "https://fr.wikipedia.org/wiki/Magnus_Carlsen"
+    },
+    {
+      "id": "jeu-007",
+      "difficulty": 2,
+      "prompt": "Combien de cases compte une grille de dames internationales ?",
+      "answers": ["100", "cent"],
+      "source": "https://fr.wikipedia.org/wiki/Jeu_de_dames"
+    },
+    {
+      "id": "jeu-008",
+      "difficulty": 2,
+      "prompt": "Combien de cartes compte un jeu de cartes classique sans jokers ?",
+      "answers": ["52", "cinquante-deux"],
+      "source": "https://fr.wikipedia.org/wiki/Jeu_de_cartes_fran%C3%A7ais"
+    },
+    {
+      "id": "jeu-009",
+      "difficulty": 2,
+      "prompt": "Combien de cartes compte un jeu de belote ?",
+      "answers": ["32", "trente-deux"],
+      "source": "https://fr.wikipedia.org/wiki/Belote"
+    },
+    {
+      "id": "jeu-010",
+      "difficulty": 2,
+      "prompt": "Combien de couleurs compte un jeu de cartes classique ?",
+      "answers": ["4", "quatre"],
+      "source": "https://fr.wikipedia.org/wiki/Jeu_de_cartes_fran%C3%A7ais"
+    },
+    {
+      "id": "jeu-011",
+      "difficulty": 2,
+      "prompt": "Quelle couleur de carte a la forme d'une feuille noire retournée ?",
+      "answers": ["Pique", "Le pique"],
+      "source": "https://fr.wikipedia.org/wiki/Pique_%28carte%29"
+    },
+    {
+      "id": "jeu-012",
+      "difficulty": 2,
+      "prompt": "Quel jeu de cartes vise à faire 21 sans dépasser ?",
+      "answers": ["Blackjack", "Black jack", "Vingt-et-un", "21"],
+      "source": "https://fr.wikipedia.org/wiki/Blackjack"
+    },
+    {
+      "id": "jeu-013",
+      "difficulty": 2,
+      "prompt": "Quel jeu de cartes américain se joue avec des jetons et des bluffs, comme le Texas hold'em ?",
+      "answers": ["Poker", "Le poker"],
+      "source": "https://fr.wikipedia.org/wiki/Poker"
+    },
+    {
+      "id": "jeu-014",
+      "difficulty": 2,
+      "prompt": "Comment appelle-t-on une main de poker avec cinq cartes de la même couleur ?",
+      "answers": ["Couleur", "Flush"],
+      "source": "https://fr.wikipedia.org/wiki/Main_au_poker"
+    },
+    {
+      "id": "jeu-015",
+      "difficulty": 2,
+      "prompt": "Quel jeu de cartes de couleurs fait crier son nom quand il ne reste qu'une carte ?",
+      "answers": ["Uno", "UNO"],
+      "source": "https://fr.wikipedia.org/wiki/Uno_%28jeu%29"
+    },
+    {
+      "id": "jeu-016",
+      "difficulty": 2,
+      "prompt": "Quel jeu de cartes français se joue avec des cartes de bornes kilométriques ?",
+      "answers": ["Mille Bornes", "1000 bornes", "Mille bornes"],
+      "source": "https://fr.wikipedia.org/wiki/Mille_Bornes"
+    },
+    {
+      "id": "jeu-017",
+      "difficulty": 2,
+      "prompt": "Quel jeu de cartes se joue avec 78 cartes dont 21 atouts et l'Excuse ?",
+      "answers": ["Tarot", "Le tarot"],
+      "source": "https://fr.wikipedia.org/wiki/Tarot_%28jeu%29"
+    },
+    {
+      "id": "jeu-018",
+      "difficulty": 2,
+      "prompt": "Quel jeu de société fait acheter des rues et construire des hôtels ?",
+      "answers": ["Monopoly"],
+      "source": "https://fr.wikipedia.org/wiki/Monopoly"
+    },
+    {
+      "id": "jeu-019",
+      "difficulty": 2,
+      "prompt": "Quel jeu de lettres fait placer des mots sur une grille avec des cases mot compte triple ?",
+      "answers": ["Scrabble"],
+      "source": "https://fr.wikipedia.org/wiki/Scrabble"
+    },
+    {
+      "id": "jeu-020",
+      "difficulty": 2,
+      "prompt": "Combien de points vaut la lettre Z au Scrabble français ?",
+      "answers": ["10", "dix"],
+      "source": "https://fr.wikipedia.org/wiki/Scrabble"
+    },
+    {
+      "id": "jeu-021",
+      "difficulty": 2,
+      "prompt": "Quel jeu de société d'enquête fait chercher le coupable, l'arme et la pièce ?",
+      "answers": ["Cluedo", "Clue"],
+      "source": "https://fr.wikipedia.org/wiki/Cluedo"
+    },
+    {
+      "id": "jeu-022",
+      "difficulty": 2,
+      "prompt": "Quel jeu de stratégie fait conquérir le monde avec des armées ?",
+      "answers": ["Risk"],
+      "source": "https://fr.wikipedia.org/wiki/Risk_%28jeu%29"
+    },
+    {
+      "id": "jeu-023",
+      "difficulty": 2,
+      "prompt": "Quel jeu de société fait coloniser une île en échangeant blé, bois, mouton, argile et minerai ?",
+      "answers": ["Catane", "Les Colons de Catane", "Catan"],
+      "source": "https://fr.wikipedia.org/wiki/Les_Colons_de_Catane"
+    },
+    {
+      "id": "jeu-024",
+      "difficulty": 2,
+      "prompt": "Quel jeu de société fait relier des villes avec des wagons de train ?",
+      "answers": ["Les Aventuriers du rail", "Aventuriers du rail", "Ticket to Ride"],
+      "source": "https://fr.wikipedia.org/wiki/Les_Aventuriers_du_rail"
+    },
+    {
+      "id": "jeu-025",
+      "difficulty": 2,
+      "prompt": "Quel jeu de société de déduction joue sur un petit village où des loups-garous dévorent des villageois ?",
+      "answers": [
+        "Loups-garous de Thiercelieux",
+        "Les Loups-garous de Thiercelieux",
+        "Loup-garou",
+        "Loups-garous"
+      ],
+      "source": "https://fr.wikipedia.org/wiki/Les_Loups-garous_de_Thiercelieux"
+    },
+    {
+      "id": "jeu-026",
+      "difficulty": 2,
+      "prompt": "Quel jeu de société français fait deviner une carte grâce à une phrase poétique, avec des dessins oniriques ?",
+      "answers": ["Dixit"],
+      "source": "https://fr.wikipedia.org/wiki/Dixit"
+    },
+    {
+      "id": "jeu-027",
+      "difficulty": 2,
+      "prompt": "Quel jeu fait faire des équipes pour trouver des mots grâce à un indice, avec des agents secrets ?",
+      "answers": ["Codenames", "Code Names"],
+      "source": "https://fr.wikipedia.org/wiki/Codenames"
+    },
+    {
+      "id": "jeu-028",
+      "difficulty": 2,
+      "prompt": "Quel jeu d'adresse fait retirer des blocs de bois d'une tour sans la faire tomber ?",
+      "answers": ["Jenga"],
+      "source": "https://fr.wikipedia.org/wiki/Jenga"
+    },
+    {
+      "id": "jeu-029",
+      "difficulty": 2,
+      "prompt": "Quel jeu fait poser des pièces doubles numérotées de points bout à bout ?",
+      "answers": ["Dominos", "Domino", "Les dominos"],
+      "source": "https://fr.wikipedia.org/wiki/Dominos_%28jeu%29"
+    },
+    {
+      "id": "jeu-030",
+      "difficulty": 2,
+      "prompt": "Quel jeu de pions fait aligner quatre jetons de couleur dans une grille verticale ?",
+      "answers": ["Puissance 4", "Puissance quatre", "Puissance4"],
+      "source": "https://fr.wikipedia.org/wiki/Puissance_4"
+    },
+    {
+      "id": "jeu-031",
+      "difficulty": 2,
+      "prompt": "Quel jeu de société fait couler les navires de l'adversaire sur une grille ?",
+      "answers": ["Bataille navale", "La bataille navale"],
+      "source": "https://fr.wikipedia.org/wiki/Bataille_navale_%28jeu%29"
+    },
+    {
+      "id": "jeu-032",
+      "difficulty": 2,
+      "prompt": "Quel jeu de dés fait réaliser des combinaisons comme le full ou la grande suite, avec cinq dés ?",
+      "answers": ["Yams", "Yahtzee", "Yam's", "Yatzy"],
+      "source": "https://fr.wikipedia.org/wiki/Yahtzee"
+    },
+    {
+      "id": "jeu-033",
+      "difficulty": 2,
+      "prompt": "Quel jeu de société pour enfants fait monter les échelles et descendre les serpents ?",
+      "answers": ["Serpents et échelles", "Échelles et serpents", "Serpents et echelles"],
+      "source": "https://fr.wikipedia.org/wiki/Serpents_et_%C3%A9chelles"
+    },
+    {
+      "id": "jeu-034",
+      "difficulty": 2,
+      "prompt": "Combien de faces a un dé classique ?",
+      "answers": ["6", "six"],
+      "source": "https://fr.wikipedia.org/wiki/D%C3%A9"
+    },
+    {
+      "id": "jeu-035",
+      "difficulty": 2,
+      "prompt": "Combien vaut la somme des faces opposées d'un dé classique ?",
+      "answers": ["7", "sept"],
+      "source": "https://fr.wikipedia.org/wiki/D%C3%A9"
+    },
+    {
+      "id": "jeu-036",
+      "difficulty": 2,
+      "prompt": "Quel jeu de stratégie chinois se joue avec des pierres noires et blanches sur un plateau de 19 lignes ?",
+      "answers": ["Go", "Jeu de go", "Weiqi"],
+      "source": "https://fr.wikipedia.org/wiki/Go_%28jeu%29"
+    },
+    {
+      "id": "jeu-037",
+      "difficulty": 2,
+      "prompt": "Quel jeu de chiffres japonais fait remplir une grille de 9 sur 9 ?",
+      "answers": ["Sudoku"],
+      "source": "https://fr.wikipedia.org/wiki/Sudoku"
+    },
+    {
+      "id": "jeu-038",
+      "difficulty": 2,
+      "prompt": "Quel jeu fait deviner un mot lettre par lettre, au risque de voir dessiner un pendu ?",
+      "answers": ["Le pendu", "Pendu"],
+      "source": "https://fr.wikipedia.org/wiki/Le_Pendu_%28jeu%29"
+    },
+    {
+      "id": "jeu-039",
+      "difficulty": 2,
+      "prompt": "Quel jeu de cour de récréation se joue en sautant à cloche-pied dans des cases dessinées à la craie ?",
+      "answers": ["Marelle", "La marelle"],
+      "source": "https://fr.wikipedia.org/wiki/Marelle"
+    },
+    {
+      "id": "jeu-040",
+      "difficulty": 2,
+      "prompt": "Quel jeu de société culturel a des « camemberts » de six couleurs ?",
+      "answers": ["Trivial Pursuit", "Trivial"],
+      "source": "https://fr.wikipedia.org/wiki/Trivial_Pursuit"
+    },
+    {
+      "id": "jeu-041",
+      "difficulty": 2,
+      "prompt": "Quel jeu fait deviner une combinaison secrète de pions de couleur ?",
+      "answers": ["Mastermind", "Master Mind"],
+      "source": "https://fr.wikipedia.org/wiki/Mastermind_%28jeu%29"
+    },
+    {
+      "id": "jeu-042",
+      "difficulty": 2,
+      "prompt": "Quel jeu de rôle sur table, créé en 1974, fait lancer un dé à vingt faces aux aventuriers ?",
+      "answers": ["Donjons et Dragons", "Dungeons & Dragons", "D&D", "Donjons & Dragons"],
+      "source": "https://fr.wikipedia.org/wiki/Donjons_et_Dragons"
+    },
+    {
+      "id": "jeu-043",
+      "difficulty": 2,
+      "prompt": "Quel jeu de cartes à collectionner de 1993 oppose des mages avec des sorts ?",
+      "answers": ["Magic", "Magic: The Gathering", "Magic l'Assemblée", "MTG"],
+      "source": "https://fr.wikipedia.org/wiki/Magic_%3A_L%27Assembl%C3%A9e"
+    }
+  ]
+}

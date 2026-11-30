@@ -1,0 +1,332 @@
+{
+  "theme": "langues",
+  "questions": [
+    {
+      "id": "lgm-001",
+      "difficulty": 2,
+      "prompt": "Quelle langue est la plus parlée au monde en comptant les locuteurs natifs ?",
+      "answers": ["Chinois mandarin", "Mandarin", "Chinois"],
+      "reject": ["Anglais"],
+      "source": "https://fr.wikipedia.org/wiki/Liste_de_langues_par_nombre_total_de_locuteurs"
+    },
+    {
+      "id": "lgm-002",
+      "difficulty": 2,
+      "prompt": "Quelle langue est la plus parlée au monde en comptant aussi ceux qui l'ont apprise ?",
+      "answers": ["Anglais", "L'anglais"],
+      "reject": ["Mandarin"],
+      "source": "https://fr.wikipedia.org/wiki/Liste_de_langues_par_nombre_total_de_locuteurs"
+    },
+    {
+      "id": "lgm-003",
+      "difficulty": 2,
+      "prompt": "Quelle langue parle-t-on officiellement en Autriche ?",
+      "answers": ["Allemand", "L'allemand"],
+      "source": "https://fr.wikipedia.org/wiki/Autriche"
+    },
+    {
+      "id": "lgm-004",
+      "difficulty": 2,
+      "prompt": "Quelle langue parle-t-on en Iran ?",
+      "answers": ["Persan", "Farsi", "Le persan"],
+      "source": "https://fr.wikipedia.org/wiki/Persan"
+    },
+    {
+      "id": "lgm-005",
+      "difficulty": 2,
+      "prompt": "Quelle langue nationale est parlée en Israël, avec l'arabe ?",
+      "answers": ["Hébreu", "Hebreu", "L'hébreu"],
+      "source": "https://fr.wikipedia.org/wiki/H%C3%A9breu"
+    },
+    {
+      "id": "lgm-006",
+      "difficulty": 2,
+      "prompt": "Quelle langue, parlée en Inde, est la plus répandue du pays ?",
+      "answers": ["Hindi", "L'hindi"],
+      "source": "https://fr.wikipedia.org/wiki/Hindi"
+    },
+    {
+      "id": "lgm-007",
+      "difficulty": 2,
+      "prompt": "Quelle langue parle-t-on principalement au Québec ?",
+      "answers": ["Français", "Francais", "Le français"],
+      "source": "https://fr.wikipedia.org/wiki/Qu%C3%A9bec"
+    },
+    {
+      "id": "lgm-008",
+      "difficulty": 2,
+      "prompt": "Quelles sont les deux langues officielles du Canada ? Donne celle qui n'est pas le français.",
+      "answers": ["Anglais", "L'anglais"],
+      "source": "https://fr.wikipedia.org/wiki/Canada"
+    },
+    {
+      "id": "lgm-009",
+      "difficulty": 2,
+      "prompt": "Quelle langue est parlée en Flandre, au nord de la Belgique ?",
+      "answers": ["Néerlandais", "Neerlandais", "Flamand"],
+      "source": "https://fr.wikipedia.org/wiki/Flandre"
+    },
+    {
+      "id": "lgm-010",
+      "difficulty": 2,
+      "prompt": "Quelle langue régionale française se parle à Quimper et à Brest ?",
+      "answers": ["Breton", "Le breton"],
+      "source": "https://fr.wikipedia.org/wiki/Breton"
+    },
+    {
+      "id": "lgm-011",
+      "difficulty": 2,
+      "prompt": "Quelle langue régionale se parle de part et d'autre des Pyrénées occidentales, sans lien connu avec les autres ?",
+      "answers": ["Basque", "Le basque", "Euskara"],
+      "source": "https://fr.wikipedia.org/wiki/Basque"
+    },
+    {
+      "id": "lgm-012",
+      "difficulty": 2,
+      "prompt": "Quelle langue régionale est parlée à Perpignan et à Barcelone ?",
+      "answers": ["Catalan", "Le catalan"],
+      "source": "https://fr.wikipedia.org/wiki/Catalan"
+    },
+    {
+      "id": "lgm-013",
+      "difficulty": 2,
+      "prompt": "Quelle langue régionale est la plus parlée dans le sud de la France, aussi appelée langue d'oc ?",
+      "answers": ["Occitan", "L'occitan"],
+      "source": "https://fr.wikipedia.org/wiki/Occitan"
+    },
+    {
+      "id": "lgm-014",
+      "difficulty": 2,
+      "prompt": "Quelle langue morte était parlée par les Romains ?",
+      "answers": ["Latin", "Le latin"],
+      "source": "https://fr.wikipedia.org/wiki/Latin"
+    },
+    {
+      "id": "lgm-015",
+      "difficulty": 2,
+      "prompt": "Quelle langue a donné les mots « démocratie » et « philosophie » ?",
+      "answers": ["Grec", "Grec ancien", "Le grec"],
+      "source": "https://fr.wikipedia.org/wiki/Grec_ancien"
+    },
+    {
+      "id": "lgm-016",
+      "difficulty": 2,
+      "prompt": "Quelle langue construite en 1887 devait devenir une langue universelle ?",
+      "answers": ["Espéranto", "Esperanto"],
+      "source": "https://fr.wikipedia.org/wiki/Esp%C3%A9ranto"
+    },
+    {
+      "id": "lgm-017",
+      "difficulty": 2,
+      "prompt": "Quel alphabet utilise-t-on pour écrire le russe ?",
+      "answers": ["Cyrillique", "Alphabet cyrillique"],
+      "source": "https://fr.wikipedia.org/wiki/Alphabet_cyrillique"
+    },
+    {
+      "id": "lgm-018",
+      "difficulty": 2,
+      "prompt": "Quelle écriture coréenne a été créée au XVe siècle par le roi Sejong ?",
+      "answers": ["Hangeul", "Hangul"],
+      "source": "https://fr.wikipedia.org/wiki/Hangeul"
+    },
+    {
+      "id": "lgm-019",
+      "difficulty": 2,
+      "prompt": "Comment appelle-t-on les caractères chinois utilisés en japonais ?",
+      "answers": ["Kanji", "Kanjis"],
+      "reject": ["Hiragana", "Katakana"],
+      "source": "https://fr.wikipedia.org/wiki/Kanji"
+    },
+    {
+      "id": "lgm-020",
+      "difficulty": 2,
+      "prompt": "Quelle écriture de l'Égypte ancienne a été déchiffrée par Champollion ?",
+      "answers": ["Hiéroglyphes", "Hieroglyphes", "Hiéroglyphe"],
+      "source": "https://fr.wikipedia.org/wiki/Hi%C3%A9roglyphe_%C3%A9gyptien"
+    },
+    {
+      "id": "lgm-021",
+      "difficulty": 2,
+      "prompt": "Quelle pierre a permis à Champollion de déchiffrer les hiéroglyphes ?",
+      "answers": ["Pierre de Rosette", "Rosette"],
+      "source": "https://fr.wikipedia.org/wiki/Pierre_de_Rosette"
+    },
+    {
+      "id": "lgm-022",
+      "difficulty": 2,
+      "prompt": "Dans quel sens s'écrit l'arabe ?",
+      "answers": ["De droite à gauche", "Droite à gauche", "De droite a gauche"],
+      "source": "https://fr.wikipedia.org/wiki/Alphabet_arabe"
+    },
+    {
+      "id": "lgm-023",
+      "difficulty": 2,
+      "prompt": "Comment dit-on « merci » en espagnol ?",
+      "answers": ["Gracias"],
+      "source": "https://fr.wikipedia.org/wiki/Langue_espagnole"
+    },
+    {
+      "id": "lgm-024",
+      "difficulty": 2,
+      "prompt": "Comment dit-on « merci » en italien ?",
+      "answers": ["Grazie"],
+      "source": "https://fr.wikipedia.org/wiki/Italien"
+    },
+    {
+      "id": "lgm-025",
+      "difficulty": 2,
+      "prompt": "Comment dit-on « merci » en allemand ?",
+      "answers": ["Danke", "Danke schön"],
+      "source": "https://fr.wikipedia.org/wiki/Allemand"
+    },
+    {
+      "id": "lgm-026",
+      "difficulty": 2,
+      "prompt": "Comment dit-on « merci » en japonais ?",
+      "answers": ["Arigatō", "Arigato", "Arigatou"],
+      "source": "https://fr.wikipedia.org/wiki/Japonais"
+    },
+    {
+      "id": "lgm-027",
+      "difficulty": 2,
+      "prompt": "Comment dit-on « merci » en arabe ?",
+      "answers": ["Choukrane", "Shukran", "Chokran", "Choukran"],
+      "source": "https://fr.wikipedia.org/wiki/Arabe"
+    },
+    {
+      "id": "lgm-028",
+      "difficulty": 2,
+      "prompt": "Comment dit-on « bonjour » en italien ?",
+      "answers": ["Buongiorno", "Bonjourno", "Ciao", "Buon giorno"],
+      "source": "https://fr.wikipedia.org/wiki/Italien"
+    },
+    {
+      "id": "lgm-029",
+      "difficulty": 2,
+      "prompt": "Comment dit-on « au revoir » en espagnol ?",
+      "answers": ["Adiós", "Adios", "Hasta luego"],
+      "source": "https://fr.wikipedia.org/wiki/Langue_espagnole"
+    },
+    {
+      "id": "lgm-030",
+      "difficulty": 2,
+      "prompt": "Comment dit-on « oui » en allemand ?",
+      "answers": ["Ja"],
+      "source": "https://fr.wikipedia.org/wiki/Allemand"
+    },
+    {
+      "id": "lgm-031",
+      "difficulty": 2,
+      "prompt": "Comment dit-on « chat » en anglais ?",
+      "answers": ["Cat"],
+      "source": "https://fr.wikipedia.org/wiki/Anglais"
+    },
+    {
+      "id": "lgm-032",
+      "difficulty": 2,
+      "prompt": "Comment dit-on « fromage » en anglais ?",
+      "answers": ["Cheese"],
+      "source": "https://fr.wikipedia.org/wiki/Anglais"
+    },
+    {
+      "id": "lgm-033",
+      "difficulty": 2,
+      "prompt": "Que veut dire le mot japonais « sayōnara » ?",
+      "answers": ["Au revoir", "Adieu"],
+      "source": "https://fr.wikipedia.org/wiki/Japonais"
+    },
+    {
+      "id": "lgm-034",
+      "difficulty": 2,
+      "prompt": "De quelle langue vient le mot « tsunami » ?",
+      "answers": ["Japonais", "Le japonais"],
+      "source": "https://fr.wikipedia.org/wiki/Tsunami"
+    },
+    {
+      "id": "lgm-035",
+      "difficulty": 2,
+      "prompt": "De quelle langue vient le mot « safari » ?",
+      "answers": ["Swahili", "Le swahili", "Kiswahili"],
+      "source": "https://fr.wikipedia.org/wiki/Safari"
+    },
+    {
+      "id": "lgm-036",
+      "difficulty": 2,
+      "prompt": "De quelle langue vient le mot « chocolat », par l'espagnol ?",
+      "answers": ["Nahuatl", "Aztèque", "Nahuatl aztèque"],
+      "source": "https://fr.wikipedia.org/wiki/Chocolat"
+    },
+    {
+      "id": "lgm-037",
+      "difficulty": 2,
+      "prompt": "Quelle langue parle-t-on officiellement au Sénégal ?",
+      "answers": ["Français", "Francais"],
+      "reject": ["Wolof"],
+      "source": "https://fr.wikipedia.org/wiki/S%C3%A9n%C3%A9gal"
+    },
+    {
+      "id": "lgm-038",
+      "difficulty": 2,
+      "prompt": "Quelle langue d'Afrique de l'Ouest est la plus parlée au Sénégal ?",
+      "answers": ["Wolof", "Le wolof"],
+      "reject": ["Français"],
+      "source": "https://fr.wikipedia.org/wiki/Wolof"
+    },
+    {
+      "id": "lgm-039",
+      "difficulty": 2,
+      "prompt": "Quelle langue est la plus parlée d'Afrique de l'Est, en Tanzanie et au Kenya ?",
+      "answers": ["Swahili", "Kiswahili", "Le swahili"],
+      "source": "https://fr.wikipedia.org/wiki/Swahili"
+    },
+    {
+      "id": "lgm-040",
+      "difficulty": 2,
+      "prompt": "Comment appelle-t-on une personne qui parle deux langues ?",
+      "answers": ["Bilingue"],
+      "source": "https://fr.wikipedia.org/wiki/Bilinguisme"
+    },
+    {
+      "id": "lgm-041",
+      "difficulty": 2,
+      "prompt": "Comment appelle-t-on une personne qui parle plusieurs langues ?",
+      "answers": ["Polyglotte", "Multilingue"],
+      "source": "https://fr.wikipedia.org/wiki/Multilinguisme"
+    },
+    {
+      "id": "lgm-042",
+      "difficulty": 2,
+      "prompt": "Quel code de points et de traits sert à transmettre des messages par télégraphe ?",
+      "answers": ["Morse", "Code morse", "Alphabet morse"],
+      "source": "https://fr.wikipedia.org/wiki/Code_Morse_international"
+    },
+    {
+      "id": "lgm-043",
+      "difficulty": 2,
+      "prompt": "Quel signal de détresse en morse s'écrit avec trois lettres ?",
+      "answers": ["SOS"],
+      "source": "https://fr.wikipedia.org/wiki/SOS"
+    },
+    {
+      "id": "lgm-044",
+      "difficulty": 2,
+      "prompt": "Comment appelle-t-on la langue des signes française en trois lettres ?",
+      "answers": ["LSF"],
+      "source": "https://fr.wikipedia.org/wiki/Langue_des_signes_fran%C3%A7aise"
+    },
+    {
+      "id": "lgm-045",
+      "difficulty": 2,
+      "prompt": "Quel alphabet d'aviation commence par Alpha, Bravo, Charlie ?",
+      "answers": ["Alphabet OTAN", "Alphabet radio", "Alphabet phonétique de l'OTAN", "OTAN"],
+      "source": "https://fr.wikipedia.org/wiki/Alphabet_radio_international"
+    },
+    {
+      "id": "lgm-046",
+      "difficulty": 3,
+      "prompt": "Quel mot correspond à la lettre D dans l'alphabet radio international ?",
+      "answers": ["Delta"],
+      "source": "https://fr.wikipedia.org/wiki/Alphabet_radio_international"
+    }
+  ]
+}

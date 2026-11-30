@@ -140,6 +140,181 @@
       "prompt": "Quel streamer français est connu pour le « Popcorn » sur Twitch ?",
       "answers": ["Domingo"],
       "source": "https://fr.wikipedia.org/wiki/Domingo_%28vid%C3%A9aste%29"
+    },
+    {
+      "id": "str3-001",
+      "difficulty": 2,
+      "prompt": "De quelle plateforme Twitch est-elle issue, avant d'en devenir la section jeux vidéo en 2011 ?",
+      "answers": ["Justin.tv", "Justin tv", "JustinTV"],
+      "source": "https://fr.wikipedia.org/wiki/Justin.tv"
+    },
+    {
+      "id": "str3-002",
+      "difficulty": 2,
+      "prompt": "Comment s'appelle l'abonnement Amazon qui offre un abonnement Twitch gratuit chaque mois ?",
+      "answers": ["Prime Gaming", "Amazon Prime", "Twitch Prime", "Prime"],
+      "source": "https://fr.wikipedia.org/wiki/Prime_Gaming"
+    },
+    {
+      "id": "str3-003",
+      "difficulty": 2,
+      "prompt": "Comment s'appelle la convention annuelle de Twitch qui réunit streamers et fans ?",
+      "answers": ["TwitchCon", "Twitch Con"],
+      "source": "https://fr.wikipedia.org/wiki/TwitchCon"
+    },
+    {
+      "id": "str3-004",
+      "difficulty": 2,
+      "prompt": "Comment appelle-t-on l'enregistrement d'un live, disponible après sa diffusion ?",
+      "answers": ["VOD", "Rediffusion", "Replay"],
+      "source": "https://fr.wikipedia.org/wiki/Vid%C3%A9o_%C3%A0_la_demande"
+    },
+    {
+      "id": "str3-005",
+      "difficulty": 2,
+      "prompt": "Sur Twitch, comment s'appelle la barre qui monte quand beaucoup de spectateurs s'abonnent d'un coup ?",
+      "answers": ["Hype Train", "Train de la hype"],
+      "source": "https://fr.wikipedia.org/wiki/Twitch"
+    },
+    {
+      "id": "str3-006",
+      "difficulty": 2,
+      "prompt": "Comment appelle-t-on un live qui dure tant que les abonnements continuent d'arriver ?",
+      "answers": ["Subathon"],
+      "source": "https://fr.wikipedia.org/wiki/Twitch"
+    },
+    {
+      "id": "str3-007",
+      "difficulty": 2,
+      "prompt": "Que veut dire « GG » dans un chat de jeu vidéo ?",
+      "answers": ["Good game", "Bien joué"],
+      "source": "https://fr.wikipedia.org/wiki/Good_game"
+    },
+    {
+      "id": "str3-008",
+      "difficulty": 2,
+      "prompt": "Que veut dire « AFK » ?",
+      "answers": ["Away from keyboard", "Loin du clavier"],
+      "source": "https://fr.wikipedia.org/wiki/AFK"
+    },
+    {
+      "id": "str3-009",
+      "difficulty": 2,
+      "prompt": "Comment appelle-t-on le temps de réponse d'une connexion, mesuré en millisecondes ?",
+      "answers": ["Ping", "Latence", "La latence"],
+      "source": "https://fr.wikipedia.org/wiki/Latence_%28informatique%29"
+    },
+    {
+      "id": "str3-010",
+      "difficulty": 2,
+      "prompt": "Comment appelle-t-on un spectateur qui regarde un live sans écrire dans le chat ?",
+      "answers": ["Lurker", "Lurk"],
+      "source": "https://fr.wikipedia.org/wiki/Lurker"
+    },
+    {
+      "id": "str3-011",
+      "difficulty": 2,
+      "prompt": "Quel streamer américain, star de Fortnite, a quitté Twitch pour Mixer en 2019 ?",
+      "answers": ["Ninja", "Tyler Blevins"],
+      "source": "https://fr.wikipedia.org/wiki/Ninja_%28streamer%29"
+    },
+    {
+      "id": "str3-012",
+      "difficulty": 3,
+      "prompt": "Quelle plateforme de streaming de Microsoft a fermé en 2020 ?",
+      "answers": ["Mixer"],
+      "source": "https://fr.wikipedia.org/wiki/Mixer_%28service%29"
+    },
+    {
+      "id": "str3-013",
+      "difficulty": 2,
+      "prompt": "Quel youtubeur français a gravi l'Everest dans le documentaire « Kaizen » en 2024 ?",
+      "answers": ["Inoxtag"],
+      "source": "https://fr.wikipedia.org/wiki/Inoxtag"
+    },
+    {
+      "id": "str3-014",
+      "difficulty": 2,
+      "prompt": "Quel duo de youtubeurs a organisé un concours d'anecdotes avec Emmanuel Macron en 2021 ?",
+      "answers": ["McFly et Carlito", "Mcfly et Carlito", "McFly", "Carlito"],
+      "source": "https://fr.wikipedia.org/wiki/McFly_et_Carlito"
+    },
+    {
+      "id": "str3-015",
+      "difficulty": 2,
+      "prompt": "Quel youtubeur français, avec Squeezie et Brawks, a fondé l'équipe d'esport Gentle Mates ?",
+      "answers": ["Gotaga"],
+      "source": "https://fr.wikipedia.org/wiki/Gentle_Mates"
+    },
+    {
+      "id": "str3-016",
+      "difficulty": 2,
+      "prompt": "Comment appelle-t-on un streamer qui diffuse en se montrant avec un avatar animé ?",
+      "answers": ["VTuber", "Vtubeur", "Vtuber"],
+      "source": "https://fr.wikipedia.org/wiki/VTuber"
+    },
+    {
+      "id": "str3-017",
+      "difficulty": 2,
+      "prompt": "Comment appelle-t-on la petite caméra qui filme le streamer pendant son live ?",
+      "answers": ["Webcam", "Facecam", "Cam"],
+      "source": "https://fr.wikipedia.org/wiki/Webcam"
+    },
+    {
+      "id": "str3-018",
+      "difficulty": 2,
+      "prompt": "Comment s'appellent les points gagnés en regardant une chaîne Twitch ?",
+      "answers": ["Points de chaîne", "Channel points", "Points de chaine"],
+      "source": "https://fr.wikipedia.org/wiki/Twitch"
+    },
+    {
+      "id": "str3-019",
+      "difficulty": 2,
+      "prompt": "Quelle émote Twitch, devenue célèbre, représente un visage surpris et s'écrit avec « Champ » ?",
+      "answers": ["PogChamp", "Pog"],
+      "source": "https://fr.wikipedia.org/wiki/PogChamp"
+    },
+    {
+      "id": "str3-020",
+      "difficulty": 3,
+      "prompt": "Quelle catégorie de Twitch regroupe les lives où les streamers parlent simplement avec leur chat ?",
+      "answers": ["Just Chatting", "Discussion"],
+      "source": "https://fr.wikipedia.org/wiki/Twitch"
+    },
+    {
+      "id": "str3-021",
+      "difficulty": 2,
+      "prompt": "Comment appelle-t-on la personne qui commente en direct un match d'esport ?",
+      "answers": ["Caster", "Commentateur", "Shoutcaster"],
+      "source": "https://fr.wikipedia.org/wiki/Sport_%C3%A9lectronique"
+    },
+    {
+      "id": "str3-022",
+      "difficulty": 2,
+      "prompt": "Comment appelle-t-on les compétitions de jeux vidéo professionnelles ?",
+      "answers": ["Esport", "E-sport", "Sport électronique", "Esports"],
+      "source": "https://fr.wikipedia.org/wiki/Sport_%C3%A9lectronique"
+    },
+    {
+      "id": "str3-023",
+      "difficulty": 2,
+      "prompt": "Quel club d'esport français est surnommé la KC ?",
+      "answers": ["Karmine Corp", "Karmine"],
+      "source": "https://fr.wikipedia.org/wiki/Karmine_Corp"
+    },
+    {
+      "id": "str3-024",
+      "difficulty": 2,
+      "prompt": "Comment appelle-t-on le fait de jouer à un jeu le plus vite possible pour battre un record ?",
+      "answers": ["Speedrun", "Speedrunning", "Speed run"],
+      "source": "https://fr.wikipedia.org/wiki/Speedrun"
+    },
+    {
+      "id": "str3-025",
+      "difficulty": 3,
+      "prompt": "Quel marathon caritatif de speedrun a lieu deux fois par an aux États-Unis ?",
+      "answers": ["Games Done Quick", "AGDQ", "SGDQ", "GDQ"],
+      "source": "https://fr.wikipedia.org/wiki/Games_Done_Quick"
     }
   ]
 }

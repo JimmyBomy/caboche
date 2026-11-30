@@ -129,6 +129,26 @@ export function acceptedForms(q: Answerable): string[] {
 
 const squash = (s: string) => s.replace(/ /g, '');
 
+/**
+ * Toutes les réponses de la banque, normalisées. Une saisie qui est elle-même la réponse
+ * d'une autre question (« triathlon » pour « biathlon ») est un vrai mot, pas une faute de
+ * frappe : elle ne profite jamais de la tolérance.
+ */
+const knownAnswers = new Set<string>();
+
+/** « bleus » et « bleu », « chevaux » et « cheval » ne sont pas deux mots différents. */
+function pluralOf(a: string, b: string): boolean {
+  const [short, long] = a.length <= b.length ? [a, b] : [b, a];
+  if (long === short + 's' || long === short + 'x') return true;
+  return short.endsWith('al') && long === short.slice(0, -2) + 'aux';
+}
+
+export function rememberAnswers(questions: Iterable<Answerable>): void {
+  for (const q of questions) {
+    for (const form of acceptedForms(q)) knownAnswers.add(squash(form));
+  }
+}
+
 export function matchAnswer(guess: string, q: Answerable): MatchResult {
   const g = normalize(guess);
   if (!g) return 'wrong';
@@ -137,6 +157,9 @@ export function matchAnswer(guess: string, q: Answerable): MatchResult {
 
   const rejects = (q.reject ?? []).map(normalize).filter(Boolean);
   if (rejects.some((r) => squash(r) === squash(g))) return 'wrong';
+  if (knownAnswers.has(squash(g)) && !forms.some((f) => pluralOf(squash(g), squash(f)))) {
+    return 'wrong';
+  }
 
   let best = Infinity;
   let close = false;
@@ -144,8 +167,11 @@ export function matchAnswer(guess: string, q: Answerable): MatchResult {
     const tol = tolerance(form);
     const d = distance(squash(g), squash(form));
     if (/\d/.test(form) || /\d/.test(g)) continue;
-    if (d <= tol) best = Math.min(best, d);
-    else if (d === tol + 1) close = true;
+    // Une faute tolérée garde la première lettre : « triathlon » n'est pas « biathlon ».
+    // Sinon, au mieux « Presque ! ».
+    const sameStart = squash(g).charAt(0) === squash(form).charAt(0);
+    if (d <= tol && sameStart) best = Math.min(best, d);
+    else if (d <= tol + 1) close = true;
   }
   if (best !== Infinity) {
     // Une réponse plus proche d'un refus explicite que de la bonne reste fausse.

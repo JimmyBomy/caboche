@@ -710,6 +710,338 @@
       "prompt": "Dans quelle série trouve-t-on Sheldon Cooper, physicien génial ?",
       "answers": ["The Big Bang Theory", "Big Bang Theory"],
       "source": "https://fr.wikipedia.org/wiki/The_Big_Bang_Theory"
+    },
+    {
+      "id": "cin4-001",
+      "difficulty": 2,
+      "prompt": "Quel acteur incarne Indiana Jones ?",
+      "answers": ["Harrison Ford", "Ford"],
+      "lastNameOk": true,
+      "source": "https://fr.wikipedia.org/wiki/Harrison_Ford"
+    },
+    {
+      "id": "cin4-002",
+      "difficulty": 2,
+      "prompt": "Quel acteur autrichien a joué « Terminator » ?",
+      "answers": ["Arnold Schwarzenegger", "Schwarzenegger"],
+      "lastNameOk": true,
+      "source": "https://fr.wikipedia.org/wiki/Arnold_Schwarzenegger"
+    },
+    {
+      "id": "cin4-003",
+      "difficulty": 2,
+      "prompt": "Quelle réplique culte prononce Terminator avant de partir ?",
+      "answers": ["I'll be back", "Ill be back", "Je reviendrai"],
+      "source": "https://fr.wikipedia.org/wiki/I%27ll_be_back"
+    },
+    {
+      "id": "cin4-004",
+      "difficulty": 2,
+      "prompt": "Quel acteur joue Neo dans « Matrix » ?",
+      "answers": ["Keanu Reeves", "Reeves"],
+      "lastNameOk": true,
+      "source": "https://fr.wikipedia.org/wiki/Keanu_Reeves"
+    },
+    {
+      "id": "cin4-005",
+      "difficulty": 2,
+      "prompt": "Quelle actrice joue Katniss Everdeen dans « Hunger Games » ?",
+      "answers": ["Jennifer Lawrence", "Lawrence"],
+      "lastNameOk": true,
+      "source": "https://fr.wikipedia.org/wiki/Jennifer_Lawrence"
+    },
+    {
+      "id": "cin4-006",
+      "difficulty": 2,
+      "prompt": "Quelle actrice incarne Wonder Woman au cinéma depuis 2017 ?",
+      "answers": ["Gal Gadot", "Gadot"],
+      "lastNameOk": true,
+      "source": "https://fr.wikipedia.org/wiki/Gal_Gadot"
+    },
+    {
+      "id": "cin4-007",
+      "difficulty": 2,
+      "prompt": "Quel acteur incarne Wolverine dans les X-Men ?",
+      "answers": ["Hugh Jackman", "Jackman"],
+      "lastNameOk": true,
+      "source": "https://fr.wikipedia.org/wiki/Hugh_Jackman"
+    },
+    {
+      "id": "cin4-008",
+      "difficulty": 2,
+      "prompt": "Quel acteur a incarné le Joker dans « The Dark Knight » en 2008 ?",
+      "answers": ["Heath Ledger", "Ledger"],
+      "reject": ["Joaquin Phoenix"],
+      "lastNameOk": true,
+      "source": "https://fr.wikipedia.org/wiki/Heath_Ledger"
+    },
+    {
+      "id": "cin4-009",
+      "difficulty": 2,
+      "prompt": "Quel acteur incarne Captain America chez Marvel ?",
+      "answers": ["Chris Evans", "Evans"],
+      "reject": ["Chris Hemsworth"],
+      "lastNameOk": true,
+      "source": "https://fr.wikipedia.org/wiki/Chris_Evans"
+    },
+    {
+      "id": "cin4-010",
+      "difficulty": 2,
+      "prompt": "Quel acteur australien incarne Thor chez Marvel ?",
+      "answers": ["Chris Hemsworth", "Hemsworth"],
+      "reject": ["Chris Evans"],
+      "lastNameOk": true,
+      "source": "https://fr.wikipedia.org/wiki/Chris_Hemsworth"
+    },
+    {
+      "id": "cin4-011",
+      "difficulty": 2,
+      "prompt": "Quel acteur incarne Harry Potter au cinéma ?",
+      "answers": ["Daniel Radcliffe", "Radcliffe"],
+      "lastNameOk": true,
+      "source": "https://fr.wikipedia.org/wiki/Daniel_Radcliffe"
+    },
+    {
+      "id": "cin4-012",
+      "difficulty": 2,
+      "prompt": "Quel acteur britannique incarne Mr. Bean ?",
+      "answers": ["Rowan Atkinson", "Atkinson"],
+      "lastNameOk": true,
+      "source": "https://fr.wikipedia.org/wiki/Rowan_Atkinson"
+    },
+    {
+      "id": "cin4-013",
+      "difficulty": 2,
+      "prompt": "Quel acteur a joué Jack Torrance dans « Shining » ?",
+      "answers": ["Jack Nicholson", "Nicholson"],
+      "lastNameOk": true,
+      "source": "https://fr.wikipedia.org/wiki/Shining_%28film%29"
+    },
+    {
+      "id": "cin4-014",
+      "difficulty": 2,
+      "prompt": "Quel acteur incarne Rocky Balboa ?",
+      "answers": ["Sylvester Stallone", "Stallone"],
+      "lastNameOk": true,
+      "source": "https://fr.wikipedia.org/wiki/Sylvester_Stallone"
+    },
+    {
+      "id": "cin4-015",
+      "difficulty": 2,
+      "prompt": "Quelle actrice joue Ripley dans « Alien » ?",
+      "answers": ["Sigourney Weaver", "Weaver"],
+      "lastNameOk": true,
+      "source": "https://fr.wikipedia.org/wiki/Sigourney_Weaver"
+    },
+    {
+      "id": "cin4-016",
+      "difficulty": 2,
+      "prompt": "Quel acteur français joue dans « Le Professionnel » et « À bout de souffle » ?",
+      "answers": ["Jean-Paul Belmondo", "Belmondo"],
+      "lastNameOk": true,
+      "source": "https://fr.wikipedia.org/wiki/Jean-Paul_Belmondo"
+    },
+    {
+      "id": "cin4-017",
+      "difficulty": 2,
+      "prompt": "Quel acteur français a joué le samouraï dans le film de Melville en 1967 ?",
+      "answers": ["Alain Delon", "Delon"],
+      "lastNameOk": true,
+      "source": "https://fr.wikipedia.org/wiki/Le_Samoura%C3%AF"
+    },
+    {
+      "id": "cin4-018",
+      "difficulty": 2,
+      "prompt": "Quelle actrice française est l'héroïne de « Et Dieu… créa la femme » ?",
+      "answers": ["Brigitte Bardot", "Bardot", "BB"],
+      "lastNameOk": true,
+      "source": "https://fr.wikipedia.org/wiki/Et_Dieu%E2%80%A6_cr%C3%A9a_la_femme"
+    },
+    {
+      "id": "cin4-019",
+      "difficulty": 2,
+      "prompt": "Quel film de Jean Renoir de 1937 se déroule dans un camp de prisonniers ?",
+      "answers": ["La Grande Illusion", "Grande Illusion"],
+      "source": "https://fr.wikipedia.org/wiki/La_Grande_Illusion"
+    },
+    {
+      "id": "cin4-020",
+      "difficulty": 2,
+      "prompt": "Quel film de Jacques Tati met en scène M. Hulot en vacances ?",
+      "answers": [
+        "Les Vacances de M. Hulot",
+        "Les Vacances de Monsieur Hulot",
+        "Vacances de M. Hulot"
+      ],
+      "source": "https://fr.wikipedia.org/wiki/Les_Vacances_de_M._Hulot"
+    },
+    {
+      "id": "cin4-021",
+      "difficulty": 2,
+      "prompt": "Quel film français de 1995 de Mathieu Kassovitz se passe en banlieue ?",
+      "answers": ["La Haine", "Haine"],
+      "source": "https://fr.wikipedia.org/wiki/La_Haine"
+    },
+    {
+      "id": "cin4-022",
+      "difficulty": 2,
+      "prompt": "Quel film d'Olivier Nakache et Éric Toledano est le plus grand succès français de 2011 ?",
+      "answers": ["Intouchables"],
+      "source": "https://fr.wikipedia.org/wiki/Intouchables"
+    },
+    {
+      "id": "cin4-023",
+      "difficulty": 2,
+      "prompt": "Quel film de 2011, muet et en noir et blanc, a reçu l'Oscar du meilleur film avec Jean Dujardin ?",
+      "answers": ["The Artist", "Artist"],
+      "source": "https://fr.wikipedia.org/wiki/The_Artist"
+    },
+    {
+      "id": "cin4-024",
+      "difficulty": 2,
+      "prompt": "Quel agent secret français parodique est joué par Jean Dujardin ?",
+      "answers": ["OSS 117", "OSS117", "Hubert Bonisseur de La Bath"],
+      "source": "https://fr.wikipedia.org/wiki/OSS_117_%3A_Le_Caire%2C_nid_d%27espions"
+    },
+    {
+      "id": "cin4-025",
+      "difficulty": 2,
+      "prompt": "Quel film de 1939 raconte l'histoire de Dorothy au pays d'Oz ?",
+      "answers": ["Le Magicien d'Oz", "Magicien d'Oz", "The Wizard of Oz"],
+      "source": "https://fr.wikipedia.org/wiki/Le_Magicien_d%27Oz_%28film%2C_1939%29"
+    },
+    {
+      "id": "cin4-026",
+      "difficulty": 2,
+      "prompt": "Quel film de 1942 se passe au Maroc avec Humphrey Bogart ?",
+      "answers": ["Casablanca"],
+      "source": "https://fr.wikipedia.org/wiki/Casablanca_%28film%29"
+    },
+    {
+      "id": "cin4-027",
+      "difficulty": 2,
+      "prompt": "Quel film de Kubrick de 1968 met en scène l'ordinateur HAL 9000 ?",
+      "answers": ["2001, l'Odyssée de l'espace", "2001", "2001 l'Odyssée de l'espace"],
+      "source": "https://fr.wikipedia.org/wiki/2001%2C_l%27Odyss%C3%A9e_de_l%27espace"
+    },
+    {
+      "id": "cin4-028",
+      "difficulty": 2,
+      "prompt": "Quel film de Ridley Scott de 2000 suit un général romain devenu esclave ?",
+      "answers": ["Gladiator"],
+      "source": "https://fr.wikipedia.org/wiki/Gladiator_%28film%2C_2000%29"
+    },
+    {
+      "id": "cin4-029",
+      "difficulty": 2,
+      "prompt": "Quel film de 1994 avec Tim Robbins se passe dans une prison ?",
+      "answers": ["Les Évadés", "Les Evades", "The Shawshank Redemption", "Évadés"],
+      "source": "https://fr.wikipedia.org/wiki/Les_%C3%89vad%C3%A9s"
+    },
+    {
+      "id": "cin4-030",
+      "difficulty": 2,
+      "prompt": "Quel film de David Fincher de 1999 a pour règle de ne pas en parler ?",
+      "answers": ["Fight Club"],
+      "source": "https://fr.wikipedia.org/wiki/Fight_Club"
+    },
+    {
+      "id": "cin4-031",
+      "difficulty": 2,
+      "prompt": "Quel film de 2019 avec Joaquin Phoenix raconte la naissance d'un méchant de Batman ?",
+      "answers": ["Joker"],
+      "source": "https://fr.wikipedia.org/wiki/Joker_%28film%2C_2019%29"
+    },
+    {
+      "id": "cin4-032",
+      "difficulty": 2,
+      "prompt": "Quel film de 2023 de Greta Gerwig met en scène une poupée célèbre ?",
+      "answers": ["Barbie"],
+      "source": "https://fr.wikipedia.org/wiki/Barbie_%28film%29"
+    },
+    {
+      "id": "cin4-033",
+      "difficulty": 2,
+      "prompt": "Quel film de Pixar de 2009 fait voler une maison grâce à des ballons ?",
+      "answers": ["Là-haut", "La-haut", "Up"],
+      "source": "https://fr.wikipedia.org/wiki/L%C3%A0-haut_%28film%29"
+    },
+    {
+      "id": "cin4-034",
+      "difficulty": 2,
+      "prompt": "Quel film de Pixar de 2017 se déroule au Mexique pendant le Jour des morts ?",
+      "answers": ["Coco"],
+      "source": "https://fr.wikipedia.org/wiki/Coco_%28film%2C_2017%29"
+    },
+    {
+      "id": "cin4-035",
+      "difficulty": 2,
+      "prompt": "Quel film de DreamWorks met en scène un jeune Viking et son dragon Krokmou ?",
+      "answers": ["Dragons", "Dragons (film)", "How to Train Your Dragon"],
+      "source": "https://fr.wikipedia.org/wiki/Dragons_%28film%29"
+    },
+    {
+      "id": "cin4-036",
+      "difficulty": 2,
+      "prompt": "Quel film d'animation met en scène un mammouth, un paresseux et un tigre à dents de sabre ?",
+      "answers": ["L'Âge de glace", "Age de glace", "L'Age de glace", "Ice Age"],
+      "source": "https://fr.wikipedia.org/wiki/L%27%C3%82ge_de_glace"
+    },
+    {
+      "id": "cin4-037",
+      "difficulty": 2,
+      "prompt": "Quelle série de HBO met en scène les Targaryen, 200 ans avant « Game of Thrones » ?",
+      "answers": ["House of the Dragon"],
+      "source": "https://fr.wikipedia.org/wiki/House_of_the_Dragon"
+    },
+    {
+      "id": "cin4-038",
+      "difficulty": 2,
+      "prompt": "Quelle série suit des survivants face aux zombies, menés par Rick Grimes ?",
+      "answers": ["The Walking Dead", "Walking Dead"],
+      "source": "https://fr.wikipedia.org/wiki/The_Walking_Dead"
+    },
+    {
+      "id": "cin4-039",
+      "difficulty": 2,
+      "prompt": "Quelle série de Netflix suit la famille royale britannique sous Élisabeth II ?",
+      "answers": ["The Crown", "Crown"],
+      "source": "https://fr.wikipedia.org/wiki/The_Crown"
+    },
+    {
+      "id": "cin4-040",
+      "difficulty": 2,
+      "prompt": "Quelle série suit des employés d'une entreprise de papier, la Dunder Mifflin ?",
+      "answers": ["The Office", "Office"],
+      "source": "https://fr.wikipedia.org/wiki/The_Office_%28s%C3%A9rie_t%C3%A9l%C3%A9vis%C3%A9e%2C_2005%29"
+    },
+    {
+      "id": "cin4-041",
+      "difficulty": 2,
+      "prompt": "Quelle série britannique suit un gang de Birmingham des années 1920 ?",
+      "answers": ["Peaky Blinders"],
+      "source": "https://fr.wikipedia.org/wiki/Peaky_Blinders"
+    },
+    {
+      "id": "cin4-042",
+      "difficulty": 2,
+      "prompt": "Dans la série « HPI », quel est le métier de Morgane au début, avant de travailler avec la police ?",
+      "answers": ["Femme de ménage"],
+      "source": "https://fr.wikipedia.org/wiki/HPI_%28s%C3%A9rie_t%C3%A9l%C3%A9vis%C3%A9e%29"
+    },
+    {
+      "id": "cin4-043",
+      "difficulty": 2,
+      "prompt": "Quelle série médicale suit des internes du Seattle Grace Hospital ?",
+      "answers": ["Grey's Anatomy", "Greys Anatomy"],
+      "source": "https://fr.wikipedia.org/wiki/Grey%27s_Anatomy"
+    },
+    {
+      "id": "cin4-044",
+      "difficulty": 2,
+      "prompt": "Quelle série de science-fiction britannique suit un voyageur du temps dans une cabine de police bleue ?",
+      "answers": ["Doctor Who"],
+      "source": "https://fr.wikipedia.org/wiki/Doctor_Who"
     }
   ]
 }
