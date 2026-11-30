@@ -1,0 +1,32 @@
+# Télécharge les photos Wikimedia Commons listées dans scripts/images/liste.py
+# et pousse le résultat (images, crédits, questions) sur la branche lancée.
+name: Photos Wikimedia
+on:
+  workflow_dispatch:
+  push:
+    branches: [photos-wikimedia]
+    paths: [scripts/images/liste.py, scripts/images/fetch.py, .github/workflows/photos.yml]
+permissions:
+  contents: write
+concurrency:
+  group: photos-${{ github.ref }}
+jobs:
+  photos:
+    runs-on: ubuntu-latest
+    timeout-minutes: 40
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-node@v4
+        with:
+          node-version: 22
+          cache: npm
+      - run: sudo apt-get update && sudo apt-get install -y imagemagick webp
+      - run: npm ci
+      - run: python3 scripts/images/fetch.py
+      - run: npx prettier --write data scripts/images/credits.json
+      - name: Pousser le résultat
+        run: |
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git add client/img/q data scripts/images/credits.json
+          git diff --cached --quiet || (git commit -m "Photos Wikimedia : images et crédits" && git push)
