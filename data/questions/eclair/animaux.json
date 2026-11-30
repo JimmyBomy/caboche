@@ -2,6 +2,127 @@
   "theme": "animaux",
   "questions": [
     {
+      "id": "ani-001",
+      "difficulty": 1,
+      "prompt": "Quel est le plus grand animal du monde ?",
+      "answers": ["Baleine bleue", "Rorqual bleu"],
+      "source": "https://fr.wikipedia.org/wiki/Rorqual_bleu"
+    },
+    {
+      "id": "ani-002",
+      "difficulty": 1,
+      "prompt": "Quel animal est le plus rapide sur terre ?",
+      "answers": ["Guépard", "Le guépard"],
+      "source": "https://fr.wikipedia.org/wiki/Gu%C3%A9pard"
+    },
+    {
+      "id": "ani-003",
+      "difficulty": 2,
+      "prompt": "Comment s'appelle le petit du kangourou ?",
+      "answers": ["Joey"],
+      "source": "https://fr.wikipedia.org/wiki/Kangourou"
+    },
+    {
+      "id": "ani-004",
+      "difficulty": 1,
+      "prompt": "Combien de pattes a une araignée ?",
+      "answers": ["8", "huit"],
+      "source": "https://fr.wikipedia.org/wiki/Araneae"
+    },
+    {
+      "id": "ani-005",
+      "difficulty": 2,
+      "prompt": "Quel mammifère est capable de voler ?",
+      "answers": ["Chauve-souris", "Chauve souris", "Chauves-souris"],
+      "source": "https://fr.wikipedia.org/wiki/Chiroptera"
+    },
+    {
+      "id": "ani-006",
+      "difficulty": 2,
+      "prompt": "Quel animal produit le miel ?",
+      "answers": ["Abeille", "Abeilles", "L'abeille"],
+      "source": "https://fr.wikipedia.org/wiki/Abeille"
+    },
+    {
+      "id": "ani-007",
+      "difficulty": 2,
+      "prompt": "Quel oiseau ne peut pas voler mais est le plus grand du monde ?",
+      "answers": ["Autruche", "L'autruche"],
+      "source": "https://fr.wikipedia.org/wiki/Autruche"
+    },
+    {
+      "id": "ani-008",
+      "difficulty": 2,
+      "prompt": "Quel mammifère marin noir et blanc est aussi appelé épaulard ?",
+      "answers": ["Orque"],
+      "source": "https://fr.wikipedia.org/wiki/Orque"
+    },
+    {
+      "id": "ani-009",
+      "difficulty": 3,
+      "prompt": "Quel animal australien pond des œufs alors que c'est un mammifère, avec l'échidné ?",
+      "answers": ["Ornithorynque"],
+      "source": "https://fr.wikipedia.org/wiki/Ornithorynque"
+    },
+    {
+      "id": "ani-010",
+      "difficulty": 2,
+      "prompt": "Combien de bosses a un dromadaire ?",
+      "answers": ["1", "une", "un"],
+      "reject": ["2"],
+      "source": "https://fr.wikipedia.org/wiki/Dromadaire"
+    },
+    {
+      "id": "ani-011",
+      "difficulty": 2,
+      "prompt": "Comment s'appelle le cri du lion ?",
+      "answers": ["Rugissement", "Il rugit", "Rugir"],
+      "source": "https://fr.wikipedia.org/wiki/Lion"
+    },
+    {
+      "id": "ani-012",
+      "difficulty": 2,
+      "prompt": "Quel animal est l'emblème du WWF ?",
+      "answers": ["Panda", "Panda géant"],
+      "source": "https://fr.wikipedia.org/wiki/Fonds_mondial_pour_la_nature"
+    },
+    {
+      "id": "ani-013",
+      "difficulty": 2,
+      "prompt": "Quel animal change de couleur pour se camoufler et a une langue très longue ?",
+      "answers": ["Caméléon"],
+      "source": "https://fr.wikipedia.org/wiki/Cam%C3%A9l%C3%A9on"
+    },
+    {
+      "id": "ani-014",
+      "difficulty": 1,
+      "prompt": "Quel est le petit de la vache ?",
+      "answers": ["Veau"],
+      "source": "https://fr.wikipedia.org/wiki/Veau"
+    },
+    {
+      "id": "ani-015",
+      "difficulty": 3,
+      "prompt": "Combien de temps dure environ la gestation d'une éléphante, en mois ?",
+      "answers": ["22", "21", "22 mois"],
+      "fact": "Près de deux ans, le record chez les mammifères terrestres.",
+      "source": "https://fr.wikipedia.org/wiki/%C3%89l%C3%A9phant_d%27Afrique"
+    },
+    {
+      "id": "ani-016",
+      "difficulty": 2,
+      "prompt": "Entre la chenille et le papillon, comment appelle-t-on le stade intermédiaire ?",
+      "answers": ["Chrysalide"],
+      "source": "https://fr.wikipedia.org/wiki/Chrysalide"
+    },
+    {
+      "id": "ani-017",
+      "difficulty": 2,
+      "prompt": "Quel poisson remonte les rivières pour se reproduire là où il est né ?",
+      "answers": ["Saumon", "Le saumon"],
+      "source": "https://fr.wikipedia.org/wiki/Saumon"
+    },
+    {
       "id": "ani2-001",
       "difficulty": 1,
       "prompt": "Quel animal est surnommé le roi de la jungle ?",

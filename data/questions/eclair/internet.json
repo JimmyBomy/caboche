@@ -2,6 +2,133 @@
   "theme": "internet",
   "questions": [
     {
+      "id": "web-001",
+      "difficulty": 1,
+      "prompt": "Quel réseau social utilise un logo d'oiseau bleu avant de devenir X ?",
+      "answers": ["Twitter"],
+      "source": "https://fr.wikipedia.org/wiki/Twitter"
+    },
+    {
+      "id": "web-002",
+      "difficulty": 1,
+      "prompt": "Quelle plateforme de vidéos a été rachetée par Google en 2006 ?",
+      "answers": ["YouTube"],
+      "source": "https://fr.wikipedia.org/wiki/YouTube"
+    },
+    {
+      "id": "web-003",
+      "difficulty": 2,
+      "prompt": "Que signifie l'abréviation « LOL » ?",
+      "answers": ["Laughing out loud", "Laugh out loud"],
+      "source": "https://fr.wikipedia.org/wiki/LOL_%28Internet%29"
+    },
+    {
+      "id": "web-004",
+      "difficulty": 2,
+      "prompt": "Quelle encyclopédie en ligne libre a été lancée en 2001 ?",
+      "answers": ["Wikipédia", "Wikipedia"],
+      "source": "https://fr.wikipedia.org/wiki/Wikip%C3%A9dia"
+    },
+    {
+      "id": "web-005",
+      "difficulty": 2,
+      "prompt": "Quel fondateur a créé Facebook depuis sa chambre à Harvard ?",
+      "answers": ["Mark Zuckerberg", "Zuckerberg"],
+      "lastNameOk": true,
+      "source": "https://fr.wikipedia.org/wiki/Mark_Zuckerberg"
+    },
+    {
+      "id": "web-006",
+      "difficulty": 2,
+      "prompt": "Quelle application chinoise de vidéos courtes s'appelle Douyin en Chine ?",
+      "answers": ["TikTok", "Tik Tok"],
+      "source": "https://fr.wikipedia.org/wiki/TikTok"
+    },
+    {
+      "id": "web-007",
+      "difficulty": 3,
+      "prompt": "Que veut dire le « www » des adresses web ?",
+      "answers": ["World Wide Web"],
+      "source": "https://fr.wikipedia.org/wiki/World_Wide_Web"
+    },
+    {
+      "id": "web-008",
+      "difficulty": 2,
+      "prompt": "Quel mème montre un chien Shiba Inu entouré de mots en Comic Sans ?",
+      "answers": ["Doge"],
+      "source": "https://fr.wikipedia.org/wiki/Doge_%28m%C3%A8me%29"
+    },
+    {
+      "id": "web-009",
+      "difficulty": 1,
+      "prompt": "Quel réseau social est connu pour ses stories et son logo d'appareil photo ?",
+      "answers": ["Instagram", "Insta"],
+      "source": "https://fr.wikipedia.org/wiki/Instagram"
+    },
+    {
+      "id": "web-010",
+      "difficulty": 2,
+      "prompt": "Quelle messagerie au fantôme jaune fait disparaître les photos ?",
+      "answers": ["Snapchat", "Snap"],
+      "source": "https://fr.wikipedia.org/wiki/Snapchat"
+    },
+    {
+      "id": "web-011",
+      "difficulty": 3,
+      "prompt": "Quel est le nom de la première cryptomonnaie, lancée en 2009 ?",
+      "answers": ["Bitcoin"],
+      "source": "https://fr.wikipedia.org/wiki/Bitcoin"
+    },
+    {
+      "id": "web-012",
+      "difficulty": 2,
+      "prompt": "Comment s'appelle en français le symbole @ ?",
+      "answers": ["Arobase", "Arrobase", "Arobas", "Arrobe"],
+      "source": "https://fr.wikipedia.org/wiki/Arobase"
+    },
+    {
+      "id": "web-013",
+      "difficulty": 3,
+      "prompt": "Quel jeu de mots quotidien, racheté par le New York Times en 2022, se joue en six essais ?",
+      "answers": ["Wordle"],
+      "source": "https://fr.wikipedia.org/wiki/Wordle"
+    },
+    {
+      "id": "web-014",
+      "difficulty": 2,
+      "prompt": "Comment appelle-t-on le fait de tromper quelqu'un avec un faux lien vers « Never Gonna Give You Up » ?",
+      "answers": ["Rickroll", "Rickrolling", "Rick roll"],
+      "source": "https://fr.wikipedia.org/wiki/Rickroll"
+    },
+    {
+      "id": "web-015",
+      "difficulty": 2,
+      "prompt": "Quel moteur de recherche détient la majorité des parts de marché dans le monde ?",
+      "answers": ["Google"],
+      "source": "https://fr.wikipedia.org/wiki/Google"
+    },
+    {
+      "id": "web-016",
+      "difficulty": 3,
+      "prompt": "Quel programme d'OpenAI lancé en novembre 2022 a popularisé les assistants conversationnels ?",
+      "answers": ["ChatGPT", "Chat GPT"],
+      "source": "https://fr.wikipedia.org/wiki/ChatGPT"
+    },
+    {
+      "id": "web-017",
+      "difficulty": 2,
+      "prompt": "Quelle application de messagerie verte appartient à Meta ?",
+      "answers": ["WhatsApp"],
+      "source": "https://fr.wikipedia.org/wiki/WhatsApp"
+    },
+    {
+      "id": "web-018",
+      "difficulty": 3,
+      "prompt": "Que signifie l'acronyme « GIF » ? Tape juste les trois mots anglais.",
+      "answers": ["Graphics Interchange Format"],
+      "source": "https://fr.wikipedia.org/wiki/Graphics_Interchange_Format"
+    },
+    {
       "id": "web2-001",
       "difficulty": 2,
       "prompt": "Quelle plateforme a racheté Instagram en 2012 ?",

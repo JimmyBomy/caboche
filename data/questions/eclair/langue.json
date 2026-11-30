@@ -2,6 +2,129 @@
   "theme": "langue",
   "questions": [
     {
+      "id": "lan-001",
+      "difficulty": 1,
+      "prompt": "Quel est le pluriel de « cheval » ?",
+      "answers": ["Chevaux"],
+      "source": "https://fr.wikipedia.org/wiki/Cheval"
+    },
+    {
+      "id": "lan-002",
+      "difficulty": 2,
+      "prompt": "Quel mot désigne un mot qui se lit pareil dans les deux sens, comme « kayak » ?",
+      "answers": ["Palindrome", "Un palindrome"],
+      "source": "https://fr.wikipedia.org/wiki/Palindrome"
+    },
+    {
+      "id": "lan-003",
+      "difficulty": 2,
+      "prompt": "Quel est le féminin de « loup » ?",
+      "answers": ["Louve"],
+      "source": "https://fr.wikipedia.org/wiki/Loup"
+    },
+    {
+      "id": "lan-004",
+      "difficulty": 2,
+      "prompt": "Combien de lettres compte l'alphabet français ?",
+      "answers": ["26"],
+      "source": "https://fr.wikipedia.org/wiki/Alphabet_fran%C3%A7ais"
+    },
+    {
+      "id": "lan-005",
+      "difficulty": 2,
+      "prompt": "Quelle institution française veille sur la langue depuis 1635 ?",
+      "answers": ["Académie française", "L'Académie française"],
+      "source": "https://fr.wikipedia.org/wiki/Acad%C3%A9mie_fran%C3%A7aise"
+    },
+    {
+      "id": "lan-006",
+      "difficulty": 3,
+      "prompt": "Comment appelle-t-on une figure de style qui exagère, comme « je meurs de faim » ?",
+      "answers": ["Hyperbole"],
+      "source": "https://fr.wikipedia.org/wiki/Hyperbole"
+    },
+    {
+      "id": "lan-007",
+      "difficulty": 2,
+      "prompt": "Quel est le contraire de « optimiste » ?",
+      "answers": ["Pessimiste"],
+      "source": "https://fr.wikipedia.org/wiki/Optimisme"
+    },
+    {
+      "id": "lan-008",
+      "difficulty": 3,
+      "prompt": "Quel mot désigne un mot de sens contraire, comme « chaud » et « froid » ?",
+      "answers": ["Antonyme", "Un antonyme"],
+      "reject": ["Synonyme", "Homonyme"],
+      "source": "https://fr.wikipedia.org/wiki/Antonymie"
+    },
+    {
+      "id": "lan-009",
+      "difficulty": 2,
+      "prompt": "Quel animal est le petit de la chèvre ?",
+      "answers": ["Chevreau", "Cabri"],
+      "source": "https://fr.wikipedia.org/wiki/Ch%C3%A8vre"
+    },
+    {
+      "id": "lan-010",
+      "difficulty": 2,
+      "prompt": "Quelle lettre est la plus utilisée en français ?",
+      "answers": ["E"],
+      "reject": ["A"],
+      "source": "https://fr.wikipedia.org/wiki/Fr%C3%A9quence_d%27apparition_des_lettres"
+    },
+    {
+      "id": "lan-011",
+      "difficulty": 3,
+      "prompt": "Quel écrivain a écrit un roman entier sans la lettre E, « La Disparition » ?",
+      "answers": ["Georges Perec", "Perec"],
+      "lastNameOk": true,
+      "source": "https://fr.wikipedia.org/wiki/La_Disparition_%28roman%29"
+    },
+    {
+      "id": "lan-012",
+      "difficulty": 2,
+      "prompt": "Comment s'écrit le nombre 80 en lettres en Belgique et en Suisse, selon les régions ? Donne la forme en un seul mot qui commence par « h ».",
+      "answers": ["Huitante"],
+      "fact": "On dit aussi « octante » dans certaines régions, mais il n'est plus guère employé.",
+      "source": "https://fr.wikipedia.org/wiki/Huitante"
+    },
+    {
+      "id": "lan-013",
+      "difficulty": 1,
+      "prompt": "Quel est le pluriel de « œil » ?",
+      "answers": ["Yeux", "Les yeux"],
+      "source": "https://fr.wikipedia.org/wiki/%C5%92il"
+    },
+    {
+      "id": "lan-014",
+      "difficulty": 2,
+      "prompt": "Quel mot verlan signifie « fou » ?",
+      "answers": ["Ouf"],
+      "source": "https://fr.wikipedia.org/wiki/Verlan"
+    },
+    {
+      "id": "lan-015",
+      "difficulty": 3,
+      "prompt": "Comment appelle-t-on une phrase qui contient toutes les lettres de l'alphabet ?",
+      "answers": ["Pangramme", "Un pangramme"],
+      "source": "https://fr.wikipedia.org/wiki/Pangramme"
+    },
+    {
+      "id": "lan-016",
+      "difficulty": 2,
+      "prompt": "Quel mot verlan signifie « femme » ?",
+      "answers": ["Meuf"],
+      "source": "https://fr.wikipedia.org/wiki/Verlan"
+    },
+    {
+      "id": "lan-017",
+      "difficulty": 2,
+      "prompt": "Quel est le nom du point d'exclamation et d'interrogation combinés « ‽ » ?",
+      "answers": ["Point exclarogatif", "Exclarogatif", "Interrobang"],
+      "source": "https://fr.wikipedia.org/wiki/Point_exclarogatif"
+    },
+    {
       "id": "lan2-001",
       "difficulty": 2,
       "prompt": "Quel est le pluriel de « bijou » ?",

@@ -2,6 +2,187 @@
   "theme": "sciences",
   "questions": [
     {
+      "id": "sci-001",
+      "difficulty": 1,
+      "prompt": "Quelle planète est surnommée la planète rouge ?",
+      "answers": ["Mars"],
+      "source": "https://fr.wikipedia.org/wiki/Mars_%28plan%C3%A8te%29"
+    },
+    {
+      "id": "sci-002",
+      "difficulty": 1,
+      "prompt": "Quelle est la formule chimique de l'eau ?",
+      "answers": ["H2O"],
+      "source": "https://fr.wikipedia.org/wiki/Eau"
+    },
+    {
+      "id": "sci-003",
+      "difficulty": 1,
+      "prompt": "Quelle est la plus grande planète du système solaire ?",
+      "answers": ["Jupiter"],
+      "reject": ["Saturne"],
+      "source": "https://fr.wikipedia.org/wiki/Jupiter_%28plan%C3%A8te%29"
+    },
+    {
+      "id": "sci-004",
+      "difficulty": 2,
+      "prompt": "Quel est le symbole chimique de l'or ?",
+      "answers": ["Au"],
+      "reject": ["Or", "Ag"],
+      "fact": "Du latin aurum.",
+      "source": "https://fr.wikipedia.org/wiki/Or"
+    },
+    {
+      "id": "sci-005",
+      "difficulty": 2,
+      "prompt": "Combien d'os compte le squelette d'un adulte humain ?",
+      "answers": ["206"],
+      "source": "https://fr.wikipedia.org/wiki/Squelette_humain"
+    },
+    {
+      "id": "sci-006",
+      "difficulty": 1,
+      "prompt": "Quel gaz les plantes absorbent-elles pour la photosynthèse ?",
+      "answers": ["Dioxyde de carbone", "CO2", "Gaz carbonique"],
+      "reject": ["Oxygène"],
+      "source": "https://fr.wikipedia.org/wiki/Photosynth%C3%A8se"
+    },
+    {
+      "id": "sci-007",
+      "difficulty": 2,
+      "prompt": "Quelle est la planète la plus proche du Soleil ?",
+      "answers": ["Mercure"],
+      "reject": ["Vénus"],
+      "source": "https://fr.wikipedia.org/wiki/Mercure_%28plan%C3%A8te%29"
+    },
+    {
+      "id": "sci-008",
+      "difficulty": 2,
+      "prompt": "Qui a formulé la théorie de la relativité ?",
+      "answers": ["Albert Einstein", "Einstein"],
+      "lastNameOk": true,
+      "source": "https://fr.wikipedia.org/wiki/Albert_Einstein"
+    },
+    {
+      "id": "sci-009",
+      "difficulty": 1,
+      "prompt": "À combien de degrés Celsius l'eau bout-elle au niveau de la mer ?",
+      "answers": ["100"],
+      "source": "https://fr.wikipedia.org/wiki/Point_d%27%C3%A9bullition"
+    },
+    {
+      "id": "sci-010",
+      "difficulty": 2,
+      "prompt": "Quel organe du corps humain produit l'insuline ?",
+      "answers": ["Pancréas", "Le pancréas"],
+      "source": "https://fr.wikipedia.org/wiki/Pancr%C3%A9as"
+    },
+    {
+      "id": "sci-011",
+      "difficulty": 2,
+      "prompt": "Quel est l'élément chimique le plus abondant dans l'univers ?",
+      "answers": ["Hydrogène"],
+      "reject": ["Hélium", "Oxygène"],
+      "source": "https://fr.wikipedia.org/wiki/Hydrog%C3%A8ne"
+    },
+    {
+      "id": "sci-012",
+      "difficulty": 3,
+      "prompt": "Quel scientifique a découvert la pénicilline en 1928 ?",
+      "answers": ["Alexander Fleming", "Fleming"],
+      "lastNameOk": true,
+      "source": "https://fr.wikipedia.org/wiki/Alexander_Fleming"
+    },
+    {
+      "id": "sci-013",
+      "difficulty": 2,
+      "prompt": "Combien de chromosomes possède une cellule humaine normale ?",
+      "answers": ["46"],
+      "source": "https://fr.wikipedia.org/wiki/Chromosome"
+    },
+    {
+      "id": "sci-014",
+      "difficulty": 1,
+      "prompt": "Quel est le satellite naturel de la Terre ?",
+      "answers": ["Lune", "La Lune"],
+      "source": "https://fr.wikipedia.org/wiki/Lune"
+    },
+    {
+      "id": "sci-015",
+      "difficulty": 2,
+      "prompt": "Quelle est la vitesse de la lumière, arrondie, en kilomètres par seconde ?",
+      "answers": ["300000", "300 000"],
+      "fact": "Exactement 299 792,458 km/s dans le vide.",
+      "source": "https://fr.wikipedia.org/wiki/Vitesse_de_la_lumi%C3%A8re"
+    },
+    {
+      "id": "sci-016",
+      "difficulty": 3,
+      "prompt": "Quelle particule de l'atome porte une charge négative ?",
+      "answers": ["Électron", "Electron"],
+      "reject": ["Proton", "Neutron"],
+      "source": "https://fr.wikipedia.org/wiki/%C3%89lectron"
+    },
+    {
+      "id": "sci-017",
+      "difficulty": 2,
+      "prompt": "Quel scientifique est associé aux trois lois du mouvement et à la gravitation ?",
+      "answers": ["Isaac Newton", "Newton"],
+      "lastNameOk": true,
+      "source": "https://fr.wikipedia.org/wiki/Isaac_Newton"
+    },
+    {
+      "id": "sci-018",
+      "difficulty": 2,
+      "prompt": "Combien de cœurs a une pieuvre ?",
+      "answers": ["3", "trois"],
+      "source": "https://fr.wikipedia.org/wiki/Octopoda"
+    },
+    {
+      "id": "sci-019",
+      "difficulty": 3,
+      "prompt": "Quel est le symbole chimique du fer ?",
+      "answers": ["Fe"],
+      "fact": "Du latin ferrum.",
+      "source": "https://fr.wikipedia.org/wiki/Fer"
+    },
+    {
+      "id": "sci-020",
+      "difficulty": 2,
+      "prompt": "Quel groupe sanguin est appelé donneur universel pour les globules rouges ?",
+      "answers": ["O négatif", "O-", "O moins"],
+      "reject": ["O positif", "AB"],
+      "source": "https://fr.wikipedia.org/wiki/Groupe_sanguin"
+    },
+    {
+      "id": "sci-021",
+      "difficulty": 1,
+      "prompt": "Quelle est l'étoile la plus proche de la Terre ?",
+      "answers": ["Soleil", "Le Soleil"],
+      "source": "https://fr.wikipedia.org/wiki/Soleil"
+    },
+    {
+      "id": "sci-022",
+      "difficulty": 3,
+      "prompt": "Quelle planète du système solaire tourne sur elle-même dans le sens inverse des autres, avec Uranus ?",
+      "answers": ["Vénus"],
+      "source": "https://fr.wikipedia.org/wiki/V%C3%A9nus_%28plan%C3%A8te%29"
+    },
+    {
+      "id": "sci-023",
+      "difficulty": 2,
+      "prompt": "Quel métal est liquide à température ambiante ?",
+      "answers": ["Mercure"],
+      "source": "https://fr.wikipedia.org/wiki/Mercure_%28chimie%29"
+    },
+    {
+      "id": "sci-024",
+      "difficulty": 3,
+      "prompt": "Quelle unité mesure la fréquence ?",
+      "answers": ["Hertz", "Hz"],
+      "source": "https://fr.wikipedia.org/wiki/Hertz"
+    },
+    {
       "id": "sci2-001",
       "difficulty": 1,
       "prompt": "Combien de planètes compte le système solaire ?",

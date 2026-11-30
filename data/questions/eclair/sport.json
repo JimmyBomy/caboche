@@ -2,6 +2,170 @@
   "theme": "sport",
   "questions": [
     {
+      "id": "spo-001",
+      "difficulty": 1,
+      "prompt": "Combien de joueurs compte une équipe de football sur le terrain ?",
+      "answers": ["11", "onze"],
+      "source": "https://fr.wikipedia.org/wiki/Football"
+    },
+    {
+      "id": "spo-002",
+      "difficulty": 1,
+      "prompt": "Quel pays a remporté la Coupe du monde de football 2018 ?",
+      "answers": ["France"],
+      "reject": ["Croatie"],
+      "source": "https://fr.wikipedia.org/wiki/Coupe_du_monde_de_football_2018"
+    },
+    {
+      "id": "spo-003",
+      "difficulty": 2,
+      "prompt": "Quel joueur français a donné un coup de tête à Materazzi en finale de la Coupe du monde 2006 ?",
+      "answers": ["Zinédine Zidane", "Zidane", "Zizou"],
+      "lastNameOk": true,
+      "source": "https://fr.wikipedia.org/wiki/Zin%C3%A9dine_Zidane"
+    },
+    {
+      "id": "spo-004",
+      "difficulty": 1,
+      "prompt": "Dans quel sport utilise-t-on un volant ?",
+      "answers": ["Badminton"],
+      "source": "https://fr.wikipedia.org/wiki/Badminton"
+    },
+    {
+      "id": "spo-005",
+      "difficulty": 2,
+      "prompt": "Combien de points vaut un essai au rugby à XV ?",
+      "answers": ["5", "cinq"],
+      "source": "https://fr.wikipedia.org/wiki/Essai_%28rugby%29"
+    },
+    {
+      "id": "spo-006",
+      "difficulty": 2,
+      "prompt": "Quelle course cycliste se termine traditionnellement sur les Champs-Élysées ?",
+      "answers": ["Tour de France", "Le Tour de France"],
+      "source": "https://fr.wikipedia.org/wiki/Tour_de_France"
+    },
+    {
+      "id": "spo-007",
+      "difficulty": 2,
+      "prompt": "Quel joueur de tennis espagnol a gagné Roland-Garros 14 fois ?",
+      "answers": ["Rafael Nadal", "Nadal", "Rafa Nadal"],
+      "lastNameOk": true,
+      "source": "https://fr.wikipedia.org/wiki/Rafael_Nadal"
+    },
+    {
+      "id": "spo-008",
+      "difficulty": 1,
+      "prompt": "Tous les combien d'années ont lieu les Jeux olympiques d'été ?",
+      "answers": ["4", "quatre", "4 ans"],
+      "source": "https://fr.wikipedia.org/wiki/Jeux_olympiques_d%27%C3%A9t%C3%A9"
+    },
+    {
+      "id": "spo-009",
+      "difficulty": 2,
+      "prompt": "Quelle ville a accueilli les Jeux olympiques d'été de 2024 ?",
+      "answers": ["Paris"],
+      "source": "https://fr.wikipedia.org/wiki/Jeux_olympiques_d%27%C3%A9t%C3%A9_de_2024"
+    },
+    {
+      "id": "spo-010",
+      "difficulty": 2,
+      "prompt": "Quel sprinteur jamaïcain détient le record du monde du 100 m ?",
+      "answers": ["Usain Bolt", "Bolt"],
+      "lastNameOk": true,
+      "fact": "9,58 secondes à Berlin en 2009.",
+      "source": "https://fr.wikipedia.org/wiki/Usain_Bolt"
+    },
+    {
+      "id": "spo-011",
+      "difficulty": 3,
+      "prompt": "Quelle est la distance officielle d'un marathon en kilomètres, arrondie à l'entier ?",
+      "answers": ["42"],
+      "fact": "Exactement 42,195 km.",
+      "source": "https://fr.wikipedia.org/wiki/Marathon_%28sport%29"
+    },
+    {
+      "id": "spo-012",
+      "difficulty": 2,
+      "prompt": "Dans quel sport s'illustre Teddy Riner ?",
+      "answers": ["Judo"],
+      "source": "https://fr.wikipedia.org/wiki/Teddy_Riner"
+    },
+    {
+      "id": "spo-013",
+      "difficulty": 2,
+      "prompt": "Quel nageur français a remporté 4 médailles d'or individuelles aux JO de Paris 2024 ?",
+      "answers": ["Léon Marchand", "Marchand"],
+      "lastNameOk": true,
+      "source": "https://fr.wikipedia.org/wiki/L%C3%A9on_Marchand"
+    },
+    {
+      "id": "spo-014",
+      "difficulty": 1,
+      "prompt": "Combien de joueurs a une équipe de basket sur le terrain ?",
+      "answers": ["5", "cinq"],
+      "source": "https://fr.wikipedia.org/wiki/Basket-ball"
+    },
+    {
+      "id": "spo-015",
+      "difficulty": 3,
+      "prompt": "Quel club de football a remporté le plus de Ligues des champions ?",
+      "answers": ["Real Madrid", "Real"],
+      "source": "https://fr.wikipedia.org/wiki/Real_Madrid_Club_de_F%C3%BAtbol"
+    },
+    {
+      "id": "spo-016",
+      "difficulty": 2,
+      "prompt": "Quel joueur argentin a gagné la Coupe du monde 2022 en tant que capitaine ?",
+      "answers": ["Lionel Messi", "Messi", "Leo Messi"],
+      "lastNameOk": true,
+      "source": "https://fr.wikipedia.org/wiki/Lionel_Messi"
+    },
+    {
+      "id": "spo-017",
+      "difficulty": 2,
+      "prompt": "Quel joueur français de basket a été choisi en premier à la draft NBA 2023 ?",
+      "answers": ["Victor Wembanyama", "Wembanyama", "Wemby"],
+      "lastNameOk": true,
+      "source": "https://fr.wikipedia.org/wiki/Victor_Wembanyama"
+    },
+    {
+      "id": "spo-018",
+      "difficulty": 3,
+      "prompt": "Quel est le nom du tournoi de tennis du Grand Chelem joué sur gazon ?",
+      "answers": ["Wimbledon"],
+      "source": "https://fr.wikipedia.org/wiki/Tournoi_de_Wimbledon"
+    },
+    {
+      "id": "spo-019",
+      "difficulty": 2,
+      "prompt": "Dans quel sport parle-t-on de « strike » et de « spare » ?",
+      "answers": ["Bowling"],
+      "source": "https://fr.wikipedia.org/wiki/Bowling"
+    },
+    {
+      "id": "spo-020",
+      "difficulty": 3,
+      "prompt": "Quelle course automobile d'endurance a lieu chaque année dans la Sarthe ?",
+      "answers": ["24 Heures du Mans", "24 heures du Mans", "Le Mans"],
+      "source": "https://fr.wikipedia.org/wiki/24_Heures_du_Mans"
+    },
+    {
+      "id": "spo-021",
+      "difficulty": 2,
+      "prompt": "Quel attaquant français est passé du PSG au Real Madrid en 2024 ?",
+      "answers": ["Kylian Mbappé", "Mbappé", "Mbappe"],
+      "lastNameOk": true,
+      "source": "https://fr.wikipedia.org/wiki/Kylian_Mbapp%C3%A9"
+    },
+    {
+      "id": "spo-022",
+      "difficulty": 1,
+      "prompt": "Combien de trous compte un parcours de golf standard ?",
+      "answers": ["18", "dix huit"],
+      "source": "https://fr.wikipedia.org/wiki/Golf"
+    },
+    {
       "id": "spo2-001",
       "difficulty": 2,
       "prompt": "Combien de joueurs compte une équipe de rugby à XV sur le terrain ?",
