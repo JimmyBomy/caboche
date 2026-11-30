@@ -10,6 +10,9 @@ WorkingDirectory=/srv/caboche/app
 Environment=NODE_ENV=production
 Environment=PORT=3200
 Environment=HOST=127.0.0.1
+Environment=CABOCHE_DATA_DIR=/var/lib/caboche
+# Seul dossier où le jeu écrit : les questions proposées par les joueurs.
+StateDirectory=caboche
 ExecStart=/opt/node22/bin/node dist/server/index.js
 Restart=always
 RestartSec=3

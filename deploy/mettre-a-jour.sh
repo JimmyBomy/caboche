@@ -11,6 +11,11 @@ cd "$APP"
 run git pull --ff-only
 run npm ci --no-audit --no-fund
 run npm run build
+# Le fichier du service a changé dans le dépôt : on le réinstalle.
+if ! cmp -s deploy/caboche.service /etc/systemd/system/caboche.service; then
+  install -m 644 deploy/caboche.service /etc/systemd/system/caboche.service
+  systemctl daemon-reload
+fi
 systemctl restart caboche
 
 for i in $(seq 1 20); do

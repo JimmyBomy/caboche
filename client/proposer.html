@@ -1,0 +1,50 @@
+<!doctype html>
+<html lang="fr">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <title>Proposer une question · Caboche</title>
+    <meta name="theme-color" content="#0f2530" />
+    <link rel="stylesheet" href="/css/base.css" />
+    <script type="module" src="/js/proposer.js"></script>
+  </head>
+  <body>
+    <main class="page">
+      <header class="masthead masthead--room">
+        <a href="/" class="brand">Caboche</a>
+        <button id="text-size" type="button" class="text-size" aria-label="Taille du texte">
+          Aa
+        </button>
+      </header>
+
+      <h1 class="page-title">Proposer une question</h1>
+      <p class="lead">
+        Une question qui ferait galérer tes potes ? Envoie la. Elle sera relue avant d'entrer dans
+        le jeu.
+      </p>
+
+      <form id="suggest" class="panel" novalidate>
+        <label for="s-prompt">La question</label>
+        <textarea id="s-prompt" rows="3" maxlength="220" required></textarea>
+
+        <label for="s-answers">La réponse</label>
+        <input id="s-answers" maxlength="200" required aria-describedby="s-answers-hint" />
+        <p id="s-answers-hint" class="hint">
+          Plusieurs façons de l'écrire ? Sépare les par des virgules : Canberra, Camberra
+        </p>
+
+        <label for="s-theme">Thème</label>
+        <select id="s-theme"></select>
+
+        <label for="s-source">D'où tu le sais (lien, facultatif)</label>
+        <input id="s-source" type="url" maxlength="300" placeholder="https://" />
+
+        <label for="s-author">Ton pseudo (facultatif)</label>
+        <input id="s-author" maxlength="32" autocomplete="nickname" />
+
+        <button type="submit" class="primary">Envoyer la question</button>
+        <p id="s-status" class="status" role="status" aria-live="polite"></p>
+      </form>
+    </main>
+  </body>
+</html>

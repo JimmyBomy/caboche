@@ -10,6 +10,8 @@ import { RoomManager, type RoomManagerOptions } from './rooms/RoomManager.js';
 import { broadcastRoom, catalog, channel, registerHandlers } from './net/handlers.js';
 import { loadEclairQuestions } from './questions/loader.js';
 import type { EclairQuestion } from './questions/schema.js';
+import { SuggestionStore } from './suggestions/store.js';
+import { registerSuggestionRoutes } from './suggestions/routes.js';
 
 /** Le client compilé est dans `dist/client`, que le serveur tourne depuis les sources ou depuis `dist`. */
 function clientDir(): string {
@@ -48,9 +50,14 @@ export interface CabocheServer {
 }
 
 export function createCabocheServer(
-  options: Omit<RoomManagerOptions, 'onRoomChanged'> & { questions?: EclairQuestion[] } = {},
+  options: Omit<RoomManagerOptions, 'onRoomChanged'> & {
+    questions?: EclairQuestion[];
+    dataDir?: string;
+    adminHash?: string;
+  } = {},
 ): CabocheServer {
-  const bank = options.questions ?? loadEclairQuestions();
+  const bank = [...(options.questions ?? loadEclairQuestions())];
+  const suggestions = new SuggestionStore(options.dataDir ?? config.dataDir);
   const app = express();
   app.disable('x-powered-by');
   app.use(securityHeaders);
@@ -85,6 +92,15 @@ export function createCabocheServer(
   app.get('/api/catalog', (_req, res) => {
     res.json(catalog(bank));
   });
+
+  registerSuggestionRoutes(app, suggestions, bank, options.adminHash);
+
+  for (const page of ['proposer', 'admin']) {
+    app.get(`/${page}`, (_req, res) => {
+      res.setHeader('Cache-Control', 'no-cache');
+      res.sendFile(join(dir, `${page}.html`));
+    });
+  }
 
   app.get('/s/:code', (req, res, next) => {
     if (!CODE_PATTERN.test(req.params.code.toUpperCase())) return next();

@@ -1026,3 +1026,146 @@ button:disabled {
 #enter-form {
   max-width: 34rem;
 }
+
+/* Questions à image */
+.card__img {
+  display: block;
+  width: 100%;
+  max-height: min(42vh, 20rem);
+  object-fit: contain;
+  margin: 0 0 1rem;
+  border-radius: 10px;
+}
+
+.reveal__img {
+  float: right;
+  width: 7.5rem;
+  max-height: 6rem;
+  object-fit: cover;
+  margin: 0 0 0.5rem 1rem;
+  border-radius: 8px;
+  box-shadow: 3px 3px 0 rgba(27, 22, 6, 0.35);
+}
+
+.reveal__credit {
+  clear: both;
+  margin: 0.75rem 0 0;
+  font-size: 0.8rem;
+  opacity: 0.8;
+}
+
+/* ---------- Pages Proposer et Admin ---------- */
+
+.page-title {
+  margin: 0.5rem 0 0.5rem;
+  font-size: clamp(2rem, 7vw, 2.8rem);
+  font-weight: 800;
+  letter-spacing: -0.03em;
+  line-height: 1.05;
+}
+
+.lead {
+  margin: 0 0 1.25rem;
+  color: var(--doux);
+  font-size: 1.1rem;
+  max-width: 55ch;
+}
+
+textarea {
+  font: inherit;
+  width: 100%;
+  border-radius: 10px;
+  border: 2px solid var(--fil);
+  background: var(--encre);
+  color: var(--texte);
+  padding: 0.6rem 0.8rem;
+  resize: vertical;
+}
+
+#suggest label,
+.review-field label {
+  margin-top: 1rem;
+}
+
+#suggest label:first-child {
+  margin-top: 0;
+}
+
+#suggest select {
+  width: 100%;
+}
+
+#suggest .primary {
+  margin-top: 1.5rem;
+}
+
+.login {
+  max-width: 26rem;
+}
+
+.login .primary {
+  margin-top: 1rem;
+}
+
+.filters {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 0.45rem;
+  margin-bottom: 1rem;
+}
+
+.filters .chip::after {
+  content: attr(data-count);
+  font-size: 0.8rem;
+  font-weight: 400;
+  opacity: 0.8;
+}
+
+.review-list {
+  list-style: none;
+  margin: 0;
+  padding: 0;
+  display: grid;
+  gap: 1rem;
+}
+
+@media (min-width: 900px) {
+  .review-list {
+    grid-template-columns: 1fr 1fr;
+  }
+}
+
+.review-item {
+  margin: 0;
+}
+
+.review-field label {
+  margin-top: 0.75rem;
+}
+
+.review-field:first-child label {
+  margin-top: 0;
+}
+
+.review-field select {
+  width: 100%;
+}
+
+.review-row {
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  gap: 0.5rem;
+}
+
+.home-links {
+  margin: 1.5rem 0 0;
+  text-align: center;
+}
+
+.podium__suggest {
+  margin: 1.25rem 0 0;
+}
+
+.review-row .review-field label {
+  margin-top: 0.75rem;
+}

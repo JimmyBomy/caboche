@@ -1,3 +1,4 @@
+import { existsSync } from 'node:fs';
 import { describe, expect, it } from 'vitest';
 import { loadEclairQuestions } from '../../server/questions/loader.js';
 import { matchAnswer, normalize } from '../../server/game/matcher.js';
@@ -8,6 +9,12 @@ import type { GameSettings } from '../../server/game/settings.js';
 const bank = loadEclairQuestions();
 
 describe('banque de questions Éclair', () => {
+  it('chaque image existe', () => {
+    for (const q of bank) {
+      if (q.image) expect(existsSync(`client/img/q/${q.image.file}`), q.id).toBe(true);
+    }
+  });
+
   it('se charge, au moins 300 questions sur tous les thèmes', () => {
     expect(bank.length).toBeGreaterThanOrEqual(300);
     for (const theme of THEMES) expect(bank.some((q) => q.theme === theme)).toBe(true);
@@ -24,7 +31,7 @@ describe('banque de questions Éclair', () => {
   it('aucune question en double, aucune réponse vide après normalisation', () => {
     const prompts = new Set<string>();
     for (const q of bank) {
-      const key = normalize(q.prompt);
+      const key = normalize(q.prompt) + (q.image?.file ?? '');
       expect(prompts.has(key), q.id).toBe(false);
       prompts.add(key);
       for (const a of q.answers) expect(normalize(a), q.id).not.toBe('');
@@ -56,5 +63,18 @@ describe('banque de questions Éclair', () => {
     const first = drawQuestions(bank, settings, new Set(), 1);
     const second = drawQuestions(bank, settings, new Set(first.map((q) => q.id)), 2);
     expect(second.some((q) => first.includes(q))).toBe(false);
+  });
+});
+
+describe('images', () => {
+  it('le nom du fichier image ne contient jamais la réponse', () => {
+    for (const q of bank) {
+      if (!q.image) continue;
+      const file = normalize(q.image.file);
+      for (const a of q.answers) {
+        const n = normalize(a).replace(/ /g, '');
+        if (n.length >= 3) expect(file.replace(/ /g, ''), q.id).not.toContain(n);
+      }
+    }
   });
 });
