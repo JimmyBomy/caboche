@@ -104,3 +104,10 @@ Aucun `helmet` : les quatre en têtes de sécurité tiennent en quinze lignes da
 - **Compatible avec les anciens pions.** Les champs `eyes`, `mouth` et `extra` sont facultatifs côté serveur. Un pion sans visage reçoit des yeux en points et un sourire, sans accessoire : il garde sa forme et sa couleur.
 - **L'atelier du pion** : un grand aperçu, un bouton « Au hasard », des onglets (forme, couleur, yeux, bouche, accessoire) et une rangée de cases où chaque case montre le pion avec ce choix. Onglets au clavier (flèches), vrais boutons radio dans chaque onglet.
 - **Podium final mis en scène** : la 3e marche monte, puis la 2e, roulement de tambour, puis le 1er monte sous un projecteur, la couronne tombe, des rayons tournent lentement derrière lui et les confettis partent. Les points grimpent de zéro. Pseudos et points sur des étiquettes en papier. Rien ne bouge si le système demande moins d'animations, et le son se coupe avec le bouton Son.
+
+## Réponses exactes
+
+- **Plus aucune faute de frappe acceptée** (demande de JIMMY : « réponse exacte, pas de marge de manœuvre »). « Biatlon » ou « Canbera » ne rapportent plus de point. Avant, 1 ou 2 fautes passaient selon la longueur, ce qui a fini par accepter « triathlon » pour Biathlon.
+- **Ce qui reste toléré, parce que ce n'est pas une faute** : majuscules, accents, espaces, ponctuation, articles en tête (« la tour Eiffel » = « Tour Eiffel »), chiffres en lettres ou en romain (« huit » = 8, « Louis 14 » = « Louis XIV »), les alias listés dans la question (« Écosse », « Eiffel ») et le nom de famille seul quand la question l'autorise.
+- **« Presque ! » reste**, comme simple indice : une réponse à une ou deux fautes près l'affiche et compte comme un essai raté. Jamais pour une saisie qui est la réponse d'une autre question (« triathlon »).
+- **Le chat** bloque aussi les messages qui donneraient la réponse avec une faute (« c'est pari »).
