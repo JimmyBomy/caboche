@@ -7,6 +7,7 @@
       "prompt": "Quel poète est né à Charleville en 1854 ?",
       "answers": ["Arthur Rimbaud", "Rimbaud"],
       "lastNameOk": true,
+      "person": true,
       "source": "https://fr.wikipedia.org/wiki/Arthur_Rimbaud"
     },
     {
@@ -190,6 +191,7 @@
       "prompt": "Quel écrivain, ami de Rimbaud, a été son compagnon tumultueux ?",
       "answers": ["Paul Verlaine", "Verlaine"],
       "lastNameOk": true,
+      "person": true,
       "source": "https://fr.wikipedia.org/wiki/Paul_Verlaine"
     },
     {
@@ -225,6 +227,7 @@
       "difficulty": 2,
       "prompt": "Quelle célèbre maison de champagne a son siège à Épernay et un moine comme cuvée de prestige ?",
       "answers": ["Moët & Chandon", "Moet et Chandon", "Moët et Chandon", "Moët"],
+      "person": true,
       "source": "https://fr.wikipedia.org/wiki/Mo%C3%ABt_%26_Chandon"
     },
     {

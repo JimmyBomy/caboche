@@ -42,6 +42,7 @@
       "prompt": "Quel champion norvégien a été champion du monde d'échecs de 2013 à 2023 ?",
       "answers": ["Magnus Carlsen", "Carlsen"],
       "lastNameOk": true,
+      "person": true,
       "source": "https://fr.wikipedia.org/wiki/Magnus_Carlsen"
     },
     {

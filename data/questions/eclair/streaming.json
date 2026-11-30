@@ -41,6 +41,7 @@
       "difficulty": 2,
       "prompt": "Quel streamer espagnol a organisé « La Velada del Año » ?",
       "answers": ["Ibai", "Ibai Llanos", "Llanos"],
+      "person": true,
       "source": "https://fr.wikipedia.org/wiki/Ibai_Llanos"
     },
     {
@@ -55,6 +56,7 @@
       "difficulty": 2,
       "prompt": "Quel youtubeur français est connu pour « Qui est l'imposteur ? » et le GP Explorer ?",
       "answers": ["Squeezie"],
+      "person": true,
       "source": "https://fr.wikipedia.org/wiki/Squeezie"
     },
     {
@@ -76,6 +78,7 @@
       "difficulty": 2,
       "prompt": "Quel streamer français organise le ZEvent ?",
       "answers": ["ZeratoR", "Zerator"],
+      "person": true,
       "source": "https://fr.wikipedia.org/wiki/ZeratoR"
     },
     {
@@ -83,6 +86,7 @@
       "difficulty": 3,
       "prompt": "Quel streamer américain a battu en 2021 le record d'abonnés Twitch avec son « subathon » ?",
       "answers": ["Ludwig", "Ludwig Ahgren"],
+      "person": true,
       "source": "https://fr.wikipedia.org/wiki/Ludwig_Ahgren"
     },
     {
@@ -132,6 +136,7 @@
       "difficulty": 2,
       "prompt": "Quel streamer français a fondé l'équipe d'esport Karmine Corp avec Prime ?",
       "answers": ["Kameto"],
+      "person": true,
       "source": "https://fr.wikipedia.org/wiki/Karmine_Corp"
     },
     {
@@ -139,6 +144,7 @@
       "difficulty": 3,
       "prompt": "Quel streamer français est connu pour le « Popcorn » sur Twitch ?",
       "answers": ["Domingo"],
+      "person": true,
       "source": "https://fr.wikipedia.org/wiki/Domingo_%28vid%C3%A9aste%29"
     },
     {
@@ -216,6 +222,7 @@
       "difficulty": 2,
       "prompt": "Quel streamer américain, star de Fortnite, a quitté Twitch pour Mixer en 2019 ?",
       "answers": ["Ninja", "Tyler Blevins"],
+      "person": true,
       "source": "https://fr.wikipedia.org/wiki/Ninja_%28streamer%29"
     },
     {
@@ -230,6 +237,7 @@
       "difficulty": 2,
       "prompt": "Quel youtubeur français a gravi l'Everest dans le documentaire « Kaizen » en 2024 ?",
       "answers": ["Inoxtag"],
+      "person": true,
       "source": "https://fr.wikipedia.org/wiki/Inoxtag"
     },
     {
@@ -244,6 +252,7 @@
       "difficulty": 2,
       "prompt": "Quel youtubeur français, avec Squeezie et Brawks, a fondé l'équipe d'esport Gentle Mates ?",
       "answers": ["Gotaga"],
+      "person": true,
       "source": "https://fr.wikipedia.org/wiki/Gentle_Mates"
     },
     {

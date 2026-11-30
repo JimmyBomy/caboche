@@ -631,7 +631,7 @@ function renderStage(fresh) {
     const box = el('div', 'reveal');
     box.append(el('p', 'reveal__question', game.question.prompt));
     box.append(el('p', 'reveal__label', t('game.answerWas')));
-    box.append(el('p', 'reveal__answer', game.reveal.answer));
+    box.append(answerLine(game.reveal.answer));
     if (game.reveal.fact) box.append(el('p', 'reveal__fact', game.reveal.fact));
     if (game.question.image) {
       const img = el('img', 'reveal__img');
@@ -1020,3 +1020,21 @@ const playerId = loadPlayerId();
 const profile = loadProfile();
 if (loadToken(code) || profile.nickname) start(profile);
 else askNickname(profile);
+
+/**
+ * La bonne réponse, avec les ordinaux en exposant : « François Iᵉʳ » se lit bien,
+ * alors que « François Ier » ressemble à « ler » dans la police du jeu.
+ */
+function answerLine(text) {
+  const p = el('p', 'reveal__answer');
+  let last = 0;
+  for (const m of text.matchAll(/(\s[IVXLC]+)(er|re|e)(?=$|[\s,.])/g)) {
+    p.append(text.slice(last, m.index) + m[1]);
+    const sup = document.createElement('sup');
+    sup.textContent = m[2];
+    p.append(sup);
+    last = (m.index ?? 0) + m[0].length;
+  }
+  p.append(text.slice(last));
+  return p;
+}

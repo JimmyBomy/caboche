@@ -135,6 +135,7 @@
       "prompt": "Quel est le nom du créateur de Mario et Zelda chez Nintendo ?",
       "answers": ["Shigeru Miyamoto", "Miyamoto"],
       "lastNameOk": true,
+      "person": true,
       "source": "https://fr.wikipedia.org/wiki/Shigeru_Miyamoto"
     },
     {
@@ -262,6 +263,7 @@
       "difficulty": 2,
       "prompt": "Quel personnage de Capcom est un chasseur de démons de la série « Devil May Cry » ?",
       "answers": ["Dante"],
+      "person": true,
       "source": "https://fr.wikipedia.org/wiki/Devil_May_Cry"
     },
     {
@@ -417,6 +419,7 @@
       "difficulty": 2,
       "prompt": "Quel savant moustachu est l'ennemi de Sonic ?",
       "answers": ["Docteur Eggman", "Eggman", "Robotnik", "Docteur Robotnik", "Dr Eggman"],
+      "person": true,
       "source": "https://fr.wikipedia.org/wiki/Docteur_Eggman"
     },
     {
@@ -438,6 +441,7 @@
       "difficulty": 2,
       "prompt": "Quel héros sans bras ni jambes a été créé par Michel Ancel chez Ubisoft ?",
       "answers": ["Rayman"],
+      "person": true,
       "source": "https://fr.wikipedia.org/wiki/Rayman"
     },
     {

@@ -47,6 +47,8 @@ export const eclairQuestionSchema = z
     answers: z.array(z.string().min(1)).min(1),
     reject: z.array(z.string().min(1)).optional(),
     lastNameOk: z.boolean().optional(),
+    /** La réponse est un nom (personne, personnage) : une petite faute de frappe passe. */
+    person: z.boolean().optional(),
     fact: z.string().max(240).optional(),
     /** Image de la question (photo, drapeau, tableau), toujours libre de droits et créditée. */
     image: z

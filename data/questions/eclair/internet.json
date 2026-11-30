@@ -35,6 +35,7 @@
       "prompt": "Quel fondateur a créé Facebook depuis sa chambre à Harvard ?",
       "answers": ["Mark Zuckerberg", "Zuckerberg"],
       "lastNameOk": true,
+      "person": true,
       "source": "https://fr.wikipedia.org/wiki/Mark_Zuckerberg"
     },
     {
@@ -141,6 +142,7 @@
       "prompt": "Quel milliardaire a racheté Twitter en 2022 ?",
       "answers": ["Elon Musk", "Musk"],
       "lastNameOk": true,
+      "person": true,
       "source": "https://fr.wikipedia.org/wiki/Elon_Musk"
     },
     {
@@ -162,6 +164,7 @@
       "difficulty": 2,
       "prompt": "Quel navigateur web de Google est le plus utilisé au monde ?",
       "answers": ["Chrome", "Google Chrome"],
+      "person": true,
       "source": "https://fr.wikipedia.org/wiki/Google_Chrome"
     },
     {
@@ -365,6 +368,7 @@
       "difficulty": 2,
       "prompt": "Quel navigateur web a un logo de renard roux ?",
       "answers": ["Firefox", "Mozilla Firefox"],
+      "person": true,
       "source": "https://fr.wikipedia.org/wiki/Mozilla_Firefox"
     },
     {
@@ -372,6 +376,7 @@
       "difficulty": 2,
       "prompt": "Quel navigateur web d'Apple est installé sur les iPhone ?",
       "answers": ["Safari"],
+      "person": true,
       "source": "https://fr.wikipedia.org/wiki/Safari_%28navigateur_web%29"
     },
     {
@@ -401,6 +406,7 @@
       "prompt": "Quel informaticien finlandais a créé le noyau Linux en 1991 ?",
       "answers": ["Linus Torvalds", "Torvalds"],
       "lastNameOk": true,
+      "person": true,
       "source": "https://fr.wikipedia.org/wiki/Linus_Torvalds"
     },
     {

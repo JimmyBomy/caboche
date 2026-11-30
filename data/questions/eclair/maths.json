@@ -311,6 +311,7 @@
       "difficulty": 2,
       "prompt": "Quel mathématicien grec est l'auteur des « Éléments », base de la géométrie ?",
       "answers": ["Euclide"],
+      "person": true,
       "source": "https://fr.wikipedia.org/wiki/Euclide"
     },
     {
@@ -319,6 +320,7 @@
       "prompt": "Quel mathématicien grec a donné son nom à un théorème sur les droites parallèles dans un triangle ?",
       "answers": ["Thalès", "Thales"],
       "reject": ["Pythagore"],
+      "person": true,
       "source": "https://fr.wikipedia.org/wiki/Th%C3%A9or%C3%A8me_de_Thal%C3%A8s"
     },
     {
@@ -327,6 +329,7 @@
       "prompt": "Quel mathématicien français a inventé le repère avec abscisses et ordonnées ?",
       "answers": ["René Descartes", "Descartes", "Rene Descartes"],
       "lastNameOk": true,
+      "person": true,
       "source": "https://fr.wikipedia.org/wiki/Ren%C3%A9_Descartes"
     },
     {

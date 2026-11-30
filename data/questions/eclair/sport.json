@@ -22,6 +22,7 @@
       "prompt": "Quel joueur français a donné un coup de tête à Materazzi en finale de la Coupe du monde 2006 ?",
       "answers": ["Zinédine Zidane", "Zidane", "Zizou"],
       "lastNameOk": true,
+      "person": true,
       "source": "https://fr.wikipedia.org/wiki/Zin%C3%A9dine_Zidane"
     },
     {
@@ -51,6 +52,7 @@
       "prompt": "Quel joueur de tennis espagnol a gagné Roland-Garros 14 fois ?",
       "answers": ["Rafael Nadal", "Nadal", "Rafa Nadal"],
       "lastNameOk": true,
+      "person": true,
       "source": "https://fr.wikipedia.org/wiki/Rafael_Nadal"
     },
     {
@@ -73,6 +75,7 @@
       "prompt": "Quel sprinteur jamaïcain détient le record du monde du 100 m ?",
       "answers": ["Usain Bolt", "Bolt"],
       "lastNameOk": true,
+      "person": true,
       "fact": "9,58 secondes à Berlin en 2009.",
       "source": "https://fr.wikipedia.org/wiki/Usain_Bolt"
     },
@@ -97,6 +100,7 @@
       "prompt": "Quel nageur français a remporté 4 médailles d'or individuelles aux JO de Paris 2024 ?",
       "answers": ["Léon Marchand", "Marchand"],
       "lastNameOk": true,
+      "person": true,
       "source": "https://fr.wikipedia.org/wiki/L%C3%A9on_Marchand"
     },
     {
@@ -119,6 +123,7 @@
       "prompt": "Quel joueur argentin a gagné la Coupe du monde 2022 en tant que capitaine ?",
       "answers": ["Lionel Messi", "Messi", "Leo Messi"],
       "lastNameOk": true,
+      "person": true,
       "source": "https://fr.wikipedia.org/wiki/Lionel_Messi"
     },
     {
@@ -127,6 +132,7 @@
       "prompt": "Quel joueur français de basket a été choisi en premier à la draft NBA 2023 ?",
       "answers": ["Victor Wembanyama", "Wembanyama", "Wemby"],
       "lastNameOk": true,
+      "person": true,
       "source": "https://fr.wikipedia.org/wiki/Victor_Wembanyama"
     },
     {
@@ -156,6 +162,7 @@
       "prompt": "Quel attaquant français est passé du PSG au Real Madrid en 2024 ?",
       "answers": ["Kylian Mbappé", "Mbappé", "Mbappe"],
       "lastNameOk": true,
+      "person": true,
       "source": "https://fr.wikipedia.org/wiki/Kylian_Mbapp%C3%A9"
     },
     {
@@ -192,6 +199,7 @@
       "difficulty": 2,
       "prompt": "Quel boxeur se décrivait comme volant comme un papillon et piquant comme une abeille ?",
       "answers": ["Mohamed Ali", "Muhammad Ali", "Ali", "Cassius Clay"],
+      "person": true,
       "source": "https://fr.wikipedia.org/wiki/Mohamed_Ali"
     },
     {
@@ -200,6 +208,7 @@
       "prompt": "Quel joueur de basket américain a remporté six titres NBA avec les Chicago Bulls ?",
       "answers": ["Michael Jordan", "Jordan"],
       "lastNameOk": true,
+      "person": true,
       "source": "https://fr.wikipedia.org/wiki/Michael_Jordan"
     },
     {
@@ -239,6 +248,7 @@
       "answers": ["Lewis Hamilton", "Hamilton"],
       "reject": ["Schumacher"],
       "lastNameOk": true,
+      "person": true,
       "source": "https://fr.wikipedia.org/wiki/Lewis_Hamilton"
     },
     {
@@ -289,6 +299,7 @@
       "prompt": "Quel joueur de tennis suisse a remporté 20 titres du Grand Chelem et pris sa retraite en 2022 ?",
       "answers": ["Roger Federer", "Federer"],
       "lastNameOk": true,
+      "person": true,
       "source": "https://fr.wikipedia.org/wiki/Roger_Federer"
     },
     {
@@ -374,6 +385,7 @@
       "prompt": "Quel baron français a rénové les Jeux olympiques modernes ?",
       "answers": ["Pierre de Coubertin", "Coubertin"],
       "lastNameOk": true,
+      "person": true,
       "source": "https://fr.wikipedia.org/wiki/Pierre_de_Coubertin"
     },
     {
@@ -425,6 +437,7 @@
       "prompt": "Quel joueur serbe détient le record de titres du Grand Chelem en simple masculin ?",
       "answers": ["Novak Djokovic", "Djokovic"],
       "lastNameOk": true,
+      "person": true,
       "source": "https://fr.wikipedia.org/wiki/Novak_Djokovic"
     },
     {
@@ -432,6 +445,7 @@
       "difficulty": 3,
       "prompt": "Quelle joueuse américaine a remporté 23 titres du Grand Chelem en simple ?",
       "answers": ["Serena Williams", "Serena", "Williams"],
+      "person": true,
       "source": "https://fr.wikipedia.org/wiki/Serena_Williams"
     },
     {
@@ -440,6 +454,7 @@
       "prompt": "Quel est le seul Français à avoir gagné Roland-Garros en simple messieurs depuis 1946 ?",
       "answers": ["Yannick Noah", "Noah"],
       "lastNameOk": true,
+      "person": true,
       "fact": "Il a gagné en 1983.",
       "source": "https://fr.wikipedia.org/wiki/Yannick_Noah"
     },
@@ -448,6 +463,7 @@
       "difficulty": 2,
       "prompt": "Quel joueur portugais a remporté cinq Ballons d'or et joué au Real Madrid ?",
       "answers": ["Cristiano Ronaldo", "Ronaldo", "CR7"],
+      "person": true,
       "source": "https://fr.wikipedia.org/wiki/Cristiano_Ronaldo"
     },
     {
@@ -463,6 +479,7 @@
       "prompt": "Quel joueur argentin détient le record de Ballons d'or ?",
       "answers": ["Lionel Messi", "Messi"],
       "lastNameOk": true,
+      "person": true,
       "fact": "Il en a remporté huit.",
       "source": "https://fr.wikipedia.org/wiki/Lionel_Messi"
     },
@@ -473,6 +490,7 @@
       "answers": ["Karim Benzema", "Benzema"],
       "reject": ["Mbappé"],
       "lastNameOk": true,
+      "person": true,
       "source": "https://fr.wikipedia.org/wiki/Karim_Benzema"
     },
     {
@@ -539,6 +557,7 @@
       "prompt": "Quel entraîneur était à la tête des Bleus champions du monde en 2018 ?",
       "answers": ["Didier Deschamps", "Deschamps"],
       "lastNameOk": true,
+      "person": true,
       "source": "https://fr.wikipedia.org/wiki/Didier_Deschamps"
     },
     {
@@ -546,6 +565,7 @@
       "difficulty": 2,
       "prompt": "Quel joueur légendaire brésilien a gagné trois Coupes du monde ?",
       "answers": ["Pelé", "Pele"],
+      "person": true,
       "source": "https://fr.wikipedia.org/wiki/Pel%C3%A9"
     },
     {
@@ -554,6 +574,7 @@
       "prompt": "Quel Argentin a marqué « la main de Dieu » en 1986 ?",
       "answers": ["Diego Maradona", "Maradona"],
       "lastNameOk": true,
+      "person": true,
       "source": "https://fr.wikipedia.org/wiki/Diego_Maradona"
     },
     {
@@ -562,6 +583,7 @@
       "prompt": "Quel coureur cycliste belge a gagné cinq Tours de France ?",
       "answers": ["Eddy Merckx", "Merckx"],
       "lastNameOk": true,
+      "person": true,
       "source": "https://fr.wikipedia.org/wiki/Eddy_Merckx"
     },
     {
@@ -607,6 +629,7 @@
       "prompt": "Quel pilote allemand a remporté sept titres de Formule 1, comme Lewis Hamilton ?",
       "answers": ["Michael Schumacher", "Schumacher"],
       "lastNameOk": true,
+      "person": true,
       "source": "https://fr.wikipedia.org/wiki/Michael_Schumacher"
     },
     {
@@ -615,6 +638,7 @@
       "prompt": "Quel pilote néerlandais a été champion du monde de Formule 1 de 2021 à 2024 ?",
       "answers": ["Max Verstappen", "Verstappen"],
       "lastNameOk": true,
+      "person": true,
       "source": "https://fr.wikipedia.org/wiki/Max_Verstappen"
     },
     {
@@ -623,6 +647,7 @@
       "prompt": "Quel pilote français a été quatre fois champion du monde de Formule 1, surnommé le Professeur ?",
       "answers": ["Alain Prost", "Prost"],
       "lastNameOk": true,
+      "person": true,
       "source": "https://fr.wikipedia.org/wiki/Alain_Prost"
     },
     {

@@ -61,6 +61,7 @@
       "prompt": "Qui a formulé la théorie de la relativité ?",
       "answers": ["Albert Einstein", "Einstein"],
       "lastNameOk": true,
+      "person": true,
       "source": "https://fr.wikipedia.org/wiki/Albert_Einstein"
     },
     {
@@ -91,6 +92,7 @@
       "prompt": "Quel scientifique a découvert la pénicilline en 1928 ?",
       "answers": ["Alexander Fleming", "Fleming"],
       "lastNameOk": true,
+      "person": true,
       "source": "https://fr.wikipedia.org/wiki/Alexander_Fleming"
     },
     {
@@ -129,6 +131,7 @@
       "prompt": "Quel scientifique est associé aux trois lois du mouvement et à la gravitation ?",
       "answers": ["Isaac Newton", "Newton"],
       "lastNameOk": true,
+      "person": true,
       "source": "https://fr.wikipedia.org/wiki/Isaac_Newton"
     },
     {
@@ -256,6 +259,7 @@
       "prompt": "Quel physicien a donné son nom à l'unité de la force ?",
       "answers": ["Isaac Newton", "Newton"],
       "lastNameOk": true,
+      "person": true,
       "source": "https://fr.wikipedia.org/wiki/Newton_%28unit%C3%A9%29"
     },
     {
@@ -296,6 +300,7 @@
       "prompt": "Quel naturaliste anglais a publié « De l'origine des espèces » en 1859 ?",
       "answers": ["Charles Darwin", "Darwin"],
       "lastNameOk": true,
+      "person": true,
       "source": "https://fr.wikipedia.org/wiki/Charles_Darwin"
     },
     {
@@ -325,6 +330,7 @@
       "prompt": "Quel scientifique français a mis au point le vaccin contre la rage ?",
       "answers": ["Louis Pasteur", "Pasteur"],
       "lastNameOk": true,
+      "person": true,
       "source": "https://fr.wikipedia.org/wiki/Louis_Pasteur"
     },
     {
@@ -428,6 +434,7 @@
       "prompt": "Quel scientifique a classé les éléments dans un tableau périodique en 1869 ?",
       "answers": ["Dmitri Mendeleïev", "Mendeleïev", "Mendeleiev", "Mendeleev"],
       "lastNameOk": true,
+      "person": true,
       "source": "https://fr.wikipedia.org/wiki/Dmitri_Mendele%C3%AFev"
     },
     {
@@ -435,6 +442,7 @@
       "difficulty": 2,
       "prompt": "Quelle scientifique a découvert le radium et le polonium avec son mari ?",
       "answers": ["Marie Curie", "Curie", "Marie Skłodowska-Curie"],
+      "person": true,
       "source": "https://fr.wikipedia.org/wiki/Marie_Curie"
     },
     {
@@ -443,6 +451,7 @@
       "prompt": "Quel chimiste français est célèbre pour « Rien ne se perd, rien ne se crée, tout se transforme » ?",
       "answers": ["Antoine Lavoisier", "Lavoisier"],
       "lastNameOk": true,
+      "person": true,
       "source": "https://fr.wikipedia.org/wiki/Antoine_Lavoisier"
     },
     {
@@ -651,6 +660,7 @@
       "prompt": "Quel moine autrichien est considéré comme le père de la génétique grâce aux petits pois ?",
       "answers": ["Gregor Mendel", "Mendel"],
       "lastNameOk": true,
+      "person": true,
       "source": "https://fr.wikipedia.org/wiki/Gregor_Mendel"
     },
     {
@@ -933,6 +943,7 @@
       "prompt": "Quel scientifique britannique, en fauteuil roulant, a étudié les trous noirs ?",
       "answers": ["Stephen Hawking", "Hawking"],
       "lastNameOk": true,
+      "person": true,
       "source": "https://fr.wikipedia.org/wiki/Stephen_Hawking"
     },
     {
@@ -941,6 +952,7 @@
       "prompt": "Quel physicien italien a construit le premier réacteur nucléaire en 1942 ?",
       "answers": ["Enrico Fermi", "Fermi"],
       "lastNameOk": true,
+      "person": true,
       "source": "https://fr.wikipedia.org/wiki/Enrico_Fermi"
     },
     {
@@ -950,6 +962,7 @@
       "answers": ["Henri Becquerel", "Becquerel"],
       "reject": ["Curie"],
       "lastNameOk": true,
+      "person": true,
       "source": "https://fr.wikipedia.org/wiki/Henri_Becquerel"
     },
     {
@@ -1027,6 +1040,7 @@
       "difficulty": 2,
       "prompt": "Quel savant néerlandais a observé les premiers micro-organismes avec son microscope ?",
       "answers": ["Antoni van Leeuwenhoek", "Van Leeuwenhoek", "Leeuwenhoek"],
+      "person": true,
       "source": "https://fr.wikipedia.org/wiki/Antoni_van_Leeuwenhoek"
     },
     {
@@ -1077,6 +1091,7 @@
       "prompt": "Quel naturaliste suédois a créé la classification des espèces avec deux noms latins ?",
       "answers": ["Carl von Linné", "Linné", "Linne", "Carl Linnaeus"],
       "lastNameOk": true,
+      "person": true,
       "source": "https://fr.wikipedia.org/wiki/Carl_von_Linn%C3%A9"
     },
     {
@@ -1107,6 +1122,7 @@
       "prompt": "Quel scientifique allemand a proposé la dérive des continents en 1912 ?",
       "answers": ["Alfred Wegener", "Wegener"],
       "lastNameOk": true,
+      "person": true,
       "source": "https://fr.wikipedia.org/wiki/Alfred_Wegener"
     },
     {

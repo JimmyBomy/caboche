@@ -13,6 +13,7 @@
       "difficulty": 1,
       "prompt": "Quel empereur français a été exilé sur l'île de Sainte-Hélène ?",
       "answers": ["Napoléon", "Napoléon Ier", "Napoléon Bonaparte", "Bonaparte"],
+      "person": true,
       "source": "https://fr.wikipedia.org/wiki/Napol%C3%A9on_Ier"
     },
     {
@@ -28,6 +29,7 @@
       "prompt": "Quel roi de France était surnommé le Roi-Soleil ?",
       "answers": ["Louis XIV", "Louis 14"],
       "reject": ["Louis XV", "Louis XVI", "Louis XIII"],
+      "person": true,
       "source": "https://fr.wikipedia.org/wiki/Louis_XIV"
     },
     {
@@ -50,6 +52,7 @@
       "prompt": "Qui était le premier président de la Ve République ?",
       "answers": ["Charles de Gaulle", "De Gaulle"],
       "lastNameOk": true,
+      "person": true,
       "source": "https://fr.wikipedia.org/wiki/Charles_de_Gaulle"
     },
     {
@@ -78,6 +81,7 @@
       "difficulty": 2,
       "prompt": "Quel pharaon est célèbre pour son tombeau retrouvé presque intact en 1922 ?",
       "answers": ["Toutânkhamon", "Toutankhamon"],
+      "person": true,
       "source": "https://fr.wikipedia.org/wiki/Tout%C3%A2nkhamon"
     },
     {
@@ -106,6 +110,7 @@
       "difficulty": 3,
       "prompt": "Quel roi des Francs a été baptisé à Reims ?",
       "answers": ["Clovis", "Clovis Ier"],
+      "person": true,
       "source": "https://fr.wikipedia.org/wiki/Clovis_Ier"
     },
     {
@@ -122,6 +127,7 @@
       "prompt": "Quel président américain a aboli l'esclavage en 1865 ?",
       "answers": ["Abraham Lincoln", "Lincoln"],
       "lastNameOk": true,
+      "person": true,
       "source": "https://fr.wikipedia.org/wiki/Abraham_Lincoln"
     },
     {
@@ -129,6 +135,7 @@
       "difficulty": 2,
       "prompt": "Quelle reine de France a été guillotinée en 1793 ?",
       "answers": ["Marie-Antoinette", "Marie Antoinette"],
+      "person": true,
       "source": "https://fr.wikipedia.org/wiki/Marie-Antoinette_d%27Autriche"
     },
     {
@@ -145,6 +152,7 @@
       "prompt": "Quel empereur romain aurait dit « Veni, vidi, vici » ?",
       "answers": ["Jules César", "César"],
       "lastNameOk": true,
+      "person": true,
       "fact": "Techniquement César n'a jamais porté le titre d'empereur.",
       "source": "https://fr.wikipedia.org/wiki/Veni%2C_vidi%2C_vici"
     },
@@ -168,6 +176,7 @@
       "prompt": "Qui a été la première femme à recevoir un prix Nobel ?",
       "answers": ["Marie Curie", "Curie"],
       "lastNameOk": true,
+      "person": true,
       "source": "https://fr.wikipedia.org/wiki/Marie_Curie"
     },
     {
@@ -183,6 +192,7 @@
       "prompt": "Quel roi de France a été guillotiné en 1793 ?",
       "answers": ["Louis XVI", "Louis 16"],
       "reject": ["Louis XIV", "Louis XV"],
+      "person": true,
       "source": "https://fr.wikipedia.org/wiki/Louis_XVI"
     },
     {
@@ -204,6 +214,7 @@
       "difficulty": 2,
       "prompt": "Quel général carthaginois a traversé les Alpes avec des éléphants ?",
       "answers": ["Hannibal", "Hannibal Barca"],
+      "person": true,
       "source": "https://fr.wikipedia.org/wiki/Hannibal_Barca"
     },
     {
@@ -211,6 +222,7 @@
       "difficulty": 2,
       "prompt": "Quel chef gaulois a été vaincu par Jules César à Alésia ?",
       "answers": ["Vercingétorix", "Vercingetorix"],
+      "person": true,
       "source": "https://fr.wikipedia.org/wiki/Vercing%C3%A9torix"
     },
     {
@@ -218,6 +230,7 @@
       "difficulty": 2,
       "prompt": "Quel navigateur portugais a mené la première expédition autour du monde ?",
       "answers": ["Magellan", "Fernand de Magellan"],
+      "person": true,
       "fact": "Magellan est mort pendant le voyage, aux Philippines.",
       "source": "https://fr.wikipedia.org/wiki/Fernand_de_Magellan"
     },
@@ -226,6 +239,7 @@
       "difficulty": 3,
       "prompt": "Quel président américain a été assassiné à Dallas en 1963 ?",
       "answers": ["John F. Kennedy", "Kennedy", "JFK"],
+      "person": true,
       "source": "https://fr.wikipedia.org/wiki/John_Fitzgerald_Kennedy"
     },
     {
@@ -234,6 +248,7 @@
       "prompt": "Quel leader sud-africain a passé 27 ans en prison avant de devenir président ?",
       "answers": ["Nelson Mandela", "Mandela"],
       "lastNameOk": true,
+      "person": true,
       "source": "https://fr.wikipedia.org/wiki/Nelson_Mandela"
     },
     {
@@ -262,6 +277,7 @@
       "difficulty": 2,
       "prompt": "Quel empereur a été couronné à Notre-Dame de Paris en 1804 ?",
       "answers": ["Napoléon", "Napoléon Ier", "Napoléon Bonaparte"],
+      "person": true,
       "source": "https://fr.wikipedia.org/wiki/Sacre_de_Napol%C3%A9on"
     },
     {
@@ -269,6 +285,7 @@
       "difficulty": 2,
       "prompt": "Quel scientifique a été jugé par l'Inquisition pour avoir défendu que la Terre tourne autour du Soleil ?",
       "answers": ["Galilée", "Galilee", "Galileo"],
+      "person": true,
       "source": "https://fr.wikipedia.org/wiki/Galil%C3%A9e_%28savant%29"
     },
     {
@@ -284,6 +301,7 @@
       "difficulty": 3,
       "prompt": "Quel roi a fait construire le château de Chambord ?",
       "answers": ["François Ier", "François 1er", "François 1"],
+      "person": true,
       "source": "https://fr.wikipedia.org/wiki/Ch%C3%A2teau_de_Chambord"
     },
     {
@@ -300,6 +318,7 @@
       "answers": ["Youri Gagarine", "Gagarine", "Iouri Gagarine"],
       "reject": ["Neil Armstrong", "Armstrong"],
       "lastNameOk": true,
+      "person": true,
       "source": "https://fr.wikipedia.org/wiki/Youri_Gagarine"
     },
     {
@@ -309,6 +328,7 @@
       "answers": ["Neil Armstrong", "Armstrong"],
       "reject": ["Buzz Aldrin", "Aldrin"],
       "lastNameOk": true,
+      "person": true,
       "source": "https://fr.wikipedia.org/wiki/Neil_Armstrong"
     },
     {
@@ -323,6 +343,7 @@
       "difficulty": 2,
       "prompt": "Quel personnage est surnommé « le Petit Caporal » ?",
       "answers": ["Napoléon", "Napoléon Bonaparte", "Bonaparte"],
+      "person": true,
       "source": "https://fr.wikipedia.org/wiki/Napol%C3%A9on_Ier"
     },
     {
@@ -352,6 +373,7 @@
       "prompt": "Quel président de la République a fait construire le Centre Pompidou ? Donne son nom.",
       "answers": ["Georges Pompidou", "Pompidou"],
       "lastNameOk": true,
+      "person": true,
       "fact": "Il a été inauguré en 1977, après sa mort.",
       "source": "https://fr.wikipedia.org/wiki/Centre_Pompidou"
     },
@@ -360,6 +382,7 @@
       "difficulty": 2,
       "prompt": "Quel roi de France a été assassiné par Ravaillac en 1610 ?",
       "answers": ["Henri IV", "Henri 4"],
+      "person": true,
       "source": "https://fr.wikipedia.org/wiki/Henri_IV_%28roi_de_France%29"
     },
     {
@@ -381,6 +404,7 @@
       "difficulty": 2,
       "prompt": "Quel empereur à la barbe fleurie a été couronné en l'an 800 ?",
       "answers": ["Charlemagne"],
+      "person": true,
       "source": "https://fr.wikipedia.org/wiki/Charlemagne"
     },
     {
@@ -395,6 +419,7 @@
       "difficulty": 3,
       "prompt": "Quel chef franc a arrêté une armée omeyyade à Poitiers en 732 ?",
       "answers": ["Charles Martel", "Martel"],
+      "person": true,
       "source": "https://fr.wikipedia.org/wiki/Bataille_de_Poitiers_%28732%29"
     },
     {
@@ -402,6 +427,7 @@
       "difficulty": 2,
       "prompt": "Quel roi de France a été surnommé le Bien-Aimé ?",
       "answers": ["Louis XV", "Louis 15"],
+      "person": true,
       "source": "https://fr.wikipedia.org/wiki/Louis_XV"
     },
     {
@@ -409,6 +435,7 @@
       "difficulty": 2,
       "prompt": "Quel roi de France est surnommé Saint Louis ?",
       "answers": ["Louis IX", "Louis 9"],
+      "person": true,
       "source": "https://fr.wikipedia.org/wiki/Louis_IX"
     },
     {
@@ -416,6 +443,7 @@
       "difficulty": 3,
       "prompt": "Quel roi de France a été fait prisonnier à la bataille de Pavie en 1525 ?",
       "answers": ["François Ier", "Francois Ier", "François 1er", "François I"],
+      "person": true,
       "source": "https://fr.wikipedia.org/wiki/Bataille_de_Pavie_%281525%29"
     },
     {
@@ -423,6 +451,7 @@
       "difficulty": 2,
       "prompt": "Quelle reine d'Égypte a séduit Jules César puis Marc Antoine ?",
       "answers": ["Cléopâtre", "Cleopatre", "Cléopâtre VII"],
+      "person": true,
       "source": "https://fr.wikipedia.org/wiki/Cl%C3%A9op%C3%A2tre_VII"
     },
     {
@@ -437,6 +466,7 @@
       "difficulty": 3,
       "prompt": "Quel empereur romain aurait joué de la lyre pendant l'incendie de Rome en 64 ?",
       "answers": ["Néron", "Neron"],
+      "person": true,
       "fact": "C'est une légende : il n'était sans doute même pas à Rome.",
       "source": "https://fr.wikipedia.org/wiki/N%C3%A9ron"
     },
@@ -452,6 +482,7 @@
       "difficulty": 2,
       "prompt": "Quel empereur mongol a fondé le plus grand empire continu de l'histoire ?",
       "answers": ["Gengis Khan", "Genghis Khan"],
+      "person": true,
       "source": "https://fr.wikipedia.org/wiki/Gengis_Khan"
     },
     {
@@ -482,6 +513,7 @@
       "prompt": "Quel navigateur portugais a ouvert la route maritime vers l'Inde en 1498 ?",
       "answers": ["Vasco de Gama", "Gama"],
       "reject": ["Magellan"],
+      "person": true,
       "source": "https://fr.wikipedia.org/wiki/Vasco_de_Gama"
     },
     {
@@ -497,6 +529,7 @@
       "prompt": "Quel a été le premier président des États-Unis ?",
       "answers": ["George Washington", "Washington"],
       "lastNameOk": true,
+      "person": true,
       "source": "https://fr.wikipedia.org/wiki/George_Washington"
     },
     {
@@ -516,6 +549,7 @@
       "prompt": "Quel révolutionnaire a été guillotiné le 28 juillet 1794, mettant fin à la Terreur ?",
       "answers": ["Robespierre", "Maximilien de Robespierre"],
       "reject": ["Danton"],
+      "person": true,
       "source": "https://fr.wikipedia.org/wiki/Maximilien_de_Robespierre"
     },
     {
@@ -523,6 +557,7 @@
       "difficulty": 3,
       "prompt": "Quel révolutionnaire a été assassiné dans sa baignoire par Charlotte Corday ?",
       "answers": ["Marat", "Jean-Paul Marat"],
+      "person": true,
       "source": "https://fr.wikipedia.org/wiki/Jean-Paul_Marat"
     },
     {
@@ -552,6 +587,7 @@
       "difficulty": 3,
       "prompt": "Quel roi des Français a régné de 1830 à 1848 ?",
       "answers": ["Louis-Philippe", "Louis Philippe", "Louis-Philippe Ier"],
+      "person": true,
       "source": "https://fr.wikipedia.org/wiki/Louis-Philippe_Ier"
     },
     {
@@ -574,6 +610,7 @@
       "prompt": "Quel homme politique a porté l'abolition de l'esclavage en France en 1848 ?",
       "answers": ["Victor Schœlcher", "Schoelcher", "Schœlcher", "Victor Schoelcher"],
       "lastNameOk": true,
+      "person": true,
       "source": "https://fr.wikipedia.org/wiki/Victor_Sch%C5%93lcher"
     },
     {
@@ -589,6 +626,7 @@
       "prompt": "Quel officier juif, accusé à tort de trahison, est au cœur d'une affaire célèbre ?",
       "answers": ["Alfred Dreyfus", "Dreyfus"],
       "lastNameOk": true,
+      "person": true,
       "source": "https://fr.wikipedia.org/wiki/Affaire_Dreyfus"
     },
     {
@@ -597,6 +635,7 @@
       "prompt": "Quel écrivain a publié « J'accuse… ! » en 1898 ?",
       "answers": ["Émile Zola", "Zola", "Emile Zola"],
       "lastNameOk": true,
+      "person": true,
       "source": "https://fr.wikipedia.org/wiki/J%27accuse%E2%80%A6%21"
     },
     {
@@ -658,6 +697,7 @@
       "prompt": "Quel chef bolchevique a dirigé la révolution d'Octobre ?",
       "answers": ["Lénine", "Lenine", "Vladimir Lénine"],
       "reject": ["Staline", "Trotski"],
+      "person": true,
       "source": "https://fr.wikipedia.org/wiki/L%C3%A9nine"
     },
     {
@@ -678,6 +718,7 @@
       "prompt": "Quel général a lancé l'appel du 18 juin 1940 depuis Londres ?",
       "answers": ["Charles de Gaulle", "De Gaulle"],
       "lastNameOk": true,
+      "person": true,
       "source": "https://fr.wikipedia.org/wiki/Appel_du_18_Juin"
     },
     {
@@ -686,6 +727,7 @@
       "prompt": "Quel maréchal a dirigé le régime de Vichy ?",
       "answers": ["Philippe Pétain", "Pétain", "Petain"],
       "lastNameOk": true,
+      "person": true,
       "source": "https://fr.wikipedia.org/wiki/Philippe_P%C3%A9tain"
     },
     {
@@ -694,6 +736,7 @@
       "prompt": "Quel résistant, chef du Conseil national de la Résistance, est entré au Panthéon en 1964 ?",
       "answers": ["Jean Moulin", "Moulin"],
       "lastNameOk": true,
+      "person": true,
       "source": "https://fr.wikipedia.org/wiki/Jean_Moulin"
     },
     {
@@ -738,6 +781,7 @@
       "prompt": "Quelle couturière noire a refusé de céder sa place dans un bus en 1955 ?",
       "answers": ["Rosa Parks", "Parks"],
       "lastNameOk": true,
+      "person": true,
       "source": "https://fr.wikipedia.org/wiki/Rosa_Parks"
     },
     {
@@ -776,6 +820,7 @@
       "prompt": "Quel président français a été élu en 1981 ?",
       "answers": ["François Mitterrand", "Mitterrand", "Francois Mitterrand"],
       "lastNameOk": true,
+      "person": true,
       "source": "https://fr.wikipedia.org/wiki/Fran%C3%A7ois_Mitterrand"
     },
     {
@@ -783,6 +828,7 @@
       "difficulty": 3,
       "prompt": "Quel président de la République a fait voter la majorité à 18 ans en 1974 ?",
       "answers": ["Valéry Giscard d'Estaing", "Giscard d'Estaing", "Giscard", "VGE"],
+      "person": true,
       "source": "https://fr.wikipedia.org/wiki/Val%C3%A9ry_Giscard_d%27Estaing"
     },
     {
@@ -791,6 +837,7 @@
       "prompt": "Quelle ministre a porté la loi autorisant l'IVG en 1975 ?",
       "answers": ["Simone Veil", "Veil"],
       "lastNameOk": true,
+      "person": true,
       "source": "https://fr.wikipedia.org/wiki/Simone_Veil"
     },
     {
@@ -828,6 +875,7 @@
       "difficulty": 3,
       "prompt": "Quel roi de Sparte a résisté aux Perses aux Thermopyles ?",
       "answers": ["Léonidas", "Leonidas"],
+      "person": true,
       "source": "https://fr.wikipedia.org/wiki/L%C3%A9onidas_Ier"
     },
     {
@@ -844,6 +892,7 @@
       "answers": ["Martin Luther", "Luther"],
       "reject": ["Calvin"],
       "lastNameOk": true,
+      "person": true,
       "source": "https://fr.wikipedia.org/wiki/Martin_Luther"
     },
     {
@@ -872,6 +921,7 @@
       "difficulty": 3,
       "prompt": "Quel roi d'Angleterre a eu six épouses ?",
       "answers": ["Henri VIII", "Henry VIII", "Henri 8"],
+      "person": true,
       "source": "https://fr.wikipedia.org/wiki/Henri_VIII"
     },
     {
@@ -879,6 +929,7 @@
       "difficulty": 2,
       "prompt": "Quelle reine a régné sur le Royaume-Uni de 1952 à 2022 ?",
       "answers": ["Élisabeth II", "Elisabeth II", "Elizabeth II", "Élisabeth 2"],
+      "person": true,
       "source": "https://fr.wikipedia.org/wiki/%C3%89lisabeth_II"
     },
     {
@@ -886,6 +937,7 @@
       "difficulty": 3,
       "prompt": "Quelle reine britannique a régné 63 ans au XIXe siècle ?",
       "answers": ["Victoria", "Reine Victoria"],
+      "person": true,
       "source": "https://fr.wikipedia.org/wiki/Victoria_%28reine_du_Royaume-Uni%29"
     },
     {
@@ -894,6 +946,7 @@
       "prompt": "Quel Premier ministre britannique a dirigé son pays pendant la Seconde Guerre mondiale ?",
       "answers": ["Winston Churchill", "Churchill"],
       "lastNameOk": true,
+      "person": true,
       "source": "https://fr.wikipedia.org/wiki/Winston_Churchill"
     },
     {
@@ -901,6 +954,7 @@
       "difficulty": 3,
       "prompt": "Quel militant indien a mené la lutte non violente pour l'indépendance de l'Inde ?",
       "answers": ["Gandhi", "Mahatma Gandhi", "Gandhi"],
+      "person": true,
       "source": "https://fr.wikipedia.org/wiki/Mohandas_Karamchand_Gandhi"
     },
     {
@@ -952,6 +1006,7 @@
       "difficulty": 2,
       "prompt": "Quel roi de Babylone a fait graver l'un des plus anciens codes de lois ?",
       "answers": ["Hammourabi", "Hammurabi"],
+      "person": true,
       "source": "https://fr.wikipedia.org/wiki/Code_de_Hammurabi"
     },
     {
@@ -966,6 +1021,7 @@
       "difficulty": 2,
       "prompt": "Quel pharaon a régné plus de 60 ans et fait bâtir Abou Simbel ?",
       "answers": ["Ramsès II", "Ramses II", "Ramsès 2", "Ramsès"],
+      "person": true,
       "source": "https://fr.wikipedia.org/wiki/Rams%C3%A8s_II"
     },
     {
@@ -1044,6 +1100,7 @@
       "difficulty": 2,
       "prompt": "Quel roi de France a été élu en 987, fondant une dynastie ?",
       "answers": ["Hugues Capet", "Capet"],
+      "person": true,
       "source": "https://fr.wikipedia.org/wiki/Hugues_Capet"
     },
     {
@@ -1065,6 +1122,7 @@
       "difficulty": 2,
       "prompt": "Quel roi anglais surnommé « Cœur de Lion » a mené la troisième croisade ?",
       "answers": ["Richard Cœur de Lion", "Richard Ier", "Richard Coeur de Lion", "Richard"],
+      "person": true,
       "source": "https://fr.wikipedia.org/wiki/Richard_C%C5%93ur_de_Lion"
     },
     {
@@ -1072,6 +1130,7 @@
       "difficulty": 2,
       "prompt": "Quelle reine a été mariée à Louis VII puis à Henri II d'Angleterre ?",
       "answers": ["Aliénor d'Aquitaine", "Alienor d'Aquitaine", "Aliénor"],
+      "person": true,
       "source": "https://fr.wikipedia.org/wiki/Ali%C3%A9nor_d%27Aquitaine"
     },
     {
@@ -1095,6 +1154,7 @@
       "difficulty": 2,
       "prompt": "Quel roi de France Jeanne d'Arc a-t-elle fait sacrer à Reims ?",
       "answers": ["Charles VII", "Charles 7"],
+      "person": true,
       "source": "https://fr.wikipedia.org/wiki/Charles_VII"
     },
     {
@@ -1109,6 +1169,7 @@
       "difficulty": 2,
       "prompt": "Quelle reine de France d'origine italienne était la mère de trois rois ?",
       "answers": ["Catherine de Médicis", "Catherine de Medicis"],
+      "person": true,
       "source": "https://fr.wikipedia.org/wiki/Catherine_de_M%C3%A9dicis"
     },
     {
@@ -1116,6 +1177,7 @@
       "difficulty": 2,
       "prompt": "Quelle reine d'Angleterre, fille d'Henri VIII, a régné de 1558 à 1603 ?",
       "answers": ["Élisabeth Ire", "Elisabeth Ire", "Elizabeth I", "Élisabeth 1re", "Élisabeth"],
+      "person": true,
       "source": "https://fr.wikipedia.org/wiki/%C3%89lisabeth_Ire"
     },
     {
@@ -1124,6 +1186,7 @@
       "prompt": "Quel navigateur a découvert le Canada et remonté le Saint-Laurent pour la France ?",
       "answers": ["Jacques Cartier", "Cartier"],
       "lastNameOk": true,
+      "person": true,
       "source": "https://fr.wikipedia.org/wiki/Jacques_Cartier"
     },
     {
@@ -1131,6 +1194,7 @@
       "difficulty": 2,
       "prompt": "Quel explorateur français a fondé la ville de Québec en 1608 ?",
       "answers": ["Samuel de Champlain", "Champlain"],
+      "person": true,
       "source": "https://fr.wikipedia.org/wiki/Samuel_de_Champlain"
     },
     {
@@ -1160,6 +1224,7 @@
       "difficulty": 2,
       "prompt": "Quel roi a révoqué l'édit de Nantes en 1685 ?",
       "answers": ["Louis XIV", "Louis 14"],
+      "person": true,
       "source": "https://fr.wikipedia.org/wiki/%C3%89dit_de_Fontainebleau_%281685%29"
     },
     {
@@ -1224,6 +1289,7 @@
       "prompt": "Quel chancelier a réalisé l'unité allemande en 1871 ?",
       "answers": ["Otto von Bismarck", "Bismarck"],
       "lastNameOk": true,
+      "person": true,
       "source": "https://fr.wikipedia.org/wiki/Otto_von_Bismarck"
     },
     {
@@ -1260,6 +1326,7 @@
       "prompt": "Quel dirigeant du Front populaire a été président du Conseil en 1936 ?",
       "answers": ["Léon Blum", "Blum", "Leon Blum"],
       "lastNameOk": true,
+      "person": true,
       "source": "https://fr.wikipedia.org/wiki/L%C3%A9on_Blum"
     },
     {
@@ -1303,6 +1370,7 @@
       "difficulty": 2,
       "prompt": "Quel révolutionnaire argentin, compagnon de Fidel Castro, est devenu une icône ?",
       "answers": ["Che Guevara", "Ernesto Guevara", "Le Che", "Che"],
+      "person": true,
       "source": "https://fr.wikipedia.org/wiki/Ernesto_Guevara"
     },
     {
@@ -1311,6 +1379,7 @@
       "prompt": "Quel dirigeant soviétique a lancé la perestroïka ?",
       "answers": ["Mikhaïl Gorbatchev", "Gorbatchev", "Mikhail Gorbatchev"],
       "lastNameOk": true,
+      "person": true,
       "source": "https://fr.wikipedia.org/wiki/Mikha%C3%AFl_Gorbatchev"
     },
     {
@@ -1333,6 +1402,7 @@
       "prompt": "Quel président américain a démissionné après le scandale du Watergate ?",
       "answers": ["Richard Nixon", "Nixon"],
       "lastNameOk": true,
+      "person": true,
       "source": "https://fr.wikipedia.org/wiki/Richard_Nixon"
     },
     {
@@ -1341,6 +1411,7 @@
       "prompt": "Quel président des États-Unis, premier Afro-Américain à ce poste, a été élu en 2008 ?",
       "answers": ["Barack Obama", "Obama"],
       "lastNameOk": true,
+      "person": true,
       "source": "https://fr.wikipedia.org/wiki/Barack_Obama"
     },
     {

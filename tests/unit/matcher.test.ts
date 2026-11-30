@@ -62,10 +62,10 @@ describe('tolerance', () => {
 describe('matchAnswer', () => {
   it.each([
     ['Zidane', zidane, 'correct'],
-    ['zinedine zidan', zidane, 'close'],
+    ['zinedine zidan', zidane, 'correct'],
     ['Zinédine Zidane', zidane, 'correct'],
     ['ZIDANE', zidane, 'correct'],
-    ['Zidone', zidane, 'close'],
+    ['Zidone', zidane, 'correct'],
     ['Zinedine', zidane, 'wrong'],
     ['Autriche', australie, 'wrong'],
     ['Australie', australie, 'correct'],
@@ -86,7 +86,7 @@ describe('matchAnswer', () => {
     ['Sydney', { answers: ['Canberra'], reject: ['Sydney'] }, 'wrong'],
     ['', { answers: ['Canberra'] }, 'wrong'],
     ['!!!', { answers: ['Canberra'] }, 'wrong'],
-    ['Picaso', { answers: ['Pablo Picasso'], lastNameOk: true }, 'close'],
+    ['Picaso', { answers: ['Pablo Picasso'], lastNameOk: true }, 'correct'],
     ['Pablo', { answers: ['Pablo Picasso'], lastNameOk: true }, 'wrong'],
     ['Monet', { answers: ['Claude Monet'], reject: ['Manet'], lastNameOk: true }, 'correct'],
     ['Manet', { answers: ['Claude Monet'], reject: ['Manet'], lastNameOk: true }, 'wrong'],
@@ -144,6 +144,62 @@ describe('matchAnswer', () => {
     expect(matchAnswer('Maree', { answers: ['Mare'] })).not.toBe('correct');
     expect(matchAnswer('Rennes', { answers: ['Renne'] })).not.toBe('correct');
     expect(matchAnswer('Athenes', { answers: ['Athéna', 'Athene'] })).not.toBe('correct');
+  });
+});
+
+describe('façons naturelles de taper une réponse', () => {
+  it('ordinaux des souverains', () => {
+    const francois = { answers: ['François Ier'] };
+    for (const g of [
+      'francois premier',
+      'François 1er',
+      'francois 1',
+      'François I',
+      'Francois Ier',
+    ])
+      expect(matchAnswer(g, francois)).toBe('correct');
+    expect(matchAnswer('francois 2', francois)).toBe('wrong');
+    expect(matchAnswer('jean paul deux', { answers: ['Jean-Paul II'] })).toBe('correct');
+    expect(matchAnswer('elisabeth second', { answers: ['Élisabeth II'] })).toBe('correct');
+    expect(matchAnswer('dix-neuvième siècle', { answers: ['XIXe siècle'] })).toBe('correct');
+    expect(matchAnswer('2e guerre mondiale', { answers: ['Seconde Guerre mondiale'] })).toBe(
+      'correct',
+    );
+    expect(matchAnswer('elder scrolls 5', { answers: ['Elder Scrolls V'] })).toBe('correct');
+  });
+
+  it('abréviations, apostrophes et traits d’union', () => {
+    expect(matchAnswer('St Exupery', { answers: ['Saint-Exupéry'] })).toBe('correct');
+    expect(matchAnswer('mt saint michel', { answers: ['Mont-Saint-Michel'] })).toBe('correct');
+    expect(matchAnswer('labeille', { answers: ["L'abeille"] })).toBe('correct');
+    expect(matchAnswer('pontneuf', { answers: ['Pont-Neuf'] })).toBe('correct');
+    // Mais deux nombres ne se collent pas : « 12 » n'est pas « 1/2 ».
+    expect(matchAnswer('12', { answers: ['1/2'] })).not.toBe('correct');
+    expect(matchAnswer('lune', { answers: ['1', 'une'] })).not.toBe('correct');
+  });
+
+  it('une petite faute passe dans un nom de personne', () => {
+    const carlsen = { answers: ['Magnus Carlsen'], lastNameOk: true };
+    expect(matchAnswer('carlson', carlsen)).toBe('correct');
+    expect(matchAnswer('magnus carlssons', carlsen)).toBe('correct');
+    expect(matchAnswer('karlsen', carlsen)).not.toBe('correct');
+    expect(matchAnswer('Jil', { answers: ['Jul'], person: true })).not.toBe('correct');
+    // Pas ailleurs : la réponse reste exacte.
+    expect(matchAnswer('Canbera', { answers: ['Canberra'] })).toBe('close');
+  });
+
+  it('le mot générique déjà dans la question devient facultatif', () => {
+    const musee = {
+      answers: ['Musée Arthur Rimbaud'],
+      prompt: 'Comment s’appelle le musée de Charleville consacré au poète ?',
+    };
+    expect(matchAnswer('Arthur Rimbaud', musee)).toBe('correct');
+    const reims = { answers: ['Cathédrale de Reims'], prompt: 'Quel est ce monument ?' };
+    expect(matchAnswer('reims', reims)).toBe('correct');
+    // La question ne dit pas « musée » : il faut le nom complet.
+    expect(
+      matchAnswer('Arthur Rimbaud', { answers: ['Musée Arthur Rimbaud'], prompt: 'Que visiter ?' }),
+    ).not.toBe('correct');
   });
 });
 

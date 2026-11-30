@@ -267,6 +267,7 @@
       "difficulty": 2,
       "prompt": "Quel joueur de tennis français, surnommé le Crocodile, a fondé la marque Lacoste ?",
       "answers": ["René Lacoste", "Lacoste", "Rene Lacoste"],
+      "person": true,
       "source": "https://fr.wikipedia.org/wiki/Ren%C3%A9_Lacoste"
     },
     {

@@ -112,3 +112,12 @@ Aucun `helmet` : les quatre en têtes de sécurité tiennent en quinze lignes da
 - **« Presque ! » reste**, comme simple indice : une réponse à une ou deux fautes près l'affiche et compte comme un essai raté. Jamais pour une saisie qui est la réponse d'une autre question (« triathlon »).
 - **Le chat** bloque aussi les messages qui donneraient la réponse avec une faute (« c'est pari »).
 - **Pluriels et accords ne sont pas des fautes** (précision de JIMMY) : « pyramide » = « pyramides », « cheval » = « chevaux », « bleues » = « bleu ». Le e du féminin peut être ajouté mais pas oublié, sinon « Zidan » passerait pour « Zidane ». Les mots qu'un s, un x ou un e change en un autre mot restent faux : « reine » pour « rein », « France » pour « franc », « Rennes » pour « renne », « Marx » pour « Mars »… La liste `FAUX_AMIS` du matcher a été faite en comparant toutes les réponses de la banque entre elles : à revoir quand on ajoute des réponses.
+
+## Audit des réponses (JIMMY : « vérifie tout »)
+
+Chaque réponse de la banque a été retapée de plusieurs façons naturelles par un script (minuscules, sans accents, sans trait d'union ni apostrophe, St/Mt, ordinaux en chiffres ou en lettres, article devant). Ce qui était refusé à tort est maintenant accepté :
+
+- **Ordinaux** : « François Ier », « François 1er », « François premier », « François I » et « François 1 » sont la même réponse. Pareil pour second/deuxième/IIe/2e, « dix-neuvième siècle » = « XIXe siècle ». À l'affichage, l'ordinal passe en exposant (« Iᵉʳ ») pour ne plus se lire « ler ».
+- **Abréviations** : St = Saint, Ste = Sainte, Mt = Mont. Apostrophe oubliée (« labeille ») et mots collés (« pontneuf ») passent. Deux nombres ne se collent jamais (« 12 » n'est pas « 1/2 »).
+- **Noms de personnes** : une petite faute passe (1 lettre, 2 pour un nom complet de plus de 10 lettres), avec la première lettre juste, sauf si la saisie est la réponse d'une autre question ou plus proche d'un refus. Une question est marquée `person` si elle a `lastNameOk` ou si son énoncé demande une personne (« Qui… », « Quel peintre… »). Le reste reste exact (choix de JIMMY).
+- **Mot générique facultatif** : si l'énoncé dit déjà « musée », « château », « lac »…, la partie distinctive suffit (« Arthur Rimbaud » pour « Musée Arthur Rimbaud »). Sur une photo « Quel est ce monument ? », le lieu suffit (« Reims » pour « Cathédrale de Reims »). Vérifié sans doublon entre deux monuments.

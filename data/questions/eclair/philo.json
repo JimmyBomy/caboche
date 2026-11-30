@@ -6,6 +6,7 @@
       "difficulty": 2,
       "prompt": "Quel philosophe grec a été condamné à boire la ciguë en 399 av. J.-C. ?",
       "answers": ["Socrate"],
+      "person": true,
       "source": "https://fr.wikipedia.org/wiki/Socrate"
     },
     {
@@ -13,6 +14,7 @@
       "difficulty": 2,
       "prompt": "Quel philosophe grec, élève de Socrate, a fondé l'Académie à Athènes ?",
       "answers": ["Platon"],
+      "person": true,
       "source": "https://fr.wikipedia.org/wiki/Platon"
     },
     {
@@ -20,6 +22,7 @@
       "difficulty": 2,
       "prompt": "Quel philosophe grec a été le précepteur d'Alexandre le Grand ?",
       "answers": ["Aristote"],
+      "person": true,
       "source": "https://fr.wikipedia.org/wiki/Aristote"
     },
     {
@@ -28,6 +31,7 @@
       "prompt": "Quel philosophe a écrit « Je pense, donc je suis » ?",
       "answers": ["René Descartes", "Descartes", "Rene Descartes"],
       "lastNameOk": true,
+      "person": true,
       "source": "https://fr.wikipedia.org/wiki/Je_pense%2C_donc_je_suis"
     },
     {
@@ -35,6 +39,7 @@
       "difficulty": 2,
       "prompt": "Quel philosophe vivait dans un tonneau selon la légende ?",
       "answers": ["Diogène", "Diogene", "Diogène de Sinope"],
+      "person": true,
       "source": "https://fr.wikipedia.org/wiki/Diog%C3%A8ne_de_Sinope"
     },
     {
@@ -50,6 +55,7 @@
       "prompt": "Quel philosophe allemand a écrit « Ainsi parlait Zarathoustra » ?",
       "answers": ["Friedrich Nietzsche", "Nietzsche"],
       "lastNameOk": true,
+      "person": true,
       "source": "https://fr.wikipedia.org/wiki/Friedrich_Nietzsche"
     },
     {
@@ -58,6 +64,7 @@
       "prompt": "Quel philosophe allemand a écrit « Critique de la raison pure » ?",
       "answers": ["Emmanuel Kant", "Kant", "Immanuel Kant"],
       "lastNameOk": true,
+      "person": true,
       "source": "https://fr.wikipedia.org/wiki/Emmanuel_Kant"
     },
     {
@@ -66,6 +73,7 @@
       "prompt": "Quel penseur allemand a écrit « Le Capital » ?",
       "answers": ["Karl Marx", "Marx"],
       "lastNameOk": true,
+      "person": true,
       "source": "https://fr.wikipedia.org/wiki/Le_Capital"
     },
     {
@@ -75,6 +83,7 @@
       "answers": ["Jean-Jacques Rousseau", "Rousseau"],
       "reject": ["Voltaire"],
       "lastNameOk": true,
+      "person": true,
       "source": "https://fr.wikipedia.org/wiki/Du_contrat_social"
     },
     {
@@ -82,6 +91,7 @@
       "difficulty": 2,
       "prompt": "Quel philosophe des Lumières a défendu la séparation des pouvoirs dans « De l'esprit des lois » ?",
       "answers": ["Montesquieu"],
+      "person": true,
       "source": "https://fr.wikipedia.org/wiki/De_l%27esprit_des_lois"
     },
     {
@@ -104,6 +114,7 @@
       "prompt": "Quel penseur a écrit les « Pensées » et imaginé un pari sur l'existence de Dieu ?",
       "answers": ["Blaise Pascal", "Pascal"],
       "lastNameOk": true,
+      "person": true,
       "source": "https://fr.wikipedia.org/wiki/Pari_de_Pascal"
     },
     {
@@ -112,6 +123,7 @@
       "prompt": "Quel penseur italien a écrit « Le Prince » en 1513 ?",
       "answers": ["Nicolas Machiavel", "Machiavel", "Machiavelli"],
       "lastNameOk": true,
+      "person": true,
       "source": "https://fr.wikipedia.org/wiki/Le_Prince"
     },
     {
@@ -120,6 +132,7 @@
       "prompt": "Quel philosophe anglais a écrit « Léviathan » et repris la formule « l'homme est un loup pour l'homme » ?",
       "answers": ["Thomas Hobbes", "Hobbes"],
       "lastNameOk": true,
+      "person": true,
       "source": "https://fr.wikipedia.org/wiki/Thomas_Hobbes"
     },
     {
@@ -127,6 +140,7 @@
       "difficulty": 2,
       "prompt": "Quel philosophe chinois a enseigné le respect des anciens et de la famille, vers 500 av. J.-C. ?",
       "answers": ["Confucius", "Kongzi"],
+      "person": true,
       "source": "https://fr.wikipedia.org/wiki/Confucius"
     },
     {
@@ -141,6 +155,7 @@
       "difficulty": 2,
       "prompt": "Quel philosophe grec a fait sa devise de « Connais-toi toi-même », inscrit à Delphes ?",
       "answers": ["Socrate"],
+      "person": true,
       "source": "https://fr.wikipedia.org/wiki/Connais-toi_toi-m%C3%AAme"
     },
     {
@@ -155,6 +170,7 @@
       "difficulty": 2,
       "prompt": "Quel empereur romain philosophe a écrit les « Pensées pour moi-même » ?",
       "answers": ["Marc Aurèle", "Marc Aurele", "Marc-Aurèle"],
+      "person": true,
       "source": "https://fr.wikipedia.org/wiki/Marc_Aur%C3%A8le"
     },
     {
@@ -162,6 +178,7 @@
       "difficulty": 2,
       "prompt": "Quel philosophe grec a donné son nom à une philosophie de la recherche du plaisir simple ?",
       "answers": ["Épicure", "Epicure"],
+      "person": true,
       "source": "https://fr.wikipedia.org/wiki/%C3%89picure"
     },
     {
@@ -225,6 +242,7 @@
       "difficulty": 2,
       "prompt": "Quel philosophe a lancé « Dieu est mort » ?",
       "answers": ["Nietzsche", "Friedrich Nietzsche"],
+      "person": true,
       "source": "https://fr.wikipedia.org/wiki/Dieu_est_mort"
     },
     {
@@ -233,6 +251,7 @@
       "prompt": "Quel psychanalyste autrichien a étudié les rêves et l'inconscient ?",
       "answers": ["Sigmund Freud", "Freud"],
       "lastNameOk": true,
+      "person": true,
       "source": "https://fr.wikipedia.org/wiki/Sigmund_Freud"
     },
     {
@@ -247,6 +266,7 @@
       "difficulty": 2,
       "prompt": "Quel philosophe français a écrit les « Essais » au XVIe siècle ?",
       "answers": ["Michel de Montaigne", "Montaigne"],
+      "person": true,
       "source": "https://fr.wikipedia.org/wiki/Essais_%28Montaigne%29"
     },
     {
@@ -255,6 +275,7 @@
       "prompt": "Quel philosophe néerlandais a écrit « L'Éthique » au XVIIe siècle ?",
       "answers": ["Baruch Spinoza", "Spinoza"],
       "lastNameOk": true,
+      "person": true,
       "source": "https://fr.wikipedia.org/wiki/Baruch_Spinoza"
     },
     {
@@ -263,6 +284,7 @@
       "prompt": "Quelle philosophe a écrit sur la « banalité du mal » après le procès Eichmann ?",
       "answers": ["Hannah Arendt", "Arendt"],
       "lastNameOk": true,
+      "person": true,
       "source": "https://fr.wikipedia.org/wiki/Hannah_Arendt"
     }
   ]

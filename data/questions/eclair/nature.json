@@ -213,6 +213,7 @@
       "difficulty": 2,
       "prompt": "Quelle grande forêt de conifères couvre le nord de la Russie et du Canada ?",
       "answers": ["Taïga", "Taiga", "Forêt boréale"],
+      "person": true,
       "source": "https://fr.wikipedia.org/wiki/Ta%C3%AFga"
     },
     {
@@ -352,6 +353,7 @@
       "prompt": "Quelle célèbre grotte ornée de Dordogne a été découverte en 1940 ?",
       "answers": ["Lascaux", "Grotte de Lascaux"],
       "reject": ["Chauvet"],
+      "person": true,
       "source": "https://fr.wikipedia.org/wiki/Grotte_de_Lascaux"
     },
     {

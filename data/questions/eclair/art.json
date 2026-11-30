@@ -6,6 +6,7 @@
       "difficulty": 1,
       "prompt": "Qui a peint « La Joconde » ?",
       "answers": ["Léonard de Vinci", "De Vinci", "Vinci", "Leonardo da Vinci", "Léonard"],
+      "person": true,
       "source": "https://fr.wikipedia.org/wiki/La_Joconde"
     },
     {
@@ -14,6 +15,7 @@
       "prompt": "Quel peintre néerlandais s'est coupé une partie de l'oreille ?",
       "answers": ["Vincent van Gogh", "Van Gogh"],
       "lastNameOk": true,
+      "person": true,
       "source": "https://fr.wikipedia.org/wiki/Vincent_van_Gogh"
     },
     {
@@ -22,6 +24,7 @@
       "prompt": "Qui a écrit « Les Misérables » ?",
       "answers": ["Victor Hugo", "Hugo"],
       "lastNameOk": true,
+      "person": true,
       "source": "https://fr.wikipedia.org/wiki/Les_Mis%C3%A9rables"
     },
     {
@@ -30,6 +33,7 @@
       "prompt": "Quel peintre espagnol a peint « Guernica » ?",
       "answers": ["Pablo Picasso", "Picasso"],
       "lastNameOk": true,
+      "person": true,
       "source": "https://fr.wikipedia.org/wiki/Guernica_%28Picasso%29"
     },
     {
@@ -37,6 +41,7 @@
       "difficulty": 1,
       "prompt": "Qui a écrit « Le Petit Prince » ?",
       "answers": ["Antoine de Saint-Exupéry", "Saint-Exupéry", "Saint Exupéry", "Saint-Exupery"],
+      "person": true,
       "source": "https://fr.wikipedia.org/wiki/Le_Petit_Prince"
     },
     {
@@ -45,6 +50,7 @@
       "prompt": "Quel dramaturge a écrit « Roméo et Juliette » ?",
       "answers": ["William Shakespeare", "Shakespeare"],
       "lastNameOk": true,
+      "person": true,
       "source": "https://fr.wikipedia.org/wiki/Rom%C3%A9o_et_Juliette"
     },
     {
@@ -54,6 +60,7 @@
       "answers": ["Claude Monet", "Monet"],
       "reject": ["Manet"],
       "lastNameOk": true,
+      "person": true,
       "source": "https://fr.wikipedia.org/wiki/Les_Nymph%C3%A9as"
     },
     {
@@ -62,6 +69,7 @@
       "prompt": "Quel sculpteur a créé « Le Penseur » ?",
       "answers": ["Auguste Rodin", "Rodin"],
       "lastNameOk": true,
+      "person": true,
       "source": "https://fr.wikipedia.org/wiki/Le_Penseur"
     },
     {
@@ -70,6 +78,7 @@
       "prompt": "Qui a écrit « Les Fleurs du mal » ?",
       "answers": ["Charles Baudelaire", "Baudelaire"],
       "lastNameOk": true,
+      "person": true,
       "source": "https://fr.wikipedia.org/wiki/Les_Fleurs_du_mal"
     },
     {
@@ -78,6 +87,7 @@
       "prompt": "Quel auteur a écrit « Notre-Dame de Paris » ?",
       "answers": ["Victor Hugo", "Hugo"],
       "lastNameOk": true,
+      "person": true,
       "source": "https://fr.wikipedia.org/wiki/Notre-Dame_de_Paris_%28roman%29"
     },
     {
@@ -86,6 +96,7 @@
       "prompt": "Quel peintre a peint « La Nuit étoilée » ?",
       "answers": ["Vincent van Gogh", "Van Gogh"],
       "lastNameOk": true,
+      "person": true,
       "source": "https://fr.wikipedia.org/wiki/La_Nuit_%C3%A9toil%C3%A9e"
     },
     {
@@ -101,6 +112,7 @@
       "prompt": "Quel peintre surréaliste espagnol a peint des montres molles ?",
       "answers": ["Salvador Dalí", "Dali", "Dalí"],
       "lastNameOk": true,
+      "person": true,
       "source": "https://fr.wikipedia.org/wiki/La_Persistance_de_la_m%C3%A9moire"
     },
     {
@@ -108,6 +120,7 @@
       "difficulty": 2,
       "prompt": "Qui a écrit la saga « Harry Potter » ?",
       "answers": ["J. K. Rowling", "JK Rowling", "Rowling"],
+      "person": true,
       "source": "https://fr.wikipedia.org/wiki/J._K._Rowling"
     },
     {
@@ -116,6 +129,7 @@
       "prompt": "Quel peintre a peint « Le Cri » ?",
       "answers": ["Edvard Munch", "Munch"],
       "lastNameOk": true,
+      "person": true,
       "source": "https://fr.wikipedia.org/wiki/Le_Cri"
     },
     {
@@ -123,6 +137,7 @@
       "difficulty": 2,
       "prompt": "Quel auteur a créé le détective Sherlock Holmes ?",
       "answers": ["Arthur Conan Doyle", "Conan Doyle", "Doyle"],
+      "person": true,
       "source": "https://fr.wikipedia.org/wiki/Arthur_Conan_Doyle"
     },
     {
@@ -131,6 +146,7 @@
       "prompt": "Qui a écrit « Vingt Mille Lieues sous les mers » ?",
       "answers": ["Jules Verne", "Verne"],
       "lastNameOk": true,
+      "person": true,
       "source": "https://fr.wikipedia.org/wiki/Vingt_Mille_Lieues_sous_les_mers"
     },
     {
@@ -152,6 +168,7 @@
       "difficulty": 2,
       "prompt": "Qui a peint le plafond de la chapelle Sixtine ?",
       "answers": ["Michel-Ange", "Michel Ange", "Michelangelo"],
+      "person": true,
       "source": "https://fr.wikipedia.org/wiki/Plafond_de_la_chapelle_Sixtine"
     },
     {
@@ -160,6 +177,7 @@
       "prompt": "Qui a écrit « Germinal » ?",
       "answers": ["Émile Zola", "Zola", "Emile Zola"],
       "lastNameOk": true,
+      "person": true,
       "source": "https://fr.wikipedia.org/wiki/Germinal_%28roman%29"
     },
     {
@@ -168,6 +186,7 @@
       "prompt": "Qui a écrit « Le Comte de Monte-Cristo » ?",
       "answers": ["Alexandre Dumas", "Dumas"],
       "lastNameOk": true,
+      "person": true,
       "source": "https://fr.wikipedia.org/wiki/Le_Comte_de_Monte-Cristo"
     },
     {
@@ -176,6 +195,7 @@
       "prompt": "Quel poète a écrit « Le Dormeur du val » ?",
       "answers": ["Arthur Rimbaud", "Rimbaud"],
       "lastNameOk": true,
+      "person": true,
       "source": "https://fr.wikipedia.org/wiki/Le_Dormeur_du_val"
     },
     {
@@ -184,6 +204,7 @@
       "prompt": "Qui a écrit « L'Étranger » et « La Peste » ?",
       "answers": ["Albert Camus", "Camus"],
       "lastNameOk": true,
+      "person": true,
       "source": "https://fr.wikipedia.org/wiki/Albert_Camus"
     },
     {
@@ -191,6 +212,7 @@
       "difficulty": 2,
       "prompt": "Qui a créé le personnage de Tintin ?",
       "answers": ["Hergé", "Herge"],
+      "person": true,
       "source": "https://fr.wikipedia.org/wiki/Herg%C3%A9"
     },
     {
@@ -219,6 +241,7 @@
       "difficulty": 3,
       "prompt": "Quel écrivain russe a écrit « Crime et Châtiment » ?",
       "answers": ["Fiodor Dostoïevski", "Dostoïevski", "Dostoievski"],
+      "person": true,
       "source": "https://fr.wikipedia.org/wiki/Crime_et_Ch%C3%A2timent"
     },
     {
@@ -227,6 +250,7 @@
       "prompt": "Qui a écrit « Les Trois Mousquetaires » ?",
       "answers": ["Alexandre Dumas", "Dumas"],
       "lastNameOk": true,
+      "person": true,
       "source": "https://fr.wikipedia.org/wiki/Les_Trois_Mousquetaires"
     },
     {
@@ -235,6 +259,7 @@
       "prompt": "Quel peintre français est célèbre pour ses danseuses de ballet ?",
       "answers": ["Edgar Degas", "Degas"],
       "lastNameOk": true,
+      "person": true,
       "source": "https://fr.wikipedia.org/wiki/Edgar_Degas"
     },
     {
@@ -249,6 +274,7 @@
       "difficulty": 2,
       "prompt": "Qui a écrit « Candide » ?",
       "answers": ["Voltaire"],
+      "person": true,
       "source": "https://fr.wikipedia.org/wiki/Candide"
     },
     {
@@ -256,6 +282,7 @@
       "difficulty": 3,
       "prompt": "Quel architecte a conçu la pyramide du Louvre ?",
       "answers": ["Ieoh Ming Pei", "Pei", "I. M. Pei", "IM Pei"],
+      "person": true,
       "source": "https://fr.wikipedia.org/wiki/Pyramide_du_Louvre"
     },
     {
@@ -263,6 +290,7 @@
       "difficulty": 2,
       "prompt": "Quel personnage de Hugo est un forçat devenu maire ?",
       "answers": ["Jean Valjean", "Valjean"],
+      "person": true,
       "source": "https://fr.wikipedia.org/wiki/Jean_Valjean"
     },
     {
@@ -270,6 +298,7 @@
       "difficulty": 2,
       "prompt": "Qui a écrit « Le Rouge et le Noir » ?",
       "answers": ["Stendhal"],
+      "person": true,
       "source": "https://fr.wikipedia.org/wiki/Le_Rouge_et_le_Noir"
     },
     {
@@ -278,6 +307,7 @@
       "prompt": "Qui a écrit « Madame Bovary » ?",
       "answers": ["Gustave Flaubert", "Flaubert"],
       "lastNameOk": true,
+      "person": true,
       "source": "https://fr.wikipedia.org/wiki/Madame_Bovary"
     },
     {
@@ -286,6 +316,7 @@
       "prompt": "Qui a écrit « Le Père Goriot » ?",
       "answers": ["Honoré de Balzac", "Balzac", "Honore de Balzac"],
       "lastNameOk": true,
+      "person": true,
       "source": "https://fr.wikipedia.org/wiki/Le_P%C3%A8re_Goriot"
     },
     {
@@ -294,6 +325,7 @@
       "prompt": "Qui a écrit « Le Tour du monde en quatre-vingts jours » ?",
       "answers": ["Jules Verne", "Verne"],
       "lastNameOk": true,
+      "person": true,
       "source": "https://fr.wikipedia.org/wiki/Le_Tour_du_monde_en_quatre-vingts_jours"
     },
     {
@@ -301,6 +333,7 @@
       "difficulty": 2,
       "prompt": "Qui a écrit « Les Fables », dont « Le Corbeau et le Renard » ?",
       "answers": ["Jean de La Fontaine", "La Fontaine"],
+      "person": true,
       "source": "https://fr.wikipedia.org/wiki/Fables_de_La_Fontaine"
     },
     {
@@ -310,6 +343,7 @@
       "answers": ["Charles Perrault", "Perrault"],
       "reject": ["Grimm"],
       "lastNameOk": true,
+      "person": true,
       "source": "https://fr.wikipedia.org/wiki/Charles_Perrault"
     },
     {
@@ -325,6 +359,7 @@
       "prompt": "Quel auteur danois a écrit « La Petite Sirène » et « Le Vilain Petit Canard » ?",
       "answers": ["Hans Christian Andersen", "Andersen"],
       "lastNameOk": true,
+      "person": true,
       "source": "https://fr.wikipedia.org/wiki/Hans_Christian_Andersen"
     },
     {
@@ -333,6 +368,7 @@
       "prompt": "Qui a écrit « Cyrano de Bergerac » ?",
       "answers": ["Edmond Rostand", "Rostand"],
       "lastNameOk": true,
+      "person": true,
       "source": "https://fr.wikipedia.org/wiki/Cyrano_de_Bergerac_%28Rostand%29"
     },
     {
@@ -342,6 +378,7 @@
       "answers": ["Pierre Corneille", "Corneille"],
       "reject": ["Racine"],
       "lastNameOk": true,
+      "person": true,
       "source": "https://fr.wikipedia.org/wiki/Le_Cid"
     },
     {
@@ -351,6 +388,7 @@
       "answers": ["Jean Racine", "Racine"],
       "reject": ["Corneille"],
       "lastNameOk": true,
+      "person": true,
       "source": "https://fr.wikipedia.org/wiki/Jean_Racine"
     },
     {
@@ -365,6 +403,7 @@
       "difficulty": 2,
       "prompt": "Qui a écrit « Les Liaisons dangereuses » ?",
       "answers": ["Choderlos de Laclos", "Laclos", "Pierre Choderlos de Laclos"],
+      "person": true,
       "source": "https://fr.wikipedia.org/wiki/Les_Liaisons_dangereuses"
     },
     {
@@ -372,6 +411,7 @@
       "difficulty": 2,
       "prompt": "Qui a écrit « Bel-Ami » et « Le Horla » ?",
       "answers": ["Guy de Maupassant", "Maupassant"],
+      "person": true,
       "source": "https://fr.wikipedia.org/wiki/Guy_de_Maupassant"
     },
     {
@@ -380,6 +420,7 @@
       "prompt": "Qui a écrit « À la recherche du temps perdu » ?",
       "answers": ["Marcel Proust", "Proust"],
       "lastNameOk": true,
+      "person": true,
       "source": "https://fr.wikipedia.org/wiki/%C3%80_la_recherche_du_temps_perdu"
     },
     {
@@ -388,6 +429,7 @@
       "prompt": "Quel poète a écrit « Demain, dès l'aube… » pour sa fille Léopoldine ?",
       "answers": ["Victor Hugo", "Hugo"],
       "lastNameOk": true,
+      "person": true,
       "source": "https://fr.wikipedia.org/wiki/Demain%2C_d%C3%A8s_l%27aube%E2%80%A6"
     },
     {
@@ -396,6 +438,7 @@
       "prompt": "Quel poète a écrit « Alcools », dont « Le Pont Mirabeau » ?",
       "answers": ["Guillaume Apollinaire", "Apollinaire"],
       "lastNameOk": true,
+      "person": true,
       "source": "https://fr.wikipedia.org/wiki/Alcools"
     },
     {
@@ -404,6 +447,7 @@
       "prompt": "Quel poète a écrit « Paroles », avec « Barbara » ?",
       "answers": ["Jacques Prévert", "Prévert", "Prevert"],
       "lastNameOk": true,
+      "person": true,
       "source": "https://fr.wikipedia.org/wiki/Paroles_%28Pr%C3%A9vert%29"
     },
     {
@@ -411,6 +455,7 @@
       "difficulty": 3,
       "prompt": "Quelle écrivaine a publié « Le Deuxième Sexe » en 1949 ?",
       "answers": ["Simone de Beauvoir", "Beauvoir", "De Beauvoir"],
+      "person": true,
       "source": "https://fr.wikipedia.org/wiki/Le_Deuxi%C3%A8me_Sexe"
     },
     {
@@ -419,6 +464,7 @@
       "prompt": "Quel écrivain a écrit « Huis clos », avec la phrase « L'enfer, c'est les autres » ?",
       "answers": ["Jean-Paul Sartre", "Sartre"],
       "lastNameOk": true,
+      "person": true,
       "source": "https://fr.wikipedia.org/wiki/Huis_clos"
     },
     {
@@ -427,6 +473,7 @@
       "prompt": "Quelle autrice française a reçu le prix Nobel de littérature en 2022 ?",
       "answers": ["Annie Ernaux", "Ernaux"],
       "lastNameOk": true,
+      "person": true,
       "source": "https://fr.wikipedia.org/wiki/Annie_Ernaux"
     },
     {
@@ -435,6 +482,7 @@
       "prompt": "Quel écrivain anglais a écrit « 1984 » et « La Ferme des animaux » ?",
       "answers": ["George Orwell", "Orwell"],
       "lastNameOk": true,
+      "person": true,
       "source": "https://fr.wikipedia.org/wiki/George_Orwell"
     },
     {
@@ -442,6 +490,7 @@
       "difficulty": 2,
       "prompt": "Quel auteur a créé l'univers de la Terre du Milieu ?",
       "answers": ["J. R. R. Tolkien", "Tolkien", "JRR Tolkien"],
+      "person": true,
       "source": "https://fr.wikipedia.org/wiki/J._R._R._Tolkien"
     },
     {
@@ -450,6 +499,7 @@
       "prompt": "Qui a écrit « Les Aventures d'Alice au pays des merveilles » ?",
       "answers": ["Lewis Carroll", "Carroll"],
       "lastNameOk": true,
+      "person": true,
       "source": "https://fr.wikipedia.org/wiki/Lewis_Carroll"
     },
     {
@@ -458,6 +508,7 @@
       "prompt": "Qui a écrit « Don Quichotte » ?",
       "answers": ["Miguel de Cervantes", "Cervantes", "Cervantès"],
       "lastNameOk": true,
+      "person": true,
       "source": "https://fr.wikipedia.org/wiki/Don_Quichotte"
     },
     {
@@ -467,6 +518,7 @@
       "answers": ["Léon Tolstoï", "Tolstoï", "Tolstoi", "Leon Tolstoi"],
       "reject": ["Dostoïevski"],
       "lastNameOk": true,
+      "person": true,
       "source": "https://fr.wikipedia.org/wiki/Guerre_et_Paix"
     },
     {
@@ -475,6 +527,7 @@
       "prompt": "Quel auteur américain a écrit « Les Aventures de Tom Sawyer » ?",
       "answers": ["Mark Twain", "Twain"],
       "lastNameOk": true,
+      "person": true,
       "source": "https://fr.wikipedia.org/wiki/Mark_Twain"
     },
     {
@@ -483,6 +536,7 @@
       "prompt": "Qui a écrit « Frankenstein » en 1818 ?",
       "answers": ["Mary Shelley", "Shelley"],
       "lastNameOk": true,
+      "person": true,
       "source": "https://fr.wikipedia.org/wiki/Mary_Shelley"
     },
     {
@@ -491,6 +545,7 @@
       "prompt": "Quel auteur irlandais a écrit « Dracula » ?",
       "answers": ["Bram Stoker", "Stoker"],
       "lastNameOk": true,
+      "person": true,
       "source": "https://fr.wikipedia.org/wiki/Bram_Stoker"
     },
     {
@@ -499,6 +554,7 @@
       "prompt": "Quelle romancière britannique a créé Hercule Poirot ?",
       "answers": ["Agatha Christie", "Christie"],
       "lastNameOk": true,
+      "person": true,
       "source": "https://fr.wikipedia.org/wiki/Agatha_Christie"
     },
     {
@@ -507,6 +563,7 @@
       "prompt": "Quel écrivain français a créé le gentleman cambrioleur Arsène Lupin ?",
       "answers": ["Maurice Leblanc", "Leblanc"],
       "lastNameOk": true,
+      "person": true,
       "source": "https://fr.wikipedia.org/wiki/Maurice_Leblanc"
     },
     {
@@ -529,6 +586,7 @@
       "prompt": "Quel peintre espagnol a cofondé le cubisme avec Georges Braque ?",
       "answers": ["Pablo Picasso", "Picasso"],
       "lastNameOk": true,
+      "person": true,
       "source": "https://fr.wikipedia.org/wiki/Cubisme"
     },
     {
@@ -537,6 +595,7 @@
       "prompt": "Quel peintre a peint « Les Tournesols » ?",
       "answers": ["Vincent van Gogh", "Van Gogh"],
       "reject": ["Gauguin"],
+      "person": true,
       "source": "https://fr.wikipedia.org/wiki/Les_Tournesols"
     },
     {
@@ -545,6 +604,7 @@
       "prompt": "Quel peintre français est parti peindre à Tahiti ?",
       "answers": ["Paul Gauguin", "Gauguin"],
       "lastNameOk": true,
+      "person": true,
       "source": "https://fr.wikipedia.org/wiki/Paul_Gauguin"
     },
     {
@@ -554,6 +614,7 @@
       "answers": ["Claude Monet", "Monet"],
       "reject": ["Manet"],
       "lastNameOk": true,
+      "person": true,
       "source": "https://fr.wikipedia.org/wiki/Impression%2C_soleil_levant"
     },
     {
@@ -562,6 +623,7 @@
       "prompt": "Quel artiste américain a peint des boîtes de soupe Campbell et des portraits de Marilyn ?",
       "answers": ["Andy Warhol", "Warhol"],
       "lastNameOk": true,
+      "person": true,
       "source": "https://fr.wikipedia.org/wiki/Andy_Warhol"
     },
     {
@@ -576,6 +638,7 @@
       "difficulty": 3,
       "prompt": "Quelle peintre mexicaine est célèbre pour ses autoportraits aux sourcils joints ?",
       "answers": ["Frida Kahlo", "Kahlo", "Frida"],
+      "person": true,
       "source": "https://fr.wikipedia.org/wiki/Frida_Kahlo"
     },
     {
@@ -584,6 +647,7 @@
       "prompt": "Quel peintre belge surréaliste a peint « Ceci n'est pas une pipe » ?",
       "answers": ["René Magritte", "Magritte", "Rene Magritte"],
       "lastNameOk": true,
+      "person": true,
       "source": "https://fr.wikipedia.org/wiki/La_Trahison_des_images"
     },
     {
@@ -592,6 +656,7 @@
       "prompt": "Quel peintre américain a projeté de la peinture sur ses toiles posées au sol ?",
       "answers": ["Jackson Pollock", "Pollock"],
       "lastNameOk": true,
+      "person": true,
       "source": "https://fr.wikipedia.org/wiki/Jackson_Pollock"
     },
     {
@@ -600,6 +665,7 @@
       "prompt": "Quelle sculptrice a été l'élève et la compagne de Rodin ?",
       "answers": ["Camille Claudel", "Claudel"],
       "lastNameOk": true,
+      "person": true,
       "source": "https://fr.wikipedia.org/wiki/Camille_Claudel"
     },
     {
@@ -608,6 +674,7 @@
       "prompt": "Quel sculpteur italien de la Renaissance a sculpté le « David » de Florence ?",
       "answers": ["Michel-Ange", "Michel Ange", "Michelangelo"],
       "reject": ["Donatello"],
+      "person": true,
       "source": "https://fr.wikipedia.org/wiki/David_%28Michel-Ange%29"
     },
     {
