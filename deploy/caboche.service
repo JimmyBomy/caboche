@@ -1,0 +1,26 @@
+[Unit]
+Description=Caboche, jeu de culture générale multijoueur
+After=network.target
+
+[Service]
+Type=simple
+User=caboche
+Group=caboche
+WorkingDirectory=/srv/caboche/app
+Environment=NODE_ENV=production
+Environment=PORT=3200
+Environment=HOST=127.0.0.1
+ExecStart=/opt/node22/bin/node dist/server/index.js
+Restart=always
+RestartSec=3
+KillSignal=SIGTERM
+TimeoutStopSec=10
+
+NoNewPrivileges=true
+PrivateTmp=true
+ProtectSystem=strict
+ProtectHome=true
+ReadOnlyPaths=/srv/caboche
+
+[Install]
+WantedBy=multi-user.target

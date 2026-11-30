@@ -52,4 +52,18 @@ Les choix techniques sont dans [DECISIONS.md](DECISIONS.md).
 
 ## Déployer
 
-Arrive à l'étape 12 (nginx, systemd, Cloudflare).
+En ligne sur https://caboche.jimmybomy.fr. Les fichiers sont dans `deploy/` :
+
+| Fichier              | Rôle                                                                                          |
+| -------------------- | --------------------------------------------------------------------------------------------- |
+| `caboche.service`    | service systemd : `NODE_ENV=production`, port 3200 sur 127.0.0.1, redémarrage auto            |
+| `nginx-caboche.conf` | nginx en reverse proxy, WebSocket (`Upgrade`, `Connection`, `proxy_read_timeout 3600s`)       |
+| `mettre-a-jour.sh`   | `git pull`, `npm ci`, `npm run build`, redémarrage du service, puis vérifie que le jeu répond |
+
+Sur le serveur, le code est dans `/srv/caboche/app` (utilisateur `caboche`) et Node 22 dans `/opt/node22`. Le DNS passe par Cloudflare (enregistrement A `caboche`, proxy activé) : Cloudflare gère le HTTPS côté joueurs, nginx a un certificat d'origine.
+
+Pour mettre à jour : Actions du dépôt jimmybomy.fr > « Caboche (jeu en ligne) » > `mettre-a-jour`, ou en SSH :
+
+```bash
+sudo /srv/caboche/app/deploy/mettre-a-jour.sh
+```
