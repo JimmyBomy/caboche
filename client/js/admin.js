@@ -9,6 +9,7 @@ const THEMES = [
   'pays',
   'monuments',
   'france',
+  'regions',
   'histoire',
   'philo',
   'religions',

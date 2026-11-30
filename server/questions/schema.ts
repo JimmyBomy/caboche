@@ -33,6 +33,7 @@ export const THEMES = [
   'religions',
   'mode',
   'pays',
+  'regions',
 ] as const;
 export type Theme = (typeof THEMES)[number];
 
