@@ -168,13 +168,22 @@ a {
 }
 
 .logo {
+  display: flex;
+  align-items: center;
+  gap: 0.12em;
   margin: 0;
-  font-size: clamp(3.6rem, 15vw, 7rem);
+  font-size: clamp(3.2rem, 13vw, 5.8rem);
   font-weight: 800;
   line-height: 0.88;
   letter-spacing: -0.05em;
   color: var(--papier);
   text-shadow: 5px 6px 0 var(--ombre);
+}
+
+.logo__mark {
+  flex: none;
+  width: 0.78em;
+  height: 0.78em;
 }
 
 .tagline {
@@ -310,6 +319,14 @@ a {
   color: var(--papier);
   text-decoration: none;
   text-shadow: 3px 3px 0 var(--ombre);
+  display: inline-flex;
+  align-items: center;
+  gap: 0.35rem;
+}
+
+.brand__mark {
+  width: 2.3rem;
+  height: 2.3rem;
 }
 
 .code-box {

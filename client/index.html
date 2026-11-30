@@ -20,6 +20,10 @@
     <meta property="og:locale" content="fr_FR" />
     <meta name="twitter:card" content="summary_large_image" />
     <meta name="theme-color" content="#0f2530" />
+    <link rel="icon" href="/favicon.ico" sizes="48x48" />
+    <link rel="icon" href="/favicon.svg" type="image/svg+xml" />
+    <link rel="apple-touch-icon" href="/apple-touch-icon.png" />
+    <link rel="manifest" href="/site.webmanifest" />
     <link rel="stylesheet" href="/css/base.css" />
     <script type="module" src="/js/main.js"></script>
   </head>
@@ -34,7 +38,12 @@
     </button>
     <main class="page page--home">
       <header class="hero">
-        <h1 class="logo" data-i18n="app.name">Caboche</h1>
+        <h1 class="logo">
+          <img class="logo__mark" src="/img/marque.svg" alt="" width="64" height="64" /><span
+            data-i18n="app.name"
+            >Caboche</span
+          >
+        </h1>
         <p class="tagline" data-i18n="app.tagline"></p>
         <div id="fan" class="fan" aria-hidden="true"></div>
       </header>
