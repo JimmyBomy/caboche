@@ -55,13 +55,23 @@ def text(s):
     return re.sub(r'\s+', ' ', s).strip()
 
 
-def fetch_one(page):
-    """Renvoie (fichier Commons, crédit, licence, url de la vignette) ou une raison de refus."""
+def fetch_one(page, files):
+    """Renvoie (fichier Commons, crédit, licence, url de la vignette) ou une raison de refus.
+    Essaie d'abord les fichiers donnés, puis l'image principale de la page."""
+    for name in files:
+        got = file_info(name)
+        if not isinstance(got, str):
+            return got
+        print('  ', name, ':', got, flush=True)
     p = api(action='query', titles=page, prop='pageimages', piprop='name', redirects='1')['query']['pages'][0]
     name = p.get('pageimage')
     if not name:
         return 'pas d\'image principale'
-    info = api(action='query', titles='File:' + name, prop='imageinfo', iiprop='url|extmetadata', iiurlwidth='960')
+    return file_info(name)
+
+
+def file_info(name):
+    info = api(action='query', titles='File:' + name, redirects='1', prop='imageinfo', iiprop='url|extmetadata', iiurlwidth='960')
     ii = (info['query']['pages'][0].get('imageinfo') or [None])[0]
     if not ii:
         return 'image introuvable'
@@ -69,9 +79,10 @@ def fetch_one(page):
     license = text(em.get('LicenseShortName', {}).get('value'))
     if em.get('NonFree', {}).get('value') or not FREE.search(license):
         return 'licence non libre : ' + license
-    artist = text(em.get('Artist', {}).get('value')) or 'Auteur inconnu'
+    artist = re.sub(r'\s*Unknown author\s*', ' ', text(em.get('Artist', {}).get('value'))).strip() or 'Auteur inconnu'
     if len(artist) > 100:
         artist = artist[:99].rsplit(' ', 1)[0] + '…'
+    name = info['query']['pages'][0]['title'].split(':', 1)[1]
     return name, artist, license[:60], ii.get('thumburl') or ii['url']
 
 
@@ -83,10 +94,13 @@ def main():
         opts = row[7] if len(row) > 7 else {}
         file = opaque(qid)
         target = OUT_IMG / file
+        files = opts.get('fichiers', [])
+        key = ' | '.join(files + [page])
         c = credits.get(qid)
-        if not (target.exists() and c and c.get('page') == page):
+        if not (target.exists() and c and c.get('page') == key):
             print(qid, page, flush=True)
-            got = fetch_one(page)
+            target.unlink(missing_ok=True)
+            got = fetch_one(page, files)
             if isinstance(got, str):
                 missing.append((qid, page, got))
                 continue
@@ -96,7 +110,7 @@ def main():
             subprocess.run(['convert', str(raw) + '[0]', '-resize', '800x600>', '-strip', '-quality', '75', str(target)], check=True)
             raw.unlink()
             c = credits[qid] = {
-                'page': page,
+                'page': key,
                 'commons': name,
                 'credit': artist,
                 'license': license,
