@@ -91,8 +91,8 @@
     "source": "https://commons.wikimedia.org/wiki/File:GG-ftpoint-bridge-2.jpg"
   },
   "img-mon-015": {
-    "page": "Burj Khalifa",
-    "commons": "Vue_du_haut_Burj.jpg",
+    "page": "Burj Khalifa.jpg | Burj Khalifa",
+    "commons": "Vue du haut Burj.jpg",
     "credit": "Mguil13",
     "license": "CC BY-SA 4.0",
     "source": "https://commons.wikimedia.org/wiki/File:Vue_du_haut_Burj.jpg"
@@ -315,11 +315,11 @@
     "source": "https://commons.wikimedia.org/wiki/File:Flachlandtapir.jpg"
   },
   "img-ani-010": {
-    "page": "Pangolin",
-    "commons": "Manidae.jpg",
-    "credit": "derivative work: user:The Explaner",
-    "license": "CC BY-SA 4.0",
-    "source": "https://commons.wikimedia.org/wiki/File:Manidae.jpg"
+    "page": "Pangolin de Temminck",
+    "commons": "Steppenschuppentier2.jpg",
+    "credit": "Masteraah",
+    "license": "Public domain",
+    "source": "https://commons.wikimedia.org/wiki/File:Steppenschuppentier2.jpg"
   },
   "img-ani-011": {
     "page": "Koala",
@@ -343,11 +343,11 @@
     "source": "https://commons.wikimedia.org/wiki/File:Fennec_Fox_Vulpes_zerda.jpg"
   },
   "img-ani-014": {
-    "page": "Ramphastidae",
-    "commons": "Edinburgh_journal_of_natural_history_and_of_the_physical_sciences_(1839)_(21173936461).jpg",
-    "credit": "Macgillivray, William, 1796-1852, ed; Cuvier, Georges, baron, 1769-1832. Animal kingdom of the…",
-    "license": "No restrictions",
-    "source": "https://commons.wikimedia.org/wiki/File:Edinburgh_journal_of_natural_history_and_of_the_physical_sciences_%281839%29_%2821173936461%29.jpg"
+    "page": "Toucan toco",
+    "commons": "006 Toco toucan in Encontro das Águas State Park Photo by Giles Laurent.jpg",
+    "credit": "Giles Laurent",
+    "license": "CC BY-SA 4.0",
+    "source": "https://commons.wikimedia.org/wiki/File:006_Toco_toucan_in_Encontro_das_%C3%81guas_State_Park_Photo_by_Giles_Laurent.jpg"
   },
   "img-ani-015": {
     "page": "Narval",
@@ -448,11 +448,11 @@
     "source": "https://commons.wikimedia.org/wiki/File:Familiepark_Harry_Malter_-_Capibara_-_13-07-2010_11-15-57.JPG"
   },
   "img-ani-017": {
-    "page": "Tarsiidae",
-    "commons": "Handbook_to_the_Primates_Plate_02.jpg",
-    "credit": "Henry Ogg Forbes (1851-1932). Species Plates by John Gerrard Keulemans (1842–1912).",
-    "license": "Public domain",
-    "source": "https://commons.wikimedia.org/wiki/File:Handbook_to_the_Primates_Plate_02.jpg"
+    "page": "Tarsier des Philippines",
+    "commons": "Philippine tarsier (Carlito syrichta fraterculus) Bohol 2.jpg",
+    "credit": "Charles J. Sharp",
+    "license": "CC BY-SA 4.0",
+    "source": "https://commons.wikimedia.org/wiki/File:Philippine_tarsier_%28Carlito_syrichta_fraterculus%29_Bohol_2.jpg"
   },
   "img-ani-018": {
     "page": "Quokka",
@@ -474,5 +474,47 @@
     "credit": "Anne97432",
     "license": "CC BY 2.5",
     "source": "https://commons.wikimedia.org/wiki/File:Chameleon02.jpg"
+  },
+  "img-mon-008": {
+    "page": "Christ on Corcovado mountain.JPG | Cristo Redentor - Rio de Janeiro, Brasil.jpg | Christ Rédempteur (Rio de Janeiro)",
+    "commons": "Christ on Corcovado mountain.JPG",
+    "credit": "Artyominc",
+    "license": "CC BY-SA 3.0",
+    "source": "https://commons.wikimedia.org/wiki/File:Christ_on_Corcovado_mountain.JPG"
+  },
+  "img-mon-027": {
+    "page": "Charleville-Mézières",
+    "commons": "Charleville-Mézières, Place Ducale -- 2017 -- 4864.jpg",
+    "credit": "Dietmar Rabich",
+    "license": "CC BY-SA 4.0",
+    "source": "https://commons.wikimedia.org/wiki/File:Charleville-M%C3%A9zi%C3%A8res%2C_Place_Ducale_--_2017_--_4864.jpg"
+  },
+  "img-tab-002": {
+    "page": "Van Gogh - Starry Night - Google Art Project.jpg | La Nuit étoilée",
+    "commons": "Van Gogh - Starry Night - Google Art Project.jpg",
+    "credit": "Vincent van Gogh",
+    "license": "Public domain",
+    "source": "https://commons.wikimedia.org/wiki/File:Van_Gogh_-_Starry_Night_-_Google_Art_Project.jpg"
+  },
+  "img-ani-002": {
+    "page": "Panda roux",
+    "commons": "Ailurus mosaic.jpg",
+    "credit": "Auteur inconnu",
+    "license": "CC BY 4.0",
+    "source": "https://commons.wikimedia.org/wiki/File:Ailurus_mosaic.jpg"
+  },
+  "img-tab-016": {
+    "page": "Pierre-Auguste Renoir, Le Moulin de la Galette.jpg | Auguste Renoir - Dance at Le Moulin de la Galette - Musée d'Orsay RF 2739 (derivative work - AutoContrast edit in LCH space).jpg | Bal du moulin de la Galette",
+    "commons": "Pierre-Auguste Renoir, Le Moulin de la Galette.jpg",
+    "credit": "Auguste Renoir",
+    "license": "Public domain",
+    "source": "https://commons.wikimedia.org/wiki/File:Pierre-Auguste_Renoir%2C_Le_Moulin_de_la_Galette.jpg"
+  },
+  "img-ani-021": {
+    "page": "Tamanoir",
+    "commons": "Oso Bandera (cropped).jpg",
+    "credit": "Karmelo777",
+    "license": "CC BY-SA 4.0",
+    "source": "https://commons.wikimedia.org/wiki/File:Oso_Bandera_%28cropped%29.jpg"
   }
 }

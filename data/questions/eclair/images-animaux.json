@@ -22,7 +22,7 @@
       "image": {
         "file": "p-f18ba21b0161.webp",
         "alt": "Photo d'un animal",
-        "credit": "Auteur inconnu Unknown author",
+        "credit": "Auteur inconnu",
         "license": "CC BY 4.0"
       },
       "source": "https://commons.wikimedia.org/wiki/File:Ailurus_mosaic.jpg"
@@ -126,10 +126,10 @@
       "image": {
         "file": "p-730e46d7f80b.webp",
         "alt": "Photo d'un animal",
-        "credit": "derivative work: user:The Explaner",
-        "license": "CC BY-SA 4.0"
+        "credit": "Masteraah",
+        "license": "Public domain"
       },
-      "source": "https://commons.wikimedia.org/wiki/File:Manidae.jpg"
+      "source": "https://commons.wikimedia.org/wiki/File:Steppenschuppentier2.jpg"
     },
     {
       "id": "img-ani-011",
@@ -178,10 +178,10 @@
       "image": {
         "file": "p-e82da2837b60.webp",
         "alt": "Photo d'un animal",
-        "credit": "Macgillivray, William, 1796-1852, ed; Cuvier, Georges, baron, 1769-1832. Animal kingdom of the…",
-        "license": "No restrictions"
+        "credit": "Giles Laurent",
+        "license": "CC BY-SA 4.0"
       },
-      "source": "https://commons.wikimedia.org/wiki/File:Edinburgh_journal_of_natural_history_and_of_the_physical_sciences_%281839%29_%2821173936461%29.jpg"
+      "source": "https://commons.wikimedia.org/wiki/File:006_Toco_toucan_in_Encontro_das_%C3%81guas_State_Park_Photo_by_Giles_Laurent.jpg"
     },
     {
       "id": "img-ani-015",
@@ -217,10 +217,10 @@
       "image": {
         "file": "p-5abaf5e281f8.webp",
         "alt": "Photo d'un animal",
-        "credit": "Henry Ogg Forbes (1851-1932). Species Plates by John Gerrard Keulemans (1842–1912).",
-        "license": "Public domain"
+        "credit": "Charles J. Sharp",
+        "license": "CC BY-SA 4.0"
       },
-      "source": "https://commons.wikimedia.org/wiki/File:Handbook_to_the_Primates_Plate_02.jpg"
+      "source": "https://commons.wikimedia.org/wiki/File:Philippine_tarsier_%28Carlito_syrichta_fraterculus%29_Bohol_2.jpg"
     },
     {
       "id": "img-ani-018",
@@ -260,6 +260,19 @@
         "license": "CC BY 2.5"
       },
       "source": "https://commons.wikimedia.org/wiki/File:Chameleon02.jpg"
+    },
+    {
+      "id": "img-ani-021",
+      "difficulty": 2,
+      "prompt": "Quel est cet animal ?",
+      "answers": ["Fourmilier", "Tamanoir", "Grand fourmilier"],
+      "image": {
+        "file": "p-a22a3dc7e700.webp",
+        "alt": "Photo d'un animal",
+        "credit": "Karmelo777",
+        "license": "CC BY-SA 4.0"
+      },
+      "source": "https://commons.wikimedia.org/wiki/File:Oso_Bandera_%28cropped%29.jpg"
     }
   ]
 }

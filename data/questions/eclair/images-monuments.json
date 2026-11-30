@@ -93,6 +93,19 @@
       "source": "https://commons.wikimedia.org/wiki/File:Elizabeth_Tower_and_the_north_front_of_the_Palace_of_Westminster%2C_London.jpg"
     },
     {
+      "id": "img-mon-008",
+      "difficulty": 2,
+      "prompt": "Quel est ce monument ?",
+      "answers": ["Christ Rédempteur", "Cristo Redentor"],
+      "image": {
+        "file": "p-34419ceaa3fa.webp",
+        "alt": "Photo d'un monument",
+        "credit": "Artyominc",
+        "license": "CC BY-SA 3.0"
+      },
+      "source": "https://commons.wikimedia.org/wiki/File:Christ_on_Corcovado_mountain.JPG"
+    },
+    {
       "id": "img-mon-009",
       "difficulty": 2,
       "prompt": "Quel est ce monument ?",
@@ -325,6 +338,19 @@
         "license": "CC BY-SA 4.0"
       },
       "source": "https://commons.wikimedia.org/wiki/File:Ch%C3%A2teau_de_Sedan_-_Vue_a%C3%A9rienne_2_%C2%A9_Pierre_Holley.jpg"
+    },
+    {
+      "id": "img-mon-027",
+      "difficulty": 3,
+      "prompt": "Quel est ce monument ?",
+      "answers": ["Place Ducale", "Place Ducale de Charleville"],
+      "image": {
+        "file": "p-ed901d71469e.webp",
+        "alt": "Photo d'une place",
+        "credit": "Dietmar Rabich",
+        "license": "CC BY-SA 4.0"
+      },
+      "source": "https://commons.wikimedia.org/wiki/File:Charleville-M%C3%A9zi%C3%A8res%2C_Place_Ducale_--_2017_--_4864.jpg"
     },
     {
       "id": "img-mon-028",

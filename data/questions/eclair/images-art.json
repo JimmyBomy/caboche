@@ -15,6 +15,20 @@
       "source": "https://commons.wikimedia.org/wiki/File:Mona_Lisa%2C_by_Leonardo_da_Vinci%2C_from_C2RMF_natural_color.jpg"
     },
     {
+      "id": "img-tab-002",
+      "difficulty": 2,
+      "prompt": "Qui a peint ce tableau ?",
+      "answers": ["Vincent van Gogh", "Van Gogh"],
+      "lastNameOk": true,
+      "image": {
+        "file": "p-9ad504354ff2.webp",
+        "alt": "Un tableau",
+        "credit": "Vincent van Gogh",
+        "license": "Public domain"
+      },
+      "source": "https://commons.wikimedia.org/wiki/File:Van_Gogh_-_Starry_Night_-_Google_Art_Project.jpg"
+    },
+    {
       "id": "img-tab-003",
       "difficulty": 2,
       "prompt": "Qui a peint ce tableau ?",
@@ -194,6 +208,20 @@
         "license": "Public domain"
       },
       "source": "https://commons.wikimedia.org/wiki/File:La_ronda_de_noche%2C_por_Rembrandt_van_Rijn.jpg"
+    },
+    {
+      "id": "img-tab-016",
+      "difficulty": 3,
+      "prompt": "Qui a peint ce tableau ?",
+      "answers": ["Auguste Renoir", "Pierre-Auguste Renoir"],
+      "lastNameOk": true,
+      "image": {
+        "file": "p-784954bc7579.webp",
+        "alt": "Un tableau",
+        "credit": "Auguste Renoir",
+        "license": "Public domain"
+      },
+      "source": "https://commons.wikimedia.org/wiki/File:Pierre-Auguste_Renoir%2C_Le_Moulin_de_la_Galette.jpg"
     }
   ]
 }
