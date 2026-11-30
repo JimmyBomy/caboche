@@ -2,168 +2,151 @@
   "theme": "sport",
   "questions": [
     {
-      "id": "spo-001",
-      "difficulty": 1,
-      "prompt": "Combien de joueurs compte une équipe de football sur le terrain ?",
-      "answers": ["11", "onze"],
-      "source": "https://fr.wikipedia.org/wiki/Football"
+      "id": "spo2-001",
+      "difficulty": 2,
+      "prompt": "Combien de joueurs compte une équipe de rugby à XV sur le terrain ?",
+      "answers": ["15", "quinze"],
+      "source": "https://fr.wikipedia.org/wiki/Rugby_%C3%A0_XV"
     },
     {
-      "id": "spo-002",
+      "id": "spo2-002",
+      "difficulty": 2,
+      "prompt": "Combien de sets faut-il gagner pour remporter un match masculin en Grand Chelem ?",
+      "answers": ["3", "trois"],
+      "source": "https://fr.wikipedia.org/wiki/Tennis"
+    },
+    {
+      "id": "spo2-003",
       "difficulty": 1,
-      "prompt": "Quel pays a remporté la Coupe du monde de football 2018 ?",
+      "prompt": "Quel pays a remporté la Coupe du monde de football 1998 ?",
       "answers": ["France"],
-      "reject": ["Croatie"],
-      "source": "https://fr.wikipedia.org/wiki/Coupe_du_monde_de_football_2018"
+      "reject": ["Brésil"],
+      "source": "https://fr.wikipedia.org/wiki/Coupe_du_monde_de_football_1998"
     },
     {
-      "id": "spo-003",
+      "id": "spo2-004",
       "difficulty": 2,
-      "prompt": "Quel joueur français a donné un coup de tête à Materazzi en finale de la Coupe du monde 2006 ?",
-      "answers": ["Zinédine Zidane", "Zidane", "Zizou"],
+      "prompt": "Quel boxeur se décrivait comme volant comme un papillon et piquant comme une abeille ?",
+      "answers": ["Mohamed Ali", "Muhammad Ali", "Ali", "Cassius Clay"],
+      "source": "https://fr.wikipedia.org/wiki/Mohamed_Ali"
+    },
+    {
+      "id": "spo2-005",
+      "difficulty": 2,
+      "prompt": "Quel joueur de basket américain a remporté six titres NBA avec les Chicago Bulls ?",
+      "answers": ["Michael Jordan", "Jordan"],
       "lastNameOk": true,
-      "source": "https://fr.wikipedia.org/wiki/Zin%C3%A9dine_Zidane"
+      "source": "https://fr.wikipedia.org/wiki/Michael_Jordan"
     },
     {
-      "id": "spo-004",
-      "difficulty": 1,
-      "prompt": "Dans quel sport utilise-t-on un volant ?",
-      "answers": ["Badminton"],
-      "source": "https://fr.wikipedia.org/wiki/Badminton"
-    },
-    {
-      "id": "spo-005",
+      "id": "spo2-006",
       "difficulty": 2,
-      "prompt": "Combien de points vaut un essai au rugby à XV ?",
-      "answers": ["5", "cinq"],
-      "source": "https://fr.wikipedia.org/wiki/Essai_%28rugby%29"
+      "prompt": "Dans quel sport s'affrontent le PSG et l'OM lors du « Classique » ?",
+      "answers": ["Football", "Foot"],
+      "source": "https://fr.wikipedia.org/wiki/Le_Classique"
     },
     {
-      "id": "spo-006",
+      "id": "spo2-007",
       "difficulty": 2,
-      "prompt": "Quelle course cycliste se termine traditionnellement sur les Champs-Élysées ?",
-      "answers": ["Tour de France", "Le Tour de France"],
-      "source": "https://fr.wikipedia.org/wiki/Tour_de_France"
+      "prompt": "Quelle couleur de maillot porte le leader du Tour de France ?",
+      "answers": ["Jaune", "Maillot jaune"],
+      "reject": ["Vert", "Blanc"],
+      "source": "https://fr.wikipedia.org/wiki/Maillot_jaune"
     },
     {
-      "id": "spo-007",
-      "difficulty": 2,
-      "prompt": "Quel joueur de tennis espagnol a gagné Roland-Garros 14 fois ?",
-      "answers": ["Rafael Nadal", "Nadal", "Rafa Nadal"],
-      "lastNameOk": true,
-      "source": "https://fr.wikipedia.org/wiki/Rafael_Nadal"
-    },
-    {
-      "id": "spo-008",
-      "difficulty": 1,
-      "prompt": "Tous les combien d'années ont lieu les Jeux olympiques d'été ?",
-      "answers": ["4", "quatre", "4 ans"],
-      "source": "https://fr.wikipedia.org/wiki/Jeux_olympiques_d%27%C3%A9t%C3%A9"
-    },
-    {
-      "id": "spo-009",
-      "difficulty": 2,
-      "prompt": "Quelle ville a accueilli les Jeux olympiques d'été de 2024 ?",
-      "answers": ["Paris"],
-      "source": "https://fr.wikipedia.org/wiki/Jeux_olympiques_d%27%C3%A9t%C3%A9_de_2024"
-    },
-    {
-      "id": "spo-010",
-      "difficulty": 2,
-      "prompt": "Quel sprinteur jamaïcain détient le record du monde du 100 m ?",
-      "answers": ["Usain Bolt", "Bolt"],
-      "lastNameOk": true,
-      "fact": "9,58 secondes à Berlin en 2009.",
-      "source": "https://fr.wikipedia.org/wiki/Usain_Bolt"
-    },
-    {
-      "id": "spo-011",
+      "id": "spo2-008",
       "difficulty": 3,
-      "prompt": "Quelle est la distance officielle d'un marathon en kilomètres, arrondie à l'entier ?",
-      "answers": ["42"],
-      "fact": "Exactement 42,195 km.",
-      "source": "https://fr.wikipedia.org/wiki/Marathon_%28sport%29"
+      "prompt": "Combien de minutes dure un match de basket NBA, hors prolongations ?",
+      "answers": ["48"],
+      "reject": ["40"],
+      "source": "https://fr.wikipedia.org/wiki/National_Basketball_Association"
     },
     {
-      "id": "spo-012",
+      "id": "spo2-009",
       "difficulty": 2,
-      "prompt": "Dans quel sport s'illustre Teddy Riner ?",
-      "answers": ["Judo"],
-      "source": "https://fr.wikipedia.org/wiki/Teddy_Riner"
+      "prompt": "Quel sport pratique Antoine Dupont ?",
+      "answers": ["Rugby"],
+      "source": "https://fr.wikipedia.org/wiki/Antoine_Dupont"
     },
     {
-      "id": "spo-013",
+      "id": "spo2-010",
       "difficulty": 2,
-      "prompt": "Quel nageur français a remporté 4 médailles d'or individuelles aux JO de Paris 2024 ?",
-      "answers": ["Léon Marchand", "Marchand"],
+      "prompt": "Quel pilote britannique a remporté sept titres de champion du monde de Formule 1 ?",
+      "answers": ["Lewis Hamilton", "Hamilton"],
+      "reject": ["Schumacher"],
       "lastNameOk": true,
-      "source": "https://fr.wikipedia.org/wiki/L%C3%A9on_Marchand"
+      "source": "https://fr.wikipedia.org/wiki/Lewis_Hamilton"
     },
     {
-      "id": "spo-014",
-      "difficulty": 1,
-      "prompt": "Combien de joueurs a une équipe de basket sur le terrain ?",
-      "answers": ["5", "cinq"],
+      "id": "spo2-011",
+      "difficulty": 3,
+      "prompt": "Quel club de football joue au stade Geoffroy-Guichard ?",
+      "answers": ["Saint-Étienne", "Saint-Etienne", "ASSE", "AS Saint-Étienne"],
+      "source": "https://fr.wikipedia.org/wiki/Stade_Geoffroy-Guichard"
+    },
+    {
+      "id": "spo2-012",
+      "difficulty": 2,
+      "prompt": "Dans quel sport utilise-t-on une queue et des boules numérotées ?",
+      "answers": ["Billard"],
+      "source": "https://fr.wikipedia.org/wiki/Billard"
+    },
+    {
+      "id": "spo2-013",
+      "difficulty": 2,
+      "prompt": "Combien de points vaut un panier tiré derrière la ligne à trois points ?",
+      "answers": ["3", "trois"],
       "source": "https://fr.wikipedia.org/wiki/Basket-ball"
     },
     {
-      "id": "spo-015",
+      "id": "spo2-014",
+      "difficulty": 2,
+      "prompt": "Quelle ville a accueilli les premiers Jeux olympiques modernes en 1896 ?",
+      "answers": ["Athènes", "Athenes"],
+      "source": "https://fr.wikipedia.org/wiki/Jeux_olympiques_de_1896"
+    },
+    {
+      "id": "spo2-015",
       "difficulty": 3,
-      "prompt": "Quel club de football a remporté le plus de Ligues des champions ?",
-      "answers": ["Real Madrid", "Real"],
-      "source": "https://fr.wikipedia.org/wiki/Real_Madrid_Club_de_F%C3%BAtbol"
+      "prompt": "Quel est le nom du trophée remis au vainqueur de la Ligue nationale de hockey ?",
+      "answers": ["Coupe Stanley", "Stanley"],
+      "source": "https://fr.wikipedia.org/wiki/Coupe_Stanley"
     },
     {
-      "id": "spo-016",
+      "id": "spo2-016",
       "difficulty": 2,
-      "prompt": "Quel joueur argentin a gagné la Coupe du monde 2022 en tant que capitaine ?",
-      "answers": ["Lionel Messi", "Messi", "Leo Messi"],
-      "lastNameOk": true,
-      "source": "https://fr.wikipedia.org/wiki/Lionel_Messi"
+      "prompt": "Quel sport de glisse sur planche à roulettes a fait son entrée aux JO à Tokyo ?",
+      "answers": ["Skateboard", "Skate"],
+      "source": "https://fr.wikipedia.org/wiki/Skateboard_aux_Jeux_olympiques"
     },
     {
-      "id": "spo-017",
+      "id": "spo2-017",
       "difficulty": 2,
-      "prompt": "Quel joueur français de basket a été choisi en premier à la draft NBA 2023 ?",
-      "answers": ["Victor Wembanyama", "Wembanyama", "Wemby"],
+      "prompt": "Quel joueur de tennis suisse a remporté 20 titres du Grand Chelem et pris sa retraite en 2022 ?",
+      "answers": ["Roger Federer", "Federer"],
       "lastNameOk": true,
-      "source": "https://fr.wikipedia.org/wiki/Victor_Wembanyama"
+      "source": "https://fr.wikipedia.org/wiki/Roger_Federer"
     },
     {
-      "id": "spo-018",
+      "id": "spo2-018",
+      "difficulty": 2,
+      "prompt": "Dans quel sport réalise-t-on un « ippon » ?",
+      "answers": ["Judo"],
+      "source": "https://fr.wikipedia.org/wiki/Ippon"
+    },
+    {
+      "id": "spo2-019",
       "difficulty": 3,
-      "prompt": "Quel est le nom du tournoi de tennis du Grand Chelem joué sur gazon ?",
-      "answers": ["Wimbledon"],
-      "source": "https://fr.wikipedia.org/wiki/Tournoi_de_Wimbledon"
+      "prompt": "Quel est le surnom de l'équipe de France de rugby ?",
+      "answers": ["Les Bleus", "Bleus", "XV de France"],
+      "source": "https://fr.wikipedia.org/wiki/%C3%89quipe_de_France_de_rugby_%C3%A0_XV"
     },
     {
-      "id": "spo-019",
+      "id": "spo2-020",
       "difficulty": 2,
-      "prompt": "Dans quel sport parle-t-on de « strike » et de « spare » ?",
-      "answers": ["Bowling"],
-      "source": "https://fr.wikipedia.org/wiki/Bowling"
-    },
-    {
-      "id": "spo-020",
-      "difficulty": 3,
-      "prompt": "Quelle course automobile d'endurance a lieu chaque année dans la Sarthe ?",
-      "answers": ["24 Heures du Mans", "24 heures du Mans", "Le Mans"],
-      "source": "https://fr.wikipedia.org/wiki/24_Heures_du_Mans"
-    },
-    {
-      "id": "spo-021",
-      "difficulty": 2,
-      "prompt": "Quel attaquant français est passé du PSG au Real Madrid en 2024 ?",
-      "answers": ["Kylian Mbappé", "Mbappé", "Mbappe"],
-      "lastNameOk": true,
-      "source": "https://fr.wikipedia.org/wiki/Kylian_Mbapp%C3%A9"
-    },
-    {
-      "id": "spo-022",
-      "difficulty": 1,
-      "prompt": "Combien de trous compte un parcours de golf standard ?",
-      "answers": ["18", "dix huit"],
-      "source": "https://fr.wikipedia.org/wiki/Golf"
+      "prompt": "Quelle compétition oppose chaque année six nations de rugby européennes ?",
+      "answers": ["Tournoi des Six Nations", "Six Nations", "6 nations"],
+      "source": "https://fr.wikipedia.org/wiki/Tournoi_des_Six_Nations"
     }
   ]
 }

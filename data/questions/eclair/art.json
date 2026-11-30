@@ -2,157 +2,115 @@
   "theme": "art",
   "questions": [
     {
-      "id": "art-001",
-      "difficulty": 1,
-      "prompt": "Qui a peint « La Joconde » ?",
-      "answers": ["Léonard de Vinci", "De Vinci", "Vinci", "Leonardo da Vinci", "Léonard"],
-      "source": "https://fr.wikipedia.org/wiki/La_Joconde"
-    },
-    {
-      "id": "art-002",
+      "id": "art2-001",
       "difficulty": 2,
-      "prompt": "Quel peintre néerlandais s'est coupé une partie de l'oreille ?",
-      "answers": ["Vincent van Gogh", "Van Gogh"],
+      "prompt": "Qui a écrit « Germinal » ?",
+      "answers": ["Émile Zola", "Zola", "Emile Zola"],
       "lastNameOk": true,
-      "source": "https://fr.wikipedia.org/wiki/Vincent_van_Gogh"
+      "source": "https://fr.wikipedia.org/wiki/Germinal_%28roman%29"
     },
     {
-      "id": "art-003",
+      "id": "art2-002",
       "difficulty": 2,
-      "prompt": "Qui a écrit « Les Misérables » ?",
-      "answers": ["Victor Hugo", "Hugo"],
+      "prompt": "Qui a écrit « Le Comte de Monte-Cristo » ?",
+      "answers": ["Alexandre Dumas", "Dumas"],
       "lastNameOk": true,
-      "source": "https://fr.wikipedia.org/wiki/Les_Mis%C3%A9rables"
+      "source": "https://fr.wikipedia.org/wiki/Le_Comte_de_Monte-Cristo"
     },
     {
-      "id": "art-004",
+      "id": "art2-003",
       "difficulty": 2,
-      "prompt": "Quel peintre espagnol a peint « Guernica » ?",
-      "answers": ["Pablo Picasso", "Picasso"],
+      "prompt": "Quel poète a écrit « Le Dormeur du val » ?",
+      "answers": ["Arthur Rimbaud", "Rimbaud"],
       "lastNameOk": true,
-      "source": "https://fr.wikipedia.org/wiki/Guernica_%28Picasso%29"
+      "source": "https://fr.wikipedia.org/wiki/Le_Dormeur_du_val"
     },
     {
-      "id": "art-005",
-      "difficulty": 1,
-      "prompt": "Qui a écrit « Le Petit Prince » ?",
-      "answers": ["Antoine de Saint-Exupéry", "Saint-Exupéry", "Saint Exupéry", "Saint-Exupery"],
-      "source": "https://fr.wikipedia.org/wiki/Le_Petit_Prince"
-    },
-    {
-      "id": "art-006",
+      "id": "art2-004",
       "difficulty": 2,
-      "prompt": "Quel dramaturge a écrit « Roméo et Juliette » ?",
-      "answers": ["William Shakespeare", "Shakespeare"],
+      "prompt": "Qui a écrit « L'Étranger » et « La Peste » ?",
+      "answers": ["Albert Camus", "Camus"],
       "lastNameOk": true,
-      "source": "https://fr.wikipedia.org/wiki/Rom%C3%A9o_et_Juliette"
+      "source": "https://fr.wikipedia.org/wiki/Albert_Camus"
     },
     {
-      "id": "art-007",
+      "id": "art2-005",
       "difficulty": 2,
-      "prompt": "Quel peintre impressionniste a peint la série des « Nymphéas » ?",
-      "answers": ["Claude Monet", "Monet"],
-      "reject": ["Manet"],
-      "lastNameOk": true,
-      "source": "https://fr.wikipedia.org/wiki/Les_Nymph%C3%A9as"
+      "prompt": "Qui a créé le personnage de Tintin ?",
+      "answers": ["Hergé", "Herge"],
+      "source": "https://fr.wikipedia.org/wiki/Herg%C3%A9"
     },
     {
-      "id": "art-008",
+      "id": "art2-006",
+      "difficulty": 2,
+      "prompt": "Quels auteurs ont créé Astérix ? Donne l'un des deux.",
+      "answers": ["Goscinny", "Uderzo", "René Goscinny", "Albert Uderzo"],
+      "source": "https://fr.wikipedia.org/wiki/Ast%C3%A9rix"
+    },
+    {
+      "id": "art2-007",
+      "difficulty": 2,
+      "prompt": "Quel mangaka a créé « One Piece » ?",
+      "answers": ["Eiichirō Oda", "Eiichiro Oda", "Oda"],
+      "source": "https://fr.wikipedia.org/wiki/Eiichir%C5%8D_Oda"
+    },
+    {
+      "id": "art2-008",
+      "difficulty": 2,
+      "prompt": "Quel manga suit Naruto Uzumaki, ninja du village de Konoha ?",
+      "answers": ["Naruto"],
+      "source": "https://fr.wikipedia.org/wiki/Naruto"
+    },
+    {
+      "id": "art2-009",
       "difficulty": 3,
-      "prompt": "Quel sculpteur a créé « Le Penseur » ?",
-      "answers": ["Auguste Rodin", "Rodin"],
-      "lastNameOk": true,
-      "source": "https://fr.wikipedia.org/wiki/Le_Penseur"
+      "prompt": "Quel écrivain russe a écrit « Crime et Châtiment » ?",
+      "answers": ["Fiodor Dostoïevski", "Dostoïevski", "Dostoievski"],
+      "source": "https://fr.wikipedia.org/wiki/Crime_et_Ch%C3%A2timent"
     },
     {
-      "id": "art-009",
+      "id": "art2-010",
       "difficulty": 2,
-      "prompt": "Qui a écrit « Les Fleurs du mal » ?",
-      "answers": ["Charles Baudelaire", "Baudelaire"],
+      "prompt": "Qui a écrit « Les Trois Mousquetaires » ?",
+      "answers": ["Alexandre Dumas", "Dumas"],
       "lastNameOk": true,
-      "source": "https://fr.wikipedia.org/wiki/Les_Fleurs_du_mal"
+      "source": "https://fr.wikipedia.org/wiki/Les_Trois_Mousquetaires"
     },
     {
-      "id": "art-010",
-      "difficulty": 2,
-      "prompt": "Quel auteur a écrit « Notre-Dame de Paris » ?",
-      "answers": ["Victor Hugo", "Hugo"],
-      "lastNameOk": true,
-      "source": "https://fr.wikipedia.org/wiki/Notre-Dame_de_Paris_%28roman%29"
-    },
-    {
-      "id": "art-011",
+      "id": "art2-011",
       "difficulty": 3,
-      "prompt": "Quel peintre a peint « La Nuit étoilée » ?",
-      "answers": ["Vincent van Gogh", "Van Gogh"],
+      "prompt": "Quel peintre français est célèbre pour ses danseuses de ballet ?",
+      "answers": ["Edgar Degas", "Degas"],
       "lastNameOk": true,
-      "source": "https://fr.wikipedia.org/wiki/La_Nuit_%C3%A9toil%C3%A9e"
+      "source": "https://fr.wikipedia.org/wiki/Edgar_Degas"
     },
     {
-      "id": "art-012",
+      "id": "art2-012",
       "difficulty": 2,
-      "prompt": "Quel dramaturge français a écrit « Le Malade imaginaire » ?",
-      "answers": ["Molière"],
-      "source": "https://fr.wikipedia.org/wiki/Le_Malade_imaginaire"
+      "prompt": "Dans quelle ville se trouve le musée du Prado ?",
+      "answers": ["Madrid"],
+      "source": "https://fr.wikipedia.org/wiki/Mus%C3%A9e_du_Prado"
     },
     {
-      "id": "art-013",
+      "id": "art2-013",
+      "difficulty": 2,
+      "prompt": "Qui a écrit « Candide » ?",
+      "answers": ["Voltaire"],
+      "source": "https://fr.wikipedia.org/wiki/Candide"
+    },
+    {
+      "id": "art2-014",
       "difficulty": 3,
-      "prompt": "Quel peintre surréaliste espagnol a peint des montres molles ?",
-      "answers": ["Salvador Dalí", "Dali", "Dalí"],
-      "lastNameOk": true,
-      "source": "https://fr.wikipedia.org/wiki/La_Persistance_de_la_m%C3%A9moire"
+      "prompt": "Quel architecte a conçu la pyramide du Louvre ?",
+      "answers": ["Ieoh Ming Pei", "Pei", "I. M. Pei", "IM Pei"],
+      "source": "https://fr.wikipedia.org/wiki/Pyramide_du_Louvre"
     },
     {
-      "id": "art-014",
+      "id": "art2-015",
       "difficulty": 2,
-      "prompt": "Qui a écrit la saga « Harry Potter » ?",
-      "answers": ["J. K. Rowling", "JK Rowling", "Rowling"],
-      "source": "https://fr.wikipedia.org/wiki/J._K._Rowling"
-    },
-    {
-      "id": "art-015",
-      "difficulty": 3,
-      "prompt": "Quel peintre a peint « Le Cri » ?",
-      "answers": ["Edvard Munch", "Munch"],
-      "lastNameOk": true,
-      "source": "https://fr.wikipedia.org/wiki/Le_Cri"
-    },
-    {
-      "id": "art-016",
-      "difficulty": 2,
-      "prompt": "Quel auteur a créé le détective Sherlock Holmes ?",
-      "answers": ["Arthur Conan Doyle", "Conan Doyle", "Doyle"],
-      "source": "https://fr.wikipedia.org/wiki/Arthur_Conan_Doyle"
-    },
-    {
-      "id": "art-017",
-      "difficulty": 2,
-      "prompt": "Qui a écrit « Vingt Mille Lieues sous les mers » ?",
-      "answers": ["Jules Verne", "Verne"],
-      "lastNameOk": true,
-      "source": "https://fr.wikipedia.org/wiki/Vingt_Mille_Lieues_sous_les_mers"
-    },
-    {
-      "id": "art-018",
-      "difficulty": 3,
-      "prompt": "Dans quel musée parisien est exposée la Joconde ?",
-      "answers": ["Louvre", "Musée du Louvre", "Le Louvre"],
-      "source": "https://fr.wikipedia.org/wiki/Mus%C3%A9e_du_Louvre"
-    },
-    {
-      "id": "art-019",
-      "difficulty": 2,
-      "prompt": "Quel artiste de rue britannique anonyme a fait s'autodétruire une toile après sa vente aux enchères ?",
-      "answers": ["Banksy"],
-      "source": "https://fr.wikipedia.org/wiki/Banksy"
-    },
-    {
-      "id": "art-020",
-      "difficulty": 2,
-      "prompt": "Qui a peint le plafond de la chapelle Sixtine ?",
-      "answers": ["Michel-Ange", "Michel Ange", "Michelangelo"],
-      "source": "https://fr.wikipedia.org/wiki/Plafond_de_la_chapelle_Sixtine"
+      "prompt": "Quel personnage de Hugo est un forçat devenu maire ?",
+      "answers": ["Jean Valjean", "Valjean"],
+      "source": "https://fr.wikipedia.org/wiki/Jean_Valjean"
     }
   ]
 }

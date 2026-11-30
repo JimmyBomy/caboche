@@ -2,177 +2,164 @@
   "theme": "cinema",
   "questions": [
     {
-      "id": "cin-001",
+      "id": "cin2-001",
       "difficulty": 1,
-      "prompt": "Quel réalisateur a signé « Titanic » et « Avatar » ?",
-      "answers": ["James Cameron", "Cameron"],
+      "prompt": "Quel super-héros est surnommé le Chevalier noir ?",
+      "answers": ["Batman"],
+      "source": "https://fr.wikipedia.org/wiki/Batman"
+    },
+    {
+      "id": "cin2-002",
+      "difficulty": 1,
+      "prompt": "Quel super-héros vient de la planète Krypton ?",
+      "answers": ["Superman"],
+      "source": "https://fr.wikipedia.org/wiki/Superman"
+    },
+    {
+      "id": "cin2-003",
+      "difficulty": 2,
+      "prompt": "Comment s'appelle le marteau de Thor ?",
+      "answers": ["Mjöllnir", "Mjollnir", "Mjolnir"],
+      "source": "https://fr.wikipedia.org/wiki/Mj%C3%B6llnir"
+    },
+    {
+      "id": "cin2-004",
+      "difficulty": 2,
+      "prompt": "Quel acteur incarne Iron Man dans les films Marvel ?",
+      "answers": ["Robert Downey Jr.", "Robert Downey Jr", "Robert Downey", "Downey"],
+      "source": "https://fr.wikipedia.org/wiki/Robert_Downey_Jr."
+    },
+    {
+      "id": "cin2-005",
+      "difficulty": 2,
+      "prompt": "Quel film de Pixar se déroule dans la tête d'une jeune fille nommée Riley ?",
+      "answers": ["Vice-versa", "Vice versa", "Inside Out"],
+      "source": "https://fr.wikipedia.org/wiki/Vice-versa_%28film%2C_2015%29"
+    },
+    {
+      "id": "cin2-006",
+      "difficulty": 1,
+      "prompt": "Quel cowboy jouet est le héros de « Toy Story » ?",
+      "answers": ["Woody", "Le shérif Woody"],
+      "reject": ["Buzz", "Buzz l'Éclair"],
+      "source": "https://fr.wikipedia.org/wiki/Woody_%28Toy_Story%29"
+    },
+    {
+      "id": "cin2-007",
+      "difficulty": 2,
+      "prompt": "Quelle série animée suit la famille de Homer à Springfield ?",
+      "answers": ["Les Simpson", "Simpson", "The Simpsons"],
+      "source": "https://fr.wikipedia.org/wiki/Les_Simpson"
+    },
+    {
+      "id": "cin2-008",
+      "difficulty": 2,
+      "prompt": "Dans « Le Seigneur des anneaux », qui porte l'Anneau jusqu'au Mordor ?",
+      "answers": ["Frodon", "Frodo", "Frodon Sacquet"],
+      "reject": ["Sam", "Gollum"],
+      "source": "https://fr.wikipedia.org/wiki/Frodon_Sacquet"
+    },
+    {
+      "id": "cin2-009",
+      "difficulty": 2,
+      "prompt": "Quel réalisateur a signé « Pulp Fiction » ?",
+      "answers": ["Quentin Tarantino", "Tarantino"],
       "lastNameOk": true,
-      "source": "https://fr.wikipedia.org/wiki/James_Cameron"
+      "source": "https://fr.wikipedia.org/wiki/Quentin_Tarantino"
     },
     {
-      "id": "cin-002",
-      "difficulty": 1,
-      "prompt": "Comment s'appelle le sorcier à lunettes et à la cicatrice en forme d'éclair ?",
-      "answers": ["Harry Potter", "Harry"],
-      "source": "https://fr.wikipedia.org/wiki/Harry_Potter_%28personnage%29"
-    },
-    {
-      "id": "cin-003",
+      "id": "cin2-010",
       "difficulty": 2,
-      "prompt": "Dans « Star Wars », qui est le père de Luke Skywalker ?",
-      "answers": ["Dark Vador", "Vador", "Anakin Skywalker", "Anakin", "Darth Vader"],
-      "source": "https://fr.wikipedia.org/wiki/Dark_Vador"
-    },
-    {
-      "id": "cin-004",
-      "difficulty": 1,
-      "prompt": "Quel film d'animation Disney de 2013 met en scène les sœurs Anna et Elsa ?",
-      "answers": ["La Reine des neiges", "Reine des neiges", "Frozen"],
-      "source": "https://fr.wikipedia.org/wiki/La_Reine_des_neiges_%28film%2C_2013%29"
-    },
-    {
-      "id": "cin-005",
-      "difficulty": 2,
-      "prompt": "Quel acteur français joue le rôle principal dans « Intouchables » avec François Cluzet ?",
-      "answers": ["Omar Sy", "Omar"],
-      "source": "https://fr.wikipedia.org/wiki/Intouchables"
-    },
-    {
-      "id": "cin-006",
-      "difficulty": 2,
-      "prompt": "Quelle série met en scène un professeur de chimie devenu fabricant de méthamphétamine ?",
-      "answers": ["Breaking Bad"],
-      "source": "https://fr.wikipedia.org/wiki/Breaking_Bad"
-    },
-    {
-      "id": "cin-007",
-      "difficulty": 1,
-      "prompt": "Quel ogre vert vit dans un marais avec un âne bavard ?",
-      "answers": ["Shrek"],
-      "source": "https://fr.wikipedia.org/wiki/Shrek"
-    },
-    {
-      "id": "cin-008",
-      "difficulty": 2,
-      "prompt": "Quelle série Netflix sud-coréenne de 2021 reprend des jeux d'enfants mortels ?",
-      "answers": ["Squid Game"],
-      "source": "https://fr.wikipedia.org/wiki/Squid_Game"
-    },
-    {
-      "id": "cin-009",
-      "difficulty": 2,
-      "prompt": "Dans quelle ville se déroule la série « La Casa de Papel » pour son premier braquage ?",
-      "answers": ["Madrid"],
-      "source": "https://fr.wikipedia.org/wiki/La_casa_de_papel"
-    },
-    {
-      "id": "cin-010",
-      "difficulty": 1,
-      "prompt": "Quel super-héros a pour identité secrète Peter Parker ?",
-      "answers": ["Spider-Man", "Spiderman", "Spider Man"],
-      "source": "https://fr.wikipedia.org/wiki/Spider-Man"
-    },
-    {
-      "id": "cin-011",
-      "difficulty": 3,
-      "prompt": "Quel film de 1997 a remporté 11 Oscars, un record partagé ?",
-      "answers": ["Titanic"],
-      "fact": "Record partagé avec « Ben-Hur » et « Le Retour du roi ».",
-      "source": "https://fr.wikipedia.org/wiki/Titanic_%28film%2C_1997%29"
-    },
-    {
-      "id": "cin-012",
-      "difficulty": 2,
-      "prompt": "Quel réalisateur français a tourné « Le Fabuleux Destin d'Amélie Poulain » ?",
-      "answers": ["Jean-Pierre Jeunet", "Jeunet"],
+      "prompt": "Quel acteur joue Forrest Gump ?",
+      "answers": ["Tom Hanks", "Hanks"],
       "lastNameOk": true,
-      "source": "https://fr.wikipedia.org/wiki/Jean-Pierre_Jeunet"
+      "source": "https://fr.wikipedia.org/wiki/Tom_Hanks"
     },
     {
-      "id": "cin-013",
+      "id": "cin2-011",
       "difficulty": 2,
-      "prompt": "Dans quelle série trouve-t-on les familles Stark et Lannister ?",
-      "answers": ["Game of Thrones", "Le Trône de fer", "GOT"],
-      "source": "https://fr.wikipedia.org/wiki/Game_of_Thrones"
+      "prompt": "Quelle série française raconte les aventures d'Arsène Lupin version moderne avec Omar Sy ?",
+      "answers": ["Lupin"],
+      "source": "https://fr.wikipedia.org/wiki/Lupin_%28s%C3%A9rie_t%C3%A9l%C3%A9vis%C3%A9e%29"
     },
     {
-      "id": "cin-014",
-      "difficulty": 1,
-      "prompt": "Comment s'appelle le petit poisson-clown perdu chez Pixar ?",
-      "answers": ["Nemo", "Némo"],
-      "source": "https://fr.wikipedia.org/wiki/Le_Monde_de_Nemo"
-    },
-    {
-      "id": "cin-015",
+      "id": "cin2-012",
       "difficulty": 3,
-      "prompt": "Quel film de Christopher Nolan de 2023 raconte la création de la bombe atomique ?",
-      "answers": ["Oppenheimer"],
-      "source": "https://fr.wikipedia.org/wiki/Oppenheimer_%28film%29"
+      "prompt": "Quel film français de 2008 se déroule à Bergues chez les Ch'tis ?",
+      "answers": ["Bienvenue chez les Ch'tis", "Bienvenue chez les Chtis"],
+      "source": "https://fr.wikipedia.org/wiki/Bienvenue_chez_les_Ch%27tis"
     },
     {
-      "id": "cin-016",
+      "id": "cin2-013",
       "difficulty": 2,
-      "prompt": "Qui joue Jack Sparrow dans « Pirates des Caraïbes » ?",
-      "answers": ["Johnny Depp", "Depp"],
+      "prompt": "Quel réalisateur japonais a créé « Le Voyage de Chihiro » ?",
+      "answers": ["Hayao Miyazaki", "Miyazaki"],
       "lastNameOk": true,
-      "source": "https://fr.wikipedia.org/wiki/Johnny_Depp"
+      "source": "https://fr.wikipedia.org/wiki/Hayao_Miyazaki"
     },
     {
-      "id": "cin-017",
+      "id": "cin2-014",
       "difficulty": 2,
-      "prompt": "Dans « Le Roi lion », comment s'appelle l'oncle de Simba ?",
-      "answers": ["Scar"],
-      "source": "https://fr.wikipedia.org/wiki/Le_Roi_lion"
+      "prompt": "Comment s'appelle le robot nettoyeur de Pixar sur une Terre abandonnée ?",
+      "answers": ["WALL-E", "Wall-E", "Walle"],
+      "source": "https://fr.wikipedia.org/wiki/WALL-E"
     },
     {
-      "id": "cin-018",
+      "id": "cin2-015",
       "difficulty": 3,
-      "prompt": "Quelle ville accueille chaque année le plus célèbre festival de cinéma de France ?",
-      "answers": ["Cannes"],
-      "source": "https://fr.wikipedia.org/wiki/Festival_de_Cannes"
+      "prompt": "Quel film de 1999 propose de choisir entre la pilule rouge et la pilule bleue ?",
+      "answers": ["Matrix", "The Matrix"],
+      "source": "https://fr.wikipedia.org/wiki/Matrix_%28film%29"
     },
     {
-      "id": "cin-019",
+      "id": "cin2-016",
       "difficulty": 2,
-      "prompt": "Quelle saga met en scène Dominic Toretto et des voitures de course ?",
-      "answers": ["Fast and Furious", "Fast & Furious", "Fast and the Furious"],
-      "source": "https://fr.wikipedia.org/wiki/Fast_and_Furious"
+      "prompt": "Dans « Star Wars », quelle petite créature verte enseigne la Force ?",
+      "answers": ["Yoda", "Maître Yoda"],
+      "source": "https://fr.wikipedia.org/wiki/Yoda"
     },
     {
-      "id": "cin-020",
-      "difficulty": 1,
-      "prompt": "Quel personnage de dessin animé jaune vit dans un ananas sous la mer ?",
-      "answers": ["Bob l'éponge", "Bob", "SpongeBob", "Bob l'eponge"],
-      "source": "https://fr.wikipedia.org/wiki/Bob_l%27%C3%A9ponge"
+      "id": "cin2-017",
+      "difficulty": 2,
+      "prompt": "Quelle série de Netflix met en scène Mercredi Addams à l'académie Nevermore ?",
+      "answers": ["Mercredi", "Wednesday"],
+      "source": "https://fr.wikipedia.org/wiki/Mercredi_%28s%C3%A9rie_t%C3%A9l%C3%A9vis%C3%A9e%29"
     },
     {
-      "id": "cin-021",
+      "id": "cin2-018",
+      "difficulty": 2,
+      "prompt": "Quel film d'animation Disney raconte l'histoire d'une famille colombienne aux pouvoirs magiques ?",
+      "answers": ["Encanto", "Encanto : La Fantastique Famille Madrigal"],
+      "source": "https://fr.wikipedia.org/wiki/Encanto_%3A_La_Fantastique_Famille_Madrigal"
+    },
+    {
+      "id": "cin2-019",
       "difficulty": 3,
-      "prompt": "Quel acteur a reçu l'Oscar en 2016 pour « The Revenant » ?",
-      "answers": ["Leonardo DiCaprio", "DiCaprio", "Di Caprio"],
+      "prompt": "Quel acteur français joue Obélix dans « Astérix et Obélix : Mission Cléopâtre » ?",
+      "answers": ["Gérard Depardieu", "Depardieu"],
       "lastNameOk": true,
-      "source": "https://fr.wikipedia.org/wiki/Leonardo_DiCaprio"
+      "source": "https://fr.wikipedia.org/wiki/Ast%C3%A9rix_et_Ob%C3%A9lix_%3A_Mission_Cl%C3%A9op%C3%A2tre"
     },
     {
-      "id": "cin-022",
+      "id": "cin2-020",
       "difficulty": 2,
-      "prompt": "Comment s'appelle l'école de sorcellerie de Harry Potter ?",
-      "answers": ["Poudlard", "Hogwarts"],
-      "source": "https://fr.wikipedia.org/wiki/Poudlard"
+      "prompt": "Comment s'appelle le chef cuisinier rat de « Ratatouille » ?",
+      "answers": ["Rémy", "Remy"],
+      "source": "https://fr.wikipedia.org/wiki/Ratatouille_%28film%29"
     },
     {
-      "id": "cin-023",
-      "difficulty": 2,
-      "prompt": "Quelle série suit des enfants d'Hawkins face au Monde à l'envers ?",
-      "answers": ["Stranger Things"],
-      "source": "https://fr.wikipedia.org/wiki/Stranger_Things"
-    },
-    {
-      "id": "cin-024",
+      "id": "cin2-021",
       "difficulty": 3,
-      "prompt": "Quel film de Bong Joon-ho a reçu la Palme d'or 2019 puis l'Oscar du meilleur film ?",
-      "answers": ["Parasite"],
-      "source": "https://fr.wikipedia.org/wiki/Parasite_%28film%2C_2019%29"
+      "prompt": "Quelle série suit le quotidien de six amis à New York dans les années 1990 ?",
+      "answers": ["Friends"],
+      "source": "https://fr.wikipedia.org/wiki/Friends"
+    },
+    {
+      "id": "cin2-022",
+      "difficulty": 2,
+      "prompt": "Quel méchant de Marvel veut réunir les six Pierres d'Infinité ?",
+      "answers": ["Thanos"],
+      "source": "https://fr.wikipedia.org/wiki/Thanos"
     }
   ]
 }

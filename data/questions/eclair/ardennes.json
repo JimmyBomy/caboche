@@ -2,151 +2,111 @@
   "theme": "ardennes",
   "questions": [
     {
-      "id": "ard-001",
-      "difficulty": 1,
-      "prompt": "Quel poète est né à Charleville en 1854 ?",
-      "answers": ["Arthur Rimbaud", "Rimbaud"],
-      "lastNameOk": true,
-      "source": "https://fr.wikipedia.org/wiki/Arthur_Rimbaud"
-    },
-    {
-      "id": "ard-002",
+      "id": "ard2-001",
       "difficulty": 2,
-      "prompt": "Quel fleuve traverse Charleville-Mézières et Sedan ?",
-      "answers": ["Meuse", "La Meuse"],
-      "source": "https://fr.wikipedia.org/wiki/Meuse_%28fleuve%29"
-    },
-    {
-      "id": "ard-003",
-      "difficulty": 2,
-      "prompt": "Quelle ville ardennaise possède l'un des plus grands châteaux forts d'Europe ?",
-      "answers": ["Sedan"],
-      "source": "https://fr.wikipedia.org/wiki/Ch%C3%A2teau_de_Sedan"
-    },
-    {
-      "id": "ard-004",
-      "difficulty": 2,
-      "prompt": "Comment s'appelle la grande place de Charleville-Mézières, sœur de la place des Vosges ?",
-      "answers": ["Place Ducale", "Ducale"],
-      "source": "https://fr.wikipedia.org/wiki/Place_Ducale"
-    },
-    {
-      "id": "ard-005",
-      "difficulty": 2,
-      "prompt": "Quel festival international a lieu à Charleville-Mézières, capitale mondiale de ce spectacle ?",
-      "answers": [
-        "Marionnettes",
-        "Festival mondial des théâtres de marionnettes",
-        "Festival des marionnettes"
-      ],
-      "source": "https://fr.wikipedia.org/wiki/Festival_mondial_des_th%C3%A9%C3%A2tres_de_marionnettes"
-    },
-    {
-      "id": "ard-006",
-      "difficulty": 3,
-      "prompt": "Quel nom porte la sculpture géante de sanglier visible depuis l'A34 dans les Ardennes ?",
-      "answers": ["Woinic"],
-      "fact": "Le sanglier est l'animal emblème des Ardennes.",
-      "source": "https://fr.wikipedia.org/wiki/Woinic"
-    },
-    {
-      "id": "ard-007",
-      "difficulty": 2,
-      "prompt": "Dans quelle ville se trouve la cathédrale où étaient sacrés les rois de France ?",
+      "prompt": "Dans quelle ville de la Marne se trouve la cathédrale du sacre des rois de France ?",
       "answers": ["Reims"],
       "source": "https://fr.wikipedia.org/wiki/Cath%C3%A9drale_Notre-Dame_de_Reims"
     },
     {
-      "id": "ard-008",
+      "id": "ard2-002",
       "difficulty": 2,
-      "prompt": "Quelle ville de l'Aube est connue comme la capitale européenne des magasins d'usine ?",
+      "prompt": "Quelle ville est la préfecture de l'Aube ?",
       "answers": ["Troyes"],
-      "source": "https://fr.wikipedia.org/wiki/Troyes"
+      "source": "https://fr.wikipedia.org/wiki/Aube_%28d%C3%A9partement%29"
     },
     {
-      "id": "ard-009",
-      "difficulty": 3,
-      "prompt": "Quel moine bénédictin est associé, selon la légende, à l'invention du champagne ?",
-      "answers": ["Dom Pérignon", "Pérignon", "Perignon"],
-      "source": "https://fr.wikipedia.org/wiki/Dom_P%C3%A9rignon"
-    },
-    {
-      "id": "ard-010",
+      "id": "ard2-003",
       "difficulty": 2,
-      "prompt": "Quel est le numéro du département des Ardennes ?",
-      "answers": ["8", "08"],
-      "source": "https://fr.wikipedia.org/wiki/Ardennes_%28d%C3%A9partement%29"
+      "prompt": "Quelle ville est la préfecture de la Marne ?",
+      "answers": ["Châlons-en-Champagne", "Chalons en Champagne", "Châlons"],
+      "reject": ["Reims"],
+      "source": "https://fr.wikipedia.org/wiki/Marne_%28d%C3%A9partement%29"
     },
     {
-      "id": "ard-011",
-      "difficulty": 2,
-      "prompt": "Quelle est la préfecture du département des Ardennes ?",
-      "answers": ["Charleville-Mézières", "Charleville Mézières", "Charleville"],
-      "reject": ["Sedan"],
-      "source": "https://fr.wikipedia.org/wiki/Ardennes_%28d%C3%A9partement%29"
-    },
-    {
-      "id": "ard-012",
+      "id": "ard2-004",
       "difficulty": 3,
-      "prompt": "Quel pays voisin partage le massif des Ardennes avec la France et le Luxembourg ?",
-      "answers": ["Belgique"],
+      "prompt": "Quel est le numéro du département de l'Aube ?",
+      "answers": ["10"],
+      "source": "https://fr.wikipedia.org/wiki/Aube_%28d%C3%A9partement%29"
+    },
+    {
+      "id": "ard2-005",
+      "difficulty": 2,
+      "prompt": "Quel biscuit rose est une spécialité de Reims ?",
+      "answers": ["Biscuit rose de Reims", "Biscuit rose"],
+      "source": "https://fr.wikipedia.org/wiki/Biscuit_rose_de_Reims"
+    },
+    {
+      "id": "ard2-006",
+      "difficulty": 3,
+      "prompt": "Quel écrivain, ami de Rimbaud, a été son compagnon tumultueux ?",
+      "answers": ["Paul Verlaine", "Verlaine"],
+      "lastNameOk": true,
+      "source": "https://fr.wikipedia.org/wiki/Paul_Verlaine"
+    },
+    {
+      "id": "ard2-007",
+      "difficulty": 2,
+      "prompt": "Quel fleuve prend sa source sur le plateau de Langres et traverse les Ardennes avant la Belgique ?",
+      "answers": ["Meuse", "La Meuse"],
+      "source": "https://fr.wikipedia.org/wiki/Meuse_%28fleuve%29"
+    },
+    {
+      "id": "ard2-008",
+      "difficulty": 3,
+      "prompt": "Comment s'appelle le musée de Charleville-Mézières consacré au poète né dans la ville ?",
+      "answers": ["Musée Arthur Rimbaud", "Musée Rimbaud"],
+      "source": "https://fr.wikipedia.org/wiki/Mus%C3%A9e_Arthur-Rimbaud"
+    },
+    {
+      "id": "ard2-009",
+      "difficulty": 2,
+      "prompt": "Quelle ville de l'Aube est connue pour son andouillette ?",
+      "answers": ["Troyes"],
+      "source": "https://fr.wikipedia.org/wiki/Andouillette_de_Troyes"
+    },
+    {
+      "id": "ard2-010",
+      "difficulty": 3,
+      "prompt": "Quel fromage de l'Aube a la forme d'un cylindre à croûte fleurie et porte le nom d'un village ?",
+      "answers": ["Chaource"],
+      "source": "https://fr.wikipedia.org/wiki/Chaource_%28fromage%29"
+    },
+    {
+      "id": "ard2-011",
+      "difficulty": 2,
+      "prompt": "Quelle célèbre maison de champagne a son siège à Épernay et un moine comme cuvée de prestige ?",
+      "answers": ["Moët & Chandon", "Moet et Chandon", "Moët et Chandon", "Moët"],
+      "source": "https://fr.wikipedia.org/wiki/Mo%C3%ABt_%26_Chandon"
+    },
+    {
+      "id": "ard2-012",
+      "difficulty": 3,
+      "prompt": "Quelle forêt couvre une grande partie des Ardennes françaises et belges ?",
+      "answers": ["Forêt d'Ardenne", "Ardenne", "Forêt des Ardennes"],
       "source": "https://fr.wikipedia.org/wiki/Ardenne"
     },
     {
-      "id": "ard-013",
-      "difficulty": 2,
-      "prompt": "Quelle région administrative regroupe les Ardennes depuis 2016 ?",
-      "answers": ["Grand Est"],
-      "source": "https://fr.wikipedia.org/wiki/Grand_Est"
-    },
-    {
-      "id": "ard-014",
+      "id": "ard2-013",
       "difficulty": 3,
-      "prompt": "Dans quel village de l'Aube le peintre Auguste Renoir passait-il ses étés ?",
-      "answers": ["Essoyes"],
-      "source": "https://fr.wikipedia.org/wiki/Essoyes"
+      "prompt": "Quel club de football de Sedan évoluait en Ligue 1 dans les années 2000 ?",
+      "answers": ["CS Sedan Ardennes", "Sedan", "CSSA"],
+      "source": "https://fr.wikipedia.org/wiki/Club_sportif_Sedan_Ardennes"
     },
     {
-      "id": "ard-015",
-      "difficulty": 3,
-      "prompt": "Quelle bataille de 1870 près de Sedan a vu Napoléon III capituler ?",
-      "answers": ["Bataille de Sedan", "Sedan"],
-      "source": "https://fr.wikipedia.org/wiki/Bataille_de_Sedan_%281870%29"
-    },
-    {
-      "id": "ard-016",
+      "id": "ard2-014",
       "difficulty": 2,
-      "prompt": "Dans quelle ville se trouve l'avenue de Champagne, bordée de grandes maisons de champagne ?",
-      "answers": ["Épernay", "Epernay"],
-      "source": "https://fr.wikipedia.org/wiki/Avenue_de_Champagne"
+      "prompt": "Dans quelle ville se trouve le château fort de Sedan ?",
+      "answers": ["Sedan"],
+      "source": "https://fr.wikipedia.org/wiki/Ch%C3%A2teau_de_Sedan"
     },
     {
-      "id": "ard-017",
+      "id": "ard2-015",
       "difficulty": 3,
-      "prompt": "Quel lac des Ardennes, près de Charleville-Mézières, porte le nom d'anciennes forges ?",
-      "answers": ["Lac des Vieilles-Forges", "Vieilles Forges", "Vieilles-Forges"],
-      "source": "https://fr.wikipedia.org/wiki/Lac_des_Vieilles-Forges"
-    },
-    {
-      "id": "ard-018",
-      "difficulty": 3,
-      "prompt": "Quelle charcuterie ardennaise est un jambon sec renommé ?",
-      "answers": ["Jambon sec des Ardennes", "Jambon des Ardennes", "Jambon d'Ardenne"],
-      "source": "https://fr.wikipedia.org/wiki/Jambon_sec_des_Ardennes"
-    },
-    {
-      "id": "ard-019",
-      "difficulty": 2,
-      "prompt": "Dans quelle ville se trouve la cathédrale Saint-Pierre-et-Saint-Paul, préfecture de l'Aube ?",
-      "answers": ["Troyes"],
-      "source": "https://fr.wikipedia.org/wiki/Cath%C3%A9drale_Saint-Pierre-et-Saint-Paul_de_Troyes"
-    },
-    {
-      "id": "ard-020",
-      "difficulty": 2,
-      "prompt": "Quelle tarte toute simple, garnie de sucre et de crème, est une spécialité ardennaise ?",
-      "answers": ["Tarte au sucre", "Galette au sucre"],
-      "source": "https://fr.wikipedia.org/wiki/Tarte_au_sucre"
+      "prompt": "Comment s'appelle le cheval magique qui portait les quatre fils Aymon, légende des Ardennes ?",
+      "answers": ["Bayard", "Cheval Bayard"],
+      "source": "https://fr.wikipedia.org/wiki/Bayard_%28cheval%29"
     }
   ]
 }

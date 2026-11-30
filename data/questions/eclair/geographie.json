@@ -2,219 +2,278 @@
   "theme": "geographie",
   "questions": [
     {
-      "id": "geo-001",
+      "id": "geo2-001",
       "difficulty": 1,
-      "prompt": "Quelle est la capitale de l'Australie ?",
-      "answers": ["Canberra"],
-      "reject": ["Sydney", "Melbourne"],
-      "fact": "Canberra a été choisie comme compromis entre Sydney et Melbourne.",
-      "source": "https://fr.wikipedia.org/wiki/Canberra"
+      "prompt": "Quelle est la capitale de l'Espagne ?",
+      "answers": ["Madrid"],
+      "reject": ["Barcelone"],
+      "source": "https://fr.wikipedia.org/wiki/Madrid"
     },
     {
-      "id": "geo-002",
+      "id": "geo2-002",
       "difficulty": 1,
-      "prompt": "Quel est le plus long fleuve de France ?",
-      "answers": ["Loire", "La Loire"],
-      "fact": "La Loire mesure environ 1 000 km.",
-      "source": "https://fr.wikipedia.org/wiki/Loire_%28fleuve%29"
+      "prompt": "Quelle est la capitale de l'Allemagne ?",
+      "answers": ["Berlin"],
+      "source": "https://fr.wikipedia.org/wiki/Berlin"
     },
     {
-      "id": "geo-003",
+      "id": "geo2-003",
       "difficulty": 1,
-      "prompt": "Quelle est la capitale du Canada ?",
-      "answers": ["Ottawa"],
-      "reject": ["Toronto", "Montréal"],
-      "source": "https://fr.wikipedia.org/wiki/Ottawa"
+      "prompt": "Quelle est la capitale du Japon ?",
+      "answers": ["Tokyo", "Tokyô"],
+      "reject": ["Kyoto"],
+      "source": "https://fr.wikipedia.org/wiki/Tokyo"
     },
     {
-      "id": "geo-004",
-      "difficulty": 1,
-      "prompt": "Quel océan borde la côte ouest de la France ?",
-      "answers": ["Atlantique", "Océan Atlantique"],
-      "source": "https://fr.wikipedia.org/wiki/Oc%C3%A9an_Atlantique"
-    },
-    {
-      "id": "geo-005",
-      "difficulty": 1,
-      "prompt": "Dans quel pays se trouve la ville de Marrakech ?",
-      "answers": ["Maroc"],
-      "source": "https://fr.wikipedia.org/wiki/Marrakech"
-    },
-    {
-      "id": "geo-006",
+      "id": "geo2-004",
       "difficulty": 2,
-      "prompt": "Quelle est la capitale du Brésil ?",
-      "answers": ["Brasilia", "Brasília"],
-      "reject": ["Rio de Janeiro", "Rio", "São Paulo", "Sao Paulo"],
-      "fact": "Brasilia a été inaugurée en 1960.",
-      "source": "https://fr.wikipedia.org/wiki/Bras%C3%ADlia"
+      "prompt": "Quelle est la capitale du Portugal ?",
+      "answers": ["Lisbonne"],
+      "reject": ["Porto"],
+      "source": "https://fr.wikipedia.org/wiki/Lisbonne"
     },
     {
-      "id": "geo-007",
+      "id": "geo2-005",
+      "difficulty": 2,
+      "prompt": "Quelle est la capitale de la Norvège ?",
+      "answers": ["Oslo"],
+      "source": "https://fr.wikipedia.org/wiki/Oslo"
+    },
+    {
+      "id": "geo2-006",
+      "difficulty": 2,
+      "prompt": "Quelle est la capitale de l'Argentine ?",
+      "answers": ["Buenos Aires"],
+      "source": "https://fr.wikipedia.org/wiki/Buenos_Aires"
+    },
+    {
+      "id": "geo2-007",
+      "difficulty": 2,
+      "prompt": "Quelle est la capitale de l'Égypte ?",
+      "answers": ["Le Caire", "Caire"],
+      "reject": ["Alexandrie"],
+      "source": "https://fr.wikipedia.org/wiki/Le_Caire"
+    },
+    {
+      "id": "geo2-008",
+      "difficulty": 2,
+      "prompt": "Quelle est la capitale du Maroc ?",
+      "answers": ["Rabat"],
+      "reject": ["Casablanca", "Marrakech"],
+      "source": "https://fr.wikipedia.org/wiki/Rabat"
+    },
+    {
+      "id": "geo2-009",
+      "difficulty": 3,
+      "prompt": "Quelle est la capitale du Nigeria ?",
+      "answers": ["Abuja"],
+      "reject": ["Lagos"],
+      "source": "https://fr.wikipedia.org/wiki/Abuja"
+    },
+    {
+      "id": "geo2-010",
+      "difficulty": 3,
+      "prompt": "Quelle est la capitale de la Suisse, siège du gouvernement fédéral ?",
+      "answers": ["Berne"],
+      "reject": ["Genève", "Zurich"],
+      "source": "https://fr.wikipedia.org/wiki/Berne"
+    },
+    {
+      "id": "geo2-011",
+      "difficulty": 2,
+      "prompt": "Quelle est la capitale de la Belgique ?",
+      "answers": ["Bruxelles"],
+      "source": "https://fr.wikipedia.org/wiki/Bruxelles"
+    },
+    {
+      "id": "geo2-012",
+      "difficulty": 2,
+      "prompt": "Quelle est la capitale de l'Irlande ?",
+      "answers": ["Dublin"],
+      "source": "https://fr.wikipedia.org/wiki/Dublin"
+    },
+    {
+      "id": "geo2-013",
+      "difficulty": 3,
+      "prompt": "Quelle est la capitale du Vietnam ?",
+      "answers": ["Hanoï", "Hanoi"],
+      "reject": ["Hô Chi Minh-Ville", "Saïgon"],
+      "source": "https://fr.wikipedia.org/wiki/Hano%C3%AF"
+    },
+    {
+      "id": "geo2-014",
+      "difficulty": 3,
+      "prompt": "Quelle est la capitale de la Colombie ?",
+      "answers": ["Bogota", "Bogotá"],
+      "reject": ["Medellín", "Medellin"],
+      "source": "https://fr.wikipedia.org/wiki/Bogota"
+    },
+    {
+      "id": "geo2-015",
+      "difficulty": 2,
+      "prompt": "Quelle est la capitale de la Grèce ?",
+      "answers": ["Athènes", "Athenes"],
+      "source": "https://fr.wikipedia.org/wiki/Ath%C3%A8nes"
+    },
+    {
+      "id": "geo2-016",
       "difficulty": 1,
-      "prompt": "Quel est le plus haut sommet des Alpes ?",
+      "prompt": "Sur quel continent se trouve le Brésil ?",
+      "answers": ["Amérique du Sud", "Amerique du Sud", "Amérique"],
+      "source": "https://fr.wikipedia.org/wiki/Br%C3%A9sil"
+    },
+    {
+      "id": "geo2-017",
+      "difficulty": 2,
+      "prompt": "Quel est le plus haut sommet du monde ?",
+      "answers": ["Everest", "Mont Everest"],
+      "source": "https://fr.wikipedia.org/wiki/Everest"
+    },
+    {
+      "id": "geo2-018",
+      "difficulty": 2,
+      "prompt": "Quel fleuve traverse Le Caire ?",
+      "answers": ["Nil", "Le Nil"],
+      "source": "https://fr.wikipedia.org/wiki/Nil"
+    },
+    {
+      "id": "geo2-019",
+      "difficulty": 2,
+      "prompt": "Quel fleuve traverse Londres ?",
+      "answers": ["Tamise", "La Tamise", "Thames"],
+      "source": "https://fr.wikipedia.org/wiki/Tamise"
+    },
+    {
+      "id": "geo2-020",
+      "difficulty": 3,
+      "prompt": "Quel fleuve traverse Budapest, Vienne et Belgrade ?",
+      "answers": ["Danube", "Le Danube"],
+      "source": "https://fr.wikipedia.org/wiki/Danube"
+    },
+    {
+      "id": "geo2-021",
+      "difficulty": 2,
+      "prompt": "Quel est le plus grand océan du monde ?",
+      "answers": ["Pacifique", "Océan Pacifique"],
+      "source": "https://fr.wikipedia.org/wiki/Oc%C3%A9an_Pacifique"
+    },
+    {
+      "id": "geo2-022",
+      "difficulty": 2,
+      "prompt": "Quel pays a la plus grande superficie du monde ?",
+      "answers": ["Russie"],
+      "reject": ["Canada", "Chine"],
+      "source": "https://fr.wikipedia.org/wiki/Russie"
+    },
+    {
+      "id": "geo2-023",
+      "difficulty": 2,
+      "prompt": "Dans quelle ville française se trouve le Vieux-Port ?",
+      "answers": ["Marseille"],
+      "source": "https://fr.wikipedia.org/wiki/Vieux-Port_de_Marseille"
+    },
+    {
+      "id": "geo2-024",
+      "difficulty": 2,
+      "prompt": "Quelle ville française est surnommée la Ville rose ?",
+      "answers": ["Toulouse"],
+      "source": "https://fr.wikipedia.org/wiki/Toulouse"
+    },
+    {
+      "id": "geo2-025",
+      "difficulty": 2,
+      "prompt": "Quelle ville est la capitale des Gaules selon son surnom ?",
+      "answers": ["Lyon"],
+      "source": "https://fr.wikipedia.org/wiki/Lyon"
+    },
+    {
+      "id": "geo2-026",
+      "difficulty": 2,
+      "prompt": "Dans quelle région se trouve la ville de Bordeaux ?",
+      "answers": ["Nouvelle-Aquitaine", "Nouvelle Aquitaine"],
+      "source": "https://fr.wikipedia.org/wiki/Nouvelle-Aquitaine"
+    },
+    {
+      "id": "geo2-027",
+      "difficulty": 3,
+      "prompt": "Quel est le point culminant de la France métropolitaine ?",
       "answers": ["Mont Blanc", "Mont-Blanc"],
       "source": "https://fr.wikipedia.org/wiki/Mont_Blanc"
     },
     {
-      "id": "geo-008",
+      "id": "geo2-028",
       "difficulty": 2,
-      "prompt": "Quelle est la capitale de la Turquie ?",
-      "answers": ["Ankara"],
-      "reject": ["Istanbul"],
-      "source": "https://fr.wikipedia.org/wiki/Ankara"
+      "prompt": "Quel archipel français du Pacifique a pour capitale Papeete ?",
+      "answers": ["Polynésie française", "Polynesie francaise", "Polynésie", "Tahiti"],
+      "source": "https://fr.wikipedia.org/wiki/Polyn%C3%A9sie_fran%C3%A7aise"
     },
     {
-      "id": "geo-009",
-      "difficulty": 1,
-      "prompt": "Quel pays a la forme d'une botte ?",
+      "id": "geo2-029",
+      "difficulty": 3,
+      "prompt": "Quelle île est la plus grande du monde ?",
+      "answers": ["Groenland"],
+      "reject": ["Australie"],
+      "fact": "L'Australie est considérée comme un continent.",
+      "source": "https://fr.wikipedia.org/wiki/Groenland"
+    },
+    {
+      "id": "geo2-030",
+      "difficulty": 2,
+      "prompt": "Dans quel pays se trouve la ville de Venise ?",
       "answers": ["Italie"],
-      "source": "https://fr.wikipedia.org/wiki/Italie"
+      "source": "https://fr.wikipedia.org/wiki/Venise"
     },
     {
-      "id": "geo-010",
+      "id": "geo2-031",
       "difficulty": 2,
-      "prompt": "Quel est le plus petit pays du monde ?",
-      "answers": ["Vatican", "Cité du Vatican"],
-      "source": "https://fr.wikipedia.org/wiki/Vatican"
+      "prompt": "Quel pays est surnommé le pays du Soleil-Levant ?",
+      "answers": ["Japon"],
+      "source": "https://fr.wikipedia.org/wiki/Japon"
     },
     {
-      "id": "geo-011",
-      "difficulty": 2,
-      "prompt": "Quel détroit sépare l'Espagne du Maroc ?",
-      "answers": ["Gibraltar", "Détroit de Gibraltar"],
-      "source": "https://fr.wikipedia.org/wiki/D%C3%A9troit_de_Gibraltar"
-    },
-    {
-      "id": "geo-012",
-      "difficulty": 1,
-      "prompt": "Quel est le plus grand désert chaud du monde ?",
-      "answers": ["Sahara"],
-      "source": "https://fr.wikipedia.org/wiki/Sahara"
-    },
-    {
-      "id": "geo-013",
-      "difficulty": 2,
-      "prompt": "Quelle est la capitale de la Nouvelle-Zélande ?",
-      "answers": ["Wellington"],
-      "reject": ["Auckland"],
-      "source": "https://fr.wikipedia.org/wiki/Wellington"
-    },
-    {
-      "id": "geo-014",
-      "difficulty": 2,
-      "prompt": "Combien de pays ont une frontière terrestre avec la France métropolitaine ?",
-      "answers": ["8", "huit"],
-      "fact": "Belgique, Luxembourg, Allemagne, Suisse, Italie, Monaco, Espagne et Andorre.",
-      "source": "https://fr.wikipedia.org/wiki/Fronti%C3%A8res_de_la_France"
-    },
-    {
-      "id": "geo-015",
-      "difficulty": 1,
-      "prompt": "Quel fleuve traverse Paris ?",
-      "answers": ["Seine", "La Seine"],
-      "source": "https://fr.wikipedia.org/wiki/Seine"
-    },
-    {
-      "id": "geo-016",
+      "id": "geo2-032",
       "difficulty": 3,
-      "prompt": "Quelle est la capitale du Kazakhstan ?",
-      "answers": ["Astana"],
-      "reject": ["Almaty"],
-      "fact": "La ville a changé plusieurs fois de nom, dont Noursoultan de 2019 à 2022.",
-      "source": "https://fr.wikipedia.org/wiki/Astana"
+      "prompt": "Quel canal relie la mer Méditerranée à la mer Rouge ?",
+      "answers": ["Canal de Suez", "Suez"],
+      "reject": ["Panama"],
+      "source": "https://fr.wikipedia.org/wiki/Canal_de_Suez"
     },
     {
-      "id": "geo-017",
-      "difficulty": 2,
-      "prompt": "Quel est le plus long fleuve d'Europe ?",
-      "answers": ["Volga"],
-      "reject": ["Danube"],
-      "fact": "La Volga mesure environ 3 530 km.",
-      "source": "https://fr.wikipedia.org/wiki/Volga"
-    },
-    {
-      "id": "geo-018",
-      "difficulty": 1,
-      "prompt": "Sur quel continent se trouve l'Égypte ?",
-      "answers": ["Afrique"],
-      "source": "https://fr.wikipedia.org/wiki/%C3%89gypte"
-    },
-    {
-      "id": "geo-019",
-      "difficulty": 2,
-      "prompt": "Quelle mer intérieure, très salée, borde Israël et la Jordanie ?",
-      "answers": ["Mer Morte"],
-      "source": "https://fr.wikipedia.org/wiki/Mer_Morte"
-    },
-    {
-      "id": "geo-020",
-      "difficulty": 2,
-      "prompt": "Quel pays compte le plus d'habitants en 2024 ?",
-      "answers": ["Inde"],
-      "reject": ["Chine"],
-      "fact": "L'Inde a dépassé la Chine en 2023 selon l'ONU.",
-      "source": "https://fr.wikipedia.org/wiki/Inde"
-    },
-    {
-      "id": "geo-021",
+      "id": "geo2-033",
       "difficulty": 3,
-      "prompt": "Quelle est la capitale de la Mongolie ?",
-      "answers": ["Oulan-Bator", "Oulan Bator", "Ulaanbaatar"],
-      "source": "https://fr.wikipedia.org/wiki/Oulan-Bator"
+      "prompt": "Quel désert s'étend sur le sud de la Mongolie et le nord de la Chine ?",
+      "answers": ["Gobi", "Désert de Gobi"],
+      "source": "https://fr.wikipedia.org/wiki/D%C3%A9sert_de_Gobi"
     },
     {
-      "id": "geo-022",
+      "id": "geo2-034",
       "difficulty": 2,
-      "prompt": "Quel est le plus grand pays d'Afrique par la superficie ?",
-      "answers": ["Algérie"],
-      "fact": "L'Algérie l'est depuis la partition du Soudan en 2011.",
-      "source": "https://fr.wikipedia.org/wiki/Alg%C3%A9rie"
+      "prompt": "Quelle mer borde Nice et Marseille ?",
+      "answers": ["Méditerranée", "Mer Méditerranée", "Mediterranee"],
+      "source": "https://fr.wikipedia.org/wiki/Mer_M%C3%A9diterran%C3%A9e"
     },
     {
-      "id": "geo-023",
-      "difficulty": 1,
-      "prompt": "Quelle chaîne de montagnes sépare la France de l'Espagne ?",
-      "answers": ["Pyrénées"],
-      "source": "https://fr.wikipedia.org/wiki/Pyr%C3%A9n%C3%A9es"
-    },
-    {
-      "id": "geo-024",
-      "difficulty": 2,
-      "prompt": "Quel département français porte le numéro 2A ?",
-      "answers": ["Corse-du-Sud", "Corse du Sud"],
-      "reject": ["Haute-Corse"],
-      "source": "https://fr.wikipedia.org/wiki/Corse-du-Sud"
-    },
-    {
-      "id": "geo-025",
+      "id": "geo2-035",
       "difficulty": 3,
-      "prompt": "Quelle ville est la capitale de la province canadienne du Québec ?",
-      "answers": ["Québec", "Ville de Québec"],
-      "reject": ["Montréal"],
-      "source": "https://fr.wikipedia.org/wiki/Qu%C3%A9bec_%28ville%29"
+      "prompt": "Quel État américain est le plus peuplé ?",
+      "answers": ["Californie"],
+      "reject": ["Texas"],
+      "source": "https://fr.wikipedia.org/wiki/Californie"
     },
     {
-      "id": "geo-026",
+      "id": "geo2-036",
       "difficulty": 2,
-      "prompt": "Quel est le lac le plus profond du monde ?",
-      "answers": ["Baïkal", "Lac Baïkal"],
-      "fact": "Il dépasse 1 600 mètres de profondeur.",
-      "source": "https://fr.wikipedia.org/wiki/Lac_Ba%C3%AFkal"
+      "prompt": "Quelle ville américaine est surnommée la Grosse Pomme ?",
+      "answers": ["New York"],
+      "source": "https://fr.wikipedia.org/wiki/New_York"
     },
     {
-      "id": "geo-027",
-      "difficulty": 1,
-      "prompt": "Quelle île française de l'océan Indien a pour chef-lieu Saint-Denis ?",
-      "answers": ["La Réunion", "Réunion"],
-      "source": "https://fr.wikipedia.org/wiki/La_R%C3%A9union"
-    },
-    {
-      "id": "geo-028",
+      "id": "geo2-037",
       "difficulty": 3,
-      "prompt": "Quel pays d'Amérique du Sud n'a pas d'accès à la mer, avec la Bolivie ?",
-      "answers": ["Paraguay"],
-      "source": "https://fr.wikipedia.org/wiki/Paraguay"
+      "prompt": "Quelle est la capitale de l'Écosse ?",
+      "answers": ["Édimbourg", "Edimbourg", "Edinburgh"],
+      "reject": ["Glasgow"],
+      "source": "https://fr.wikipedia.org/wiki/%C3%89dimbourg"
     }
   ]
 }

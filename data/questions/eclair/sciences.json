@@ -2,185 +2,177 @@
   "theme": "sciences",
   "questions": [
     {
-      "id": "sci-001",
+      "id": "sci2-001",
       "difficulty": 1,
-      "prompt": "Quelle planète est surnommée la planète rouge ?",
-      "answers": ["Mars"],
-      "source": "https://fr.wikipedia.org/wiki/Mars_%28plan%C3%A8te%29"
+      "prompt": "Combien de planètes compte le système solaire ?",
+      "answers": ["8", "huit"],
+      "fact": "Pluton a été reclassée planète naine en 2006.",
+      "source": "https://fr.wikipedia.org/wiki/Syst%C3%A8me_solaire"
     },
     {
-      "id": "sci-002",
-      "difficulty": 1,
-      "prompt": "Quelle est la formule chimique de l'eau ?",
-      "answers": ["H2O"],
-      "source": "https://fr.wikipedia.org/wiki/Eau"
-    },
-    {
-      "id": "sci-003",
-      "difficulty": 1,
-      "prompt": "Quelle est la plus grande planète du système solaire ?",
-      "answers": ["Jupiter"],
-      "reject": ["Saturne"],
-      "source": "https://fr.wikipedia.org/wiki/Jupiter_%28plan%C3%A8te%29"
-    },
-    {
-      "id": "sci-004",
+      "id": "sci2-002",
       "difficulty": 2,
-      "prompt": "Quel est le symbole chimique de l'or ?",
-      "answers": ["Au"],
-      "reject": ["Or", "Ag"],
-      "fact": "Du latin aurum.",
-      "source": "https://fr.wikipedia.org/wiki/Or"
+      "prompt": "Quelle planète possède les anneaux les plus visibles ?",
+      "answers": ["Saturne"],
+      "source": "https://fr.wikipedia.org/wiki/Saturne_%28plan%C3%A8te%29"
     },
     {
-      "id": "sci-005",
+      "id": "sci2-003",
       "difficulty": 2,
-      "prompt": "Combien d'os compte le squelette d'un adulte humain ?",
-      "answers": ["206"],
-      "source": "https://fr.wikipedia.org/wiki/Squelette_humain"
+      "prompt": "Quel est le plus gros organe du corps humain ?",
+      "answers": ["Peau", "La peau"],
+      "source": "https://fr.wikipedia.org/wiki/Peau"
     },
     {
-      "id": "sci-006",
-      "difficulty": 1,
-      "prompt": "Quel gaz les plantes absorbent-elles pour la photosynthèse ?",
-      "answers": ["Dioxyde de carbone", "CO2", "Gaz carbonique"],
+      "id": "sci2-004",
+      "difficulty": 2,
+      "prompt": "Quel est le symbole chimique de l'argent ?",
+      "answers": ["Ag"],
+      "reject": ["Au"],
+      "fact": "Du latin argentum.",
+      "source": "https://fr.wikipedia.org/wiki/Argent_%28m%C3%A9tal%29"
+    },
+    {
+      "id": "sci2-005",
+      "difficulty": 2,
+      "prompt": "Quel est le symbole chimique du sodium ?",
+      "answers": ["Na"],
+      "fact": "Du latin natrium.",
+      "source": "https://fr.wikipedia.org/wiki/Sodium"
+    },
+    {
+      "id": "sci2-006",
+      "difficulty": 2,
+      "prompt": "Quel gaz représente environ 78 % de l'air ?",
+      "answers": ["Azote", "Diazote", "N2"],
       "reject": ["Oxygène"],
-      "source": "https://fr.wikipedia.org/wiki/Photosynth%C3%A8se"
+      "source": "https://fr.wikipedia.org/wiki/Atmosph%C3%A8re_terrestre"
     },
     {
-      "id": "sci-007",
-      "difficulty": 2,
-      "prompt": "Quelle est la planète la plus proche du Soleil ?",
-      "answers": ["Mercure"],
-      "reject": ["Vénus"],
-      "source": "https://fr.wikipedia.org/wiki/Mercure_%28plan%C3%A8te%29"
-    },
-    {
-      "id": "sci-008",
-      "difficulty": 2,
-      "prompt": "Qui a formulé la théorie de la relativité ?",
-      "answers": ["Albert Einstein", "Einstein"],
-      "lastNameOk": true,
-      "source": "https://fr.wikipedia.org/wiki/Albert_Einstein"
-    },
-    {
-      "id": "sci-009",
+      "id": "sci2-007",
       "difficulty": 1,
-      "prompt": "À combien de degrés Celsius l'eau bout-elle au niveau de la mer ?",
-      "answers": ["100"],
-      "source": "https://fr.wikipedia.org/wiki/Point_d%27%C3%A9bullition"
+      "prompt": "Combien de dents a un adulte avec ses dents de sagesse ?",
+      "answers": ["32"],
+      "source": "https://fr.wikipedia.org/wiki/Dent"
     },
     {
-      "id": "sci-010",
+      "id": "sci2-008",
       "difficulty": 2,
-      "prompt": "Quel organe du corps humain produit l'insuline ?",
-      "answers": ["Pancréas", "Le pancréas"],
-      "source": "https://fr.wikipedia.org/wiki/Pancr%C3%A9as"
+      "prompt": "Quelle force nous retient au sol ?",
+      "answers": ["Gravité", "Gravitation", "Pesanteur"],
+      "source": "https://fr.wikipedia.org/wiki/Gravitation"
     },
     {
-      "id": "sci-011",
+      "id": "sci2-009",
       "difficulty": 2,
-      "prompt": "Quel est l'élément chimique le plus abondant dans l'univers ?",
-      "answers": ["Hydrogène"],
-      "reject": ["Hélium", "Oxygène"],
-      "source": "https://fr.wikipedia.org/wiki/Hydrog%C3%A8ne"
+      "prompt": "Quelle est l'unité de mesure de la résistance électrique ?",
+      "answers": ["Ohm"],
+      "source": "https://fr.wikipedia.org/wiki/Ohm"
     },
     {
-      "id": "sci-012",
+      "id": "sci2-010",
       "difficulty": 3,
-      "prompt": "Quel scientifique a découvert la pénicilline en 1928 ?",
-      "answers": ["Alexander Fleming", "Fleming"],
-      "lastNameOk": true,
-      "source": "https://fr.wikipedia.org/wiki/Alexander_Fleming"
-    },
-    {
-      "id": "sci-013",
-      "difficulty": 2,
-      "prompt": "Combien de chromosomes possède une cellule humaine normale ?",
-      "answers": ["46"],
-      "source": "https://fr.wikipedia.org/wiki/Chromosome"
-    },
-    {
-      "id": "sci-014",
-      "difficulty": 1,
-      "prompt": "Quel est le satellite naturel de la Terre ?",
-      "answers": ["Lune", "La Lune"],
-      "source": "https://fr.wikipedia.org/wiki/Lune"
-    },
-    {
-      "id": "sci-015",
-      "difficulty": 2,
-      "prompt": "Quelle est la vitesse de la lumière, arrondie, en kilomètres par seconde ?",
-      "answers": ["300000", "300 000"],
-      "fact": "Exactement 299 792,458 km/s dans le vide.",
-      "source": "https://fr.wikipedia.org/wiki/Vitesse_de_la_lumi%C3%A8re"
-    },
-    {
-      "id": "sci-016",
-      "difficulty": 3,
-      "prompt": "Quelle particule de l'atome porte une charge négative ?",
-      "answers": ["Électron", "Electron"],
-      "reject": ["Proton", "Neutron"],
-      "source": "https://fr.wikipedia.org/wiki/%C3%89lectron"
-    },
-    {
-      "id": "sci-017",
-      "difficulty": 2,
-      "prompt": "Quel scientifique est associé aux trois lois du mouvement et à la gravitation ?",
+      "prompt": "Quel physicien a donné son nom à l'unité de la force ?",
       "answers": ["Isaac Newton", "Newton"],
       "lastNameOk": true,
-      "source": "https://fr.wikipedia.org/wiki/Isaac_Newton"
+      "source": "https://fr.wikipedia.org/wiki/Newton_%28unit%C3%A9%29"
     },
     {
-      "id": "sci-018",
+      "id": "sci2-011",
       "difficulty": 2,
-      "prompt": "Combien de cœurs a une pieuvre ?",
-      "answers": ["3", "trois"],
-      "source": "https://fr.wikipedia.org/wiki/Octopoda"
-    },
-    {
-      "id": "sci-019",
-      "difficulty": 3,
-      "prompt": "Quel est le symbole chimique du fer ?",
-      "answers": ["Fe"],
-      "fact": "Du latin ferrum.",
-      "source": "https://fr.wikipedia.org/wiki/Fer"
-    },
-    {
-      "id": "sci-020",
-      "difficulty": 2,
-      "prompt": "Quel groupe sanguin est appelé donneur universel pour les globules rouges ?",
-      "answers": ["O négatif", "O-", "O moins"],
-      "reject": ["O positif", "AB"],
-      "source": "https://fr.wikipedia.org/wiki/Groupe_sanguin"
-    },
-    {
-      "id": "sci-021",
-      "difficulty": 1,
-      "prompt": "Quelle est l'étoile la plus proche de la Terre ?",
-      "answers": ["Soleil", "Le Soleil"],
-      "source": "https://fr.wikipedia.org/wiki/Soleil"
-    },
-    {
-      "id": "sci-022",
-      "difficulty": 3,
-      "prompt": "Quelle planète du système solaire tourne sur elle-même dans le sens inverse des autres, avec Uranus ?",
-      "answers": ["Vénus"],
+      "prompt": "Quelle est la planète la plus chaude du système solaire ?",
+      "answers": ["Vénus", "Venus"],
+      "reject": ["Mercure"],
+      "fact": "Son atmosphère épaisse piège la chaleur.",
       "source": "https://fr.wikipedia.org/wiki/V%C3%A9nus_%28plan%C3%A8te%29"
     },
     {
-      "id": "sci-023",
+      "id": "sci2-012",
       "difficulty": 2,
-      "prompt": "Quel métal est liquide à température ambiante ?",
-      "answers": ["Mercure"],
-      "source": "https://fr.wikipedia.org/wiki/Mercure_%28chimie%29"
+      "prompt": "Combien de temps met la lumière du Soleil pour atteindre la Terre, en minutes, environ ?",
+      "answers": ["8"],
+      "fact": "Environ 8 minutes et 20 secondes.",
+      "source": "https://fr.wikipedia.org/wiki/Soleil"
     },
     {
-      "id": "sci-024",
+      "id": "sci2-013",
+      "difficulty": 2,
+      "prompt": "Quelle molécule porte l'information génétique ?",
+      "answers": ["ADN"],
+      "source": "https://fr.wikipedia.org/wiki/Acide_d%C3%A9soxyribonucl%C3%A9ique"
+    },
+    {
+      "id": "sci2-014",
       "difficulty": 3,
-      "prompt": "Quelle unité mesure la fréquence ?",
-      "answers": ["Hertz", "Hz"],
-      "source": "https://fr.wikipedia.org/wiki/Hertz"
+      "prompt": "Quel est le nom de la galaxie qui contient le système solaire ?",
+      "answers": ["Voie lactée", "La Voie lactée"],
+      "reject": ["Andromède"],
+      "source": "https://fr.wikipedia.org/wiki/Voie_lact%C3%A9e"
+    },
+    {
+      "id": "sci2-015",
+      "difficulty": 2,
+      "prompt": "Quel naturaliste anglais a publié « De l'origine des espèces » en 1859 ?",
+      "answers": ["Charles Darwin", "Darwin"],
+      "lastNameOk": true,
+      "source": "https://fr.wikipedia.org/wiki/Charles_Darwin"
+    },
+    {
+      "id": "sci2-016",
+      "difficulty": 2,
+      "prompt": "Combien de côtés a un hexagone ?",
+      "answers": ["6", "six"],
+      "source": "https://fr.wikipedia.org/wiki/Hexagone"
+    },
+    {
+      "id": "sci2-017",
+      "difficulty": 2,
+      "prompt": "Combien vaut pi arrondi au centième ?",
+      "answers": ["3,14", "3.14"],
+      "source": "https://fr.wikipedia.org/wiki/Pi"
+    },
+    {
+      "id": "sci2-018",
+      "difficulty": 3,
+      "prompt": "Quelle est la racine carrée de 144 ?",
+      "answers": ["12", "douze"],
+      "source": "https://fr.wikipedia.org/wiki/Racine_carr%C3%A9e"
+    },
+    {
+      "id": "sci2-019",
+      "difficulty": 2,
+      "prompt": "Quel scientifique français a mis au point le vaccin contre la rage ?",
+      "answers": ["Louis Pasteur", "Pasteur"],
+      "lastNameOk": true,
+      "source": "https://fr.wikipedia.org/wiki/Louis_Pasteur"
+    },
+    {
+      "id": "sci2-020",
+      "difficulty": 2,
+      "prompt": "Quel est l'état de l'eau à moins de 0 °C ?",
+      "answers": ["Solide", "Glace"],
+      "source": "https://fr.wikipedia.org/wiki/Glace"
+    },
+    {
+      "id": "sci2-021",
+      "difficulty": 3,
+      "prompt": "Quel est le plus petit os du corps humain, situé dans l'oreille ?",
+      "answers": ["Étrier", "Etrier", "Stapes"],
+      "source": "https://fr.wikipedia.org/wiki/%C3%89trier_%28os%29"
+    },
+    {
+      "id": "sci2-022",
+      "difficulty": 2,
+      "prompt": "Quelle vitamine le corps fabrique-t-il grâce au soleil ?",
+      "answers": ["Vitamine D", "D"],
+      "source": "https://fr.wikipedia.org/wiki/Vitamine_D"
+    },
+    {
+      "id": "sci2-023",
+      "difficulty": 3,
+      "prompt": "Combien d'éléments compte le tableau périodique en 2024 ?",
+      "answers": ["118"],
+      "source": "https://fr.wikipedia.org/wiki/Tableau_p%C3%A9riodique_des_%C3%A9l%C3%A9ments"
     }
   ]
 }

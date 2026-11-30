@@ -2,140 +2,116 @@
   "theme": "gastronomie",
   "questions": [
     {
-      "id": "gas-001",
+      "id": "gas2-001",
       "difficulty": 1,
-      "prompt": "Quel fromage normand est vendu dans une boîte ronde en bois ?",
-      "answers": ["Camembert", "Le camembert"],
-      "source": "https://fr.wikipedia.org/wiki/Camembert_de_Normandie"
+      "prompt": "Quel fruit jaune et courbé les singes adorent-ils dans les dessins animés ?",
+      "answers": ["Banane"],
+      "source": "https://fr.wikipedia.org/wiki/Banane"
     },
     {
-      "id": "gas-002",
-      "difficulty": 1,
-      "prompt": "De quel pays vient la pizza ?",
-      "answers": ["Italie"],
-      "source": "https://fr.wikipedia.org/wiki/Pizza"
-    },
-    {
-      "id": "gas-003",
+      "id": "gas2-002",
       "difficulty": 2,
-      "prompt": "Quel fromage bleu est affiné dans les caves de Roquefort-sur-Soulzon ?",
-      "answers": ["Roquefort"],
-      "source": "https://fr.wikipedia.org/wiki/Roquefort"
+      "prompt": "Quel fromage italien est indispensable à la pizza margherita ?",
+      "answers": ["Mozzarella"],
+      "source": "https://fr.wikipedia.org/wiki/Pizza_Margherita"
     },
     {
-      "id": "gas-004",
+      "id": "gas2-003",
       "difficulty": 2,
-      "prompt": "Quel plat alsacien associe chou fermenté, saucisses et pommes de terre ?",
-      "answers": ["Choucroute", "Choucroute garnie"],
-      "source": "https://fr.wikipedia.org/wiki/Choucroute_garnie"
+      "prompt": "Quelle viennoiserie en forme de croissant de lune vient de la tradition viennoise ?",
+      "answers": ["Croissant"],
+      "source": "https://fr.wikipedia.org/wiki/Croissant_%28viennoiserie%29"
     },
     {
-      "id": "gas-005",
+      "id": "gas2-004",
       "difficulty": 2,
-      "prompt": "Quelle ville a donné son nom à une moutarde célèbre ?",
-      "answers": ["Dijon"],
-      "source": "https://fr.wikipedia.org/wiki/Moutarde_de_Dijon"
-    },
-    {
-      "id": "gas-006",
-      "difficulty": 1,
-      "prompt": "Quel légume est la base du guacamole ?",
-      "answers": ["Avocat", "L'avocat"],
-      "fact": "L'avocat est botaniquement un fruit.",
-      "source": "https://fr.wikipedia.org/wiki/Guacamole"
-    },
-    {
-      "id": "gas-007",
-      "difficulty": 2,
-      "prompt": "Quel plat provençal mijote aubergines, courgettes, poivrons et tomates ?",
-      "answers": ["Ratatouille"],
-      "source": "https://fr.wikipedia.org/wiki/Ratatouille"
-    },
-    {
-      "id": "gas-008",
-      "difficulty": 2,
-      "prompt": "Quel pays est le berceau des sushis ?",
-      "answers": ["Japon"],
+      "prompt": "Quel plat japonais est composé de riz vinaigré et de poisson cru ?",
+      "answers": ["Sushi", "Sushis"],
       "source": "https://fr.wikipedia.org/wiki/Sushi"
     },
     {
-      "id": "gas-009",
+      "id": "gas2-005",
+      "difficulty": 2,
+      "prompt": "Quelle sauce verte italienne contient basilic, pignons, ail et parmesan ?",
+      "answers": ["Pesto"],
+      "source": "https://fr.wikipedia.org/wiki/Pesto"
+    },
+    {
+      "id": "gas2-006",
+      "difficulty": 2,
+      "prompt": "Quel dessert italien au café et au mascarpone signifie « remonte-moi » ?",
+      "answers": ["Tiramisu"],
+      "source": "https://fr.wikipedia.org/wiki/Tiramisu"
+    },
+    {
+      "id": "gas2-007",
+      "difficulty": 2,
+      "prompt": "Quel plat espagnol est une soupe froide à la tomate ?",
+      "answers": ["Gazpacho"],
+      "source": "https://fr.wikipedia.org/wiki/Gazpacho"
+    },
+    {
+      "id": "gas2-008",
       "difficulty": 3,
-      "prompt": "Quelle épice, la plus chère au monde, provient du pistil d'une fleur de crocus ?",
-      "answers": ["Safran"],
-      "source": "https://fr.wikipedia.org/wiki/Safran_%28%C3%A9pice%29"
+      "prompt": "Quel fromage de Savoie fond sur des pommes de terre dans la tartiflette ?",
+      "answers": ["Reblochon"],
+      "source": "https://fr.wikipedia.org/wiki/Tartiflette"
     },
     {
-      "id": "gas-010",
+      "id": "gas2-009",
       "difficulty": 2,
-      "prompt": "Quelle pâtisserie en forme de couronne à la praline tire son nom d'une course cycliste ?",
-      "answers": ["Paris-Brest", "Paris Brest"],
-      "source": "https://fr.wikipedia.org/wiki/Paris-Brest"
+      "prompt": "Quelle galette bretonne salée est faite de farine de sarrasin ?",
+      "answers": ["Galette", "Galette de sarrasin", "Galette complète"],
+      "source": "https://fr.wikipedia.org/wiki/Galette_de_sarrasin"
     },
     {
-      "id": "gas-011",
+      "id": "gas2-010",
       "difficulty": 2,
-      "prompt": "Quel plat marseillais est une soupe de poissons de roche ?",
-      "answers": ["Bouillabaisse"],
-      "source": "https://fr.wikipedia.org/wiki/Bouillabaisse"
+      "prompt": "Quel légume orange est riche en carotène ?",
+      "answers": ["Carotte"],
+      "source": "https://fr.wikipedia.org/wiki/Carotte"
     },
     {
-      "id": "gas-012",
-      "difficulty": 1,
-      "prompt": "Avec quel fruit fabrique-t-on le cidre ?",
-      "answers": ["Pomme", "La pomme", "Pommes"],
-      "source": "https://fr.wikipedia.org/wiki/Cidre"
+      "id": "gas2-011",
+      "difficulty": 2,
+      "prompt": "Quel plat belge associe moules et frites ?",
+      "answers": ["Moules-frites", "Moules frites"],
+      "source": "https://fr.wikipedia.org/wiki/Moules-frites"
     },
     {
-      "id": "gas-013",
+      "id": "gas2-012",
       "difficulty": 3,
-      "prompt": "Quel fromage sert à la fondue savoyarde avec le comté et l'emmental ?",
-      "answers": ["Beaufort", "Abondance"],
-      "source": "https://fr.wikipedia.org/wiki/Fondue_savoyarde"
+      "prompt": "Quel est l'ingrédient principal du houmous ?",
+      "answers": ["Pois chiche", "Pois chiches"],
+      "source": "https://fr.wikipedia.org/wiki/Houmous"
     },
     {
-      "id": "gas-014",
+      "id": "gas2-013",
       "difficulty": 2,
-      "prompt": "Quelle boisson pétillante porte le nom d'une région française ?",
-      "answers": ["Champagne"],
-      "source": "https://fr.wikipedia.org/wiki/Champagne_%28vin%29"
+      "prompt": "Quel gâteau aux pommes caramélisées est cuit à l'envers ?",
+      "answers": ["Tarte Tatin", "Tatin"],
+      "source": "https://fr.wikipedia.org/wiki/Tarte_Tatin"
     },
     {
-      "id": "gas-015",
+      "id": "gas2-014",
       "difficulty": 2,
-      "prompt": "De quel pays est originaire le plat « paella » ?",
-      "answers": ["Espagne"],
-      "source": "https://fr.wikipedia.org/wiki/Paella"
+      "prompt": "Quelle boisson chaude est faite de feuilles infusées, très populaire en Angleterre ?",
+      "answers": ["Thé", "The"],
+      "source": "https://fr.wikipedia.org/wiki/Th%C3%A9"
     },
     {
-      "id": "gas-016",
+      "id": "gas2-015",
       "difficulty": 3,
-      "prompt": "Quel chef français triplement étoilé était surnommé « le pape de la cuisine » ?",
-      "answers": ["Paul Bocuse", "Bocuse"],
-      "lastNameOk": true,
-      "source": "https://fr.wikipedia.org/wiki/Paul_Bocuse"
+      "prompt": "De quel pays vient le kimchi, chou fermenté pimenté ?",
+      "answers": ["Corée", "Corée du Sud"],
+      "source": "https://fr.wikipedia.org/wiki/Kimchi"
     },
     {
-      "id": "gas-017",
+      "id": "gas2-016",
       "difficulty": 2,
-      "prompt": "Quelle sauce émulsionnée se fait avec du jaune d'œuf, de la moutarde et de l'huile ?",
-      "answers": ["Mayonnaise", "Mayo"],
-      "source": "https://fr.wikipedia.org/wiki/Mayonnaise"
-    },
-    {
-      "id": "gas-018",
-      "difficulty": 2,
-      "prompt": "Quel gâteau breton signifie « gâteau au beurre » en breton ?",
-      "answers": ["Kouign-amann", "Kouign amann", "Kouignamann"],
-      "source": "https://fr.wikipedia.org/wiki/Kouign-amann"
-    },
-    {
-      "id": "gas-019",
-      "difficulty": 1,
-      "prompt": "Quel pays est célèbre pour ses tacos et ses burritos ?",
-      "answers": ["Mexique"],
-      "fact": "Le burrito est surtout populaire dans le nord du Mexique et aux États-Unis.",
-      "source": "https://fr.wikipedia.org/wiki/Cuisine_mexicaine"
+      "prompt": "Quelle viande est traditionnellement utilisée dans le bœuf bourguignon ?",
+      "answers": ["Bœuf", "Boeuf"],
+      "source": "https://fr.wikipedia.org/wiki/B%C5%93uf_bourguignon"
     }
   ]
 }

@@ -1,0 +1,27 @@
+THEME = 'sciences'
+PREFIX = 'sci2'
+Q = [
+ (1, "Combien de planètes compte le système solaire ?", ["8", "huit"], "Système solaire", "Pluton a été reclassée planète naine en 2006."),
+ (2, "Quelle planète possède les anneaux les plus visibles ?", ["Saturne"], "Saturne (planète)"),
+ (2, "Quel est le plus gros organe du corps humain ?", ["Peau", "La peau"], "Peau"),
+ (2, "Quel est le symbole chimique de l'argent ?", ["Ag"], "Argent (métal)", "Du latin argentum.", ["Au"]),
+ (2, "Quel est le symbole chimique du sodium ?", ["Na"], "Sodium", "Du latin natrium."),
+ (2, "Quel gaz représente environ 78 % de l'air ?", ["Azote", "Diazote", "N2"], "Atmosphère terrestre", None, ["Oxygène"]),
+ (1, "Combien de dents a un adulte avec ses dents de sagesse ?", ["32"], "Dent"),
+ (2, "Quelle force nous retient au sol ?", ["Gravité", "Gravitation", "Pesanteur"], "Gravitation"),
+ (2, "Quelle est l'unité de mesure de la résistance électrique ?", ["Ohm"], "Ohm"),
+ (3, "Quel physicien a donné son nom à l'unité de la force ?", ["Isaac Newton", "Newton"], "Newton (unité)", None, None, True),
+ (2, "Quelle est la planète la plus chaude du système solaire ?", ["Vénus", "Venus"], "Vénus (planète)", "Son atmosphère épaisse piège la chaleur.", ["Mercure"]),
+ (2, "Combien de temps met la lumière du Soleil pour atteindre la Terre, en minutes, environ ?", ["8"], "Soleil", "Environ 8 minutes et 20 secondes."),
+ (2, "Quelle molécule porte l'information génétique ?", ["ADN"], "Acide désoxyribonucléique"),
+ (3, "Quel est le nom de la galaxie qui contient le système solaire ?", ["Voie lactée", "La Voie lactée"], "Voie lactée", None, ["Andromède"]),
+ (2, "Quel naturaliste anglais a publié « De l'origine des espèces » en 1859 ?", ["Charles Darwin", "Darwin"], "Charles Darwin", None, None, True),
+ (2, "Combien de côtés a un hexagone ?", ["6", "six"], "Hexagone"),
+ (2, "Combien vaut pi arrondi au centième ?", ["3,14", "3.14"], "Pi"),
+ (3, "Quelle est la racine carrée de 144 ?", ["12", "douze"], "Racine carrée"),
+ (2, "Quel scientifique français a mis au point le vaccin contre la rage ?", ["Louis Pasteur", "Pasteur"], "Louis Pasteur", None, None, True),
+ (2, "Quel est l'état de l'eau à moins de 0 °C ?", ["Solide", "Glace"], "Glace"),
+ (3, "Quel est le plus petit os du corps humain, situé dans l'oreille ?", ["Étrier", "Etrier", "Stapes"], "Étrier (os)"),
+ (2, "Quelle vitamine le corps fabrique-t-il grâce au soleil ?", ["Vitamine D", "D"], "Vitamine D"),
+ (3, "Combien d'éléments compte le tableau périodique en 2024 ?", ["118"], "Tableau périodique des éléments"),
+]

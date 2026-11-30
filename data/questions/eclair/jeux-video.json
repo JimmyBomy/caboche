@@ -2,161 +2,139 @@
   "theme": "jeux-video",
   "questions": [
     {
-      "id": "jv-001",
+      "id": "jv2-001",
       "difficulty": 1,
-      "prompt": "Quel plombier moustachu est la mascotte de Nintendo ?",
-      "answers": ["Mario", "Super Mario"],
-      "source": "https://fr.wikipedia.org/wiki/Mario_%28personnage%29"
+      "prompt": "Quelle entreprise fabrique la Xbox ?",
+      "answers": ["Microsoft"],
+      "source": "https://fr.wikipedia.org/wiki/Xbox"
     },
     {
-      "id": "jv-002",
-      "difficulty": 1,
-      "prompt": "Dans quel jeu construit-on avec des blocs dans un monde cubique ?",
+      "id": "jv2-002",
+      "difficulty": 2,
+      "prompt": "Dans quel jeu incarne-t-on Kratos, dieu de la guerre ?",
+      "answers": ["God of War"],
+      "source": "https://fr.wikipedia.org/wiki/God_of_War"
+    },
+    {
+      "id": "jv2-003",
+      "difficulty": 2,
+      "prompt": "Quel jeu de Mojang appartient aujourd'hui à Microsoft et a dépassé les 300 millions de ventes ?",
       "answers": ["Minecraft"],
       "source": "https://fr.wikipedia.org/wiki/Minecraft"
     },
     {
-      "id": "jv-003",
+      "id": "jv2-004",
       "difficulty": 2,
-      "prompt": "Quel hérisson bleu est la mascotte de Sega ?",
-      "answers": ["Sonic"],
-      "source": "https://fr.wikipedia.org/wiki/Sonic_%28personnage%29"
+      "prompt": "Comment s'appelle le dinosaure vert compagnon de Mario ?",
+      "answers": ["Yoshi"],
+      "source": "https://fr.wikipedia.org/wiki/Yoshi"
     },
     {
-      "id": "jv-004",
-      "difficulty": 1,
-      "prompt": "Quel Pokémon jaune est le compagnon de Sacha ?",
-      "answers": ["Pikachu"],
-      "source": "https://fr.wikipedia.org/wiki/Pikachu"
-    },
-    {
-      "id": "jv-005",
+      "id": "jv2-005",
       "difficulty": 2,
-      "prompt": "Comment s'appelle la princesse de la série « The Legend of Zelda » ?",
-      "answers": ["Zelda"],
-      "reject": ["Link"],
-      "fact": "Le héros, lui, s'appelle Link.",
-      "source": "https://fr.wikipedia.org/wiki/Princesse_Zelda"
+      "prompt": "Dans « The Legend of Zelda », comment s'appelle le héros ?",
+      "answers": ["Link"],
+      "reject": ["Zelda"],
+      "source": "https://fr.wikipedia.org/wiki/Link_%28Zelda%29"
     },
     {
-      "id": "jv-006",
+      "id": "jv2-006",
       "difficulty": 2,
-      "prompt": "Quel jeu de Epic Games popularise le battle royale avec des danses ?",
-      "answers": ["Fortnite"],
-      "source": "https://fr.wikipedia.org/wiki/Fortnite"
+      "prompt": "Quel jeu de course de Nintendo met en scène des carapaces et des peaux de banane ?",
+      "answers": ["Mario Kart"],
+      "source": "https://fr.wikipedia.org/wiki/Mario_Kart"
     },
     {
-      "id": "jv-007",
+      "id": "jv2-007",
       "difficulty": 2,
-      "prompt": "Quel studio français a créé la série « Assassin's Creed » ?",
-      "answers": ["Ubisoft"],
-      "source": "https://fr.wikipedia.org/wiki/Ubisoft"
+      "prompt": "Quel jeu de Nintendo de 2020 se joue sur une île avec des animaux habitants ?",
+      "answers": ["Animal Crossing", "Animal Crossing New Horizons"],
+      "source": "https://fr.wikipedia.org/wiki/Animal_Crossing%3A_New_Horizons"
     },
     {
-      "id": "jv-008",
-      "difficulty": 2,
-      "prompt": "Dans « Among Us », comment appelle-t-on le traître ?",
-      "answers": ["Imposteur", "L'imposteur", "Impostor"],
-      "source": "https://fr.wikipedia.org/wiki/Among_Us"
-    },
-    {
-      "id": "jv-009",
-      "difficulty": 1,
-      "prompt": "Quelle entreprise fabrique la PlayStation ?",
-      "answers": ["Sony"],
-      "source": "https://fr.wikipedia.org/wiki/PlayStation"
-    },
-    {
-      "id": "jv-010",
+      "id": "jv2-008",
       "difficulty": 3,
-      "prompt": "En quelle année est sortie la Nintendo Switch ?",
-      "answers": ["2017"],
-      "source": "https://fr.wikipedia.org/wiki/Nintendo_Switch"
+      "prompt": "Quel studio polonais a développé « The Witcher 3 » et « Cyberpunk 2077 » ?",
+      "answers": ["CD Projekt", "CD Projekt Red", "CDPR"],
+      "source": "https://fr.wikipedia.org/wiki/CD_Projekt"
     },
     {
-      "id": "jv-011",
+      "id": "jv2-009",
       "difficulty": 2,
-      "prompt": "Quel jeu de Riot Games oppose deux équipes de cinq champions ?",
-      "answers": ["League of Legends", "LoL"],
-      "source": "https://fr.wikipedia.org/wiki/League_of_Legends"
+      "prompt": "Dans quel jeu affronte-t-on des zombies avec des plantes ?",
+      "answers": ["Plantes contre zombies", "Plants vs Zombies", "Plants vs. Zombies"],
+      "source": "https://fr.wikipedia.org/wiki/Plants_vs._Zombies"
     },
     {
-      "id": "jv-012",
+      "id": "jv2-010",
+      "difficulty": 2,
+      "prompt": "Quel Pokémon porte le numéro 1 du Pokédex national ?",
+      "answers": ["Bulbizarre", "Bulbasaur"],
+      "source": "https://fr.wikipedia.org/wiki/Bulbizarre"
+    },
+    {
+      "id": "jv2-011",
+      "difficulty": 2,
+      "prompt": "Quelle console de Sony est sortie en novembre 2020 ?",
+      "answers": ["PlayStation 5", "PS5"],
+      "source": "https://fr.wikipedia.org/wiki/PlayStation_5"
+    },
+    {
+      "id": "jv2-012",
       "difficulty": 3,
-      "prompt": "Quel est le nom du héros de la série « Halo » ?",
-      "answers": ["Master Chief", "John-117", "Chief"],
-      "source": "https://fr.wikipedia.org/wiki/Master_Chief"
+      "prompt": "Quel jeu de Valve met en scène Gordon Freeman ?",
+      "answers": ["Half-Life", "Half Life"],
+      "source": "https://fr.wikipedia.org/wiki/Half-Life"
     },
     {
-      "id": "jv-013",
+      "id": "jv2-013",
       "difficulty": 2,
-      "prompt": "Dans quelle ville fictive se déroule « GTA V » ?",
-      "answers": ["Los Santos"],
-      "source": "https://fr.wikipedia.org/wiki/Grand_Theft_Auto_V"
+      "prompt": "Quel jeu de rôle de Bethesda se déroule en Bordeciel ?",
+      "answers": ["Skyrim", "The Elder Scrolls V Skyrim"],
+      "source": "https://fr.wikipedia.org/wiki/The_Elder_Scrolls_V%3A_Skyrim"
     },
     {
-      "id": "jv-014",
-      "difficulty": 1,
-      "prompt": "Quel jeu des années 1980 met en scène une boule jaune qui mange des pac-gommes ?",
-      "answers": ["Pac-Man", "Pacman", "Pac Man"],
-      "source": "https://fr.wikipedia.org/wiki/Pac-Man"
-    },
-    {
-      "id": "jv-015",
-      "difficulty": 2,
-      "prompt": "Comment s'appelle le frère de Mario ?",
-      "answers": ["Luigi"],
-      "source": "https://fr.wikipedia.org/wiki/Luigi"
-    },
-    {
-      "id": "jv-016",
+      "id": "jv2-014",
       "difficulty": 3,
-      "prompt": "Quel jeu de 1984 créé par Alekseï Pajitnov utilise des pièces qui tombent ?",
-      "answers": ["Tetris"],
-      "source": "https://fr.wikipedia.org/wiki/Tetris"
+      "prompt": "Quel jeu de 2017 a popularisé le battle royale, avec la fameuse poêle comme protection ?",
+      "answers": ["PUBG", "PlayerUnknown's Battlegrounds", "Battlegrounds"],
+      "source": "https://fr.wikipedia.org/wiki/PUBG%3A_Battlegrounds"
     },
     {
-      "id": "jv-017",
+      "id": "jv2-015",
       "difficulty": 2,
-      "prompt": "Quel jeu de FromSoftware de 2022 se déroule dans l'Entre-terre ?",
-      "answers": ["Elden Ring"],
-      "source": "https://fr.wikipedia.org/wiki/Elden_Ring"
+      "prompt": "Quel personnage de Capcom est un chasseur de démons de la série « Devil May Cry » ?",
+      "answers": ["Dante"],
+      "source": "https://fr.wikipedia.org/wiki/Devil_May_Cry"
     },
     {
-      "id": "jv-018",
+      "id": "jv2-016",
       "difficulty": 2,
-      "prompt": "Quelle console portable de Nintendo à deux écrans est sortie en 2004 ?",
-      "answers": ["Nintendo DS", "DS"],
-      "source": "https://fr.wikipedia.org/wiki/Nintendo_DS"
+      "prompt": "Dans quel jeu de Rockstar suit-on Arthur Morgan ?",
+      "answers": ["Red Dead Redemption 2", "Red Dead Redemption", "RDR2"],
+      "source": "https://fr.wikipedia.org/wiki/Red_Dead_Redemption_II"
     },
     {
-      "id": "jv-019",
+      "id": "jv2-017",
+      "difficulty": 2,
+      "prompt": "Quel jeu de stratégie de Supercell met en scène des villages et des clans ?",
+      "answers": ["Clash of Clans"],
+      "source": "https://fr.wikipedia.org/wiki/Clash_of_Clans"
+    },
+    {
+      "id": "jv2-018",
       "difficulty": 3,
-      "prompt": "Quel est le nom du créateur de Mario et Zelda chez Nintendo ?",
-      "answers": ["Shigeru Miyamoto", "Miyamoto"],
-      "lastNameOk": true,
-      "source": "https://fr.wikipedia.org/wiki/Shigeru_Miyamoto"
+      "prompt": "Quel est le nom de la princesse que Mario sauve le plus souvent ?",
+      "answers": ["Peach", "Princesse Peach"],
+      "reject": ["Daisy", "Zelda"],
+      "source": "https://fr.wikipedia.org/wiki/Princesse_Peach"
     },
     {
-      "id": "jv-020",
+      "id": "jv2-019",
       "difficulty": 2,
-      "prompt": "Dans Minecraft, quelle créature verte explose près du joueur ?",
-      "answers": ["Creeper"],
-      "source": "https://fr.wikipedia.org/wiki/Creeper"
-    },
-    {
-      "id": "jv-021",
-      "difficulty": 3,
-      "prompt": "Quel jeu de football de Konami s'appelait autrefois « Pro Evolution Soccer » ?",
-      "answers": ["eFootball", "PES"],
-      "source": "https://fr.wikipedia.org/wiki/eFootball"
-    },
-    {
-      "id": "jv-022",
-      "difficulty": 2,
-      "prompt": "Quel jeu de Valve oppose terroristes et antiterroristes ?",
-      "answers": ["Counter-Strike", "Counter Strike", "CS", "CS2", "CSGO"],
-      "source": "https://fr.wikipedia.org/wiki/Counter-Strike"
+      "prompt": "Quel jeu de Riot Games est un jeu de tir tactique sorti en 2020 ?",
+      "answers": ["Valorant"],
+      "source": "https://fr.wikipedia.org/wiki/Valorant"
     }
   ]
 }
