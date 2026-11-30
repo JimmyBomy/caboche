@@ -127,6 +127,10 @@ export const THEME_LOOK = {
     color: '#ff9ed2',
     icon: '<path d="M9 3l3 3 3-3 5 3-2 4-2-1v12H8V9l-2 1-2-4z"/>',
   },
+  pays: {
+    color: '#5fc4f0',
+    icon: '<path d="M5 21V3M5 4c3-1.5 5 1.5 8 0s5-1 6 0v8c-1-1-3-1.5-6 0s-5-1.5-8 0"/>',
+  },
 };
 
 /** Pictogramme d'un thème, décoratif (le nom du thème est toujours écrit à côté). */

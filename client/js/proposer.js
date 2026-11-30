@@ -7,6 +7,7 @@ setupTextSize($('text-size'));
 
 const THEMES = [
   'geographie',
+  'pays',
   'monuments',
   'france',
   'histoire',

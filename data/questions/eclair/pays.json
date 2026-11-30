@@ -1,0 +1,1886 @@
+{
+  "theme": "pays",
+  "questions": [
+    {
+      "id": "pay-001",
+      "difficulty": 2,
+      "prompt": "Quelle est la capitale de l'Albanie ?",
+      "answers": ["Tirana"],
+      "source": "https://fr.wikipedia.org/wiki/Tirana"
+    },
+    {
+      "id": "pay-002",
+      "difficulty": 3,
+      "prompt": "Quelle est la capitale d'Andorre ?",
+      "answers": ["Andorre-la-Vieille", "Andorra la Vella"],
+      "source": "https://fr.wikipedia.org/wiki/Andorre-la-Vieille"
+    },
+    {
+      "id": "pay-003",
+      "difficulty": 2,
+      "prompt": "Quelle est la capitale de la Biélorussie ?",
+      "answers": ["Minsk"],
+      "source": "https://fr.wikipedia.org/wiki/Minsk"
+    },
+    {
+      "id": "pay-004",
+      "difficulty": 2,
+      "prompt": "Quelle est la capitale de la Bosnie-Herzégovine ?",
+      "answers": ["Sarajevo"],
+      "source": "https://fr.wikipedia.org/wiki/Sarajevo"
+    },
+    {
+      "id": "pay-005",
+      "difficulty": 2,
+      "prompt": "Quelle est la capitale de Chypre ?",
+      "answers": ["Nicosie"],
+      "source": "https://fr.wikipedia.org/wiki/Nicosie"
+    },
+    {
+      "id": "pay-006",
+      "difficulty": 3,
+      "prompt": "Quelle est la capitale du Liechtenstein ?",
+      "answers": ["Vaduz"],
+      "source": "https://fr.wikipedia.org/wiki/Vaduz"
+    },
+    {
+      "id": "pay-007",
+      "difficulty": 3,
+      "prompt": "Quelle est la capitale de la Macédoine du Nord ?",
+      "answers": ["Skopje"],
+      "source": "https://fr.wikipedia.org/wiki/Skopje"
+    },
+    {
+      "id": "pay-008",
+      "difficulty": 2,
+      "prompt": "Quelle est la capitale de Malte ?",
+      "answers": ["La Valette", "Valette", "Valletta"],
+      "source": "https://fr.wikipedia.org/wiki/La_Valette"
+    },
+    {
+      "id": "pay-009",
+      "difficulty": 3,
+      "prompt": "Quelle est la capitale de la Moldavie ?",
+      "answers": ["Chișinău", "Chisinau", "Kichinev"],
+      "source": "https://fr.wikipedia.org/wiki/Chi%C8%99in%C4%83u"
+    },
+    {
+      "id": "pay-010",
+      "difficulty": 3,
+      "prompt": "Quelle est la capitale du Monténégro ?",
+      "answers": ["Podgorica"],
+      "source": "https://fr.wikipedia.org/wiki/Podgorica"
+    },
+    {
+      "id": "pay-011",
+      "difficulty": 2,
+      "prompt": "Quelle est la capitale de la Géorgie, le pays du Caucase ?",
+      "answers": ["Tbilissi", "Tbilisi"],
+      "reject": ["Atlanta"],
+      "source": "https://fr.wikipedia.org/wiki/Tbilissi"
+    },
+    {
+      "id": "pay-012",
+      "difficulty": 2,
+      "prompt": "Quelle est la capitale de l'Arménie ?",
+      "answers": ["Erevan", "Yerevan"],
+      "source": "https://fr.wikipedia.org/wiki/Erevan"
+    },
+    {
+      "id": "pay-013",
+      "difficulty": 2,
+      "prompt": "Quelle est la capitale de l'Azerbaïdjan ?",
+      "answers": ["Bakou", "Baku"],
+      "source": "https://fr.wikipedia.org/wiki/Bakou"
+    },
+    {
+      "id": "pay-014",
+      "difficulty": 2,
+      "prompt": "Quelle est la capitale de l'Afghanistan ?",
+      "answers": ["Kaboul", "Kabul"],
+      "source": "https://fr.wikipedia.org/wiki/Kaboul"
+    },
+    {
+      "id": "pay-015",
+      "difficulty": 3,
+      "prompt": "Quelle est la capitale de Bahreïn ?",
+      "answers": ["Manama"],
+      "source": "https://fr.wikipedia.org/wiki/Manama"
+    },
+    {
+      "id": "pay-016",
+      "difficulty": 2,
+      "prompt": "Quelle est la capitale du Bangladesh ?",
+      "answers": ["Dacca", "Dhaka"],
+      "source": "https://fr.wikipedia.org/wiki/Dacca"
+    },
+    {
+      "id": "pay-017",
+      "difficulty": 3,
+      "prompt": "Quelle est la capitale du Bhoutan ?",
+      "answers": ["Thimphou", "Thimphu"],
+      "source": "https://fr.wikipedia.org/wiki/Thimphou"
+    },
+    {
+      "id": "pay-018",
+      "difficulty": 3,
+      "prompt": "Depuis 2005, quelle ville est la capitale de la Birmanie ?",
+      "answers": ["Naypyidaw", "Naypyitaw", "Nay Pyi Taw"],
+      "reject": ["Rangoun", "Yangon"],
+      "source": "https://fr.wikipedia.org/wiki/Naypyidaw"
+    },
+    {
+      "id": "pay-019",
+      "difficulty": 3,
+      "prompt": "Quelle est la capitale du Brunei ?",
+      "answers": ["Bandar Seri Begawan"],
+      "source": "https://fr.wikipedia.org/wiki/Bandar_Seri_Begawan"
+    },
+    {
+      "id": "pay-020",
+      "difficulty": 2,
+      "prompt": "Quelle est la capitale du Cambodge ?",
+      "answers": ["Phnom Penh"],
+      "source": "https://fr.wikipedia.org/wiki/Phnom_Penh"
+    },
+    {
+      "id": "pay-021",
+      "difficulty": 2,
+      "prompt": "Quelle est la capitale de la Corée du Nord ?",
+      "answers": ["Pyongyang"],
+      "source": "https://fr.wikipedia.org/wiki/Pyongyang"
+    },
+    {
+      "id": "pay-022",
+      "difficulty": 2,
+      "prompt": "Quelle est la capitale des Émirats arabes unis ?",
+      "answers": ["Abou Dabi", "Abu Dhabi", "Abou Dhabi"],
+      "reject": ["Dubaï", "Dubai"],
+      "source": "https://fr.wikipedia.org/wiki/Abou_Dabi"
+    },
+    {
+      "id": "pay-023",
+      "difficulty": 2,
+      "prompt": "Quelle est la capitale de la Jordanie ?",
+      "answers": ["Amman"],
+      "source": "https://fr.wikipedia.org/wiki/Amman"
+    },
+    {
+      "id": "pay-024",
+      "difficulty": 3,
+      "prompt": "Quelle est la capitale du Kirghizistan ?",
+      "answers": ["Bichkek", "Bishkek"],
+      "source": "https://fr.wikipedia.org/wiki/Bichkek"
+    },
+    {
+      "id": "pay-025",
+      "difficulty": 3,
+      "prompt": "Quelle est la capitale du Laos ?",
+      "answers": ["Vientiane"],
+      "source": "https://fr.wikipedia.org/wiki/Vientiane"
+    },
+    {
+      "id": "pay-026",
+      "difficulty": 2,
+      "prompt": "Quelle est la capitale de la Malaisie ?",
+      "answers": ["Kuala Lumpur"],
+      "source": "https://fr.wikipedia.org/wiki/Kuala_Lumpur"
+    },
+    {
+      "id": "pay-027",
+      "difficulty": 3,
+      "prompt": "Quelle est la capitale des Maldives ?",
+      "answers": ["Malé", "Male"],
+      "source": "https://fr.wikipedia.org/wiki/Mal%C3%A9"
+    },
+    {
+      "id": "pay-028",
+      "difficulty": 2,
+      "prompt": "Quelle est la capitale du Népal ?",
+      "answers": ["Katmandou", "Kathmandu"],
+      "source": "https://fr.wikipedia.org/wiki/Katmandou"
+    },
+    {
+      "id": "pay-029",
+      "difficulty": 3,
+      "prompt": "Quelle est la capitale d'Oman ?",
+      "answers": ["Mascate", "Muscat"],
+      "source": "https://fr.wikipedia.org/wiki/Mascate"
+    },
+    {
+      "id": "pay-030",
+      "difficulty": 3,
+      "prompt": "Quelle est la capitale de l'Ouzbékistan ?",
+      "answers": ["Tachkent", "Tashkent"],
+      "source": "https://fr.wikipedia.org/wiki/Tachkent"
+    },
+    {
+      "id": "pay-031",
+      "difficulty": 2,
+      "prompt": "Quelle est la capitale du Qatar ?",
+      "answers": ["Doha"],
+      "source": "https://fr.wikipedia.org/wiki/Doha"
+    },
+    {
+      "id": "pay-032",
+      "difficulty": 2,
+      "prompt": "Quelle est la capitale de la Syrie ?",
+      "answers": ["Damas"],
+      "source": "https://fr.wikipedia.org/wiki/Damas"
+    },
+    {
+      "id": "pay-033",
+      "difficulty": 3,
+      "prompt": "Quelle est la capitale du Tadjikistan ?",
+      "answers": ["Douchanbé", "Dushanbe", "Douchanbe"],
+      "source": "https://fr.wikipedia.org/wiki/Douchanb%C3%A9"
+    },
+    {
+      "id": "pay-034",
+      "difficulty": 3,
+      "prompt": "Quelle est la capitale du Timor oriental ?",
+      "answers": ["Dili"],
+      "source": "https://fr.wikipedia.org/wiki/Dili"
+    },
+    {
+      "id": "pay-035",
+      "difficulty": 3,
+      "prompt": "Quelle est la capitale du Turkménistan ?",
+      "answers": ["Achgabat", "Ashgabat"],
+      "source": "https://fr.wikipedia.org/wiki/Achgabat"
+    },
+    {
+      "id": "pay-036",
+      "difficulty": 3,
+      "prompt": "Quelle est la capitale du Yémen ?",
+      "answers": ["Sanaa", "Sana'a"],
+      "reject": ["Aden"],
+      "source": "https://fr.wikipedia.org/wiki/Sanaa"
+    },
+    {
+      "id": "pay-037",
+      "difficulty": 3,
+      "prompt": "Quelle ville est la capitale administrative de l'Afrique du Sud, siège du gouvernement ?",
+      "answers": ["Pretoria"],
+      "reject": ["Le Cap", "Johannesburg", "Bloemfontein"],
+      "source": "https://fr.wikipedia.org/wiki/Pretoria"
+    },
+    {
+      "id": "pay-038",
+      "difficulty": 3,
+      "prompt": "Quelle est la capitale de l'Angola ?",
+      "answers": ["Luanda"],
+      "source": "https://fr.wikipedia.org/wiki/Luanda"
+    },
+    {
+      "id": "pay-039",
+      "difficulty": 3,
+      "prompt": "Quelle ville est la capitale officielle du Bénin ?",
+      "answers": ["Porto-Novo"],
+      "reject": ["Cotonou"],
+      "source": "https://fr.wikipedia.org/wiki/Porto-Novo"
+    },
+    {
+      "id": "pay-040",
+      "difficulty": 3,
+      "prompt": "Quelle est la capitale du Botswana ?",
+      "answers": ["Gaborone"],
+      "source": "https://fr.wikipedia.org/wiki/Gaborone"
+    },
+    {
+      "id": "pay-041",
+      "difficulty": 2,
+      "prompt": "Quelle est la capitale du Burkina Faso ?",
+      "answers": ["Ouagadougou", "Ouaga"],
+      "source": "https://fr.wikipedia.org/wiki/Ouagadougou"
+    },
+    {
+      "id": "pay-042",
+      "difficulty": 3,
+      "prompt": "Depuis 2019, quelle ville est la capitale politique du Burundi ?",
+      "answers": ["Gitega"],
+      "reject": ["Bujumbura"],
+      "source": "https://fr.wikipedia.org/wiki/Gitega"
+    },
+    {
+      "id": "pay-043",
+      "difficulty": 3,
+      "prompt": "Quelle est la capitale du Cap-Vert ?",
+      "answers": ["Praia"],
+      "source": "https://fr.wikipedia.org/wiki/Praia"
+    },
+    {
+      "id": "pay-044",
+      "difficulty": 3,
+      "prompt": "Quelle est la capitale de la Centrafrique ?",
+      "answers": ["Bangui"],
+      "source": "https://fr.wikipedia.org/wiki/Bangui"
+    },
+    {
+      "id": "pay-045",
+      "difficulty": 3,
+      "prompt": "Quelle est la capitale des Comores ?",
+      "answers": ["Moroni"],
+      "source": "https://fr.wikipedia.org/wiki/Moroni"
+    },
+    {
+      "id": "pay-046",
+      "difficulty": 3,
+      "prompt": "Quelle est la capitale de l'Érythrée ?",
+      "answers": ["Asmara"],
+      "source": "https://fr.wikipedia.org/wiki/Asmara"
+    },
+    {
+      "id": "pay-047",
+      "difficulty": 3,
+      "prompt": "Quelle ville est la capitale administrative de l'Eswatini, l'ancien Swaziland ?",
+      "answers": ["Mbabane"],
+      "reject": ["Lobamba"],
+      "source": "https://fr.wikipedia.org/wiki/Mbabane"
+    },
+    {
+      "id": "pay-048",
+      "difficulty": 2,
+      "prompt": "Quelle est la capitale du Gabon ?",
+      "answers": ["Libreville"],
+      "source": "https://fr.wikipedia.org/wiki/Libreville"
+    },
+    {
+      "id": "pay-049",
+      "difficulty": 3,
+      "prompt": "Quelle est la capitale de la Gambie ?",
+      "answers": ["Banjul"],
+      "source": "https://fr.wikipedia.org/wiki/Banjul"
+    },
+    {
+      "id": "pay-050",
+      "difficulty": 2,
+      "prompt": "Quelle est la capitale de la Guinée ?",
+      "answers": ["Conakry"],
+      "source": "https://fr.wikipedia.org/wiki/Conakry"
+    },
+    {
+      "id": "pay-051",
+      "difficulty": 3,
+      "prompt": "Quelle est la capitale de la Guinée-Bissau ?",
+      "answers": ["Bissau"],
+      "source": "https://fr.wikipedia.org/wiki/Bissau"
+    },
+    {
+      "id": "pay-052",
+      "difficulty": 3,
+      "prompt": "Quelle est la capitale du Lesotho ?",
+      "answers": ["Maseru"],
+      "source": "https://fr.wikipedia.org/wiki/Maseru"
+    },
+    {
+      "id": "pay-053",
+      "difficulty": 3,
+      "prompt": "Quelle est la capitale du Liberia ?",
+      "answers": ["Monrovia"],
+      "source": "https://fr.wikipedia.org/wiki/Monrovia"
+    },
+    {
+      "id": "pay-054",
+      "difficulty": 2,
+      "prompt": "Quelle est la capitale de la Libye ?",
+      "answers": ["Tripoli"],
+      "source": "https://fr.wikipedia.org/wiki/Tripoli"
+    },
+    {
+      "id": "pay-055",
+      "difficulty": 3,
+      "prompt": "Quelle est la capitale du Malawi ?",
+      "answers": ["Lilongwe"],
+      "source": "https://fr.wikipedia.org/wiki/Lilongwe"
+    },
+    {
+      "id": "pay-056",
+      "difficulty": 3,
+      "prompt": "Quelle est la capitale de l'île Maurice ?",
+      "answers": ["Port-Louis"],
+      "source": "https://fr.wikipedia.org/wiki/Port-Louis"
+    },
+    {
+      "id": "pay-057",
+      "difficulty": 3,
+      "prompt": "Quelle est la capitale de la Mauritanie ?",
+      "answers": ["Nouakchott"],
+      "source": "https://fr.wikipedia.org/wiki/Nouakchott"
+    },
+    {
+      "id": "pay-058",
+      "difficulty": 3,
+      "prompt": "Quelle est la capitale du Mozambique ?",
+      "answers": ["Maputo"],
+      "source": "https://fr.wikipedia.org/wiki/Maputo"
+    },
+    {
+      "id": "pay-059",
+      "difficulty": 3,
+      "prompt": "Quelle est la capitale de la Namibie ?",
+      "answers": ["Windhoek"],
+      "source": "https://fr.wikipedia.org/wiki/Windhoek"
+    },
+    {
+      "id": "pay-060",
+      "difficulty": 2,
+      "prompt": "Quelle est la capitale du Niger ?",
+      "answers": ["Niamey"],
+      "source": "https://fr.wikipedia.org/wiki/Niamey"
+    },
+    {
+      "id": "pay-061",
+      "difficulty": 3,
+      "prompt": "Quelle est la capitale de l'Ouganda ?",
+      "answers": ["Kampala"],
+      "source": "https://fr.wikipedia.org/wiki/Kampala"
+    },
+    {
+      "id": "pay-062",
+      "difficulty": 2,
+      "prompt": "Quelle est la capitale du Rwanda ?",
+      "answers": ["Kigali"],
+      "source": "https://fr.wikipedia.org/wiki/Kigali"
+    },
+    {
+      "id": "pay-063",
+      "difficulty": 3,
+      "prompt": "Quelle est la capitale des Seychelles ?",
+      "answers": ["Victoria"],
+      "source": "https://fr.wikipedia.org/wiki/Victoria_%28Seychelles%29"
+    },
+    {
+      "id": "pay-064",
+      "difficulty": 3,
+      "prompt": "Quelle est la capitale de la Sierra Leone ?",
+      "answers": ["Freetown"],
+      "source": "https://fr.wikipedia.org/wiki/Freetown"
+    },
+    {
+      "id": "pay-065",
+      "difficulty": 3,
+      "prompt": "Quelle est la capitale de la Somalie ?",
+      "answers": ["Mogadiscio", "Mogadishu"],
+      "source": "https://fr.wikipedia.org/wiki/Mogadiscio"
+    },
+    {
+      "id": "pay-066",
+      "difficulty": 3,
+      "prompt": "Quelle est la capitale du Soudan du Sud ?",
+      "answers": ["Djouba", "Juba"],
+      "source": "https://fr.wikipedia.org/wiki/Djouba"
+    },
+    {
+      "id": "pay-067",
+      "difficulty": 3,
+      "prompt": "Quelle ville est la capitale officielle de la Tanzanie ?",
+      "answers": ["Dodoma"],
+      "reject": ["Dar es Salaam"],
+      "source": "https://fr.wikipedia.org/wiki/Dodoma"
+    },
+    {
+      "id": "pay-068",
+      "difficulty": 2,
+      "prompt": "Quelle est la capitale du Tchad ?",
+      "answers": ["N'Djaména", "Ndjamena", "N'Djamena"],
+      "source": "https://fr.wikipedia.org/wiki/N%27Djam%C3%A9na"
+    },
+    {
+      "id": "pay-069",
+      "difficulty": 2,
+      "prompt": "Quelle est la capitale du Togo ?",
+      "answers": ["Lomé", "Lome"],
+      "source": "https://fr.wikipedia.org/wiki/Lom%C3%A9"
+    },
+    {
+      "id": "pay-070",
+      "difficulty": 3,
+      "prompt": "Quelle est la capitale de la Zambie ?",
+      "answers": ["Lusaka"],
+      "source": "https://fr.wikipedia.org/wiki/Lusaka"
+    },
+    {
+      "id": "pay-071",
+      "difficulty": 3,
+      "prompt": "Quelle est la capitale du Zimbabwe ?",
+      "answers": ["Harare"],
+      "source": "https://fr.wikipedia.org/wiki/Harare"
+    },
+    {
+      "id": "pay-072",
+      "difficulty": 3,
+      "prompt": "Quelle est la capitale d'Antigua-et-Barbuda ?",
+      "answers": ["Saint John's", "Saint Johns"],
+      "source": "https://fr.wikipedia.org/wiki/Saint_John%27s_%28Antigua-et-Barbuda%29"
+    },
+    {
+      "id": "pay-073",
+      "difficulty": 3,
+      "prompt": "Quelle est la capitale des Bahamas ?",
+      "answers": ["Nassau"],
+      "source": "https://fr.wikipedia.org/wiki/Nassau_%28Bahamas%29"
+    },
+    {
+      "id": "pay-074",
+      "difficulty": 3,
+      "prompt": "Quelle est la capitale de la Barbade ?",
+      "answers": ["Bridgetown"],
+      "source": "https://fr.wikipedia.org/wiki/Bridgetown"
+    },
+    {
+      "id": "pay-075",
+      "difficulty": 3,
+      "prompt": "Quelle est la capitale du Belize ?",
+      "answers": ["Belmopan"],
+      "reject": ["Belize City"],
+      "source": "https://fr.wikipedia.org/wiki/Belmopan"
+    },
+    {
+      "id": "pay-076",
+      "difficulty": 3,
+      "prompt": "Quelle ville est la capitale constitutionnelle de la Bolivie ?",
+      "answers": ["Sucre"],
+      "reject": ["La Paz"],
+      "source": "https://fr.wikipedia.org/wiki/Sucre"
+    },
+    {
+      "id": "pay-077",
+      "difficulty": 3,
+      "prompt": "Quelle ville de Bolivie est le siège du gouvernement, la plus haute capitale du monde ?",
+      "answers": ["La Paz"],
+      "reject": ["Sucre"],
+      "source": "https://fr.wikipedia.org/wiki/La_Paz"
+    },
+    {
+      "id": "pay-078",
+      "difficulty": 2,
+      "prompt": "Quelle est la capitale du Costa Rica ?",
+      "answers": ["San José", "San Jose"],
+      "source": "https://fr.wikipedia.org/wiki/San_Jos%C3%A9_%28Costa_Rica%29"
+    },
+    {
+      "id": "pay-079",
+      "difficulty": 3,
+      "prompt": "Quelle est la capitale de la Dominique, l'île des Caraïbes ?",
+      "answers": ["Roseau"],
+      "source": "https://fr.wikipedia.org/wiki/Roseau_%28Dominique%29"
+    },
+    {
+      "id": "pay-080",
+      "difficulty": 2,
+      "prompt": "Quelle est la capitale de la République dominicaine ?",
+      "answers": ["Saint-Domingue", "Santo Domingo"],
+      "source": "https://fr.wikipedia.org/wiki/Saint-Domingue"
+    },
+    {
+      "id": "pay-081",
+      "difficulty": 3,
+      "prompt": "Quelle est la capitale de la Grenade, l'île des Caraïbes ?",
+      "answers": ["Saint-Georges", "Saint George's", "St George's"],
+      "source": "https://fr.wikipedia.org/wiki/Saint-Georges_%28Grenade%29"
+    },
+    {
+      "id": "pay-082",
+      "difficulty": 3,
+      "prompt": "Quelle est la capitale du Guyana ?",
+      "answers": ["Georgetown"],
+      "source": "https://fr.wikipedia.org/wiki/Georgetown_%28Guyana%29"
+    },
+    {
+      "id": "pay-083",
+      "difficulty": 2,
+      "prompt": "Quelle est la capitale d'Haïti ?",
+      "answers": ["Port-au-Prince"],
+      "source": "https://fr.wikipedia.org/wiki/Port-au-Prince"
+    },
+    {
+      "id": "pay-084",
+      "difficulty": 3,
+      "prompt": "Quelle est la capitale du Honduras ?",
+      "answers": ["Tegucigalpa"],
+      "source": "https://fr.wikipedia.org/wiki/Tegucigalpa"
+    },
+    {
+      "id": "pay-085",
+      "difficulty": 2,
+      "prompt": "Quelle est la capitale de la Jamaïque ?",
+      "answers": ["Kingston"],
+      "source": "https://fr.wikipedia.org/wiki/Kingston_%28Jama%C3%AFque%29"
+    },
+    {
+      "id": "pay-086",
+      "difficulty": 3,
+      "prompt": "Quelle est la capitale du Nicaragua ?",
+      "answers": ["Managua"],
+      "source": "https://fr.wikipedia.org/wiki/Managua"
+    },
+    {
+      "id": "pay-087",
+      "difficulty": 2,
+      "prompt": "Quelle est la capitale du Paraguay ?",
+      "answers": ["Asuncion", "Asunción"],
+      "source": "https://fr.wikipedia.org/wiki/Asuncion"
+    },
+    {
+      "id": "pay-088",
+      "difficulty": 3,
+      "prompt": "Quelle est la capitale de Saint-Kitts-et-Nevis ?",
+      "answers": ["Basseterre"],
+      "source": "https://fr.wikipedia.org/wiki/Basseterre"
+    },
+    {
+      "id": "pay-089",
+      "difficulty": 3,
+      "prompt": "Quelle est la capitale de Sainte-Lucie ?",
+      "answers": ["Castries"],
+      "source": "https://fr.wikipedia.org/wiki/Castries"
+    },
+    {
+      "id": "pay-090",
+      "difficulty": 3,
+      "prompt": "Quelle est la capitale de Saint-Vincent-et-les-Grenadines ?",
+      "answers": ["Kingstown"],
+      "source": "https://fr.wikipedia.org/wiki/Kingstown"
+    },
+    {
+      "id": "pay-091",
+      "difficulty": 2,
+      "prompt": "Quelle est la capitale du Salvador ?",
+      "answers": ["San Salvador"],
+      "source": "https://fr.wikipedia.org/wiki/San_Salvador"
+    },
+    {
+      "id": "pay-092",
+      "difficulty": 3,
+      "prompt": "Quelle est la capitale du Suriname ?",
+      "answers": ["Paramaribo"],
+      "source": "https://fr.wikipedia.org/wiki/Paramaribo"
+    },
+    {
+      "id": "pay-093",
+      "difficulty": 3,
+      "prompt": "Quelle est la capitale de Trinité-et-Tobago ?",
+      "answers": ["Port-d'Espagne", "Port of Spain"],
+      "source": "https://fr.wikipedia.org/wiki/Port-d%27Espagne"
+    },
+    {
+      "id": "pay-094",
+      "difficulty": 3,
+      "prompt": "Quelle est la capitale des Fidji ?",
+      "answers": ["Suva"],
+      "source": "https://fr.wikipedia.org/wiki/Suva"
+    },
+    {
+      "id": "pay-095",
+      "difficulty": 3,
+      "prompt": "Quel atoll abrite la capitale des Kiribati ?",
+      "answers": ["Tarawa", "Tarawa-Sud", "South Tarawa"],
+      "source": "https://fr.wikipedia.org/wiki/Tarawa-Sud"
+    },
+    {
+      "id": "pay-096",
+      "difficulty": 3,
+      "prompt": "Quelle est la capitale des îles Marshall ?",
+      "answers": ["Majuro"],
+      "source": "https://fr.wikipedia.org/wiki/Majuro"
+    },
+    {
+      "id": "pay-097",
+      "difficulty": 3,
+      "prompt": "Quelle est la capitale des États fédérés de Micronésie ?",
+      "answers": ["Palikir"],
+      "source": "https://fr.wikipedia.org/wiki/Palikir"
+    },
+    {
+      "id": "pay-098",
+      "difficulty": 3,
+      "prompt": "Quelle est la capitale des Palaos ?",
+      "answers": ["Ngerulmud"],
+      "source": "https://fr.wikipedia.org/wiki/Ngerulmud"
+    },
+    {
+      "id": "pay-099",
+      "difficulty": 3,
+      "prompt": "Quelle est la capitale de la Papouasie-Nouvelle-Guinée ?",
+      "answers": ["Port Moresby"],
+      "source": "https://fr.wikipedia.org/wiki/Port_Moresby"
+    },
+    {
+      "id": "pay-100",
+      "difficulty": 3,
+      "prompt": "Quelle est la capitale des îles Salomon ?",
+      "answers": ["Honiara"],
+      "source": "https://fr.wikipedia.org/wiki/Honiara"
+    },
+    {
+      "id": "pay-101",
+      "difficulty": 3,
+      "prompt": "Quelle est la capitale des Samoa ?",
+      "answers": ["Apia"],
+      "source": "https://fr.wikipedia.org/wiki/Apia"
+    },
+    {
+      "id": "pay-102",
+      "difficulty": 3,
+      "prompt": "Quelle est la capitale des Tonga ?",
+      "answers": ["Nukuʻalofa", "Nuku'alofa", "Nukualofa"],
+      "source": "https://fr.wikipedia.org/wiki/Nuku%CA%BBalofa"
+    },
+    {
+      "id": "pay-103",
+      "difficulty": 3,
+      "prompt": "Quelle est la capitale des Tuvalu ?",
+      "answers": ["Funafuti"],
+      "source": "https://fr.wikipedia.org/wiki/Funafuti"
+    },
+    {
+      "id": "pay-104",
+      "difficulty": 3,
+      "prompt": "Quelle est la capitale du Vanuatu ?",
+      "answers": ["Port-Vila"],
+      "source": "https://fr.wikipedia.org/wiki/Port-Vila"
+    },
+    {
+      "id": "pay2-001",
+      "difficulty": 1,
+      "prompt": "Dans quel pays se trouve la tour de Pise ?",
+      "answers": ["Italie"],
+      "source": "https://fr.wikipedia.org/wiki/Tour_de_Pise"
+    },
+    {
+      "id": "pay2-002",
+      "difficulty": 2,
+      "prompt": "Quelle est la monnaie de la Pologne ?",
+      "answers": ["Złoty", "Zloty"],
+      "source": "https://fr.wikipedia.org/wiki/Z%C5%82oty"
+    },
+    {
+      "id": "pay2-003",
+      "difficulty": 2,
+      "prompt": "Quelle est la monnaie de la Suède ?",
+      "answers": ["Couronne suédoise", "Couronne"],
+      "reject": ["Euro"],
+      "source": "https://fr.wikipedia.org/wiki/Couronne_su%C3%A9doise"
+    },
+    {
+      "id": "pay2-004",
+      "difficulty": 3,
+      "prompt": "Quelle est la monnaie de la Hongrie ?",
+      "answers": ["Forint"],
+      "source": "https://fr.wikipedia.org/wiki/Forint"
+    },
+    {
+      "id": "pay2-005",
+      "difficulty": 3,
+      "prompt": "Quelle est la monnaie de la Roumanie ?",
+      "answers": ["Leu", "Leu roumain"],
+      "source": "https://fr.wikipedia.org/wiki/Leu_roumain"
+    },
+    {
+      "id": "pay2-006",
+      "difficulty": 3,
+      "prompt": "Quelle est la monnaie de la Tchéquie ?",
+      "answers": ["Couronne tchèque", "Couronne"],
+      "reject": ["Euro"],
+      "source": "https://fr.wikipedia.org/wiki/Couronne_tch%C3%A8que"
+    },
+    {
+      "id": "pay2-007",
+      "difficulty": 2,
+      "prompt": "Quelle est la monnaie de la Russie ?",
+      "answers": ["Rouble", "Rouble russe"],
+      "source": "https://fr.wikipedia.org/wiki/Rouble_russe"
+    },
+    {
+      "id": "pay2-008",
+      "difficulty": 3,
+      "prompt": "Quelle est la monnaie de l'Ukraine ?",
+      "answers": ["Hryvnia", "Grivna"],
+      "source": "https://fr.wikipedia.org/wiki/Hryvnia"
+    },
+    {
+      "id": "pay2-009",
+      "difficulty": 2,
+      "prompt": "Quelle est la monnaie de la Turquie ?",
+      "answers": ["Livre turque", "Livre"],
+      "reject": ["Lire", "Euro"],
+      "source": "https://fr.wikipedia.org/wiki/Livre_turque"
+    },
+    {
+      "id": "pay2-010",
+      "difficulty": 3,
+      "prompt": "Quelle est la monnaie de la Norvège ?",
+      "answers": ["Couronne norvégienne", "Couronne"],
+      "reject": ["Euro"],
+      "source": "https://fr.wikipedia.org/wiki/Couronne_norv%C3%A9gienne"
+    },
+    {
+      "id": "pay2-011",
+      "difficulty": 3,
+      "prompt": "Quelle est la monnaie du Danemark ?",
+      "answers": ["Couronne danoise", "Couronne"],
+      "reject": ["Euro"],
+      "source": "https://fr.wikipedia.org/wiki/Couronne_danoise"
+    },
+    {
+      "id": "pay2-012",
+      "difficulty": 2,
+      "prompt": "En 2023, quel pays des Balkans est devenu le 20e pays de la zone euro ?",
+      "answers": ["Croatie"],
+      "reject": ["Bulgarie"],
+      "source": "https://fr.wikipedia.org/wiki/Zone_euro"
+    },
+    {
+      "id": "pay2-013",
+      "difficulty": 2,
+      "prompt": "Quel pays est surnommé le « plat pays » dans une chanson de Jacques Brel ?",
+      "answers": ["Belgique"],
+      "source": "https://fr.wikipedia.org/wiki/Le_Plat_Pays"
+    },
+    {
+      "id": "pay2-014",
+      "difficulty": 2,
+      "prompt": "Dans quel pays se trouve la ville de Bruges ?",
+      "answers": ["Belgique"],
+      "source": "https://fr.wikipedia.org/wiki/Bruges"
+    },
+    {
+      "id": "pay2-015",
+      "difficulty": 2,
+      "prompt": "Quel pays est célèbre pour ses moulins à vent, ses tulipes et ses sabots ?",
+      "answers": ["Pays-Bas", "Hollande"],
+      "source": "https://fr.wikipedia.org/wiki/Pays-Bas"
+    },
+    {
+      "id": "pay2-016",
+      "difficulty": 3,
+      "prompt": "Combien y a-t-il de langues officielles en Belgique ?",
+      "answers": ["3", "trois"],
+      "fact": "Le néerlandais, le français et l'allemand.",
+      "source": "https://fr.wikipedia.org/wiki/Belgique"
+    },
+    {
+      "id": "pay2-017",
+      "difficulty": 2,
+      "prompt": "Quel pays a pour hymne « God Save the King » ?",
+      "answers": ["Royaume-Uni", "Angleterre", "Grande-Bretagne"],
+      "source": "https://fr.wikipedia.org/wiki/God_Save_the_King"
+    },
+    {
+      "id": "pay2-018",
+      "difficulty": 2,
+      "prompt": "Quel animal légendaire figure sur le drapeau du pays de Galles ?",
+      "answers": ["Dragon", "Dragon rouge"],
+      "source": "https://fr.wikipedia.org/wiki/Drapeau_du_pays_de_Galles"
+    },
+    {
+      "id": "pay2-019",
+      "difficulty": 2,
+      "prompt": "Quel instrument de musique est l'emblème officiel de l'Irlande ?",
+      "answers": ["Harpe"],
+      "source": "https://fr.wikipedia.org/wiki/Harpe_celtique"
+    },
+    {
+      "id": "pay2-020",
+      "difficulty": 2,
+      "prompt": "Quel chant mélancolique, inscrit à l'Unesco, est l'emblème du Portugal ?",
+      "answers": ["Fado"],
+      "source": "https://fr.wikipedia.org/wiki/Fado"
+    },
+    {
+      "id": "pay2-021",
+      "difficulty": 3,
+      "prompt": "Dans quel pays se trouve le lac Balaton ?",
+      "answers": ["Hongrie"],
+      "source": "https://fr.wikipedia.org/wiki/Lac_Balaton"
+    },
+    {
+      "id": "pay2-022",
+      "difficulty": 2,
+      "prompt": "Quel pays est appelé « le pays des mille lacs » ?",
+      "answers": ["Finlande"],
+      "source": "https://fr.wikipedia.org/wiki/Finlande"
+    },
+    {
+      "id": "pay2-023",
+      "difficulty": 2,
+      "prompt": "Dans quel pays nordique trouve-t-on des geysers et le volcan Eyjafjallajökull ?",
+      "answers": ["Islande"],
+      "source": "https://fr.wikipedia.org/wiki/Eyjafjallaj%C3%B6kull"
+    },
+    {
+      "id": "pay2-024",
+      "difficulty": 3,
+      "prompt": "Quel pays balte est le plus au nord, face à la Finlande ?",
+      "answers": ["Estonie"],
+      "source": "https://fr.wikipedia.org/wiki/Estonie"
+    },
+    {
+      "id": "pay2-025",
+      "difficulty": 2,
+      "prompt": "Dans quel pays se trouve le château de Neuschwanstein ?",
+      "answers": ["Allemagne"],
+      "source": "https://fr.wikipedia.org/wiki/Ch%C3%A2teau_de_Neuschwanstein"
+    },
+    {
+      "id": "pay2-026",
+      "difficulty": 2,
+      "prompt": "Quel compositeur est né à Salzbourg, en Autriche, en 1756 ?",
+      "answers": ["Mozart", "Wolfgang Amadeus Mozart"],
+      "lastNameOk": true,
+      "person": true,
+      "source": "https://fr.wikipedia.org/wiki/Wolfgang_Amadeus_Mozart"
+    },
+    {
+      "id": "pay2-027",
+      "difficulty": 2,
+      "prompt": "Quelle région de Roumanie est associée à la légende de Dracula ?",
+      "answers": ["Transylvanie"],
+      "source": "https://fr.wikipedia.org/wiki/Transylvanie"
+    },
+    {
+      "id": "pay2-028",
+      "difficulty": 3,
+      "prompt": "Quelle fleur est un symbole de la Bulgarie, cultivée dans sa célèbre vallée ?",
+      "answers": ["Rose"],
+      "source": "https://fr.wikipedia.org/wiki/Vall%C3%A9e_des_Roses_%28Bulgarie%29"
+    },
+    {
+      "id": "pay2-029",
+      "difficulty": 3,
+      "prompt": "Quel est le seul pays au monde dont le drapeau représente sa propre carte, avec deux rameaux d'olivier ?",
+      "answers": ["Chypre"],
+      "reject": ["Kosovo"],
+      "source": "https://fr.wikipedia.org/wiki/Drapeau_de_Chypre"
+    },
+    {
+      "id": "pay2-030",
+      "difficulty": 3,
+      "prompt": "Dans quel pays se trouve la ville côtière de Dubrovnik ?",
+      "answers": ["Croatie"],
+      "source": "https://fr.wikipedia.org/wiki/Dubrovnik"
+    },
+    {
+      "id": "pay2-031",
+      "difficulty": 3,
+      "prompt": "Quel aigle noir à deux têtes figure sur le drapeau rouge d'un pays des Balkans. Lequel ?",
+      "answers": ["Albanie"],
+      "reject": ["Serbie", "Monténégro"],
+      "source": "https://fr.wikipedia.org/wiki/Drapeau_de_l%27Albanie"
+    },
+    {
+      "id": "pay2-032",
+      "difficulty": 3,
+      "prompt": "Quel pays enclavé est entouré par la France, la Belgique et l'Allemagne ?",
+      "answers": ["Luxembourg"],
+      "source": "https://fr.wikipedia.org/wiki/Luxembourg_%28pays%29"
+    },
+    {
+      "id": "pay2-033",
+      "difficulty": 3,
+      "prompt": "Quel pays d'Europe de l'Est est enclavé entre la Roumanie et l'Ukraine ?",
+      "answers": ["Moldavie"],
+      "source": "https://fr.wikipedia.org/wiki/Moldavie"
+    },
+    {
+      "id": "pay2-034",
+      "difficulty": 3,
+      "prompt": "Quelle ville de Biélorussie est la capitale du pays ?",
+      "answers": ["Minsk"],
+      "source": "https://fr.wikipedia.org/wiki/Minsk"
+    },
+    {
+      "id": "pay2-035",
+      "difficulty": 3,
+      "prompt": "Quelle langue est parlée en Géorgie avec son propre alphabet ?",
+      "answers": ["Géorgien", "Georgien"],
+      "source": "https://fr.wikipedia.org/wiki/G%C3%A9orgien"
+    },
+    {
+      "id": "pay2-036",
+      "difficulty": 3,
+      "prompt": "Quelle montagne biblique, symbole de l'Arménie, se trouve aujourd'hui en Turquie ?",
+      "answers": ["Ararat", "Mont Ararat"],
+      "source": "https://fr.wikipedia.org/wiki/Mont_Ararat"
+    },
+    {
+      "id": "pay2-037",
+      "difficulty": 2,
+      "prompt": "Quelle est la monnaie de la Chine ?",
+      "answers": ["Yuan", "Renminbi"],
+      "source": "https://fr.wikipedia.org/wiki/Renminbi"
+    },
+    {
+      "id": "pay2-038",
+      "difficulty": 2,
+      "prompt": "Quelle est la monnaie de la Corée du Sud ?",
+      "answers": ["Won", "Won sud-coréen"],
+      "source": "https://fr.wikipedia.org/wiki/Won_sud-cor%C3%A9en"
+    },
+    {
+      "id": "pay2-039",
+      "difficulty": 3,
+      "prompt": "Quelle est la monnaie de la Thaïlande ?",
+      "answers": ["Baht"],
+      "source": "https://fr.wikipedia.org/wiki/Baht"
+    },
+    {
+      "id": "pay2-040",
+      "difficulty": 3,
+      "prompt": "Quelle est la monnaie du Viêt Nam ?",
+      "answers": ["Dong"],
+      "source": "https://fr.wikipedia.org/wiki/Dong_%28monnaie%29"
+    },
+    {
+      "id": "pay2-041",
+      "difficulty": 3,
+      "prompt": "Quelle est la monnaie de l'Indonésie ?",
+      "answers": ["Roupie indonésienne", "Roupie", "Rupiah"],
+      "source": "https://fr.wikipedia.org/wiki/Roupie_indon%C3%A9sienne"
+    },
+    {
+      "id": "pay2-042",
+      "difficulty": 3,
+      "prompt": "Quelle est la monnaie de l'Arabie saoudite ?",
+      "answers": ["Riyal", "Riyal saoudien"],
+      "source": "https://fr.wikipedia.org/wiki/Riyal_saoudien"
+    },
+    {
+      "id": "pay2-043",
+      "difficulty": 3,
+      "prompt": "Quelle est la monnaie d'Israël ?",
+      "answers": ["Shekel", "Nouveau shekel", "Shekel"],
+      "source": "https://fr.wikipedia.org/wiki/Nouveau_shekel_isra%C3%A9lien"
+    },
+    {
+      "id": "pay2-044",
+      "difficulty": 2,
+      "prompt": "Quelle langue est officielle au Pakistan avec l'anglais ?",
+      "answers": ["Ourdou", "Urdu"],
+      "reject": ["Hindi"],
+      "source": "https://fr.wikipedia.org/wiki/Ourdou"
+    },
+    {
+      "id": "pay2-045",
+      "difficulty": 2,
+      "prompt": "Dans quel pays se trouve la baie d'Along ?",
+      "answers": ["Viêt Nam", "Vietnam"],
+      "source": "https://fr.wikipedia.org/wiki/Baie_d%27Ha_Long"
+    },
+    {
+      "id": "pay2-046",
+      "difficulty": 2,
+      "prompt": "Dans quel pays se trouve la tour Burj Khalifa, la plus haute du monde ?",
+      "answers": ["Émirats arabes unis", "Emirats arabes unis", "EAU", "Dubaï"],
+      "source": "https://fr.wikipedia.org/wiki/Burj_Khalifa"
+    },
+    {
+      "id": "pay2-047",
+      "difficulty": 2,
+      "prompt": "Dans quel pays se trouve la ville sainte de La Mecque ?",
+      "answers": ["Arabie saoudite"],
+      "source": "https://fr.wikipedia.org/wiki/La_Mecque"
+    },
+    {
+      "id": "pay2-048",
+      "difficulty": 3,
+      "prompt": "Dans quel pays se trouve l'ancienne cité de Persépolis ?",
+      "answers": ["Iran"],
+      "source": "https://fr.wikipedia.org/wiki/Pers%C3%A9polis"
+    },
+    {
+      "id": "pay2-049",
+      "difficulty": 3,
+      "prompt": "Dans quel pays se trouvent les ruines de l'antique Babylone ?",
+      "answers": ["Irak"],
+      "source": "https://fr.wikipedia.org/wiki/Babylone"
+    },
+    {
+      "id": "pay2-050",
+      "difficulty": 2,
+      "prompt": "Quel pays a pour capitale Beyrouth et un cèdre sur son drapeau ?",
+      "answers": ["Liban"],
+      "source": "https://fr.wikipedia.org/wiki/Drapeau_du_Liban"
+    },
+    {
+      "id": "pay2-051",
+      "difficulty": 3,
+      "prompt": "Dans quel pays se trouve l'antique cité de Palmyre ?",
+      "answers": ["Syrie"],
+      "source": "https://fr.wikipedia.org/wiki/Palmyre"
+    },
+    {
+      "id": "pay2-052",
+      "difficulty": 2,
+      "prompt": "Dans quel pays se trouve le mont Everest, avec la Chine ?",
+      "answers": ["Népal", "Nepal"],
+      "reject": ["Inde", "Tibet"],
+      "source": "https://fr.wikipedia.org/wiki/Everest"
+    },
+    {
+      "id": "pay2-053",
+      "difficulty": 3,
+      "prompt": "Quel royaume de l'Himalaya mesure le « bonheur national brut » ?",
+      "answers": ["Bhoutan"],
+      "source": "https://fr.wikipedia.org/wiki/Bonheur_national_brut"
+    },
+    {
+      "id": "pay2-054",
+      "difficulty": 3,
+      "prompt": "Quel pays d'Asie centrale est le plus grand pays enclavé du monde ?",
+      "answers": ["Kazakhstan"],
+      "reject": ["Mongolie"],
+      "source": "https://fr.wikipedia.org/wiki/Kazakhstan"
+    },
+    {
+      "id": "pay2-055",
+      "difficulty": 3,
+      "prompt": "Quelle ville de la Route de la soie, en Ouzbékistan, est célèbre pour sa place du Registan ?",
+      "answers": ["Samarcande"],
+      "source": "https://fr.wikipedia.org/wiki/Samarcande"
+    },
+    {
+      "id": "pay2-056",
+      "difficulty": 2,
+      "prompt": "Dans quel pays se trouve le désert de Gobi, avec la Chine ?",
+      "answers": ["Mongolie"],
+      "source": "https://fr.wikipedia.org/wiki/D%C3%A9sert_de_Gobi"
+    },
+    {
+      "id": "pay2-057",
+      "difficulty": 2,
+      "prompt": "Quel pays est composé de plus de 7 000 îles dont Luçon et Mindanao ?",
+      "answers": ["Philippines"],
+      "source": "https://fr.wikipedia.org/wiki/Philippines"
+    },
+    {
+      "id": "pay2-058",
+      "difficulty": 3,
+      "prompt": "Quel pays d'Asie du Sud-Est s'appelait le Siam jusqu'en 1939 ?",
+      "answers": ["Thaïlande", "Thailande"],
+      "source": "https://fr.wikipedia.org/wiki/Tha%C3%AFlande"
+    },
+    {
+      "id": "pay2-059",
+      "difficulty": 3,
+      "prompt": "Quel pays d'Asie s'appelait Ceylan jusqu'en 1972 ?",
+      "answers": ["Sri Lanka"],
+      "source": "https://fr.wikipedia.org/wiki/Sri_Lanka"
+    },
+    {
+      "id": "pay2-060",
+      "difficulty": 3,
+      "prompt": "Quel pays d'Asie du Sud-Est est le seul sans accès à la mer ?",
+      "answers": ["Laos"],
+      "source": "https://fr.wikipedia.org/wiki/Laos"
+    },
+    {
+      "id": "pay2-061",
+      "difficulty": 2,
+      "prompt": "Quelle cité-État d'Asie est l'un des plus grands ports du monde, au bout de la péninsule malaise ?",
+      "answers": ["Singapour"],
+      "source": "https://fr.wikipedia.org/wiki/Singapour"
+    },
+    {
+      "id": "pay2-062",
+      "difficulty": 3,
+      "prompt": "Quel petit sultanat très riche partage l'île de Bornéo avec la Malaisie et l'Indonésie ?",
+      "answers": ["Brunei", "Brunéi"],
+      "source": "https://fr.wikipedia.org/wiki/Brunei"
+    },
+    {
+      "id": "pay2-063",
+      "difficulty": 3,
+      "prompt": "Quel pays d'Asie, indépendant depuis 2002, occupe la moitié est d'une île partagée avec l'Indonésie ?",
+      "answers": ["Timor oriental", "Timor-Leste", "Timor"],
+      "source": "https://fr.wikipedia.org/wiki/Timor_oriental"
+    },
+    {
+      "id": "pay2-064",
+      "difficulty": 3,
+      "prompt": "Quel archipel de l'océan Indien est le pays le plus bas du monde en altitude ?",
+      "answers": ["Maldives"],
+      "source": "https://fr.wikipedia.org/wiki/Maldives"
+    },
+    {
+      "id": "pay2-065",
+      "difficulty": 3,
+      "prompt": "Quel pays du golfe Persique est un archipel relié à l'Arabie saoudite par un pont ?",
+      "answers": ["Bahreïn", "Bahrein"],
+      "source": "https://fr.wikipedia.org/wiki/Chauss%C3%A9e_du_roi_Fahd"
+    },
+    {
+      "id": "pay2-066",
+      "difficulty": 3,
+      "prompt": "Quel émirat du golfe Persique porte le même nom que sa capitale ?",
+      "answers": ["Koweït", "Koweit"],
+      "source": "https://fr.wikipedia.org/wiki/Kowe%C3%AFt"
+    },
+    {
+      "id": "pay2-067",
+      "difficulty": 3,
+      "prompt": "Quel sultanat occupe la pointe est de la péninsule arabique ?",
+      "answers": ["Oman"],
+      "source": "https://fr.wikipedia.org/wiki/Oman"
+    },
+    {
+      "id": "pay2-068",
+      "difficulty": 2,
+      "prompt": "Dans quel pays se trouve la ville de Jérusalem, revendiquée aussi par la Palestine ?",
+      "answers": ["Israël", "Israel"],
+      "reject": ["Palestine"],
+      "source": "https://fr.wikipedia.org/wiki/J%C3%A9rusalem"
+    },
+    {
+      "id": "pay2-069",
+      "difficulty": 3,
+      "prompt": "Quel territoire palestinien, au bord de la Méditerranée, est frontalier de l'Égypte ?",
+      "answers": ["Gaza", "Bande de Gaza"],
+      "reject": ["Cisjordanie"],
+      "source": "https://fr.wikipedia.org/wiki/Bande_de_Gaza"
+    },
+    {
+      "id": "pay2-070",
+      "difficulty": 3,
+      "prompt": "Quel pays d'Asie centrale abrite le cratère de gaz en feu de Darvaza, « la porte de l'Enfer » ?",
+      "answers": ["Turkménistan", "Turkmenistan"],
+      "source": "https://fr.wikipedia.org/wiki/Crat%C3%A8re_de_Darvaza"
+    },
+    {
+      "id": "pay2-071",
+      "difficulty": 3,
+      "prompt": "Quel pays s'appelait autrefois la Birmanie et se nomme aussi Myanmar ?",
+      "answers": ["Birmanie", "Myanmar"],
+      "source": "https://fr.wikipedia.org/wiki/Birmanie"
+    },
+    {
+      "id": "pay2-072",
+      "difficulty": 3,
+      "prompt": "Quel pays est né en 1971 en se séparant du Pakistan ?",
+      "answers": ["Bangladesh"],
+      "source": "https://fr.wikipedia.org/wiki/Bangladesh"
+    },
+    {
+      "id": "pay2-073",
+      "difficulty": 2,
+      "prompt": "Quel pays d'Asie a pour drapeau un cercle rouge sur fond blanc ?",
+      "answers": ["Japon"],
+      "reject": ["Bangladesh"],
+      "source": "https://fr.wikipedia.org/wiki/Drapeau_du_Japon"
+    },
+    {
+      "id": "pay2-074",
+      "difficulty": 3,
+      "prompt": "Quelle est la langue officielle de l'Afghanistan avec le dari ?",
+      "answers": ["Pachto", "Pashto", "Pachtou"],
+      "source": "https://fr.wikipedia.org/wiki/Pachto"
+    },
+    {
+      "id": "pay2-075",
+      "difficulty": 2,
+      "prompt": "Quelle monnaie est utilisée dans la plupart des pays d'Afrique de l'Ouest francophones ?",
+      "answers": ["Franc CFA", "CFA"],
+      "source": "https://fr.wikipedia.org/wiki/Franc_CFA"
+    },
+    {
+      "id": "pay2-076",
+      "difficulty": 3,
+      "prompt": "Quelle est la monnaie de l'Afrique du Sud ?",
+      "answers": ["Rand"],
+      "source": "https://fr.wikipedia.org/wiki/Rand_%28monnaie%29"
+    },
+    {
+      "id": "pay2-077",
+      "difficulty": 3,
+      "prompt": "Quelle est la monnaie du Maroc ?",
+      "answers": ["Dirham", "Dirham marocain"],
+      "source": "https://fr.wikipedia.org/wiki/Dirham_marocain"
+    },
+    {
+      "id": "pay2-078",
+      "difficulty": 3,
+      "prompt": "Quelle est la monnaie du Nigeria ?",
+      "answers": ["Naira"],
+      "source": "https://fr.wikipedia.org/wiki/Naira"
+    },
+    {
+      "id": "pay2-079",
+      "difficulty": 3,
+      "prompt": "Quelle est la monnaie du Ghana ?",
+      "answers": ["Cedi"],
+      "source": "https://fr.wikipedia.org/wiki/Cedi"
+    },
+    {
+      "id": "pay2-080",
+      "difficulty": 3,
+      "prompt": "Quelle est la monnaie du Kenya ?",
+      "answers": ["Shilling", "Shilling kényan"],
+      "source": "https://fr.wikipedia.org/wiki/Shilling_k%C3%A9nyan"
+    },
+    {
+      "id": "pay2-081",
+      "difficulty": 3,
+      "prompt": "Quelle est la monnaie de l'Éthiopie ?",
+      "answers": ["Birr"],
+      "source": "https://fr.wikipedia.org/wiki/Birr"
+    },
+    {
+      "id": "pay2-082",
+      "difficulty": 3,
+      "prompt": "Dans quel pays se trouvent les pyramides de Méroé, plus nombreuses que celles d'Égypte ?",
+      "answers": ["Soudan"],
+      "reject": ["Égypte"],
+      "source": "https://fr.wikipedia.org/wiki/M%C3%A9ro%C3%A9"
+    },
+    {
+      "id": "pay2-083",
+      "difficulty": 2,
+      "prompt": "Dans quel pays se trouve le Kilimandjaro, plus haut sommet d'Afrique ?",
+      "answers": ["Tanzanie"],
+      "reject": ["Kenya"],
+      "source": "https://fr.wikipedia.org/wiki/Kilimandjaro"
+    },
+    {
+      "id": "pay2-084",
+      "difficulty": 2,
+      "prompt": "Quelles chutes, sur le Zambèze, marquent la frontière entre la Zambie et le Zimbabwe ?",
+      "answers": ["Chutes Victoria", "Victoria"],
+      "source": "https://fr.wikipedia.org/wiki/Chutes_Victoria"
+    },
+    {
+      "id": "pay2-085",
+      "difficulty": 3,
+      "prompt": "Quel désert côtier de Namibie, aux dunes rouges, est l'un des plus vieux du monde ?",
+      "answers": ["Namib", "Désert du Namib"],
+      "reject": ["Kalahari"],
+      "source": "https://fr.wikipedia.org/wiki/D%C3%A9sert_du_Namib"
+    },
+    {
+      "id": "pay2-086",
+      "difficulty": 3,
+      "prompt": "Quel delta intérieur du Botswana se perd dans le désert du Kalahari ?",
+      "answers": ["Okavango", "Delta de l'Okavango"],
+      "source": "https://fr.wikipedia.org/wiki/Delta_de_l%27Okavango"
+    },
+    {
+      "id": "pay2-087",
+      "difficulty": 2,
+      "prompt": "Quelle grande île africaine abrite les lémuriens et les baobabs ?",
+      "answers": ["Madagascar"],
+      "person": true,
+      "source": "https://fr.wikipedia.org/wiki/Madagascar"
+    },
+    {
+      "id": "pay2-088",
+      "difficulty": 3,
+      "prompt": "Sur quelle île de l'océan Indien vivait le dodo, oiseau disparu au XVIIe siècle ?",
+      "answers": ["Maurice", "Île Maurice"],
+      "source": "https://fr.wikipedia.org/wiki/Dodo_%28oiseau%29"
+    },
+    {
+      "id": "pay2-089",
+      "difficulty": 3,
+      "prompt": "Quel archipel de l'océan Indien, entre Madagascar et le Mozambique, est indépendant depuis 1975 ?",
+      "answers": ["Comores"],
+      "reject": ["Mayotte"],
+      "source": "https://fr.wikipedia.org/wiki/Comores"
+    },
+    {
+      "id": "pay2-090",
+      "difficulty": 3,
+      "prompt": "Quel archipel de l'océan Indien est le pays le moins peuplé d'Afrique ?",
+      "answers": ["Seychelles"],
+      "source": "https://fr.wikipedia.org/wiki/Seychelles"
+    },
+    {
+      "id": "pay2-091",
+      "difficulty": 3,
+      "prompt": "Quel archipel atlantique, au large du Sénégal, est un pays lusophone ?",
+      "answers": ["Cap-Vert", "Cabo Verde"],
+      "source": "https://fr.wikipedia.org/wiki/Cap-Vert"
+    },
+    {
+      "id": "pay2-092",
+      "difficulty": 3,
+      "prompt": "Quel pays insulaire du golfe de Guinée est le deuxième plus petit pays d'Afrique ?",
+      "answers": ["Sao Tomé-et-Principe", "São Tomé-et-Príncipe", "Sao Tome"],
+      "source": "https://fr.wikipedia.org/wiki/Sao_Tom%C3%A9-et-Principe"
+    },
+    {
+      "id": "pay2-093",
+      "difficulty": 3,
+      "prompt": "Quel pays est le plus petit d'Afrique continentale, enclavé dans le Sénégal ?",
+      "answers": ["Gambie"],
+      "source": "https://fr.wikipedia.org/wiki/Gambie"
+    },
+    {
+      "id": "pay2-094",
+      "difficulty": 3,
+      "prompt": "Quel pays d'Afrique a été fondé par d'anciens esclaves affranchis venus des États-Unis ?",
+      "answers": ["Liberia", "Libéria"],
+      "reject": ["Sierra Leone"],
+      "source": "https://fr.wikipedia.org/wiki/Liberia"
+    },
+    {
+      "id": "pay2-095",
+      "difficulty": 2,
+      "prompt": "Quel pays d'Afrique s'appelait la Côte-de-l'Or avant 1957 ?",
+      "answers": ["Ghana"],
+      "source": "https://fr.wikipedia.org/wiki/Ghana"
+    },
+    {
+      "id": "pay2-096",
+      "difficulty": 3,
+      "prompt": "Quel pays s'appelait le Dahomey jusqu'en 1975 ?",
+      "answers": ["Bénin", "Benin"],
+      "source": "https://fr.wikipedia.org/wiki/B%C3%A9nin"
+    },
+    {
+      "id": "pay2-097",
+      "difficulty": 3,
+      "prompt": "Quel pays s'appelait la Haute-Volta jusqu'en 1984 ?",
+      "answers": ["Burkina Faso", "Burkina"],
+      "source": "https://fr.wikipedia.org/wiki/Burkina_Faso"
+    },
+    {
+      "id": "pay2-098",
+      "difficulty": 3,
+      "prompt": "Quel pays s'appelait le Zaïre de 1971 à 1997 ?",
+      "answers": ["RDC", "République démocratique du Congo", "Congo"],
+      "source": "https://fr.wikipedia.org/wiki/R%C3%A9publique_d%C3%A9mocratique_du_Congo"
+    },
+    {
+      "id": "pay2-099",
+      "difficulty": 3,
+      "prompt": "Quel pays s'appelait la Rhodésie du Sud avant 1980 ?",
+      "answers": ["Zimbabwe"],
+      "reject": ["Zambie"],
+      "source": "https://fr.wikipedia.org/wiki/Zimbabwe"
+    },
+    {
+      "id": "pay2-100",
+      "difficulty": 3,
+      "prompt": "Quel pays est devenu en 2011 le plus jeune État reconnu du monde ?",
+      "answers": ["Soudan du Sud"],
+      "reject": ["Soudan"],
+      "source": "https://fr.wikipedia.org/wiki/Soudan_du_Sud"
+    },
+    {
+      "id": "pay2-101",
+      "difficulty": 3,
+      "prompt": "Quel pays de la Corne de l'Afrique est devenu indépendant de l'Éthiopie en 1993 ?",
+      "answers": ["Érythrée", "Erythree"],
+      "source": "https://fr.wikipedia.org/wiki/%C3%89rythr%C3%A9e"
+    },
+    {
+      "id": "pay2-102",
+      "difficulty": 3,
+      "prompt": "Quel petit pays de la Corne de l'Afrique accueille la plus grande base militaire française d'Afrique ?",
+      "answers": ["Djibouti"],
+      "source": "https://fr.wikipedia.org/wiki/Forces_fran%C3%A7aises_stationn%C3%A9es_%C3%A0_Djibouti"
+    },
+    {
+      "id": "pay2-103",
+      "difficulty": 3,
+      "prompt": "Quel pays de la Corne de l'Afrique a la plus longue côte du continent ?",
+      "answers": ["Somalie"],
+      "source": "https://fr.wikipedia.org/wiki/Somalie"
+    },
+    {
+      "id": "pay2-104",
+      "difficulty": 2,
+      "prompt": "Quel pays d'Afrique de l'Est est réputé pour ses coureurs de fond et le parc du Masai Mara ?",
+      "answers": ["Kenya"],
+      "source": "https://fr.wikipedia.org/wiki/Masai_Mara"
+    },
+    {
+      "id": "pay2-105",
+      "difficulty": 3,
+      "prompt": "Quel pays d'Afrique est le seul à n'avoir jamais été colonisé, avec le Liberia ?",
+      "answers": ["Éthiopie", "Ethiopie"],
+      "source": "https://fr.wikipedia.org/wiki/%C3%89thiopie"
+    },
+    {
+      "id": "pay2-106",
+      "difficulty": 3,
+      "prompt": "Quel pays d'Afrique est surnommé « le pays des mille collines » ?",
+      "answers": ["Rwanda"],
+      "reject": ["Burundi"],
+      "source": "https://fr.wikipedia.org/wiki/Rwanda"
+    },
+    {
+      "id": "pay2-107",
+      "difficulty": 3,
+      "prompt": "Quel pays enclavé d'Afrique australe est une monarchie absolue, anciennement le Swaziland ?",
+      "answers": ["Eswatini", "Swaziland"],
+      "reject": ["Lesotho"],
+      "source": "https://fr.wikipedia.org/wiki/Eswatini"
+    },
+    {
+      "id": "pay2-108",
+      "difficulty": 3,
+      "prompt": "Quel pays d'Afrique australe a le nom d'un grand lac partagé avec le Mozambique et la Tanzanie ?",
+      "answers": ["Malawi"],
+      "source": "https://fr.wikipedia.org/wiki/Lac_Malawi"
+    },
+    {
+      "id": "pay2-109",
+      "difficulty": 3,
+      "prompt": "Quel pays lusophone d'Afrique a une kalachnikov sur son drapeau ?",
+      "answers": ["Mozambique"],
+      "source": "https://fr.wikipedia.org/wiki/Drapeau_du_Mozambique"
+    },
+    {
+      "id": "pay2-110",
+      "difficulty": 3,
+      "prompt": "Quel pays d'Afrique doit son nom au lac du même nom, à sa frontière avec le Niger et le Cameroun ?",
+      "answers": ["Tchad"],
+      "source": "https://fr.wikipedia.org/wiki/Lac_Tchad"
+    },
+    {
+      "id": "pay2-111",
+      "difficulty": 3,
+      "prompt": "Quel pays d'Afrique centrale, sur l'équateur, est le seul d'Afrique à avoir l'espagnol comme langue officielle ?",
+      "answers": ["Guinée équatoriale", "Guinee equatoriale"],
+      "source": "https://fr.wikipedia.org/wiki/Guin%C3%A9e_%C3%A9quatoriale"
+    },
+    {
+      "id": "pay2-112",
+      "difficulty": 3,
+      "prompt": "Quel pays est traversé par le fleuve Niger et possède la ville de Tombouctou ?",
+      "answers": ["Mali"],
+      "source": "https://fr.wikipedia.org/wiki/Mali"
+    },
+    {
+      "id": "pay2-113",
+      "difficulty": 2,
+      "prompt": "Dans quel pays se trouve le lac Rose, près de Dakar ?",
+      "answers": ["Sénégal", "Senegal"],
+      "source": "https://fr.wikipedia.org/wiki/Lac_Rose"
+    },
+    {
+      "id": "pay2-114",
+      "difficulty": 2,
+      "prompt": "Dans quel pays se trouve le site antique de Carthage ?",
+      "answers": ["Tunisie"],
+      "source": "https://fr.wikipedia.org/wiki/Carthage"
+    },
+    {
+      "id": "pay2-115",
+      "difficulty": 2,
+      "prompt": "Quelle est la monnaie du Mexique ?",
+      "answers": ["Peso", "Peso mexicain"],
+      "source": "https://fr.wikipedia.org/wiki/Peso_mexicain"
+    },
+    {
+      "id": "pay2-116",
+      "difficulty": 2,
+      "prompt": "Quelle est la monnaie du Brésil ?",
+      "answers": ["Real", "Réal", "Real brésilien"],
+      "source": "https://fr.wikipedia.org/wiki/Real_br%C3%A9silien"
+    },
+    {
+      "id": "pay2-117",
+      "difficulty": 3,
+      "prompt": "Quelle est la monnaie du Pérou ?",
+      "answers": ["Sol", "Nuevo sol"],
+      "source": "https://fr.wikipedia.org/wiki/Sol_%28monnaie_du_P%C3%A9rou%29"
+    },
+    {
+      "id": "pay2-118",
+      "difficulty": 3,
+      "prompt": "Quelle est la monnaie du Venezuela ?",
+      "answers": ["Bolivar", "Bolívar"],
+      "source": "https://fr.wikipedia.org/wiki/Bolivar_%28monnaie%29"
+    },
+    {
+      "id": "pay2-119",
+      "difficulty": 3,
+      "prompt": "Quelle monnaie du Costa Rica porte le nom de Christophe Colomb ?",
+      "answers": ["Colón", "Colon"],
+      "source": "https://fr.wikipedia.org/wiki/Col%C3%B3n_costaricien"
+    },
+    {
+      "id": "pay2-120",
+      "difficulty": 2,
+      "prompt": "Dans quel pays se trouvent les statues géantes de l'île de Pâques ?",
+      "answers": ["Chili"],
+      "source": "https://fr.wikipedia.org/wiki/%C3%8Ele_de_P%C3%A2ques"
+    },
+    {
+      "id": "pay2-121",
+      "difficulty": 2,
+      "prompt": "Dans quel pays se trouve le désert d'Atacama, l'un des plus secs du monde ?",
+      "answers": ["Chili"],
+      "source": "https://fr.wikipedia.org/wiki/D%C3%A9sert_d%27Atacama"
+    },
+    {
+      "id": "pay2-122",
+      "difficulty": 2,
+      "prompt": "Dans quel pays se trouve la ville de Cancún ?",
+      "answers": ["Mexique"],
+      "source": "https://fr.wikipedia.org/wiki/Canc%C3%BAn"
+    },
+    {
+      "id": "pay2-123",
+      "difficulty": 3,
+      "prompt": "Dans quel pays d'Amérique centrale se trouve la cité maya de Tikal ?",
+      "answers": ["Guatemala"],
+      "reject": ["Mexique"],
+      "source": "https://fr.wikipedia.org/wiki/Tikal"
+    },
+    {
+      "id": "pay2-124",
+      "difficulty": 2,
+      "prompt": "Dans quel pays se trouve le plus grand salar du monde, le salar d'Uyuni ?",
+      "answers": ["Bolivie"],
+      "source": "https://fr.wikipedia.org/wiki/Salar_d%27Uyuni"
+    },
+    {
+      "id": "pay2-125",
+      "difficulty": 3,
+      "prompt": "Quel pays a la plus haute chute d'eau du monde, le Salto Angel ?",
+      "answers": ["Venezuela"],
+      "source": "https://fr.wikipedia.org/wiki/Salto_Angel"
+    },
+    {
+      "id": "pay2-126",
+      "difficulty": 3,
+      "prompt": "Quel pays d'Amérique du Sud est le seul à avoir le néerlandais comme langue officielle ?",
+      "answers": ["Suriname"],
+      "source": "https://fr.wikipedia.org/wiki/Suriname"
+    },
+    {
+      "id": "pay2-127",
+      "difficulty": 3,
+      "prompt": "Quel pays d'Amérique du Sud est le seul à avoir l'anglais comme langue officielle ?",
+      "answers": ["Guyana"],
+      "reject": ["Guyane"],
+      "source": "https://fr.wikipedia.org/wiki/Guyana"
+    },
+    {
+      "id": "pay2-128",
+      "difficulty": 2,
+      "prompt": "Quelles chutes géantes se trouvent à la frontière entre l'Argentine et le Brésil ?",
+      "answers": ["Iguazú", "Iguazu", "Chutes d'Iguazú", "Iguaçu"],
+      "source": "https://fr.wikipedia.org/wiki/Chutes_d%27Iguaz%C3%BA"
+    },
+    {
+      "id": "pay2-129",
+      "difficulty": 3,
+      "prompt": "Quel petit pays d'Amérique du Sud a remporté la toute première Coupe du monde de football, en 1930 ?",
+      "answers": ["Uruguay"],
+      "source": "https://fr.wikipedia.org/wiki/Coupe_du_monde_de_football_1930"
+    },
+    {
+      "id": "pay2-130",
+      "difficulty": 3,
+      "prompt": "Quel pays d'Amérique du Sud porte le nom de l'équateur, qui le traverse ?",
+      "answers": ["Équateur", "Equateur"],
+      "source": "https://fr.wikipedia.org/wiki/%C3%89quateur_%28pays%29"
+    },
+    {
+      "id": "pay2-131",
+      "difficulty": 3,
+      "prompt": "Quel pays d'Amérique du Sud a pour langues officielles l'espagnol et le guarani ?",
+      "answers": ["Paraguay"],
+      "source": "https://fr.wikipedia.org/wiki/Paraguay"
+    },
+    {
+      "id": "pay2-132",
+      "difficulty": 2,
+      "prompt": "Quel pays d'Amérique du Sud est le premier producteur mondial d'émeraudes ?",
+      "answers": ["Colombie"],
+      "source": "https://fr.wikipedia.org/wiki/%C3%89meraude"
+    },
+    {
+      "id": "pay2-133",
+      "difficulty": 2,
+      "prompt": "Quel pays d'Amérique centrale a aboli son armée en 1948 ?",
+      "answers": ["Costa Rica"],
+      "source": "https://fr.wikipedia.org/wiki/Costa_Rica"
+    },
+    {
+      "id": "pay2-134",
+      "difficulty": 3,
+      "prompt": "Quel pays d'Amérique centrale est le plus petit et le seul sans côte sur la mer des Caraïbes ?",
+      "answers": ["Salvador", "El Salvador"],
+      "source": "https://fr.wikipedia.org/wiki/Salvador"
+    },
+    {
+      "id": "pay2-135",
+      "difficulty": 3,
+      "prompt": "Quel est le plus grand pays d'Amérique centrale ?",
+      "answers": ["Nicaragua"],
+      "reject": ["Honduras"],
+      "source": "https://fr.wikipedia.org/wiki/Nicaragua"
+    },
+    {
+      "id": "pay2-136",
+      "difficulty": 3,
+      "prompt": "Quel pays d'Amérique centrale a l'anglais pour seule langue officielle ?",
+      "answers": ["Belize"],
+      "source": "https://fr.wikipedia.org/wiki/Belize"
+    },
+    {
+      "id": "pay2-137",
+      "difficulty": 2,
+      "prompt": "Quel pays des Caraïbes est la patrie du reggae et de Bob Marley ?",
+      "answers": ["Jamaïque", "Jamaique"],
+      "source": "https://fr.wikipedia.org/wiki/Reggae"
+    },
+    {
+      "id": "pay2-138",
+      "difficulty": 2,
+      "prompt": "Quelle est la plus grande île des Caraïbes ?",
+      "answers": ["Cuba"],
+      "source": "https://fr.wikipedia.org/wiki/Cuba"
+    },
+    {
+      "id": "pay2-139",
+      "difficulty": 3,
+      "prompt": "Quel pays a été la première république noire indépendante, en 1804 ?",
+      "answers": ["Haïti", "Haiti"],
+      "source": "https://fr.wikipedia.org/wiki/Ha%C3%AFti"
+    },
+    {
+      "id": "pay2-140",
+      "difficulty": 3,
+      "prompt": "Quel archipel des Caraïbes, au large de la Floride, compte environ 700 îles ?",
+      "answers": ["Bahamas"],
+      "source": "https://fr.wikipedia.org/wiki/Bahamas"
+    },
+    {
+      "id": "pay2-141",
+      "difficulty": 3,
+      "prompt": "Sur quelle île des Caraïbes, pays indépendant, est née la chanteuse Rihanna ?",
+      "answers": ["Barbade", "La Barbade"],
+      "source": "https://fr.wikipedia.org/wiki/Barbade"
+    },
+    {
+      "id": "pay2-142",
+      "difficulty": 3,
+      "prompt": "Quel pays des Caraïbes, formé de deux îles, a vu naître le limbo et le steelpan ?",
+      "answers": ["Trinité-et-Tobago", "Trinite et Tobago", "Trinidad et Tobago"],
+      "source": "https://fr.wikipedia.org/wiki/Trinit%C3%A9-et-Tobago"
+    },
+    {
+      "id": "pay2-143",
+      "difficulty": 3,
+      "prompt": "Quelle île des Caraïbes, pays indépendant, est surnommée « l'île aux épices » ?",
+      "answers": ["Grenade"],
+      "source": "https://fr.wikipedia.org/wiki/Grenade_%28pays%29"
+    },
+    {
+      "id": "pay2-144",
+      "difficulty": 3,
+      "prompt": "Quel pays des Petites Antilles, voisin de la Martinique au sud, est un État indépendant ?",
+      "answers": ["Sainte-Lucie"],
+      "reject": ["Dominique"],
+      "source": "https://fr.wikipedia.org/wiki/Sainte-Lucie"
+    },
+    {
+      "id": "pay2-145",
+      "difficulty": 3,
+      "prompt": "Quel pays des Petites Antilles est situé entre la Guadeloupe et la Martinique ?",
+      "answers": ["Dominique", "La Dominique"],
+      "reject": ["République dominicaine", "Sainte-Lucie"],
+      "source": "https://fr.wikipedia.org/wiki/Dominique_%28pays%29"
+    },
+    {
+      "id": "pay2-146",
+      "difficulty": 3,
+      "prompt": "Quel est le plus petit pays d'Amérique, formé de deux îles des Antilles ?",
+      "answers": ["Saint-Kitts-et-Nevis", "Saint Christophe et Nieves", "Saint Kitts"],
+      "source": "https://fr.wikipedia.org/wiki/Saint-Christophe-et-Ni%C3%A9v%C3%A8s"
+    },
+    {
+      "id": "pay2-147",
+      "difficulty": 2,
+      "prompt": "Quel pays partage la plus longue frontière terrestre du monde avec les États-Unis ?",
+      "answers": ["Canada"],
+      "source": "https://fr.wikipedia.org/wiki/Fronti%C3%A8re_entre_le_Canada_et_les_%C3%89tats-Unis"
+    },
+    {
+      "id": "pay2-148",
+      "difficulty": 2,
+      "prompt": "Quel pays a pour emblème la feuille d'érable ?",
+      "answers": ["Canada"],
+      "source": "https://fr.wikipedia.org/wiki/Drapeau_du_Canada"
+    },
+    {
+      "id": "pay2-149",
+      "difficulty": 2,
+      "prompt": "Quel pays d'Océanie a pour emblème le kiwi, un oiseau qui ne vole pas ?",
+      "answers": ["Nouvelle-Zélande", "Nouvelle Zelande"],
+      "source": "https://fr.wikipedia.org/wiki/Kiwi_%28oiseau%29"
+    },
+    {
+      "id": "pay2-150",
+      "difficulty": 2,
+      "prompt": "Quelle danse guerrière maorie les All Blacks exécutent-ils avant leurs matchs ?",
+      "answers": ["Haka"],
+      "source": "https://fr.wikipedia.org/wiki/Haka"
+    },
+    {
+      "id": "pay2-151",
+      "difficulty": 3,
+      "prompt": "Quel pays d'Océanie compte le plus de langues au monde, plus de 800 ?",
+      "answers": ["Papouasie-Nouvelle-Guinée", "Papouasie Nouvelle Guinee", "Papouasie"],
+      "source": "https://fr.wikipedia.org/wiki/Papouasie-Nouvelle-Guin%C3%A9e"
+    },
+    {
+      "id": "pay2-152",
+      "difficulty": 3,
+      "prompt": "Quel archipel du Pacifique, ancien condominium franco-britannique, est indépendant depuis 1980 ?",
+      "answers": ["Vanuatu"],
+      "reject": ["Nouvelle-Calédonie"],
+      "source": "https://fr.wikipedia.org/wiki/Vanuatu"
+    },
+    {
+      "id": "pay2-153",
+      "difficulty": 3,
+      "prompt": "Quel pays du Pacifique est le seul royaume de Polynésie, avec pour capitale Nukuʻalofa ?",
+      "answers": ["Tonga"],
+      "source": "https://fr.wikipedia.org/wiki/Tonga"
+    },
+    {
+      "id": "pay2-154",
+      "difficulty": 3,
+      "prompt": "Quel pays du Pacifique, menacé par la montée des eaux, est le quatrième plus petit pays du monde ?",
+      "answers": ["Tuvalu"],
+      "reject": ["Nauru"],
+      "source": "https://fr.wikipedia.org/wiki/Tuvalu"
+    },
+    {
+      "id": "pay2-155",
+      "difficulty": 3,
+      "prompt": "Quel petit pays insulaire du Pacifique n'a pas de capitale officielle ?",
+      "answers": ["Nauru"],
+      "reject": ["Tuvalu"],
+      "source": "https://fr.wikipedia.org/wiki/Nauru"
+    },
+    {
+      "id": "pay2-156",
+      "difficulty": 3,
+      "prompt": "Quel pays du Pacifique est le seul à s'étendre sur les quatre hémisphères ?",
+      "answers": ["Kiribati"],
+      "source": "https://fr.wikipedia.org/wiki/Kiribati"
+    },
+    {
+      "id": "pay2-157",
+      "difficulty": 3,
+      "prompt": "Quel archipel du Pacifique, où les États-Unis ont fait des essais nucléaires à Bikini, est un pays ?",
+      "answers": ["Îles Marshall", "Marshall"],
+      "source": "https://fr.wikipedia.org/wiki/%C3%8Eles_Marshall"
+    },
+    {
+      "id": "pay2-158",
+      "difficulty": 3,
+      "prompt": "Dans quel archipel se déroula la bataille de Guadalcanal en 1942 ?",
+      "answers": ["Îles Salomon", "Salomon"],
+      "source": "https://fr.wikipedia.org/wiki/Bataille_de_Guadalcanal"
+    }
+  ]
+}

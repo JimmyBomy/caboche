@@ -43,6 +43,7 @@ const TIMES = [10, 15, 20, 30];
 const DIFFICULTIES = ['melange', 'facile', 'normal', 'corse'];
 const THEMES = [
   'geographie',
+  'pays',
   'monuments',
   'france',
   'histoire',
