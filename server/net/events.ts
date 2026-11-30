@@ -28,6 +28,8 @@ export const clientEvents = {
       nickname: nicknameField,
       avatar: avatarSchema,
       token: tokenField.optional(),
+      /** Identifiant secret de l'appareil, pour le classement. */
+      player: tokenField.optional(),
       /** Questions déjà vues sur cet appareil, pour ne pas les resservir. */
       seen: z
         .array(z.string().regex(/^[a-z0-9-]{1,40}$/))
@@ -36,6 +38,8 @@ export const clientEvents = {
     })
     .strict(),
   'room:leave': z.object({}).strict(),
+  'room:visibility': z.object({ isPublic: z.boolean() }).strict(),
+  'room:kick': z.object({ id: z.string().regex(/^[0-9a-f]{16}$/) }).strict(),
   'game:settings': settingsSchema,
   'game:start': z.object({}).strict(),
   'game:answer': z.object({ text: z.string().max(80) }).strict(),
@@ -52,6 +56,8 @@ export type ErrorCode =
   | 'nickname_chars'
   | 'room_not_found'
   | 'room_full'
+  | 'kicked'
+  | 'not_found'
   | 'not_in_room'
   | 'already_in_room'
   | 'not_host'

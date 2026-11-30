@@ -21,6 +21,9 @@ const browserGlobals = Object.fromEntries(
     'HTMLInputElement',
     'Event',
     'requestAnimationFrame',
+    'crypto',
+    'btoa',
+    'Intl',
   ].map((name) => [name, 'readonly']),
 );
 

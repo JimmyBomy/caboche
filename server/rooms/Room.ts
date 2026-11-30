@@ -1,6 +1,7 @@
 import { config } from '../config.js';
 import type { Game } from '../game/Game.js';
 import { DEFAULT_SETTINGS, type GameSettings } from '../game/settings.js';
+import { publicNickname } from '../stats/moderation.js';
 import { newPublicId, newSessionToken, uniqueNickname, type Avatar } from './identity.js';
 
 export interface Member {
@@ -31,6 +32,21 @@ export interface RoomSnapshot {
   players: PublicPlayer[];
   settings: GameSettings;
   playing: boolean;
+  /** Salon listé sur l'accueil, ouvert à tout le monde. */
+  isPublic: boolean;
+}
+
+/** Une table ouverte, telle que l'accueil la liste. */
+export interface PublicRoomInfo {
+  code: string;
+  host: { nickname: string; avatar: Avatar } | null;
+  players: number;
+  maxPlayers: number;
+  playing: boolean;
+  round: number;
+  rounds: number;
+  difficulty: GameSettings['difficulty'];
+  themes: GameSettings['themes'];
 }
 
 export type AddMemberResult = { ok: true; member: Member } | { ok: false; error: 'room_full' };
@@ -46,6 +62,12 @@ export class Room {
   game: Game | null = null;
   /** Toutes les questions déjà jouées dans ce salon, dans l'ordre. */
   playedIds: string[] = [];
+  /** Privé par défaut : seul le code ou le lien permet d'entrer. */
+  isPublic = false;
+  /** Clé de classement de chaque joueur passé par le salon, gardée après son départ. */
+  readonly statsKeys = new Map<string, string>();
+  /** Jetons et clés d'appareil des joueurs expulsés par l'hôte. */
+  readonly banned = new Set<string>();
 
   constructor(
     readonly code: string,
@@ -129,6 +151,21 @@ export class Room {
     this.game = null;
   }
 
+  publicInfo(): PublicRoomInfo {
+    const host = this.hostId ? this.members.get(this.hostId) : undefined;
+    return {
+      code: this.code,
+      host: host ? { nickname: publicNickname(host.nickname), avatar: host.avatar } : null,
+      players: this.connectedCount,
+      maxPlayers: this.maxPlayers,
+      playing: this.game !== null && this.game.phase !== 'podium',
+      round: this.game ? Math.max(0, this.game.index + 1) : 0,
+      rounds: this.game?.questions.length ?? this.settings.rounds,
+      difficulty: this.settings.difficulty,
+      themes: this.settings.themes,
+    };
+  }
+
   snapshot(): RoomSnapshot {
     return {
       code: this.code,
@@ -136,6 +173,7 @@ export class Room {
       maxPlayers: this.maxPlayers,
       settings: this.settings,
       playing: this.game !== null,
+      isPublic: this.isPublic,
       players: [...this.members.values()]
         .sort((a, b) => a.joinedAt - b.joinedAt)
         .map((m) => ({

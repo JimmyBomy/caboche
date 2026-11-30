@@ -75,8 +75,20 @@
         </section>
 
         <p id="error" class="error" role="alert"></p>
-        <p class="home-links"><a href="/proposer">Proposer une question</a></p>
+        <p class="home-links">
+          <a href="/classement">Classement</a>
+          <a href="/proposer">Proposer une question</a>
+        </p>
       </div>
+
+      <section class="tables" aria-labelledby="tables-title">
+        <h2 id="tables-title" class="tables__title">
+          <span data-i18n="home.tables"></span>
+          <span id="tables-count" class="count"></span>
+        </h2>
+        <ul id="tables" class="tables__list"></ul>
+        <p id="tables-empty" class="tables__empty" hidden></p>
+      </section>
     </main>
   </body>
 </html>

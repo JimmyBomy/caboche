@@ -15,7 +15,7 @@ export const realScheduler: Scheduler = {
   clearTimeout: (handle) => clearTimeout(handle as NodeJS.Timeout),
 };
 
-export type JoinError = 'room_not_found' | 'room_full';
+export type JoinError = 'room_not_found' | 'room_full' | 'kicked';
 export type JoinResult = { ok: true; room: Room; member: Member } | { ok: false; error: JoinError };
 
 export interface RoomManagerOptions {
@@ -67,9 +67,18 @@ export class RoomManager {
   }
 
   /** Rejoint un salon. Avec un jeton connu, reprend la place existante au lieu d'en créer une. */
-  join(code: string, nickname: string, avatar: Avatar, token?: string): JoinResult {
+  join(
+    code: string,
+    nickname: string,
+    avatar: Avatar,
+    token?: string,
+    statsKey?: string,
+  ): JoinResult {
     const room = this.rooms.get(code);
     if (!room) return { ok: false, error: 'room_not_found' };
+    if ((token && room.banned.has(token)) || (statsKey && room.banned.has(statsKey))) {
+      return { ok: false, error: 'kicked' };
+    }
     const existing = token ? room.findByToken(token) : undefined;
     if (existing) {
       this.connect(room, existing.id);
@@ -97,6 +106,26 @@ export class RoomManager {
     this.cancel(this.memberTimers, memberId);
     room.removeMember(memberId);
     if (room.connectedCount === 0) this.scheduleRoomDestruction(room);
+  }
+
+  /** L'hôte sort un joueur : sa place est libérée et il ne peut plus revenir avec ce jeton ni cet appareil. */
+  kick(room: Room, memberId: string): boolean {
+    const member = room.members.get(memberId);
+    if (!member || memberId === room.hostId) return false;
+    room.banned.add(member.token);
+    const key = room.statsKeys.get(memberId);
+    if (key) room.banned.add(key);
+    this.leave(room.code, memberId);
+    return true;
+  }
+
+  /** Tables ouvertes où il reste de la place, les salons qui attendent du monde d'abord. */
+  publicRooms(limit = 30) {
+    return [...this.rooms.values()]
+      .filter((r) => r.isPublic && r.connectedCount > 0 && r.connectedCount < r.maxPlayers)
+      .map((r) => r.publicInfo())
+      .sort((a, b) => Number(a.playing) - Number(b.playing) || b.players - a.players)
+      .slice(0, limit);
   }
 
   destroyAll(): void {

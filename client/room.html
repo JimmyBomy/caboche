@@ -57,6 +57,14 @@
 
         <form id="settings" class="panel settings" novalidate>
           <h2 data-i18n="settings.title"></h2>
+          <div class="switch">
+            <input id="set-public" type="checkbox" role="switch" aria-describedby="public-hint" />
+            <label for="set-public">
+              <span class="switch__track" aria-hidden="true"></span>
+              <span data-i18n="room.public"></span>
+            </label>
+            <p id="public-hint" class="hint"></p>
+          </div>
           <div class="settings__row">
             <div>
               <label for="set-rounds" data-i18n="settings.rounds"></label>

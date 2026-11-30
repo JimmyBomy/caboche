@@ -1,0 +1,59 @@
+<!doctype html>
+<html lang="fr">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <title>Classement · Caboche</title>
+    <meta name="description" content="Qui a le plus joué, gagné et trouvé sur Caboche." />
+    <meta name="theme-color" content="#0f2530" />
+    <link rel="stylesheet" href="/css/base.css" />
+    <script type="module" src="/js/classement.js"></script>
+  </head>
+  <body>
+    <main class="page page--ranking">
+      <header class="masthead masthead--room">
+        <a href="/" class="brand">Caboche</a>
+        <button id="text-size" type="button" class="text-size" aria-label="Taille du texte">
+          Aa
+        </button>
+      </header>
+
+      <h1 class="page-title">Classement</h1>
+      <p id="totals" class="lead"></p>
+
+      <section id="me" class="me-card" aria-labelledby="me-title" hidden>
+        <div class="me-card__head">
+          <span id="me-pawn" class="me-card__pawn"></span>
+          <div>
+            <h2 id="me-title" class="me-card__name"></h2>
+            <p id="me-rank" class="me-card__rank"></p>
+          </div>
+        </div>
+        <dl id="me-stats" class="me-card__stats"></dl>
+      </section>
+      <p id="me-empty" class="hint ranking__hint" hidden>
+        Tu n'es pas encore classé. Termine une partie avec au moins un pote et tu apparais ici. Tes
+        statistiques restent sur cet appareil, sans compte.
+      </p>
+
+      <div class="ranking__tabs" role="group" aria-label="Classer par">
+        <button type="button" class="chip" data-by="victoires" aria-pressed="true">
+          Victoires
+        </button>
+        <button type="button" class="chip" data-by="parties" aria-pressed="false">Parties</button>
+        <button type="button" class="chip" data-by="temps" aria-pressed="false">
+          Temps de jeu
+        </button>
+        <button type="button" class="chip" data-by="bonnes" aria-pressed="false">
+          Bonnes réponses
+        </button>
+        <button type="button" class="chip" data-by="points" aria-pressed="false">Points</button>
+      </div>
+
+      <ol id="ranking" class="ranking" aria-busy="true"></ol>
+      <p id="ranking-empty" class="ranking__empty" hidden></p>
+
+      <p class="home-links"><a href="/">Retour à l'accueil</a></p>
+    </main>
+  </body>
+</html>

@@ -5,6 +5,7 @@ import { randomInt } from 'node:crypto';
 import { Game, drawQuestions } from '../game/Game.js';
 import type { EclairQuestion } from '../questions/schema.js';
 import { cleanNickname, validateNickname } from '../rooms/identity.js';
+import { statsKey, type FinishedLine, type StatsStore } from '../stats/store.js';
 import {
   clientEvents,
   type Ack,
@@ -47,7 +48,13 @@ export function catalog(bank: EclairQuestion[]) {
   return { total: bank.length, themes };
 }
 
-function startGame(io: Server, room: Room, bank: EclairQuestion[], manager: RoomManager): boolean {
+function startGame(
+  io: Server,
+  room: Room,
+  bank: EclairQuestion[],
+  manager: RoomManager,
+  stats: StatsStore | null,
+): boolean {
   const seed = randomInt(2 ** 31);
   const questions = drawQuestions(bank, room.settings, room.seenCounts(), seed);
   if (questions.length === 0) return false;
@@ -63,6 +70,15 @@ function startGame(io: Server, room: Room, bank: EclairQuestion[], manager: Room
       profile: (id) => room.members.get(id),
     },
     onChange: () => broadcastGame(io, room),
+    onFinish: (summary) => {
+      if (!stats) return;
+      const lines: FinishedLine[] = [];
+      for (const line of summary.lines) {
+        const key = room.statsKeys.get(line.id);
+        if (key) lines.push({ ...line, key });
+      }
+      stats.record({ durationMs: summary.durationMs, lines });
+    },
   });
   room.game = game;
   io.to(channel(room.code)).emit('room:state', room.snapshot());
@@ -97,7 +113,12 @@ function checkNickname(raw: string): { nickname: string } | { error: ErrorCode }
   return error ? { error } : { nickname };
 }
 
-export function registerHandlers(io: Server, manager: RoomManager, bank: EclairQuestion[]): void {
+export function registerHandlers(
+  io: Server,
+  manager: RoomManager,
+  bank: EclairQuestion[],
+  stats: StatsStore | null = null,
+): void {
   io.on('connection', (rawSocket) => {
     const socket = rawSocket as GameSocket;
 
@@ -116,9 +137,11 @@ export function registerHandlers(io: Server, manager: RoomManager, bank: EclairQ
         payload.token !== undefined && manager.get(payload.code)?.findByToken(payload.token);
       if (!resuming && 'error' in check) return ack({ ok: false, error: check.error });
       const nickname = 'nickname' in check ? check.nickname : '';
-      const result = manager.join(payload.code, nickname, payload.avatar, payload.token);
+      const key = payload.player ? statsKey(payload.player) : undefined;
+      const result = manager.join(payload.code, nickname, payload.avatar, payload.token, key);
       if (!result.ok) return ack({ ok: false, error: result.error });
       if (payload.seen) result.member.seen = new Set(payload.seen);
+      if (key) result.room.statsKeys.set(result.member.id, key);
       socket.data.code = result.room.code;
       socket.data.memberId = result.member.id;
       void socket.join(channel(result.room.code));
@@ -168,13 +191,38 @@ export function registerHandlers(io: Server, manager: RoomManager, bank: EclairQ
       io.to(channel(ctx.room.code)).emit('room:state', ctx.room.snapshot());
     });
 
+    on(socket, 'room:visibility', (payload, ack) => {
+      const ctx = context(true);
+      if (!ctx.ok) return ack({ ok: false, error: ctx.error });
+      ctx.room.isPublic = payload.isPublic;
+      ack({ ok: true });
+      io.to(channel(ctx.room.code)).emit('room:state', ctx.room.snapshot());
+    });
+
+    on(socket, 'room:kick', (payload, ack) => {
+      const ctx = context(true);
+      if (!ctx.ok) return ack({ ok: false, error: ctx.error });
+      if (!manager.kick(ctx.room, payload.id)) return ack({ ok: false, error: 'not_found' });
+      ack({ ok: true });
+      for (const other of io.sockets.sockets.values()) {
+        const data = other.data as SocketData;
+        if (data.code !== ctx.room.code || data.memberId !== payload.id) continue;
+        other.emit('room:kicked');
+        void other.leave(channel(ctx.room.code));
+        delete data.code;
+        delete data.memberId;
+      }
+      broadcastRoom(io, ctx.room);
+    });
+
     on(socket, 'game:start', (_payload, ack) => {
       const ctx = context(true);
       if (!ctx.ok) return ack({ ok: false, error: ctx.error });
       if (ctx.room.game && ctx.room.game.phase !== 'podium') {
         return ack({ ok: false, error: 'game_running' });
       }
-      if (!startGame(io, ctx.room, bank, manager)) return ack({ ok: false, error: 'no_questions' });
+      if (!startGame(io, ctx.room, bank, manager, stats))
+        return ack({ ok: false, error: 'no_questions' });
       ack({ ok: true });
     });
 
@@ -182,7 +230,8 @@ export function registerHandlers(io: Server, manager: RoomManager, bank: EclairQ
       const ctx = context(true);
       if (!ctx.ok) return ack({ ok: false, error: ctx.error });
       if (ctx.room.game?.phase !== 'podium') return ack({ ok: false, error: 'not_now' });
-      if (!startGame(io, ctx.room, bank, manager)) return ack({ ok: false, error: 'no_questions' });
+      if (!startGame(io, ctx.room, bank, manager, stats))
+        return ack({ ok: false, error: 'no_questions' });
       ack({ ok: true });
     });
 

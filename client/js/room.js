@@ -4,6 +4,7 @@ import { t, translatePage } from './i18n.js';
 import { setupTextSize } from './textsize.js';
 import { connect, request } from './net.js';
 import {
+  loadPlayerId,
   loadProfile,
   loadSeen,
   loadToken,
@@ -90,11 +91,40 @@ function renderPlayers(next) {
       tag.textContent = tags.join(' · ');
       item.append(tag);
     }
+    if (isHost() && player.id !== myId) item.append(kickButton(player));
     list.append(item);
   }
   $('player-count').textContent = `${snapshot.players.length}/${snapshot.maxPlayers}`;
   renderSettings();
   if (!snapshot.playing && !$('game').hidden) showLobby();
+}
+
+/** Sortir un joueur se fait en deux appuis, pour qu'un clic de travers ne vire personne. */
+function kickButton(player) {
+  const button = document.createElement('button');
+  button.type = 'button';
+  button.className = 'player__kick';
+  button.textContent = t('room.kick');
+  button.setAttribute('aria-label', t('room.kickLabel', { name: player.nickname }));
+  let armed = null;
+  button.addEventListener('click', async () => {
+    if (!armed) {
+      button.textContent = t('room.kickConfirm');
+      button.classList.add('player__kick--armed');
+      armed = setTimeout(() => {
+        armed = null;
+        button.textContent = t('room.kick');
+        button.classList.remove('player__kick--armed');
+      }, 3000);
+      return;
+    }
+    clearTimeout(armed);
+    button.disabled = true;
+    const response = await request(socket, 'room:kick', { id: player.id });
+    if (!response.ok) errorBox.textContent = t(`error.${response.error}`);
+  });
+  if (!player.connected) button.classList.add('player__kick--away');
+  return button;
 }
 
 function showLobby() {
@@ -131,6 +161,9 @@ function renderSettings() {
   $('set-time').value = String(s.timeSec);
   $('set-difficulty').value = s.difficulty;
   for (const id of ['set-rounds', 'set-time', 'set-difficulty']) $(id).disabled = !host;
+  $('set-public').checked = Boolean(snapshot.isPublic);
+  $('set-public').disabled = !host;
+  $('public-hint').textContent = t(host ? 'room.public.hint' : 'room.public.hintGuest');
 
   const box = $('themes');
   box.replaceChildren();
@@ -181,6 +214,15 @@ async function pushSettings(change) {
   if (pending === 0) draft = null;
   if (!response.ok) errorBox.textContent = t(`error.${response.error}`);
 }
+
+$('set-public').addEventListener('change', async (e) => {
+  if (!isHost()) return;
+  const response = await request(socket, 'room:visibility', { isPublic: e.target.checked });
+  if (!response.ok) {
+    errorBox.textContent = t(`error.${response.error}`);
+    e.target.checked = Boolean(snapshot?.isPublic);
+  }
+});
 
 $('set-rounds').addEventListener('change', (e) => pushSettings({ rounds: Number(e.target.value) }));
 $('set-time').addEventListener('change', (e) => pushSettings({ timeSec: Number(e.target.value) }));
@@ -534,6 +576,7 @@ async function join(profile) {
     nickname: profile.nickname,
     avatar: profile.avatar,
     seen: loadSeen(),
+    ...(playerId ? { player: playerId } : {}),
     ...(loadToken(code) ? { token: loadToken(code) } : {}),
   });
   if (!response.ok) {
@@ -570,6 +613,13 @@ function start(profile) {
   socket = connect();
   socket.on('room:state', renderPlayers);
   socket.on('game:state', onGameState);
+  socket.on('room:kicked', () => {
+    left = true;
+    saveToken(code, null);
+    socket.disconnect();
+    $('game').hidden = true;
+    fail('kicked');
+  });
   socket.on('connect', () => void join(profile));
   socket.on('disconnect', (reason) => {
     if (left) return;
@@ -614,6 +664,7 @@ $('leave').addEventListener('click', async () => {
   location.assign('/');
 });
 
+const playerId = loadPlayerId();
 const profile = loadProfile();
 if (loadToken(code) || profile.nickname) start(profile);
 else askNickname(profile);

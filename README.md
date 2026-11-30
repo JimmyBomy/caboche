@@ -37,6 +37,8 @@ Depuis un téléphone sur le même wifi : http://IP-DE-TON-PC:3000.
 - Pseudo validé (2 à 16 caractères, pas d'emoji), suffixe « 2 » si déjà pris.
 - Jeton de session 128 bits en `sessionStorage` : recharger la page ou perdre le réseau garde la place 60 s.
 - Salon vide détruit après 60 s. 16 joueurs maximum.
+- Tables ouvertes : l'hôte rend son salon public, l'accueil le liste, on le rejoint en un clic. L'hôte peut sortir un joueur.
+- Classement sur `/classement` (victoires, parties, temps de jeu, bonnes réponses, points), sans compte : un identifiant par appareil, statistiques dans `stats.json`.
 - Tous les événements entrants validés avec Zod, paquets limités à 2 Ko, en têtes de sécurité (CSP stricte, etc.).
 
 ## Organisation
@@ -46,6 +48,7 @@ Voir la section 15 du cahier des charges. Points clés :
 - `server/rooms/Room.ts` : un salon, sans réseau ni minuteur.
 - `server/rooms/RoomManager.ts` : création, codes, nettoyage (minuteurs injectables pour les tests).
 - `server/net/events.ts` : schémas Zod de tous les événements ; `docs/protocole.md` les décrit.
+- `server/stats/` : classement (stockage, règles anti-triche, pseudos masqués).
 - `client/` : HTML, CSS, JS sans framework, compilé par esbuild dans `dist/client`.
 
 Les choix techniques sont dans [DECISIONS.md](DECISIONS.md).

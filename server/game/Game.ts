@@ -33,6 +33,8 @@ interface ScoreLine {
   streak: number;
   bestStreak: number;
   wrongTries: number;
+  /** Questions où le joueur a tenté au moins une réponse. */
+  played: number;
   fastestMs: number | null;
   totalTimeMs: number;
   byTheme: Partial<Record<Theme, number>>;
@@ -57,6 +59,22 @@ export interface GameOptions {
   scheduler: Scheduler;
   seed: number;
   onChange: () => void;
+  /** Appelé une fois, quand la partie arrive au podium. */
+  onFinish?: (summary: GameSummary) => void;
+}
+
+export interface GameSummary {
+  durationMs: number;
+  lines: {
+    id: string;
+    nickname: string;
+    avatar: Avatar;
+    score: number;
+    rank: number;
+    correct: number;
+    played: number;
+    bestStreak: number;
+  }[];
 }
 
 export function pointsFor(rank: number, remainingMs: number, totalMs: number): number {
@@ -85,6 +103,8 @@ export class Game {
   private readonly roster: Roster;
   private readonly scheduler: Scheduler;
   private readonly onChange: () => void;
+  private readonly onFinish: (summary: GameSummary) => void;
+  private startedAt = 0;
 
   constructor(options: GameOptions) {
     this.questions = options.questions;
@@ -92,6 +112,7 @@ export class Game {
     this.roster = options.roster;
     this.scheduler = options.scheduler;
     this.onChange = options.onChange;
+    this.onFinish = options.onFinish ?? (() => undefined);
     void options.seed;
     for (const id of this.roster.connectedIds()) this.ensurePlayer(id);
   }
@@ -105,6 +126,7 @@ export class Game {
   }
 
   start(): void {
+    this.startedAt = this.scheduler.now();
     this.setPhase('countdown', TIMINGS.countdownMs, () => this.nextQuestion());
   }
 
@@ -128,6 +150,7 @@ export class Game {
       streak: 0,
       bestStreak: 0,
       wrongTries: 0,
+      played: 0,
       fastestMs: null,
       totalTimeMs: 0,
       byTheme: {},
@@ -143,12 +166,13 @@ export class Game {
     const tries = this.tries.get(playerId) ?? { count: 0, last: -Infinity };
     if (tries.count >= TIMINGS.maxTries) return { ok: false, error: 'no_tries_left' };
     if (now - tries.last < TIMINGS.minTryGapMs) return { ok: false, error: 'too_fast' };
+    const line = this.scores.get(playerId);
+    if (!line) return { ok: false, error: 'not_now' };
+    if (tries.count === 0) line.played++;
     tries.count++;
     tries.last = now;
     this.tries.set(playerId, tries);
 
-    const line = this.scores.get(playerId);
-    if (!line) return { ok: false, error: 'not_now' };
     const result = matchAnswer(text, q);
     if (result !== 'correct') {
       line.wrongTries++;
@@ -210,6 +234,21 @@ export class Game {
 
   private podium(): void {
     this.setPhase('podium', null, null);
+    if (this.stopped) return;
+    const ranks = new Map(this.leaderboard().map((l) => [l.id, l.rank]));
+    this.onFinish({
+      durationMs: this.scheduler.now() - this.startedAt,
+      lines: [...this.scores.values()].map((l) => ({
+        id: l.id,
+        nickname: l.nickname,
+        avatar: l.avatar,
+        score: l.score,
+        rank: ranks.get(l.id) ?? 0,
+        correct: l.correct,
+        played: l.played,
+        bestStreak: l.bestStreak,
+      })),
+    });
   }
 
   private setPhase(phase: Phase, ms: number | null, then: (() => void) | null): void {

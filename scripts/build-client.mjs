@@ -29,6 +29,7 @@ const result = await build({
     'client/js/room.js',
     'client/js/proposer.js',
     'client/js/admin.js',
+    'client/js/classement.js',
   ],
   outdir: `${out}/js`,
   entryNames: '[name]-[hash]',
@@ -48,7 +49,7 @@ for (const [file, meta] of Object.entries(result.metafile.outputs)) {
   renamed[`/js/${basename(meta.entryPoint)}`] = `/js/${basename(file)}`;
 }
 
-for (const page of ['index.html', 'room.html', 'proposer.html', 'admin.html']) {
+for (const page of ['index.html', 'room.html', 'proposer.html', 'admin.html', 'classement.html']) {
   let html = await readFile(`client/${page}`, 'utf8');
   for (const [from, to] of Object.entries(renamed)) html = html.replaceAll(`"${from}"`, `"${to}"`);
   await writeFile(`${out}/${page}`, html);
