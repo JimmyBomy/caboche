@@ -12,6 +12,8 @@ import { loadEclairQuestions } from './questions/loader.js';
 import type { EclairQuestion } from './questions/schema.js';
 import { SuggestionStore } from './suggestions/store.js';
 import { registerSuggestionRoutes } from './suggestions/routes.js';
+import { StatsStore } from './stats/store.js';
+import { registerStatsRoutes } from './stats/routes.js';
 
 /** Le client compilé est dans `dist/client`, que le serveur tourne depuis les sources ou depuis `dist`. */
 function clientDir(): string {
@@ -46,6 +48,7 @@ export interface CabocheServer {
   httpServer: HttpServer;
   io: Server;
   manager: RoomManager;
+  stats: StatsStore;
   close(): Promise<void>;
 }
 
@@ -58,6 +61,7 @@ export function createCabocheServer(
 ): CabocheServer {
   const bank = [...(options.questions ?? loadEclairQuestions())];
   const suggestions = new SuggestionStore(options.dataDir ?? config.dataDir);
+  const stats = new StatsStore(options.dataDir ?? config.dataDir);
   const app = express();
   app.disable('x-powered-by');
   app.use(securityHeaders);
@@ -75,7 +79,7 @@ export function createCabocheServer(
       else broadcastRoom(io, room);
     },
   });
-  registerHandlers(io, manager, bank);
+  registerHandlers(io, manager, bank, stats);
 
   const dir = clientDir();
 
@@ -89,13 +93,19 @@ export function createCabocheServer(
     res.json({ exists: true, players: room.size, maxPlayers: room.maxPlayers });
   });
 
+  app.get('/api/rooms', (_req, res) => {
+    res.setHeader('Cache-Control', 'no-store');
+    res.json({ rooms: manager.publicRooms() });
+  });
+
   app.get('/api/catalog', (_req, res) => {
     res.json(catalog(bank));
   });
 
   registerSuggestionRoutes(app, suggestions, bank, options.adminHash);
+  registerStatsRoutes(app, stats);
 
-  for (const page of ['proposer', 'admin']) {
+  for (const page of ['proposer', 'admin', 'classement']) {
     app.get(`/${page}`, (_req, res) => {
       res.setHeader('Cache-Control', 'no-cache');
       res.sendFile(join(dir, `${page}.html`));
@@ -125,6 +135,7 @@ export function createCabocheServer(
     httpServer,
     io,
     manager,
+    stats,
     close: async () => {
       manager.destroyAll();
       await io.close();

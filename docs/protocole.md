@@ -35,6 +35,30 @@ Erreurs : `room_not_found`, `room_full`, `nickname_length`, `nickname_chars`, `a
 
 Libère la place tout de suite.
 
+### `room:visibility` (hôte)
+
+```ts
+{
+  isPublic: boolean;
+}
+// → { ok: true }
+```
+
+Ouvre ou ferme la table : un salon ouvert apparaît sur l'accueil (`GET /api/rooms`).
+
+### `room:kick` (hôte)
+
+```ts
+{
+  id: string;
+} // identifiant public du joueur
+// → { ok: true } | { ok: false, error: 'not_host' | 'not_found' }
+```
+
+Le joueur reçoit `room:kicked` et ne peut plus revenir (`room:join` répond `kicked`).
+
+`room:join` accepte aussi `player` : identifiant secret de l'appareil (22 caractères), pour le classement.
+
 ## Serveur vers client
 
 ### `room:state`
@@ -54,5 +78,9 @@ Instantané complet, envoyé à tout le salon à chaque changement.
 
 - `GET /s/ABCD` : page du salon.
 - `GET /api/rooms/ABCD` : `200 { exists: true, players, maxPlayers }` ou `404`.
+- `GET /api/rooms` : tables ouvertes `{ rooms: { code, host, players, maxPlayers, playing, round, rounds, difficulty, themes }[] }`.
+- `GET /api/classement?par=victoires|parties|temps|bonnes|points` : `{ by, totals, lines }`.
+- `POST /api/classement/moi` `{ player }` : la fiche de cet appareil et ses rangs, ou `me: null`.
+- `GET /classement` : page du classement.
 
 Valeurs d'avatar : formes `rond`, `carre`, `triangle`, `losange`, `etoile`, `goutte` ; couleurs `braise`, `moutarde`, `menthe`, `lagon`, `prune`, `craie`.

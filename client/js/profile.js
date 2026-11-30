@@ -63,3 +63,21 @@ export function rememberSeen(id) {
   list.push(id);
   write(localStorage, SEEN_KEY, JSON.stringify(list.slice(-SEEN_MAX)));
 }
+
+const PLAYER_KEY = 'caboche:joueur';
+
+/**
+ * Identifiant secret de cet appareil pour le classement (128 bits, jamais affiché).
+ * Créé au premier passage ; s'il est effacé, le classement repart de zéro pour cet appareil.
+ */
+export function loadPlayerId() {
+  const existing = read(localStorage, PLAYER_KEY);
+  if (existing && /^[A-Za-z0-9_-]{22}$/.test(existing)) return existing;
+  const bytes = crypto.getRandomValues(new Uint8Array(16));
+  const id = btoa(String.fromCharCode(...bytes))
+    .replace(/\+/g, '-')
+    .replace(/\//g, '_')
+    .replace(/=+$/, '');
+  write(localStorage, PLAYER_KEY, id);
+  return read(localStorage, PLAYER_KEY) === id ? id : null;
+}
