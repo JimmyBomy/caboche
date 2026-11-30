@@ -40,6 +40,8 @@ export const clientEvents = {
   'room:leave': z.object({}).strict(),
   'room:visibility': z.object({ isPublic: z.boolean() }).strict(),
   'room:kick': z.object({ id: z.string().regex(/^[0-9a-f]{16}$/) }).strict(),
+  'room:mute': z.object({ id: z.string().regex(/^[0-9a-f]{16}$/), muted: z.boolean() }).strict(),
+  'chat:send': z.object({ text: z.string().max(400) }).strict(),
   'game:settings': settingsSchema,
   'game:start': z.object({}).strict(),
   'game:answer': z.object({ text: z.string().max(80) }).strict(),
@@ -67,6 +69,10 @@ export type ErrorCode =
   | 'not_now'
   | 'already_found'
   | 'no_tries_left'
-  | 'too_fast';
+  | 'too_fast'
+  | 'muted'
+  | 'chat_empty'
+  | 'chat_too_fast'
+  | 'chat_spoiler';
 
 export type Ack<T> = (response: ({ ok: true } & T) | { ok: false; error: ErrorCode }) => void;

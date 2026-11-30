@@ -1,7 +1,8 @@
 import type { Scheduler } from '../rooms/RoomManager.js';
 import type { Avatar } from '../rooms/identity.js';
 import type { EclairQuestion, Theme } from '../questions/schema.js';
-import { matchAnswer } from './matcher.js';
+import { censor } from '../stats/moderation.js';
+import { matchAnswer, safeToShow, type MatchResult } from './matcher.js';
 import { seededRandom, shuffle } from './rng.js';
 import type { GameSettings } from './settings.js';
 
@@ -39,6 +40,18 @@ interface ScoreLine {
   totalTimeMs: number;
   byTheme: Partial<Record<Theme, number>>;
 }
+
+/** Dernier essai d'un joueur sur la question en cours, tel que les autres le voient. */
+interface Attempt {
+  text: string;
+  verdict: MatchResult;
+  /** Le texte peut-il être montré avant la révélation (faux et loin de la réponse) ? */
+  shown: boolean;
+  at: number;
+}
+
+/** Longueur maximale d'une réponse affichée aux autres. */
+const SHOWN_MAX = 40;
 
 interface Find {
   id: string;
@@ -96,6 +109,7 @@ export class Game {
   private readonly scores = new Map<string, ScoreLine>();
   private finds: Find[] = [];
   private tries = new Map<string, { count: number; last: number }>();
+  private attempts = new Map<string, Attempt>();
   private questionStartedAt = 0;
   private firstBloodTaken = false;
   private timer: unknown = null;
@@ -174,8 +188,17 @@ export class Game {
     this.tries.set(playerId, tries);
 
     const result = matchAnswer(text, q);
+    const shownText = censor(text.trim().replace(/\s+/g, ' ')).slice(0, SHOWN_MAX);
+    this.attempts.delete(playerId);
+    this.attempts.set(playerId, {
+      text: shownText,
+      verdict: result,
+      shown: result === 'wrong' && safeToShow(text, q),
+      at: now,
+    });
     if (result !== 'correct') {
       line.wrongTries++;
+      this.onChange();
       return { ok: true, result, triesLeft: TIMINGS.maxTries - tries.count };
     }
 
@@ -215,6 +238,7 @@ export class Game {
     if (this.index >= this.questions.length) return this.podium();
     this.finds = [];
     this.tries = new Map();
+    this.attempts = new Map();
     this.questionStartedAt = this.scheduler.now();
     this.setPhase('question', this.durationMs, () => this.reveal());
   }
@@ -350,9 +374,27 @@ export class Game {
               results: this.finds.map((f) => ({ ...f })),
             }
           : null,
+      guesses: this.guesses(),
       leaderboard: this.leaderboard(),
       stats: this.phase === 'podium' ? this.stats() : null,
     };
+  }
+
+  /**
+   * Le dernier essai de chaque joueur, du plus ancien au plus récent.
+   * Pendant la question, seules les réponses fausses et éloignées de la bonne sont lisibles :
+   * une bonne réponse ou un « Presque ! » n'affiche que son verdict. À la révélation, tout se lit.
+   */
+  private guesses() {
+    if (this.phase !== 'question' && this.phase !== 'reveal') return [];
+    const open = this.phase === 'reveal';
+    return [...this.attempts].map(([id, a]) => ({
+      id,
+      text: open || a.shown ? a.text : null,
+      verdict: a.verdict,
+      tries: this.tries.get(id)?.count ?? 0,
+      at: a.at,
+    }));
   }
 
   /** Ce que seul ce joueur voit (pour reprendre après une reconnexion). */

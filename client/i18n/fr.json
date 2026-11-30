@@ -135,5 +135,21 @@
   "home.tables.allThemes": "Tous les thèmes",
   "home.tables.more": "+{n}",
   "home.tables.join": "Rejoindre",
-  "home.tables.joinLabel": "Rejoindre la table de {name}"
+  "home.tables.joinLabel": "Rejoindre la table de {name}",
+  "chat.title": "Discussion",
+  "chat.placeholder": "Écris à la table",
+  "chat.send": "Envoyer",
+  "chat.empty": "Personne n'a encore rien dit. Lance la conversation.",
+  "chat.mute": "Chut",
+  "chat.unmute": "Rétablir",
+  "chat.muteLabel": "Couper le chat de {name}",
+  "chat.unmuteLabel": "Rendre le chat à {name}",
+  "chat.mutedTag": "chat coupé",
+  "error.muted": "L'hôte t'a coupé le chat.",
+  "error.chat_empty": "Ton message est vide.",
+  "error.chat_too_fast": "Doucement, un message à la fois.",
+  "error.chat_spoiler": "Pas de réponse dans le chat pendant la question.",
+  "game.guessHidden": "réponse cachée",
+  "game.guessClose": "Presque !",
+  "game.guessFound": "trouvé"
 }

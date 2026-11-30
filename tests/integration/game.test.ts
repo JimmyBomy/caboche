@@ -198,4 +198,114 @@ describe('partie Éclair en direct', () => {
       bob.disconnect();
     }
   });
+  it('montre les réponses fausses à tout le monde, jamais la bonne avant la révélation', async () => {
+    const { host, bob, bobId } = await twoPlayers();
+    const packets: string[] = [];
+    host.socket.on('game:state', (s: AnyAck) => packets.push(JSON.stringify(s)));
+    const q = waitGame(bob, (s) => s.phase === 'question');
+    await host.socket.emitWithAck('game:start', {});
+    const state = await q;
+    const answer = state.question.prompt.includes('Australie') ? 'Canberra' : 'Seine';
+
+    const seen = waitGame(host.socket, (s) => s.guesses.some((g: AnyAck) => g.text === 'Lyon'));
+    await bob.emitWithAck('game:answer', { text: 'Lyon' });
+    const withWrong = await seen;
+    expect(withWrong.guesses).toEqual([
+      { id: bobId, text: 'Lyon', verdict: 'wrong', tries: 1, at: expect.any(Number) },
+    ]);
+
+    // Un « Presque ! » et une réponse qui contient la bonne restent masqués.
+    const near = answer === 'Canberra' ? 'Kanbeerro' : 'Seinnne';
+    const close = waitGame(host.socket, (s) => s.guesses[0]?.verdict === 'close');
+    await bob.emitWithAck('game:answer', { text: near });
+    expect((await close).guesses[0].text).toBeNull();
+    const contains = waitGame(host.socket, (s) => s.guesses[0]?.tries === 3);
+    await bob.emitWithAck('game:answer', { text: `${answer} city` });
+    expect((await contains).guesses[0]).toMatchObject({ text: null, verdict: 'wrong' });
+
+    const found = waitGame(host.socket, (s) => s.guesses[0]?.verdict === 'correct');
+    await bob.emitWithAck('game:answer', { text: answer });
+    expect((await found).guesses[0].text).toBeNull();
+    expect(packets.join('\n').toLowerCase()).not.toContain(answer.toLowerCase());
+
+    // À la révélation, chacun voit ce que les autres ont tapé.
+    const reveal = waitGame(host.socket, (s) => s.phase === 'reveal');
+    await host.socket.emitWithAck('game:answer', { text: 'Marseille' });
+    await host.socket.emitWithAck('game:answer', { text: answer });
+    const r = await reveal;
+    expect(r.guesses.map((g: AnyAck) => g.text)).toEqual([answer, answer]);
+  });
+});
+
+describe('chat du salon', () => {
+  it('diffuse un message à tout le salon et le garde pour qui arrive', async () => {
+    const { host, bob } = await twoPlayers();
+    const got = new Promise<AnyAck>((resolve) => host.socket.once('chat:message', resolve));
+    expect(await bob.emitWithAck('chat:send', { text: '  salut   la <b>table</b> ' })).toEqual({
+      ok: true,
+    });
+    const message = await got;
+    expect(message).toMatchObject({ nickname: 'Bob', text: 'salut la <b>table</b>' });
+
+    const late = await t.client();
+    const joined: AnyAck = await late.emitWithAck('room:join', {
+      code: host.code,
+      nickname: 'Chloé',
+      avatar,
+    });
+    expect(joined.chat.map((m: AnyAck) => m.text)).toEqual(['salut la <b>table</b>']);
+  });
+
+  it('masque les insultes, refuse les messages vides et trop longs', async () => {
+    const { host, bob } = await twoPlayers();
+    const got = new Promise<AnyAck>((resolve) => host.socket.once('chat:message', resolve));
+    await bob.emitWithAck('chat:send', { text: 'espèce de connard' });
+    expect((await got).text).toBe('espèce de •••••••');
+    expect(await bob.emitWithAck('chat:send', { text: '   ' })).toMatchObject({
+      error: 'chat_empty',
+    });
+    expect(await bob.emitWithAck('chat:send', { text: 'x'.repeat(401) })).toMatchObject({
+      error: 'invalid_payload',
+    });
+  });
+
+  it('limite le débit', async () => {
+    const { bob } = await twoPlayers();
+    expect(await bob.emitWithAck('chat:send', { text: 'un' })).toEqual({ ok: true });
+    expect(await bob.emitWithAck('chat:send', { text: 'deux' })).toEqual({
+      ok: false,
+      error: 'chat_too_fast',
+    });
+  });
+
+  it('bloque un message qui donne la réponse pendant la question', async () => {
+    const { host, bob } = await twoPlayers();
+    const q = waitGame(bob, (s) => s.phase === 'question');
+    await host.socket.emitWithAck('game:start', {});
+    const state = await q;
+    const answer = state.question.prompt.includes('Australie') ? 'canbera' : 'la seine';
+    expect(await bob.emitWithAck('chat:send', { text: `facile c'est ${answer} !` })).toEqual({
+      ok: false,
+      error: 'chat_spoiler',
+    });
+    expect(await bob.emitWithAck('chat:send', { text: 'aucune idée' })).toEqual({ ok: true });
+  });
+
+  it('l’hôte peut couper et rendre le chat à un joueur', async () => {
+    const { host, bob, bobId } = await twoPlayers();
+    expect(await bob.emitWithAck('room:mute', { id: bobId, muted: true })).toMatchObject({
+      error: 'not_host',
+    });
+    const state = new Promise<AnyAck>((resolve) => bob.once('room:state', resolve));
+    expect(await host.socket.emitWithAck('room:mute', { id: bobId, muted: true })).toEqual({
+      ok: true,
+    });
+    expect((await state).players.find((p: AnyAck) => p.id === bobId).muted).toBe(true);
+    expect(await bob.emitWithAck('chat:send', { text: 'coucou' })).toEqual({
+      ok: false,
+      error: 'muted',
+    });
+    await host.socket.emitWithAck('room:mute', { id: bobId, muted: false });
+    expect(await bob.emitWithAck('chat:send', { text: 'merci' })).toEqual({ ok: true });
+  });
 });

@@ -154,3 +154,35 @@ export function matchAnswer(guess: string, q: Answerable): MatchResult {
   }
   return close ? 'close' : 'wrong';
 }
+
+/**
+ * Le texte donne-t-il la réponse ? Vrai si un groupe de mots du texte serait accepté comme
+ * bonne réponse. Sert à bloquer un message du chat pendant une question.
+ */
+export function mentionsAnswer(text: string, q: Answerable): boolean {
+  const tokens = normalize(text).split(' ').filter(Boolean);
+  if (tokens.length === 0) return false;
+  const longest = Math.max(1, ...acceptedForms(q).map((f) => f.split(' ').length));
+  for (let size = 1; size <= Math.min(tokens.length, longest + 1); size++) {
+    for (let i = 0; i + size <= tokens.length; i++) {
+      if (matchAnswer(tokens.slice(i, i + size).join(' '), q) === 'correct') return true;
+    }
+  }
+  return false;
+}
+
+/**
+ * Une réponse fausse peut-elle être montrée aux autres joueurs pendant la question ?
+ * Non si elle contient la réponse (« Paris Texas » pour « Paris ») ou si elle en est trop
+ * proche (« Presque ! » et un peu au delà) : les autres n'auraient qu'à la corriger.
+ */
+export function safeToShow(guess: string, q: Answerable): boolean {
+  if (mentionsAnswer(guess, q)) return false;
+  const g = squash(normalize(guess));
+  if (!g) return true;
+  return acceptedForms(q).every((form) => {
+    const f = squash(form);
+    const limit = f.length < 4 ? 1 : Math.max(tolerance(form) + 2, Math.floor(f.length * 0.4));
+    return distance(g, f) > limit;
+  });
+}
