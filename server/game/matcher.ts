@@ -212,3 +212,28 @@ export function safeToShow(guess: string, q: Answerable): boolean {
     return distance(g, f) > limit;
   });
 }
+
+/**
+ * La réponse montrée à la révélation. Quand l'énoncé demande « Donne l'un des… », toutes les
+ * bonnes réponses sont montrées (« Canada ou Mexique »), sans les simples variantes :
+ * « Jobs » disparaît derrière « Steve Jobs ».
+ */
+export function revealedAnswer(q: { prompt: string; answers: string[] }): string {
+  const first = q.answers[0] ?? '';
+  if (!/donne l['’]une? /i.test(q.prompt)) return first;
+  const forms = q.answers.map((answer) => ({ answer, words: normalize(answer).split(' ') }));
+  const kept: string[] = [];
+  const seen = new Set<string>();
+  for (const f of forms) {
+    const key = f.words.join(' ');
+    if (!key || seen.has(key)) continue;
+    const variant = forms.some(
+      (o) => o.words.length > f.words.length && f.words.every((w) => o.words.includes(w)),
+    );
+    if (variant) continue;
+    seen.add(key);
+    kept.push(f.answer);
+  }
+  if (kept.length < 2) return first;
+  return `${kept.slice(0, -1).join(', ')} ou ${kept.at(-1)}`;
+}

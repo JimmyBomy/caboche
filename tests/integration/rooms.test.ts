@@ -51,6 +51,21 @@ describe('salons en direct', () => {
     }
   });
 
+  it('le pion composé (yeux, bouche, accessoire) est transmis aux autres', async () => {
+    const host = await createAndEnter(t, 'Alice');
+    const update = nextEvent(host.socket, 'room:state');
+    const bob = await t.client();
+    const look = { shape: 'etoile', color: 'prune', eyes: 'clin', mouth: 'langue', extra: 'beret' };
+    const res: AnyAck = await bob.emitWithAck('room:join', {
+      code: host.code,
+      nickname: 'Bob',
+      avatar: look,
+    });
+    expect(res.ok).toBe(true);
+    const state = await update;
+    expect(state.players.find((p: AnyAck) => p.nickname === 'Bob').avatar).toEqual(look);
+  });
+
   it('un départ volontaire est vu par les autres', async () => {
     const host = await createAndEnter(t, 'Alice');
     const bob = await t.client();
@@ -149,6 +164,8 @@ describe('salons en direct', () => {
       'texte',
       { nickname: 'Bob' },
       { nickname: 'Bob', avatar: { shape: 'hexagone', color: 'braise' } },
+      { nickname: 'Bob', avatar: { ...avatar, eyes: 'laser' } },
+      { nickname: 'Bob', avatar: { ...avatar, extra: 'https://exemple.fr/photo.jpg' } },
       { nickname: 'Bob', avatar, extra: true },
       { nickname: 42, avatar },
     ];

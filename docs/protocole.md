@@ -9,7 +9,7 @@ Chaque requête du client attend un accusé de réception : `{ ok: true, ... }` 
 ### `room:create`
 
 ```ts
-{ nickname: string, avatar: { shape, color } }
+{ nickname: string, avatar: { shape, color, eyes?, mouth?, extra? } }
 // → { ok: true, code: 'ABCD', token: string }
 ```
 
@@ -18,7 +18,7 @@ Crée le salon et réserve une place (hôte) au créateur pendant 60 s. Ne fait 
 ### `room:join`
 
 ```ts
-{ code: string, nickname: string, avatar: { shape, color }, token?: string }
+{ code: string, nickname: string, avatar: { shape, color, eyes?, mouth?, extra? }, token?: string }
 // → { ok: true, you: string, token: string, snapshot: RoomSnapshot }
 ```
 
@@ -118,3 +118,4 @@ Pendant la question, `text` vaut `null` pour une bonne réponse, un « Presque !
 - `GET /classement` : page du classement.
 
 Valeurs d'avatar : formes `rond`, `carre`, `triangle`, `losange`, `etoile`, `goutte` ; couleurs `braise`, `moutarde`, `menthe`, `lagon`, `prune`, `craie`.
+Champs facultatifs du pion (un ancien client peut les omettre) : `eyes` parmi `points`, `ronds`, `rieurs`, `clin`, `mi-clos`, `coeurs` ; `mouth` parmi `sourire`, `rire`, `oh`, `langue`, `moue`, `dents` ; `extra` parmi `aucun`, `lunettes`, `moustache`, `beret`, `casquette`, `noeud`, `antennes`.

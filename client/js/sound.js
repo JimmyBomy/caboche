@@ -115,6 +115,15 @@ export const sound = {
       note(f, { at: i * 0.11, dur: 0.22, vol: 0.2, type: 'triangle' });
     });
   },
+  /** Roulement de tambour avant le premier du podium. */
+  drumroll(seconds = 1.8) {
+    const hits = Math.round(seconds / 0.055);
+    for (let i = 0; i < hits; i++) {
+      const k = i / hits;
+      note(110 + k * 30, { at: i * 0.055, dur: 0.07, vol: 0.05 + k * 0.12, type: 'triangle' });
+      if (i % 2 === 0) swish({ at: i * 0.055, dur: 0.05, vol: 0.04 + k * 0.1, freq: 900 });
+    }
+  },
   /** Un joueur s'assoit à la table. */
   join() {
     note(660, { dur: 0.08, vol: 0.12, type: 'sine' });

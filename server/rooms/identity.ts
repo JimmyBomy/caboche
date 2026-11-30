@@ -8,11 +8,26 @@ const NICKNAME_PATTERN = /^[\p{L}\p{N}_-]+(?: [\p{L}\p{N}_-]+)*$/u;
 
 export const AVATAR_SHAPES = ['rond', 'carre', 'triangle', 'losange', 'etoile', 'goutte'] as const;
 export const AVATAR_COLORS = ['braise', 'moutarde', 'menthe', 'lagon', 'prune', 'craie'] as const;
+/** Traits du visage et accessoire du pion. Facultatifs : les anciens pions restent valides. */
+export const AVATAR_EYES = ['points', 'ronds', 'rieurs', 'clin', 'mi-clos', 'coeurs'] as const;
+export const AVATAR_MOUTHS = ['sourire', 'rire', 'oh', 'langue', 'moue', 'dents'] as const;
+export const AVATAR_EXTRAS = [
+  'aucun',
+  'lunettes',
+  'moustache',
+  'beret',
+  'casquette',
+  'noeud',
+  'antennes',
+] as const;
 export type AvatarShape = (typeof AVATAR_SHAPES)[number];
 export type AvatarColor = (typeof AVATAR_COLORS)[number];
 export interface Avatar {
   shape: AvatarShape;
   color: AvatarColor;
+  eyes?: (typeof AVATAR_EYES)[number];
+  mouth?: (typeof AVATAR_MOUTHS)[number];
+  extra?: (typeof AVATAR_EXTRAS)[number];
 }
 
 export type NicknameError = 'nickname_length' | 'nickname_chars';
