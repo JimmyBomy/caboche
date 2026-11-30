@@ -1,0 +1,269 @@
+{
+  "theme": "philo",
+  "questions": [
+    {
+      "id": "phi-001",
+      "difficulty": 2,
+      "prompt": "Quel philosophe grec a été condamné à boire la ciguë en 399 av. J.-C. ?",
+      "answers": ["Socrate"],
+      "source": "https://fr.wikipedia.org/wiki/Socrate"
+    },
+    {
+      "id": "phi-002",
+      "difficulty": 2,
+      "prompt": "Quel philosophe grec, élève de Socrate, a fondé l'Académie à Athènes ?",
+      "answers": ["Platon"],
+      "source": "https://fr.wikipedia.org/wiki/Platon"
+    },
+    {
+      "id": "phi-003",
+      "difficulty": 2,
+      "prompt": "Quel philosophe grec a été le précepteur d'Alexandre le Grand ?",
+      "answers": ["Aristote"],
+      "source": "https://fr.wikipedia.org/wiki/Aristote"
+    },
+    {
+      "id": "phi-004",
+      "difficulty": 2,
+      "prompt": "Quel philosophe a écrit « Je pense, donc je suis » ?",
+      "answers": ["René Descartes", "Descartes", "Rene Descartes"],
+      "lastNameOk": true,
+      "source": "https://fr.wikipedia.org/wiki/Je_pense%2C_donc_je_suis"
+    },
+    {
+      "id": "phi-005",
+      "difficulty": 2,
+      "prompt": "Quel philosophe vivait dans un tonneau selon la légende ?",
+      "answers": ["Diogène", "Diogene", "Diogène de Sinope"],
+      "source": "https://fr.wikipedia.org/wiki/Diog%C3%A8ne_de_Sinope"
+    },
+    {
+      "id": "phi-006",
+      "difficulty": 2,
+      "prompt": "Quelle allégorie de Platon met en scène des prisonniers qui ne voient que des ombres ?",
+      "answers": ["Allégorie de la caverne", "Caverne", "Mythe de la caverne", "La caverne"],
+      "source": "https://fr.wikipedia.org/wiki/All%C3%A9gorie_de_la_caverne"
+    },
+    {
+      "id": "phi-007",
+      "difficulty": 2,
+      "prompt": "Quel philosophe allemand a écrit « Ainsi parlait Zarathoustra » ?",
+      "answers": ["Friedrich Nietzsche", "Nietzsche"],
+      "lastNameOk": true,
+      "source": "https://fr.wikipedia.org/wiki/Friedrich_Nietzsche"
+    },
+    {
+      "id": "phi-008",
+      "difficulty": 2,
+      "prompt": "Quel philosophe allemand a écrit « Critique de la raison pure » ?",
+      "answers": ["Emmanuel Kant", "Kant", "Immanuel Kant"],
+      "lastNameOk": true,
+      "source": "https://fr.wikipedia.org/wiki/Emmanuel_Kant"
+    },
+    {
+      "id": "phi-009",
+      "difficulty": 2,
+      "prompt": "Quel penseur allemand a écrit « Le Capital » ?",
+      "answers": ["Karl Marx", "Marx"],
+      "lastNameOk": true,
+      "source": "https://fr.wikipedia.org/wiki/Le_Capital"
+    },
+    {
+      "id": "phi-010",
+      "difficulty": 2,
+      "prompt": "Quel philosophe genevois a écrit « Du contrat social » ?",
+      "answers": ["Jean-Jacques Rousseau", "Rousseau"],
+      "reject": ["Voltaire"],
+      "lastNameOk": true,
+      "source": "https://fr.wikipedia.org/wiki/Du_contrat_social"
+    },
+    {
+      "id": "phi-011",
+      "difficulty": 2,
+      "prompt": "Quel philosophe des Lumières a défendu la séparation des pouvoirs dans « De l'esprit des lois » ?",
+      "answers": ["Montesquieu"],
+      "source": "https://fr.wikipedia.org/wiki/De_l%27esprit_des_lois"
+    },
+    {
+      "id": "phi-012",
+      "difficulty": 2,
+      "prompt": "Quels philosophes ont dirigé l'« Encyclopédie » au XVIIIe siècle ? Donne l'un des deux.",
+      "answers": ["Diderot", "Denis Diderot", "D'Alembert", "Jean le Rond d'Alembert", "Alembert"],
+      "source": "https://fr.wikipedia.org/wiki/Encyclop%C3%A9die_ou_Dictionnaire_raisonn%C3%A9_des_sciences%2C_des_arts_et_des_m%C3%A9tiers"
+    },
+    {
+      "id": "phi-013",
+      "difficulty": 2,
+      "prompt": "Comment appelle-t-on le mouvement intellectuel européen du XVIIIe siècle qui défend la raison ?",
+      "answers": ["Lumières", "Les Lumières", "Siècle des Lumières"],
+      "source": "https://fr.wikipedia.org/wiki/Lumi%C3%A8res_%28philosophie%29"
+    },
+    {
+      "id": "phi-014",
+      "difficulty": 2,
+      "prompt": "Quel penseur a écrit les « Pensées » et imaginé un pari sur l'existence de Dieu ?",
+      "answers": ["Blaise Pascal", "Pascal"],
+      "lastNameOk": true,
+      "source": "https://fr.wikipedia.org/wiki/Pari_de_Pascal"
+    },
+    {
+      "id": "phi-015",
+      "difficulty": 2,
+      "prompt": "Quel penseur italien a écrit « Le Prince » en 1513 ?",
+      "answers": ["Nicolas Machiavel", "Machiavel", "Machiavelli"],
+      "lastNameOk": true,
+      "source": "https://fr.wikipedia.org/wiki/Le_Prince"
+    },
+    {
+      "id": "phi-016",
+      "difficulty": 2,
+      "prompt": "Quel philosophe anglais a écrit « Léviathan » et repris la formule « l'homme est un loup pour l'homme » ?",
+      "answers": ["Thomas Hobbes", "Hobbes"],
+      "lastNameOk": true,
+      "source": "https://fr.wikipedia.org/wiki/Thomas_Hobbes"
+    },
+    {
+      "id": "phi-017",
+      "difficulty": 2,
+      "prompt": "Quel philosophe chinois a enseigné le respect des anciens et de la famille, vers 500 av. J.-C. ?",
+      "answers": ["Confucius", "Kongzi"],
+      "source": "https://fr.wikipedia.org/wiki/Confucius"
+    },
+    {
+      "id": "phi-018",
+      "difficulty": 2,
+      "prompt": "Quel penseur indien a fondé le bouddhisme ?",
+      "answers": ["Bouddha", "Siddhartha Gautama", "Gautama", "Siddharta", "Le Bouddha"],
+      "source": "https://fr.wikipedia.org/wiki/Bouddha"
+    },
+    {
+      "id": "phi-019",
+      "difficulty": 2,
+      "prompt": "Quel philosophe grec a fait sa devise de « Connais-toi toi-même », inscrit à Delphes ?",
+      "answers": ["Socrate"],
+      "source": "https://fr.wikipedia.org/wiki/Connais-toi_toi-m%C3%AAme"
+    },
+    {
+      "id": "phi-020",
+      "difficulty": 2,
+      "prompt": "Quelle école philosophique de l'Antiquité enseigne d'accepter ce qu'on ne peut pas changer ?",
+      "answers": ["Stoïcisme", "Stoicisme", "Stoïciens", "Les stoïciens"],
+      "source": "https://fr.wikipedia.org/wiki/Sto%C3%AFcisme"
+    },
+    {
+      "id": "phi-021",
+      "difficulty": 2,
+      "prompt": "Quel empereur romain philosophe a écrit les « Pensées pour moi-même » ?",
+      "answers": ["Marc Aurèle", "Marc Aurele", "Marc-Aurèle"],
+      "source": "https://fr.wikipedia.org/wiki/Marc_Aur%C3%A8le"
+    },
+    {
+      "id": "phi-022",
+      "difficulty": 2,
+      "prompt": "Quel philosophe grec a donné son nom à une philosophie de la recherche du plaisir simple ?",
+      "answers": ["Épicure", "Epicure"],
+      "source": "https://fr.wikipedia.org/wiki/%C3%89picure"
+    },
+    {
+      "id": "phi-023",
+      "difficulty": 2,
+      "prompt": "Quel mouvement philosophique de Sartre affirme que « l'existence précède l'essence » ?",
+      "answers": ["Existentialisme", "L'existentialisme"],
+      "source": "https://fr.wikipedia.org/wiki/Existentialisme"
+    },
+    {
+      "id": "phi-024",
+      "difficulty": 2,
+      "prompt": "Que signifie le mot « philosophie » en grec ?",
+      "answers": ["Amour de la sagesse", "Amour de la sagesse."],
+      "source": "https://fr.wikipedia.org/wiki/Philosophie"
+    },
+    {
+      "id": "phi-025",
+      "difficulty": 2,
+      "prompt": "Quelle branche de la philosophie étudie le bien et le mal dans les actions ?",
+      "answers": ["Morale", "Éthique", "Ethique", "La morale"],
+      "source": "https://fr.wikipedia.org/wiki/%C3%89thique"
+    },
+    {
+      "id": "phi-026",
+      "difficulty": 2,
+      "prompt": "Quelle branche de la philosophie étudie la beauté et l'art ?",
+      "answers": ["Esthétique", "Esthetique", "L'esthétique"],
+      "source": "https://fr.wikipedia.org/wiki/Esth%C3%A9tique"
+    },
+    {
+      "id": "phi-027",
+      "difficulty": 2,
+      "prompt": "Comment appelle-t-on un raisonnement en trois propositions, comme « Tous les hommes sont mortels… » ?",
+      "answers": ["Syllogisme", "Un syllogisme"],
+      "source": "https://fr.wikipedia.org/wiki/Syllogisme"
+    },
+    {
+      "id": "phi-028",
+      "difficulty": 2,
+      "prompt": "Quel paradoxe de Zénon oppose Achille à un animal lent ?",
+      "answers": ["Achille et la tortue", "La tortue", "Tortue"],
+      "source": "https://fr.wikipedia.org/wiki/Paradoxes_de_Z%C3%A9non"
+    },
+    {
+      "id": "phi-029",
+      "difficulty": 2,
+      "prompt": "Quel principe de logique, attribué à un moine anglais, dit de préférer l'explication la plus simple ?",
+      "answers": ["Rasoir d'Ockham", "Rasoir d'Occam", "Ockham", "Occam"],
+      "source": "https://fr.wikipedia.org/wiki/Rasoir_d%27Ockham"
+    },
+    {
+      "id": "phi-030",
+      "difficulty": 2,
+      "prompt": "Quelle expérience de pensée met un chat à la fois mort et vivant dans une boîte ?",
+      "answers": ["Chat de Schrödinger", "Schrödinger", "Schrodinger", "Chat de Schrodinger"],
+      "source": "https://fr.wikipedia.org/wiki/Chat_de_Schr%C3%B6dinger"
+    },
+    {
+      "id": "phi-031",
+      "difficulty": 2,
+      "prompt": "Quel philosophe a lancé « Dieu est mort » ?",
+      "answers": ["Nietzsche", "Friedrich Nietzsche"],
+      "source": "https://fr.wikipedia.org/wiki/Dieu_est_mort"
+    },
+    {
+      "id": "phi-032",
+      "difficulty": 2,
+      "prompt": "Quel psychanalyste autrichien a étudié les rêves et l'inconscient ?",
+      "answers": ["Sigmund Freud", "Freud"],
+      "lastNameOk": true,
+      "source": "https://fr.wikipedia.org/wiki/Sigmund_Freud"
+    },
+    {
+      "id": "phi-033",
+      "difficulty": 2,
+      "prompt": "Quelle philosophie chinoise s'appuie sur le yin et le yang et le Tao ?",
+      "answers": ["Taoïsme", "Taoisme", "Le taoïsme"],
+      "source": "https://fr.wikipedia.org/wiki/Tao%C3%AFsme"
+    },
+    {
+      "id": "phi-034",
+      "difficulty": 2,
+      "prompt": "Quel philosophe français a écrit les « Essais » au XVIe siècle ?",
+      "answers": ["Michel de Montaigne", "Montaigne"],
+      "source": "https://fr.wikipedia.org/wiki/Essais_%28Montaigne%29"
+    },
+    {
+      "id": "phi-035",
+      "difficulty": 2,
+      "prompt": "Quel philosophe néerlandais a écrit « L'Éthique » au XVIIe siècle ?",
+      "answers": ["Baruch Spinoza", "Spinoza"],
+      "lastNameOk": true,
+      "source": "https://fr.wikipedia.org/wiki/Baruch_Spinoza"
+    },
+    {
+      "id": "phi-036",
+      "difficulty": 2,
+      "prompt": "Quelle philosophe a écrit sur la « banalité du mal » après le procès Eichmann ?",
+      "answers": ["Hannah Arendt", "Arendt"],
+      "lastNameOk": true,
+      "source": "https://fr.wikipedia.org/wiki/Hannah_Arendt"
+    }
+  ]
+}

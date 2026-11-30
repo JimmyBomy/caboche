@@ -1,0 +1,288 @@
+{
+  "theme": "mode",
+  "questions": [
+    {
+      "id": "mod-001",
+      "difficulty": 2,
+      "prompt": "Quelle créatrice française a popularisé la petite robe noire dans les années 1920 ?",
+      "answers": ["Coco Chanel", "Chanel", "Gabrielle Chanel"],
+      "source": "https://fr.wikipedia.org/wiki/Petite_robe_noire"
+    },
+    {
+      "id": "mod-002",
+      "difficulty": 2,
+      "prompt": "Quel couturier français a lancé le « New Look » en 1947 ?",
+      "answers": ["Christian Dior", "Dior"],
+      "lastNameOk": true,
+      "source": "https://fr.wikipedia.org/wiki/New_Look_%28mode%29"
+    },
+    {
+      "id": "mod-003",
+      "difficulty": 2,
+      "prompt": "Quel couturier français a créé le smoking pour femme en 1966 ?",
+      "answers": ["Yves Saint Laurent", "Saint Laurent", "YSL"],
+      "source": "https://fr.wikipedia.org/wiki/Le_Smoking"
+    },
+    {
+      "id": "mod-004",
+      "difficulty": 2,
+      "prompt": "Quel couturier allemand à queue de cheval blanche a dirigé Chanel de 1983 à 2019 ?",
+      "answers": ["Karl Lagerfeld", "Lagerfeld"],
+      "lastNameOk": true,
+      "source": "https://fr.wikipedia.org/wiki/Karl_Lagerfeld"
+    },
+    {
+      "id": "mod-005",
+      "difficulty": 2,
+      "prompt": "Quel couturier français a habillé Madonna d'un soutien-gorge conique ?",
+      "answers": ["Jean Paul Gaultier", "Jean-Paul Gaultier", "Gaultier"],
+      "lastNameOk": true,
+      "source": "https://fr.wikipedia.org/wiki/Jean_Paul_Gaultier"
+    },
+    {
+      "id": "mod-006",
+      "difficulty": 2,
+      "prompt": "Quelle styliste britannique a contribué à la mode punk avec les Sex Pistols ?",
+      "answers": ["Vivienne Westwood", "Westwood"],
+      "lastNameOk": true,
+      "source": "https://fr.wikipedia.org/wiki/Vivienne_Westwood"
+    },
+    {
+      "id": "mod-007",
+      "difficulty": 2,
+      "prompt": "Dans quelle ville se déroule la Fashion Week la plus prestigieuse, en France ?",
+      "answers": ["Paris"],
+      "source": "https://fr.wikipedia.org/wiki/Semaine_de_la_mode_de_Paris"
+    },
+    {
+      "id": "mod-008",
+      "difficulty": 2,
+      "prompt": "Quel tissu bleu résistant sert à faire les jeans ?",
+      "answers": ["Denim", "Toile de Nîmes", "Jean"],
+      "source": "https://fr.wikipedia.org/wiki/Denim"
+    },
+    {
+      "id": "mod-009",
+      "difficulty": 2,
+      "prompt": "De quelle ville française le mot « denim » tire-t-il son nom ?",
+      "answers": ["Nîmes", "Nimes"],
+      "source": "https://fr.wikipedia.org/wiki/Denim"
+    },
+    {
+      "id": "mod-010",
+      "difficulty": 2,
+      "prompt": "Quel tissu précieux est produit par des chenilles ?",
+      "answers": ["Soie", "La soie"],
+      "source": "https://fr.wikipedia.org/wiki/Soie"
+    },
+    {
+      "id": "mod-011",
+      "difficulty": 2,
+      "prompt": "Quelle laine très douce vient d'une chèvre de l'Himalaya ?",
+      "answers": ["Cachemire", "Cashmere"],
+      "source": "https://fr.wikipedia.org/wiki/Cachemire_%28laine%29"
+    },
+    {
+      "id": "mod-012",
+      "difficulty": 2,
+      "prompt": "Quelle plante donne la fibre naturelle la plus utilisée au monde pour les vêtements ?",
+      "answers": ["Coton", "Le coton", "Cotonnier"],
+      "source": "https://fr.wikipedia.org/wiki/Coton"
+    },
+    {
+      "id": "mod-013",
+      "difficulty": 2,
+      "prompt": "Quel vêtement traditionnel japonais est une longue robe portée avec une ceinture, l'obi ?",
+      "answers": ["Kimono"],
+      "source": "https://fr.wikipedia.org/wiki/Kimono"
+    },
+    {
+      "id": "mod-014",
+      "difficulty": 2,
+      "prompt": "Quel vêtement traditionnel indien est une longue étoffe drapée autour du corps ?",
+      "answers": ["Sari"],
+      "source": "https://fr.wikipedia.org/wiki/Sari"
+    },
+    {
+      "id": "mod-015",
+      "difficulty": 2,
+      "prompt": "Quelle jupe à carreaux est portée par les hommes en Écosse ?",
+      "answers": ["Kilt", "Le kilt"],
+      "source": "https://fr.wikipedia.org/wiki/Kilt"
+    },
+    {
+      "id": "mod-016",
+      "difficulty": 2,
+      "prompt": "Comment appelle-t-on le motif écossais à carreaux ?",
+      "answers": ["Tartan", "Écossais", "Ecossais"],
+      "source": "https://fr.wikipedia.org/wiki/Tartan"
+    },
+    {
+      "id": "mod-017",
+      "difficulty": 2,
+      "prompt": "Quel chapeau mexicain a de très larges bords ?",
+      "answers": ["Sombrero"],
+      "source": "https://fr.wikipedia.org/wiki/Sombrero"
+    },
+    {
+      "id": "mod-018",
+      "difficulty": 2,
+      "prompt": "Quel chapeau de feutre plat est associé aux Basques et aux peintres ?",
+      "answers": ["Béret", "Beret", "Béret basque"],
+      "source": "https://fr.wikipedia.org/wiki/B%C3%A9ret"
+    },
+    {
+      "id": "mod-019",
+      "difficulty": 2,
+      "prompt": "Quel chapeau haut et cylindrique portait Abraham Lincoln ?",
+      "answers": ["Haut-de-forme", "Haut de forme", "Chapeau haut-de-forme"],
+      "source": "https://fr.wikipedia.org/wiki/Haut-de-forme"
+    },
+    {
+      "id": "mod-020",
+      "difficulty": 2,
+      "prompt": "Quel haut à rayures bleues et blanches est porté par les marins bretons ?",
+      "answers": ["Marinière", "Mariniere", "La marinière"],
+      "source": "https://fr.wikipedia.org/wiki/Marini%C3%A8re"
+    },
+    {
+      "id": "mod-021",
+      "difficulty": 2,
+      "prompt": "Quel imperméable beige a été popularisé par la marque Burberry ?",
+      "answers": ["Trench", "Trench-coat", "Trench coat"],
+      "source": "https://fr.wikipedia.org/wiki/Trench-coat"
+    },
+    {
+      "id": "mod-022",
+      "difficulty": 2,
+      "prompt": "Quel maillot de bain deux pièces porte le nom d'un atoll du Pacifique ?",
+      "answers": ["Bikini"],
+      "source": "https://fr.wikipedia.org/wiki/Bikini"
+    },
+    {
+      "id": "mod-023",
+      "difficulty": 2,
+      "prompt": "Quelle marque a lancé les sabots en plastique troués devenus un phénomène mondial ?",
+      "answers": ["Crocs"],
+      "source": "https://fr.wikipedia.org/wiki/Crocs"
+    },
+    {
+      "id": "mod-024",
+      "difficulty": 2,
+      "prompt": "Comment appelle-t-on les chaussures à très haut talon fin ?",
+      "answers": ["Escarpins", "Talons aiguilles", "Talon aiguille", "Stilettos"],
+      "source": "https://fr.wikipedia.org/wiki/Talon_aiguille"
+    },
+    {
+      "id": "mod-025",
+      "difficulty": 2,
+      "prompt": "Quel créateur français est célèbre pour ses semelles rouges ?",
+      "answers": ["Christian Louboutin", "Louboutin"],
+      "lastNameOk": true,
+      "source": "https://fr.wikipedia.org/wiki/Christian_Louboutin"
+    },
+    {
+      "id": "mod-026",
+      "difficulty": 2,
+      "prompt": "Quel sac de luxe d'Hermès porte le nom d'une actrice britannique ?",
+      "answers": ["Birkin", "Sac Birkin"],
+      "reject": ["Kelly"],
+      "source": "https://fr.wikipedia.org/wiki/Birkin_%28sac%29"
+    },
+    {
+      "id": "mod-027",
+      "difficulty": 2,
+      "prompt": "Quel accessoire noué autour du cou accompagne souvent un costume ?",
+      "answers": ["Cravate", "La cravate"],
+      "source": "https://fr.wikipedia.org/wiki/Cravate"
+    },
+    {
+      "id": "mod-028",
+      "difficulty": 2,
+      "prompt": "Quel petit nœud se porte au cou avec un smoking ?",
+      "answers": ["Nœud papillon", "Noeud papillon", "Papillon"],
+      "source": "https://fr.wikipedia.org/wiki/N%C5%93ud_papillon"
+    },
+    {
+      "id": "mod-029",
+      "difficulty": 2,
+      "prompt": "Comment appelle-t-on un vêtement de seconde main ancien et recherché ?",
+      "answers": ["Vintage", "Fripe", "Friperie"],
+      "source": "https://fr.wikipedia.org/wiki/Vintage_%28mode%29"
+    },
+    {
+      "id": "mod-030",
+      "difficulty": 2,
+      "prompt": "Comment appelle-t-on la mode bon marché renouvelée très vite par les grandes enseignes ?",
+      "answers": ["Fast fashion", "Mode éphémère", "Mode jetable"],
+      "source": "https://fr.wikipedia.org/wiki/Mode_%C3%A9ph%C3%A9m%C3%A8re"
+    },
+    {
+      "id": "mod-031",
+      "difficulty": 2,
+      "prompt": "Quelle mannequin britannique des années 1960 était surnommée « la brindille » ?",
+      "answers": ["Twiggy"],
+      "source": "https://fr.wikipedia.org/wiki/Twiggy"
+    },
+    {
+      "id": "mod-032",
+      "difficulty": 2,
+      "prompt": "Quel magazine de mode américain a été dirigé par Anna Wintour ?",
+      "answers": ["Vogue"],
+      "source": "https://fr.wikipedia.org/wiki/Vogue_%28magazine%29"
+    },
+    {
+      "id": "mod-033",
+      "difficulty": 2,
+      "prompt": "Quel film de 2006 avec Meryl Streep se déroule dans un magazine de mode ?",
+      "answers": [
+        "Le Diable s'habille en Prada",
+        "Le diable s'habille en Prada",
+        "The Devil Wears Prada"
+      ],
+      "source": "https://fr.wikipedia.org/wiki/Le_Diable_s%27habille_en_Prada"
+    },
+    {
+      "id": "mod-034",
+      "difficulty": 2,
+      "prompt": "Quelle maison de luxe italienne a pour logo deux G entrelacés ?",
+      "answers": ["Gucci"],
+      "source": "https://fr.wikipedia.org/wiki/Gucci"
+    },
+    {
+      "id": "mod-035",
+      "difficulty": 2,
+      "prompt": "Quelle maison italienne de mode a créé le sac « Baguette » et a pour logo un double F ?",
+      "answers": ["Fendi"],
+      "source": "https://fr.wikipedia.org/wiki/Fendi"
+    },
+    {
+      "id": "mod-036",
+      "difficulty": 2,
+      "prompt": "Quel accessoire de mode protège les yeux du soleil ?",
+      "answers": ["Lunettes de soleil", "Lunettes"],
+      "source": "https://fr.wikipedia.org/wiki/Lunettes_de_soleil"
+    },
+    {
+      "id": "mod-037",
+      "difficulty": 2,
+      "prompt": "Quelle marque de lunettes de soleil a créé le modèle Aviator ?",
+      "answers": ["Ray-Ban", "Ray Ban", "Rayban"],
+      "source": "https://fr.wikipedia.org/wiki/Ray-Ban"
+    },
+    {
+      "id": "mod-038",
+      "difficulty": 2,
+      "prompt": "Comment appelle-t-on l'art de dessiner sur la peau avec de l'encre, de façon permanente ?",
+      "answers": ["Tatouage", "Le tatouage"],
+      "source": "https://fr.wikipedia.org/wiki/Tatouage"
+    },
+    {
+      "id": "mod-039",
+      "difficulty": 2,
+      "prompt": "Quelle teinture végétale orange sert à décorer les mains en Inde et au Maghreb ?",
+      "answers": ["Henné", "Henne", "Le henné"],
+      "source": "https://fr.wikipedia.org/wiki/Henn%C3%A9"
+    }
+  ]
+}

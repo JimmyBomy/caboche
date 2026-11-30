@@ -790,6 +790,359 @@
       "prompt": "De quel élément chimique est fait le diamant ?",
       "answers": ["Carbone", "Le carbone"],
       "source": "https://fr.wikipedia.org/wiki/Diamant"
+    },
+    {
+      "id": "sci4-001",
+      "difficulty": 2,
+      "prompt": "Quel est l'élément chimique de numéro atomique 1 ?",
+      "answers": ["Hydrogène", "Hydrogene", "H"],
+      "source": "https://fr.wikipedia.org/wiki/Hydrog%C3%A8ne"
+    },
+    {
+      "id": "sci4-002",
+      "difficulty": 2,
+      "prompt": "Quel gaz noble est utilisé dans les enseignes lumineuses rouges ?",
+      "answers": ["Néon", "Neon"],
+      "source": "https://fr.wikipedia.org/wiki/N%C3%A9on"
+    },
+    {
+      "id": "sci4-003",
+      "difficulty": 2,
+      "prompt": "Quel métal léger sert à fabriquer les canettes ?",
+      "answers": ["Aluminium", "L'aluminium"],
+      "source": "https://fr.wikipedia.org/wiki/Aluminium"
+    },
+    {
+      "id": "sci4-004",
+      "difficulty": 2,
+      "prompt": "Quel élément chimique radioactif est utilisé dans les centrales nucléaires françaises ?",
+      "answers": ["Uranium", "L'uranium"],
+      "source": "https://fr.wikipedia.org/wiki/Uranium"
+    },
+    {
+      "id": "sci4-005",
+      "difficulty": 2,
+      "prompt": "Quel est le symbole chimique de l'azote ?",
+      "answers": ["N"],
+      "source": "https://fr.wikipedia.org/wiki/Azote"
+    },
+    {
+      "id": "sci4-006",
+      "difficulty": 2,
+      "prompt": "Quel est le symbole chimique du calcium ?",
+      "answers": ["Ca"],
+      "source": "https://fr.wikipedia.org/wiki/Calcium"
+    },
+    {
+      "id": "sci4-007",
+      "difficulty": 2,
+      "prompt": "Quel est le symbole chimique du zinc ?",
+      "answers": ["Zn"],
+      "source": "https://fr.wikipedia.org/wiki/Zinc"
+    },
+    {
+      "id": "sci4-008",
+      "difficulty": 2,
+      "prompt": "Quel est le symbole chimique du mercure ?",
+      "answers": ["Hg"],
+      "fact": "Du latin hydrargyrum.",
+      "source": "https://fr.wikipedia.org/wiki/Mercure_%28chimie%29"
+    },
+    {
+      "id": "sci4-009",
+      "difficulty": 2,
+      "prompt": "Quel est le symbole chimique de l'étain ?",
+      "answers": ["Sn"],
+      "fact": "Du latin stannum.",
+      "source": "https://fr.wikipedia.org/wiki/%C3%89tain"
+    },
+    {
+      "id": "sci4-010",
+      "difficulty": 2,
+      "prompt": "Quelle est la formule chimique du méthane ?",
+      "answers": ["CH4"],
+      "source": "https://fr.wikipedia.org/wiki/M%C3%A9thane"
+    },
+    {
+      "id": "sci4-011",
+      "difficulty": 2,
+      "prompt": "Comment appelle-t-on un liquide dont le pH est inférieur à 7 ?",
+      "answers": ["Acide", "Un acide"],
+      "reject": ["Basique"],
+      "source": "https://fr.wikipedia.org/wiki/Acide"
+    },
+    {
+      "id": "sci4-012",
+      "difficulty": 2,
+      "prompt": "Quel est le pH de l'eau pure ?",
+      "answers": ["7", "sept"],
+      "source": "https://fr.wikipedia.org/wiki/Potentiel_hydrog%C3%A8ne"
+    },
+    {
+      "id": "sci4-013",
+      "difficulty": 2,
+      "prompt": "Comment appelle-t-on le passage direct de l'état solide à l'état gazeux ?",
+      "answers": ["Sublimation", "La sublimation"],
+      "source": "https://fr.wikipedia.org/wiki/Sublimation_%28physique%29"
+    },
+    {
+      "id": "sci4-014",
+      "difficulty": 2,
+      "prompt": "Comment appelle-t-on le passage de l'état gazeux à l'état liquide ?",
+      "answers": ["Condensation", "Liquéfaction", "Liquefaction"],
+      "source": "https://fr.wikipedia.org/wiki/Condensation"
+    },
+    {
+      "id": "sci4-015",
+      "difficulty": 2,
+      "prompt": "Comment appelle-t-on le passage de l'état liquide à l'état solide ?",
+      "answers": ["Solidification", "La solidification"],
+      "source": "https://fr.wikipedia.org/wiki/Solidification"
+    },
+    {
+      "id": "sci4-016",
+      "difficulty": 2,
+      "prompt": "Quelle particule de l'atome n'a pas de charge électrique ?",
+      "answers": ["Neutron", "Le neutron"],
+      "source": "https://fr.wikipedia.org/wiki/Neutron"
+    },
+    {
+      "id": "sci4-017",
+      "difficulty": 2,
+      "prompt": "Quelle particule de l'atome porte une charge positive ?",
+      "answers": ["Proton", "Le proton"],
+      "source": "https://fr.wikipedia.org/wiki/Proton"
+    },
+    {
+      "id": "sci4-018",
+      "difficulty": 2,
+      "prompt": "Comment appelle-t-on le centre d'un atome ?",
+      "answers": ["Noyau", "Le noyau"],
+      "source": "https://fr.wikipedia.org/wiki/Noyau_atomique"
+    },
+    {
+      "id": "sci4-019",
+      "difficulty": 2,
+      "prompt": "Quelle formule d'Einstein relie l'énergie à la masse ?",
+      "answers": ["E=mc²", "E=mc2", "E = mc2", "E = mc²"],
+      "source": "https://fr.wikipedia.org/wiki/E%3Dmc%C2%B2"
+    },
+    {
+      "id": "sci4-020",
+      "difficulty": 2,
+      "prompt": "Quel scientifique britannique, en fauteuil roulant, a étudié les trous noirs ?",
+      "answers": ["Stephen Hawking", "Hawking"],
+      "lastNameOk": true,
+      "source": "https://fr.wikipedia.org/wiki/Stephen_Hawking"
+    },
+    {
+      "id": "sci4-021",
+      "difficulty": 2,
+      "prompt": "Quel physicien italien a construit le premier réacteur nucléaire en 1942 ?",
+      "answers": ["Enrico Fermi", "Fermi"],
+      "lastNameOk": true,
+      "source": "https://fr.wikipedia.org/wiki/Enrico_Fermi"
+    },
+    {
+      "id": "sci4-022",
+      "difficulty": 2,
+      "prompt": "Quel scientifique français a découvert la radioactivité en 1896 ?",
+      "answers": ["Henri Becquerel", "Becquerel"],
+      "reject": ["Curie"],
+      "lastNameOk": true,
+      "source": "https://fr.wikipedia.org/wiki/Henri_Becquerel"
+    },
+    {
+      "id": "sci4-023",
+      "difficulty": 2,
+      "prompt": "Quelle unité mesure la radioactivité, au nom d'un physicien français ?",
+      "answers": ["Becquerel", "Le becquerel", "Bq"],
+      "source": "https://fr.wikipedia.org/wiki/Becquerel"
+    },
+    {
+      "id": "sci4-024",
+      "difficulty": 2,
+      "prompt": "Quel organisme européen de physique des particules se trouve près de Genève ?",
+      "answers": ["CERN", "Cern"],
+      "source": "https://fr.wikipedia.org/wiki/Organisation_europ%C3%A9enne_pour_la_recherche_nucl%C3%A9aire"
+    },
+    {
+      "id": "sci4-025",
+      "difficulty": 2,
+      "prompt": "Quelle particule a été découverte au CERN en 2012, surnommée « particule de Dieu » ?",
+      "answers": ["Boson de Higgs", "Higgs", "Le boson de Higgs"],
+      "source": "https://fr.wikipedia.org/wiki/Boson_de_Higgs"
+    },
+    {
+      "id": "sci4-026",
+      "difficulty": 2,
+      "prompt": "Comment appelle-t-on la science qui étudie les êtres vivants ?",
+      "answers": ["Biologie", "La biologie"],
+      "source": "https://fr.wikipedia.org/wiki/Biologie"
+    },
+    {
+      "id": "sci4-027",
+      "difficulty": 2,
+      "prompt": "Comment appelle-t-on la science qui étudie les roches ?",
+      "answers": ["Géologie", "Geologie", "La géologie"],
+      "source": "https://fr.wikipedia.org/wiki/G%C3%A9ologie"
+    },
+    {
+      "id": "sci4-028",
+      "difficulty": 2,
+      "prompt": "Comment appelle-t-on la science qui étudie les insectes ?",
+      "answers": ["Entomologie", "L'entomologie"],
+      "source": "https://fr.wikipedia.org/wiki/Entomologie"
+    },
+    {
+      "id": "sci4-029",
+      "difficulty": 2,
+      "prompt": "Comment appelle-t-on la science qui étudie les fossiles ?",
+      "answers": ["Paléontologie", "Paleontologie"],
+      "source": "https://fr.wikipedia.org/wiki/Pal%C3%A9ontologie"
+    },
+    {
+      "id": "sci4-030",
+      "difficulty": 2,
+      "prompt": "Comment appelle-t-on la science qui étudie le climat et le temps qu'il fait ?",
+      "answers": ["Météorologie", "Meteorologie", "Climatologie"],
+      "source": "https://fr.wikipedia.org/wiki/M%C3%A9t%C3%A9orologie"
+    },
+    {
+      "id": "sci4-031",
+      "difficulty": 2,
+      "prompt": "Comment appelle-t-on les êtres vivants microscopiques d'une seule cellule, sans noyau ?",
+      "answers": ["Bactéries", "Bacteries", "Bactérie", "Procaryotes"],
+      "source": "https://fr.wikipedia.org/wiki/Bact%C3%A9rie"
+    },
+    {
+      "id": "sci4-032",
+      "difficulty": 2,
+      "prompt": "Quel instrument permet de voir les cellules ?",
+      "answers": ["Microscope", "Le microscope"],
+      "source": "https://fr.wikipedia.org/wiki/Microscope"
+    },
+    {
+      "id": "sci4-033",
+      "difficulty": 2,
+      "prompt": "Quel savant néerlandais a observé les premiers micro-organismes avec son microscope ?",
+      "answers": ["Antoni van Leeuwenhoek", "Van Leeuwenhoek", "Leeuwenhoek"],
+      "source": "https://fr.wikipedia.org/wiki/Antoni_van_Leeuwenhoek"
+    },
+    {
+      "id": "sci4-034",
+      "difficulty": 2,
+      "prompt": "Quelle forme a la molécule d'ADN ?",
+      "answers": ["Double hélice", "Double helice", "Hélice"],
+      "source": "https://fr.wikipedia.org/wiki/Acide_d%C3%A9soxyribonucl%C3%A9ique"
+    },
+    {
+      "id": "sci4-035",
+      "difficulty": 2,
+      "prompt": "Combien de paires de chromosomes possède l'être humain ?",
+      "answers": ["23", "vingt-trois"],
+      "source": "https://fr.wikipedia.org/wiki/Chromosome"
+    },
+    {
+      "id": "sci4-036",
+      "difficulty": 2,
+      "prompt": "Quel chromosome détermine le sexe masculin ?",
+      "answers": ["Y", "Chromosome Y"],
+      "source": "https://fr.wikipedia.org/wiki/Chromosome_Y"
+    },
+    {
+      "id": "sci4-037",
+      "difficulty": 2,
+      "prompt": "Comment appelle-t-on la transformation d'une chenille en papillon ?",
+      "answers": ["Métamorphose", "Metamorphose"],
+      "source": "https://fr.wikipedia.org/wiki/M%C3%A9tamorphose_%28biologie%29"
+    },
+    {
+      "id": "sci4-038",
+      "difficulty": 2,
+      "prompt": "Comment appelle-t-on un animal qui vit à la fois dans l'eau et sur terre, comme la grenouille ?",
+      "answers": ["Amphibien", "Batracien", "Amphibiens"],
+      "source": "https://fr.wikipedia.org/wiki/Amphibien"
+    },
+    {
+      "id": "sci4-039",
+      "difficulty": 2,
+      "prompt": "Comment appelle-t-on le classement scientifique des êtres vivants en deux noms latins ?",
+      "answers": ["Nomenclature binominale", "Binominale", "Nomenclature binomiale"],
+      "source": "https://fr.wikipedia.org/wiki/Nomenclature_binominale"
+    },
+    {
+      "id": "sci4-040",
+      "difficulty": 2,
+      "prompt": "Quel naturaliste suédois a créé la classification des espèces avec deux noms latins ?",
+      "answers": ["Carl von Linné", "Linné", "Linne", "Carl Linnaeus"],
+      "lastNameOk": true,
+      "source": "https://fr.wikipedia.org/wiki/Carl_von_Linn%C3%A9"
+    },
+    {
+      "id": "sci4-041",
+      "difficulty": 2,
+      "prompt": "Quel est le nom scientifique de l'être humain moderne ?",
+      "answers": ["Homo sapiens", "Homo sapiens sapiens"],
+      "source": "https://fr.wikipedia.org/wiki/Homo_sapiens"
+    },
+    {
+      "id": "sci4-042",
+      "difficulty": 2,
+      "prompt": "Quelle couche de la Terre se trouve juste sous la croûte ?",
+      "answers": ["Manteau", "Le manteau"],
+      "reject": ["Noyau"],
+      "source": "https://fr.wikipedia.org/wiki/Manteau_terrestre"
+    },
+    {
+      "id": "sci4-043",
+      "difficulty": 2,
+      "prompt": "Comment appelle-t-on les grandes plaques qui forment la surface de la Terre ?",
+      "answers": ["Plaques tectoniques", "Plaques", "Plaques lithosphériques"],
+      "source": "https://fr.wikipedia.org/wiki/Tectonique_des_plaques"
+    },
+    {
+      "id": "sci4-044",
+      "difficulty": 2,
+      "prompt": "Quel scientifique allemand a proposé la dérive des continents en 1912 ?",
+      "answers": ["Alfred Wegener", "Wegener"],
+      "lastNameOk": true,
+      "source": "https://fr.wikipedia.org/wiki/Alfred_Wegener"
+    },
+    {
+      "id": "sci4-045",
+      "difficulty": 2,
+      "prompt": "Quel était le nom du supercontinent qui réunissait toutes les terres il y a 300 millions d'années ?",
+      "answers": ["Pangée", "Pangee", "La Pangée"],
+      "source": "https://fr.wikipedia.org/wiki/Pang%C3%A9e"
+    },
+    {
+      "id": "sci4-046",
+      "difficulty": 2,
+      "prompt": "Quel âge a la Terre, environ, en milliards d'années ?",
+      "answers": ["4,5", "4.5", "4,6", "4.6"],
+      "source": "https://fr.wikipedia.org/wiki/%C3%82ge_de_la_Terre"
+    },
+    {
+      "id": "sci4-047",
+      "difficulty": 2,
+      "prompt": "Quelle énergie renouvelable utilise la force du vent ?",
+      "answers": ["Éolien", "Eolien", "Énergie éolienne", "Eolienne"],
+      "source": "https://fr.wikipedia.org/wiki/%C3%89nergie_%C3%A9olienne"
+    },
+    {
+      "id": "sci4-048",
+      "difficulty": 2,
+      "prompt": "Quelle énergie renouvelable utilise la chaleur de la Terre ?",
+      "answers": ["Géothermie", "Geothermie", "Géothermique"],
+      "source": "https://fr.wikipedia.org/wiki/G%C3%A9othermie"
+    },
+    {
+      "id": "sci4-049",
+      "difficulty": 2,
+      "prompt": "Quelle énergie utilise la lumière du Soleil avec des panneaux ?",
+      "answers": ["Solaire", "Énergie solaire", "Photovoltaïque"],
+      "source": "https://fr.wikipedia.org/wiki/%C3%89nergie_solaire"
     }
   ]
 }

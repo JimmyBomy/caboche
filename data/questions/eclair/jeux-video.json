@@ -292,6 +292,384 @@
       "prompt": "Quel jeu de Riot Games est un jeu de tir tactique sorti en 2020 ?",
       "answers": ["Valorant"],
       "source": "https://fr.wikipedia.org/wiki/Valorant"
+    },
+    {
+      "id": "jv3-001",
+      "difficulty": 2,
+      "prompt": "Quel gorille de Nintendo lance des tonneaux dans un jeu de 1981 ?",
+      "answers": ["Donkey Kong"],
+      "source": "https://fr.wikipedia.org/wiki/Donkey_Kong"
+    },
+    {
+      "id": "jv3-002",
+      "difficulty": 2,
+      "prompt": "Comment s'appelle l'ennemi juré de Mario, une grosse tortue à piquants ?",
+      "answers": ["Bowser", "Koopa"],
+      "source": "https://fr.wikipedia.org/wiki/Bowser"
+    },
+    {
+      "id": "jv3-003",
+      "difficulty": 2,
+      "prompt": "Quel champignon rend Mario plus grand ?",
+      "answers": ["Super champignon", "Champignon"],
+      "source": "https://fr.wikipedia.org/wiki/Super_Mario"
+    },
+    {
+      "id": "jv3-004",
+      "difficulty": 2,
+      "prompt": "Quel méchant de Zelda est le seigneur du Mal à la crinière rousse ?",
+      "answers": ["Ganon", "Ganondorf"],
+      "source": "https://fr.wikipedia.org/wiki/Ganon"
+    },
+    {
+      "id": "jv3-005",
+      "difficulty": 2,
+      "prompt": "Quelle petite boule rose de Nintendo aspire ses ennemis ?",
+      "answers": ["Kirby"],
+      "source": "https://fr.wikipedia.org/wiki/Kirby_%28personnage%29"
+    },
+    {
+      "id": "jv3-006",
+      "difficulty": 2,
+      "prompt": "Quel jeu de combat de Nintendo réunit Mario, Link, Pikachu et bien d'autres ?",
+      "answers": ["Super Smash Bros", "Smash Bros", "Smash", "Super Smash Bros."],
+      "source": "https://fr.wikipedia.org/wiki/Super_Smash_Bros."
+    },
+    {
+      "id": "jv3-007",
+      "difficulty": 2,
+      "prompt": "Quels petits êtres colorés aident le capitaine Olimar dans un jeu de Nintendo ?",
+      "answers": ["Pikmin"],
+      "source": "https://fr.wikipedia.org/wiki/Pikmin"
+    },
+    {
+      "id": "jv3-008",
+      "difficulty": 2,
+      "prompt": "Quel jeu de Nintendo de 2015 oppose des Inklings qui projettent de l'encre ?",
+      "answers": ["Splatoon"],
+      "source": "https://fr.wikipedia.org/wiki/Splatoon"
+    },
+    {
+      "id": "jv3-009",
+      "difficulty": 2,
+      "prompt": "Quelle chasseuse de primes en armure est l'héroïne de la série Metroid ?",
+      "answers": ["Samus", "Samus Aran"],
+      "source": "https://fr.wikipedia.org/wiki/Samus_Aran"
+    },
+    {
+      "id": "jv3-010",
+      "difficulty": 2,
+      "prompt": "Quel Pokémon de départ de type feu ressemble à une petite salamandre ?",
+      "answers": ["Salamèche", "Salameche"],
+      "source": "https://fr.wikipedia.org/wiki/Salam%C3%A8che"
+    },
+    {
+      "id": "jv3-011",
+      "difficulty": 2,
+      "prompt": "Quel Pokémon de type eau est une petite tortue de départ ?",
+      "answers": ["Carapuce"],
+      "source": "https://fr.wikipedia.org/wiki/Carapuce"
+    },
+    {
+      "id": "jv3-012",
+      "difficulty": 2,
+      "prompt": "En quel Pokémon Salamèche évolue-t-il en premier ?",
+      "answers": ["Reptincel"],
+      "source": "https://fr.wikipedia.org/wiki/Reptincel"
+    },
+    {
+      "id": "jv3-013",
+      "difficulty": 2,
+      "prompt": "Quel Pokémon légendaire psychique a été créé en laboratoire à partir de Mew ?",
+      "answers": ["Mewtwo"],
+      "source": "https://fr.wikipedia.org/wiki/Mewtwo"
+    },
+    {
+      "id": "jv3-014",
+      "difficulty": 2,
+      "prompt": "Quel Pokémon rose et rond endort ses adversaires en chantant ?",
+      "answers": ["Rondoudou"],
+      "source": "https://fr.wikipedia.org/wiki/Rondoudou"
+    },
+    {
+      "id": "jv3-015",
+      "difficulty": 2,
+      "prompt": "Quel Pokémon passe son temps à dormir et bloque souvent les routes ?",
+      "answers": ["Ronflex"],
+      "source": "https://fr.wikipedia.org/wiki/Ronflex"
+    },
+    {
+      "id": "jv3-016",
+      "difficulty": 2,
+      "prompt": "Quel jeu mobile de 2016 permet d'attraper des Pokémon dans la rue ?",
+      "answers": ["Pokémon Go", "Pokemon Go", "Pokémon GO"],
+      "source": "https://fr.wikipedia.org/wiki/Pok%C3%A9mon_Go"
+    },
+    {
+      "id": "jv3-017",
+      "difficulty": 2,
+      "prompt": "Comment s'appelle le rival de Sonic, un échidné rouge ?",
+      "answers": ["Knuckles"],
+      "source": "https://fr.wikipedia.org/wiki/Knuckles"
+    },
+    {
+      "id": "jv3-018",
+      "difficulty": 2,
+      "prompt": "Quel savant moustachu est l'ennemi de Sonic ?",
+      "answers": ["Docteur Eggman", "Eggman", "Robotnik", "Docteur Robotnik", "Dr Eggman"],
+      "source": "https://fr.wikipedia.org/wiki/Docteur_Eggman"
+    },
+    {
+      "id": "jv3-019",
+      "difficulty": 2,
+      "prompt": "Quelle aventurière archéologue est l'héroïne de « Tomb Raider » ?",
+      "answers": ["Lara Croft"],
+      "source": "https://fr.wikipedia.org/wiki/Lara_Croft"
+    },
+    {
+      "id": "jv3-020",
+      "difficulty": 2,
+      "prompt": "Quelles créatures déjantées qui crient « Bwaaah » sont nées dans un jeu Rayman d'Ubisoft ?",
+      "answers": ["Lapins crétins", "Les Lapins crétins", "Lapins Cretins"],
+      "source": "https://fr.wikipedia.org/wiki/The_Lapins_Cr%C3%A9tins"
+    },
+    {
+      "id": "jv3-021",
+      "difficulty": 2,
+      "prompt": "Quel héros sans bras ni jambes a été créé par Michel Ancel chez Ubisoft ?",
+      "answers": ["Rayman"],
+      "source": "https://fr.wikipedia.org/wiki/Rayman"
+    },
+    {
+      "id": "jv3-022",
+      "difficulty": 2,
+      "prompt": "Quel jeu d'Ubisoft fait danser les joueurs devant leur écran ?",
+      "answers": ["Just Dance"],
+      "source": "https://fr.wikipedia.org/wiki/Just_Dance"
+    },
+    {
+      "id": "jv3-023",
+      "difficulty": 2,
+      "prompt": "Quel jeu de simulation permet de contrôler la vie de petits personnages, les Sims ?",
+      "answers": ["Les Sims", "Sims", "The Sims"],
+      "source": "https://fr.wikipedia.org/wiki/Les_Sims"
+    },
+    {
+      "id": "jv3-024",
+      "difficulty": 2,
+      "prompt": "Dans les Sims, quelle forme a le cristal vert qui flotte au-dessus des personnages ?",
+      "answers": ["Losange", "Diamant", "Plumbob"],
+      "source": "https://fr.wikipedia.org/wiki/Les_Sims"
+    },
+    {
+      "id": "jv3-025",
+      "difficulty": 2,
+      "prompt": "Quel jeu de construction de villes a été créé par Will Wright en 1989 ?",
+      "answers": ["SimCity", "Sim City"],
+      "source": "https://fr.wikipedia.org/wiki/SimCity"
+    },
+    {
+      "id": "jv3-026",
+      "difficulty": 2,
+      "prompt": "Quel jeu de football d'EA s'appelle EA Sports FC depuis 2023 ?",
+      "answers": ["FIFA"],
+      "source": "https://fr.wikipedia.org/wiki/EA_Sports_FC"
+    },
+    {
+      "id": "jv3-027",
+      "difficulty": 2,
+      "prompt": "Quel jeu de voitures fait jouer au football avec des voitures ?",
+      "answers": ["Rocket League"],
+      "source": "https://fr.wikipedia.org/wiki/Rocket_League"
+    },
+    {
+      "id": "jv3-028",
+      "difficulty": 2,
+      "prompt": "Quel jeu de Blizzard a popularisé les jeux de rôle en ligne massivement multijoueurs en 2004 ?",
+      "answers": ["World of Warcraft", "WoW", "Warcraft"],
+      "source": "https://fr.wikipedia.org/wiki/World_of_Warcraft"
+    },
+    {
+      "id": "jv3-029",
+      "difficulty": 2,
+      "prompt": "Quel jeu de cartes de Blizzard se déroule dans l'univers de Warcraft ?",
+      "answers": ["Hearthstone"],
+      "source": "https://fr.wikipedia.org/wiki/Hearthstone"
+    },
+    {
+      "id": "jv3-030",
+      "difficulty": 2,
+      "prompt": "Quel jeu de tir de Blizzard de 2016 met en scène des héros comme Tracer ?",
+      "answers": ["Overwatch"],
+      "source": "https://fr.wikipedia.org/wiki/Overwatch"
+    },
+    {
+      "id": "jv3-031",
+      "difficulty": 2,
+      "prompt": "Quel jeu de tir de guerre d'Activision a pour sous-titre « Modern Warfare » ?",
+      "answers": ["Call of Duty", "COD"],
+      "source": "https://fr.wikipedia.org/wiki/Call_of_Duty"
+    },
+    {
+      "id": "jv3-032",
+      "difficulty": 2,
+      "prompt": "Quel jeu indépendant de 2015 se déroule dans le monde souterrain avec Sans et Papyrus ?",
+      "answers": ["Undertale"],
+      "source": "https://fr.wikipedia.org/wiki/Undertale"
+    },
+    {
+      "id": "jv3-033",
+      "difficulty": 2,
+      "prompt": "Quel jeu de ferme indépendant de 2016 a été créé par une seule personne, ConcernedApe ?",
+      "answers": ["Stardew Valley"],
+      "source": "https://fr.wikipedia.org/wiki/Stardew_Valley"
+    },
+    {
+      "id": "jv3-034",
+      "difficulty": 2,
+      "prompt": "Quel jeu d'action de 2020 suit Zagreus qui tente de s'échapper des Enfers ?",
+      "answers": ["Hades", "Hadès"],
+      "source": "https://fr.wikipedia.org/wiki/Hades_%28jeu_vid%C3%A9o%29"
+    },
+    {
+      "id": "jv3-035",
+      "difficulty": 2,
+      "prompt": "Quel jeu d'horreur se passe dans une pizzeria avec des animatroniques ?",
+      "answers": ["Five Nights at Freddy's", "FNAF", "Five Nights at Freddys"],
+      "source": "https://fr.wikipedia.org/wiki/Five_Nights_at_Freddy%27s"
+    },
+    {
+      "id": "jv3-036",
+      "difficulty": 2,
+      "prompt": "Quel jeu de bac à sable de Roblox Corporation permet de créer ses propres jeux ?",
+      "answers": ["Roblox"],
+      "source": "https://fr.wikipedia.org/wiki/Roblox"
+    },
+    {
+      "id": "jv3-037",
+      "difficulty": 2,
+      "prompt": "Quel jeu de Supercell oppose des cartes de troupes dans une arène ?",
+      "answers": ["Clash Royale"],
+      "source": "https://fr.wikipedia.org/wiki/Clash_Royale"
+    },
+    {
+      "id": "jv3-038",
+      "difficulty": 2,
+      "prompt": "Quel jeu mobile fait aligner des bonbons de la même couleur ?",
+      "answers": ["Candy Crush", "Candy Crush Saga"],
+      "source": "https://fr.wikipedia.org/wiki/Candy_Crush_Saga"
+    },
+    {
+      "id": "jv3-039",
+      "difficulty": 2,
+      "prompt": "Quel jeu mobile lance des oiseaux sur des cochons verts ?",
+      "answers": ["Angry Birds"],
+      "source": "https://fr.wikipedia.org/wiki/Angry_Birds"
+    },
+    {
+      "id": "jv3-040",
+      "difficulty": 2,
+      "prompt": "Quel jeu mobile fait courir un aventurier poursuivi par des singes démoniaques dans un temple ?",
+      "answers": ["Temple Run"],
+      "source": "https://fr.wikipedia.org/wiki/Temple_Run"
+    },
+    {
+      "id": "jv3-041",
+      "difficulty": 2,
+      "prompt": "Quel jeu mobile fait voler un oiseau entre des tuyaux verts ?",
+      "answers": ["Flappy Bird"],
+      "source": "https://fr.wikipedia.org/wiki/Flappy_Bird"
+    },
+    {
+      "id": "jv3-042",
+      "difficulty": 2,
+      "prompt": "Quel jeu de 1972 d'Atari imite le tennis de table ?",
+      "answers": ["Pong"],
+      "source": "https://fr.wikipedia.org/wiki/Pong"
+    },
+    {
+      "id": "jv3-043",
+      "difficulty": 2,
+      "prompt": "Quel jeu d'arcade de 1978 fait tirer sur des envahisseurs extraterrestres ?",
+      "answers": ["Space Invaders"],
+      "source": "https://fr.wikipedia.org/wiki/Space_Invaders"
+    },
+    {
+      "id": "jv3-044",
+      "difficulty": 2,
+      "prompt": "Quelle console de Nintendo, sortie en 2006, se joue avec une manette détectant les mouvements ?",
+      "answers": ["Wii", "Nintendo Wii"],
+      "source": "https://fr.wikipedia.org/wiki/Wii"
+    },
+    {
+      "id": "jv3-045",
+      "difficulty": 2,
+      "prompt": "Quelle console de Sega est sortie en 1988 au Japon et a rendu Sonic célèbre ?",
+      "answers": ["Mega Drive", "Megadrive", "Genesis"],
+      "source": "https://fr.wikipedia.org/wiki/Mega_Drive"
+    },
+    {
+      "id": "jv3-046",
+      "difficulty": 2,
+      "prompt": "Quelle console de Nintendo de 1996 a popularisé la 3D avec Super Mario 64 ?",
+      "answers": ["Nintendo 64", "N64"],
+      "source": "https://fr.wikipedia.org/wiki/Nintendo_64"
+    },
+    {
+      "id": "jv3-047",
+      "difficulty": 2,
+      "prompt": "Quelle console de Sony est sortie en 1994 au Japon ? Donne son nom.",
+      "answers": ["PlayStation", "Playstation", "PS1", "PlayStation 1"],
+      "source": "https://fr.wikipedia.org/wiki/PlayStation_%28console%29"
+    },
+    {
+      "id": "jv3-048",
+      "difficulty": 2,
+      "prompt": "Que veut dire « PNJ » dans un jeu ?",
+      "answers": ["Personnage non joueur", "Personnage non-joueur"],
+      "source": "https://fr.wikipedia.org/wiki/Personnage_non-joueur"
+    },
+    {
+      "id": "jv3-049",
+      "difficulty": 2,
+      "prompt": "Comment appelle-t-on le dernier ennemi, le plus puissant, d'un niveau ?",
+      "answers": ["Boss", "Le boss", "Boss de fin"],
+      "source": "https://fr.wikipedia.org/wiki/Boss_%28jeu_vid%C3%A9o%29"
+    },
+    {
+      "id": "jv3-050",
+      "difficulty": 2,
+      "prompt": "Que signifie « RPG » ? Donne la traduction en français.",
+      "answers": ["Jeu de rôle", "Jeu de role", "Role playing game", "Role-playing game"],
+      "source": "https://fr.wikipedia.org/wiki/Jeu_de_r%C3%B4le"
+    },
+    {
+      "id": "jv3-051",
+      "difficulty": 2,
+      "prompt": "Quel studio japonais a créé la série « Final Fantasy » ?",
+      "answers": ["Square Enix", "Square", "Squaresoft"],
+      "source": "https://fr.wikipedia.org/wiki/Final_Fantasy"
+    },
+    {
+      "id": "jv3-052",
+      "difficulty": 2,
+      "prompt": "Quelle série de jeux de Capcom combat des zombies à Raccoon City ?",
+      "answers": ["Resident Evil", "Biohazard"],
+      "source": "https://fr.wikipedia.org/wiki/Resident_Evil"
+    },
+    {
+      "id": "jv3-053",
+      "difficulty": 2,
+      "prompt": "Quel jeu de combat de Capcom met en scène Ryu et Ken ?",
+      "answers": ["Street Fighter"],
+      "source": "https://fr.wikipedia.org/wiki/Street_Fighter"
+    },
+    {
+      "id": "jv3-054",
+      "difficulty": 2,
+      "prompt": "Quel jeu de combat est célèbre pour ses « Fatality » ?",
+      "answers": ["Mortal Kombat"],
+      "source": "https://fr.wikipedia.org/wiki/Mortal_Kombat"
     }
   ]
 }

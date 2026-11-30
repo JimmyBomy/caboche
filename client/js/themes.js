@@ -95,6 +95,38 @@ export const THEME_LOOK = {
     color: '#9fd3c7',
     icon: '<rect x="5" y="3" width="14" height="14" rx="3"/><path d="M5 11h14M8 21l1.5-4M16 21l-1.5-4"/><circle cx="8.5" cy="14" r=".8"/><circle cx="15.5" cy="14" r=".8"/>',
   },
+  nature: {
+    color: '#8fd18a',
+    icon: '<path d="M5 20c0-8 5-14 15-15-1 10-7 15-15 15z"/><path d="M5 20l7-7"/>',
+  },
+  jeux: {
+    color: '#f29b8f',
+    icon: '<rect x="4" y="4" width="16" height="16" rx="3"/><circle cx="9" cy="9" r="1.2"/><circle cx="15" cy="15" r="1.2"/><circle cx="15" cy="9" r="1.2"/><circle cx="9" cy="15" r="1.2"/>',
+  },
+  fetes: {
+    color: '#ffcf6e',
+    icon: '<path d="M4 20l5-14 9 9z"/><path d="M14 4l1 2M19 6l-2 1M20 11l-2-.5"/>',
+  },
+  langues: {
+    color: '#9cc4ff',
+    icon: '<circle cx="12" cy="12" r="9"/><path d="M8 9h8M12 7v2M9.5 9c0 3 2 5.5 5 7M14.5 9c-.5 3-2.5 5.5-5.5 7"/>',
+  },
+  maths: {
+    color: '#c9a7ff',
+    icon: '<path d="M5 7h5M7.5 4.5v5M14 7h5M5 16.5l4 4M9 16.5l-4 4M14 16h5M14 19h5"/>',
+  },
+  philo: {
+    color: '#d9c2a0',
+    icon: '<path d="M7 21h10M9 21V9M15 21V9M6 9h12l-6-5z"/>',
+  },
+  religions: {
+    color: '#b8d4e8',
+    icon: '<path d="M12 3v18M7 8h10"/><circle cx="12" cy="17" r="2"/>',
+  },
+  mode: {
+    color: '#ff9ed2',
+    icon: '<path d="M9 3l3 3 3-3 5 3-2 4-2-1v12H8V9l-2 1-2-4z"/>',
+  },
 };
 
 /** Pictogramme d'un thème, décoratif (le nom du thème est toujours écrit à côté). */

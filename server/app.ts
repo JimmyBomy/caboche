@@ -9,6 +9,7 @@ import { CODE_PATTERN } from './rooms/codes.js';
 import { RoomManager, type RoomManagerOptions } from './rooms/RoomManager.js';
 import { broadcastRoom, catalog, channel, registerHandlers } from './net/handlers.js';
 import { loadEclairQuestions } from './questions/loader.js';
+import { rememberAnswers } from './game/matcher.js';
 import type { EclairQuestion } from './questions/schema.js';
 import { SuggestionStore } from './suggestions/store.js';
 import { registerSuggestionRoutes } from './suggestions/routes.js';
@@ -60,6 +61,7 @@ export function createCabocheServer(
   } = {},
 ): CabocheServer {
   const bank = [...(options.questions ?? loadEclairQuestions())];
+  rememberAnswers(bank);
   const suggestions = new SuggestionStore(options.dataDir ?? config.dataDir);
   const stats = new StatsStore(options.dataDir ?? config.dataDir);
   const app = express();

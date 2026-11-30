@@ -658,7 +658,7 @@
       "difficulty": 3,
       "prompt": "Dans quel sport s'illustre Martin Fourcade ?",
       "answers": ["Biathlon", "Le biathlon"],
-      "reject": ["Ski"],
+      "reject": ["Ski", "Triathlon"],
       "source": "https://fr.wikipedia.org/wiki/Martin_Fourcade"
     },
     {
@@ -673,6 +673,7 @@
       "difficulty": 2,
       "prompt": "Quel sport combine ski de fond et tir à la carabine ?",
       "answers": ["Biathlon", "Le biathlon"],
+      "reject": ["Triathlon"],
       "source": "https://fr.wikipedia.org/wiki/Biathlon"
     },
     {
@@ -780,6 +781,21 @@
       "answers": ["Échec et mat", "Echec et mat", "Mat"],
       "reject": ["Pat"],
       "source": "https://fr.wikipedia.org/wiki/%C3%89chec_et_mat"
+    },
+    {
+      "id": "spo3-065",
+      "difficulty": 2,
+      "prompt": "Quel sport enchaîne natation, cyclisme et course à pied ?",
+      "answers": ["Triathlon", "Le triathlon"],
+      "reject": ["Biathlon"],
+      "source": "https://fr.wikipedia.org/wiki/Triathlon"
+    },
+    {
+      "id": "spo3-066",
+      "difficulty": 2,
+      "prompt": "Combien d'épreuves compte un heptathlon ?",
+      "answers": ["7", "sept"],
+      "source": "https://fr.wikipedia.org/wiki/Heptathlon"
     }
   ]
 }

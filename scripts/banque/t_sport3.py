@@ -47,9 +47,9 @@ Q = [
  (2, "Dans quel sport s'illustrait Michael Phelps, l'athlète le plus médaillé de l'histoire des JO ?", ["Natation", "La natation"], "Michael Phelps"),
  (2, "Dans quel sport s'illustre Simone Biles ?", ["Gymnastique", "Gymnastique artistique", "La gymnastique"], "Simone Biles"),
  (2, "Dans quel sport s'illustre Tony Parker ?", ["Basket", "Basket-ball", "Basketball"], "Tony Parker"),
- (3, "Dans quel sport s'illustre Martin Fourcade ?", ["Biathlon", "Le biathlon"], "Martin Fourcade", None, ["Ski"]),
+ (3, "Dans quel sport s'illustre Martin Fourcade ?", ["Biathlon", "Le biathlon"], "Martin Fourcade", None, ["Ski", "Triathlon"]),
  (3, "Dans quel sport s'illustre Kevin Mayer, recordman du monde en 2018 ?", ["Décathlon", "Decathlon"], "Kevin Mayer"),
- (2, "Quel sport combine ski de fond et tir à la carabine ?", ["Biathlon", "Le biathlon"], "Biathlon"),
+ (2, "Quel sport combine ski de fond et tir à la carabine ?", ["Biathlon", "Le biathlon"], "Biathlon", None, ["Triathlon"]),
  (2, "Combien d'épreuves compte un décathlon ?", ["10", "dix"], "Décathlon"),
  (2, "Quel sport de combat japonais oppose deux lutteurs très lourds dans un cercle ?", ["Sumo", "Le sumo"], "Sumo"),
  (2, "Quel art martial coréen se pratique surtout avec les pieds ?", ["Taekwondo", "Taekwondo"], "Taekwondo"),
@@ -65,4 +65,6 @@ Q = [
  (2, "Quelle pièce du jeu d'échecs ne peut se déplacer que d'une case à la fois dans toutes les directions ?", ["Roi", "Le roi"], "Roi (échecs)"),
  (2, "Quelle pièce du jeu d'échecs se déplace en L ?", ["Cavalier", "Le cavalier"], "Cavalier (échecs)"),
  (3, "Comment appelle-t-on la position où le roi est attaqué sans pouvoir s'échapper ?", ["Échec et mat", "Echec et mat", "Mat"], "Échec et mat", None, ["Pat"]),
+ (2, "Quel sport enchaîne natation, cyclisme et course à pied ?", ["Triathlon", "Le triathlon"], "Triathlon", None, ["Biathlon"]),
+ (2, "Combien d'épreuves compte un heptathlon ?", ["7", "sept"], "Heptathlon"),
 ]

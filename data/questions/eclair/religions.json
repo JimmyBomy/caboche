@@ -1,0 +1,267 @@
+{
+  "theme": "religions",
+  "questions": [
+    {
+      "id": "rel-001",
+      "difficulty": 2,
+      "prompt": "Comment s'appelle le livre sacré de l'islam ?",
+      "answers": ["Coran", "Le Coran", "Quran"],
+      "source": "https://fr.wikipedia.org/wiki/Coran"
+    },
+    {
+      "id": "rel-002",
+      "difficulty": 2,
+      "prompt": "Comment s'appelle le livre sacré des chrétiens ?",
+      "answers": ["Bible", "La Bible"],
+      "source": "https://fr.wikipedia.org/wiki/Bible"
+    },
+    {
+      "id": "rel-003",
+      "difficulty": 2,
+      "prompt": "Comment s'appelle la partie la plus sacrée des textes juifs, les cinq premiers livres ?",
+      "answers": ["Torah", "La Torah", "Thora"],
+      "source": "https://fr.wikipedia.org/wiki/Torah"
+    },
+    {
+      "id": "rel-004",
+      "difficulty": 2,
+      "prompt": "Comment s'appelle le lieu de culte des juifs ?",
+      "answers": ["Synagogue", "La synagogue"],
+      "source": "https://fr.wikipedia.org/wiki/Synagogue"
+    },
+    {
+      "id": "rel-005",
+      "difficulty": 2,
+      "prompt": "Comment s'appelle le lieu de culte des musulmans ?",
+      "answers": ["Mosquée", "Mosquee", "La mosquée"],
+      "source": "https://fr.wikipedia.org/wiki/Mosqu%C3%A9e"
+    },
+    {
+      "id": "rel-006",
+      "difficulty": 2,
+      "prompt": "Comment appelle-t-on la tour d'une mosquée d'où l'on appelle à la prière ?",
+      "answers": ["Minaret", "Le minaret"],
+      "source": "https://fr.wikipedia.org/wiki/Minaret"
+    },
+    {
+      "id": "rel-007",
+      "difficulty": 2,
+      "prompt": "Quelle ville d'Arabie saoudite est la plus sainte de l'islam ?",
+      "answers": ["La Mecque", "Mecque"],
+      "source": "https://fr.wikipedia.org/wiki/La_Mecque"
+    },
+    {
+      "id": "rel-008",
+      "difficulty": 2,
+      "prompt": "Comment appelle-t-on le pèlerinage à La Mecque ?",
+      "answers": ["Hajj", "Hadj", "Le hajj"],
+      "source": "https://fr.wikipedia.org/wiki/Hajj"
+    },
+    {
+      "id": "rel-009",
+      "difficulty": 2,
+      "prompt": "Combien de piliers compte l'islam ?",
+      "answers": ["5", "cinq"],
+      "source": "https://fr.wikipedia.org/wiki/Cinq_piliers_de_l%27islam"
+    },
+    {
+      "id": "rel-010",
+      "difficulty": 2,
+      "prompt": "Quelle ville est sainte pour les juifs, les chrétiens et les musulmans ?",
+      "answers": ["Jérusalem", "Jerusalem"],
+      "source": "https://fr.wikipedia.org/wiki/J%C3%A9rusalem"
+    },
+    {
+      "id": "rel-011",
+      "difficulty": 2,
+      "prompt": "Quel mur de Jérusalem est le lieu de prière le plus sacré du judaïsme ?",
+      "answers": ["Mur des Lamentations", "Mur occidental", "Kotel"],
+      "source": "https://fr.wikipedia.org/wiki/Mur_occidental"
+    },
+    {
+      "id": "rel-012",
+      "difficulty": 2,
+      "prompt": "Dans quelle ville est né Jésus selon les Évangiles ?",
+      "answers": ["Bethléem", "Bethleem"],
+      "reject": ["Nazareth"],
+      "source": "https://fr.wikipedia.org/wiki/Bethl%C3%A9em"
+    },
+    {
+      "id": "rel-013",
+      "difficulty": 2,
+      "prompt": "Combien d'apôtres entouraient Jésus ?",
+      "answers": ["12", "douze"],
+      "source": "https://fr.wikipedia.org/wiki/Ap%C3%B4tre"
+    },
+    {
+      "id": "rel-014",
+      "difficulty": 2,
+      "prompt": "Quel apôtre a trahi Jésus ?",
+      "answers": ["Judas", "Judas Iscariote"],
+      "source": "https://fr.wikipedia.org/wiki/Judas_Iscariote"
+    },
+    {
+      "id": "rel-015",
+      "difficulty": 2,
+      "prompt": "Combien de commandements Moïse a-t-il reçus selon la Bible ?",
+      "answers": ["10", "dix"],
+      "source": "https://fr.wikipedia.org/wiki/Dix_Commandements"
+    },
+    {
+      "id": "rel-016",
+      "difficulty": 2,
+      "prompt": "Quel personnage de la Bible a construit une arche pour sauver les animaux du Déluge ?",
+      "answers": ["Noé", "Noe"],
+      "source": "https://fr.wikipedia.org/wiki/No%C3%A9"
+    },
+    {
+      "id": "rel-017",
+      "difficulty": 2,
+      "prompt": "Selon la Bible, qui sont le premier homme et la première femme ? Donne le prénom de l'homme.",
+      "answers": ["Adam"],
+      "source": "https://fr.wikipedia.org/wiki/Adam_et_%C3%88ve"
+    },
+    {
+      "id": "rel-018",
+      "difficulty": 2,
+      "prompt": "Quel jeune berger a vaincu le géant Goliath avec une fronde ?",
+      "answers": ["David"],
+      "source": "https://fr.wikipedia.org/wiki/David_et_Goliath"
+    },
+    {
+      "id": "rel-019",
+      "difficulty": 2,
+      "prompt": "Qui est le chef de l'Église catholique ?",
+      "answers": ["Pape", "Le pape"],
+      "source": "https://fr.wikipedia.org/wiki/Pape"
+    },
+    {
+      "id": "rel-020",
+      "difficulty": 2,
+      "prompt": "Dans quel État le pape réside-t-il ?",
+      "answers": ["Vatican", "Le Vatican", "Cité du Vatican"],
+      "source": "https://fr.wikipedia.org/wiki/Cit%C3%A9_du_Vatican"
+    },
+    {
+      "id": "rel-021",
+      "difficulty": 2,
+      "prompt": "Comment appelle-t-on l'assemblée des cardinaux qui élit le pape ?",
+      "answers": ["Conclave", "Le conclave"],
+      "source": "https://fr.wikipedia.org/wiki/Conclave"
+    },
+    {
+      "id": "rel-022",
+      "difficulty": 2,
+      "prompt": "Quelle couleur de fumée annonce l'élection d'un nouveau pape ?",
+      "answers": ["Blanche", "Blanc"],
+      "reject": ["Noire"],
+      "source": "https://fr.wikipedia.org/wiki/Conclave"
+    },
+    {
+      "id": "rel-023",
+      "difficulty": 2,
+      "prompt": "Quelle branche du christianisme est née de la Réforme de Luther ?",
+      "answers": ["Protestantisme", "Protestants", "Le protestantisme"],
+      "source": "https://fr.wikipedia.org/wiki/Protestantisme"
+    },
+    {
+      "id": "rel-024",
+      "difficulty": 2,
+      "prompt": "Quelle Église chrétienne est majoritaire en Russie et en Grèce ?",
+      "answers": ["Orthodoxe", "Église orthodoxe", "Orthodoxie"],
+      "source": "https://fr.wikipedia.org/wiki/%C3%89glise_orthodoxe"
+    },
+    {
+      "id": "rel-025",
+      "difficulty": 2,
+      "prompt": "Quel chef spirituel du bouddhisme tibétain vit en exil en Inde ?",
+      "answers": ["Dalaï-lama", "Dalai Lama", "Dalaï Lama", "Dalai-lama"],
+      "source": "https://fr.wikipedia.org/wiki/Dala%C3%AF-lama"
+    },
+    {
+      "id": "rel-026",
+      "difficulty": 2,
+      "prompt": "Quel animal est sacré dans l'hindouisme ?",
+      "answers": ["Vache", "La vache"],
+      "source": "https://fr.wikipedia.org/wiki/Vache_sacr%C3%A9e"
+    },
+    {
+      "id": "rel-027",
+      "difficulty": 2,
+      "prompt": "Comment s'appelle l'état d'éveil ultime recherché par les bouddhistes ?",
+      "answers": ["Nirvana", "Le nirvana", "Éveil"],
+      "source": "https://fr.wikipedia.org/wiki/Nirvana"
+    },
+    {
+      "id": "rel-028",
+      "difficulty": 2,
+      "prompt": "Quelle religion a pour lieu saint le Temple d'or d'Amritsar ?",
+      "answers": ["Sikhisme", "Sikh", "Les sikhs"],
+      "source": "https://fr.wikipedia.org/wiki/Temple_d%27or"
+    },
+    {
+      "id": "rel-029",
+      "difficulty": 2,
+      "prompt": "Quelle religion traditionnelle japonaise honore les kami dans des sanctuaires ?",
+      "answers": ["Shintoïsme", "Shintoisme", "Shinto"],
+      "source": "https://fr.wikipedia.org/wiki/Shinto"
+    },
+    {
+      "id": "rel-030",
+      "difficulty": 2,
+      "prompt": "Quel symbole chrétien représente un poisson, dessiné par les premiers chrétiens ?",
+      "answers": ["Ichthus", "Ichthys", "Poisson"],
+      "source": "https://fr.wikipedia.org/wiki/Ichthus"
+    },
+    {
+      "id": "rel-031",
+      "difficulty": 2,
+      "prompt": "Comment appelle-t-on le jeûne des musulmans pendant un mois ?",
+      "answers": ["Ramadan", "Le ramadan"],
+      "source": "https://fr.wikipedia.org/wiki/Ramadan"
+    },
+    {
+      "id": "rel-032",
+      "difficulty": 2,
+      "prompt": "Quel jour de la semaine est le shabbat, jour de repos juif, à partir du vendredi soir ?",
+      "answers": ["Samedi", "Le samedi"],
+      "source": "https://fr.wikipedia.org/wiki/Shabbat"
+    },
+    {
+      "id": "rel-033",
+      "difficulty": 2,
+      "prompt": "Comment appelle-t-on la cérémonie juive de majorité religieuse d'un garçon à 13 ans ?",
+      "answers": ["Bar mitzvah", "Bar-mitsva", "Bar mitsva", "Bar mitzva"],
+      "source": "https://fr.wikipedia.org/wiki/Bar-mitsva"
+    },
+    {
+      "id": "rel-034",
+      "difficulty": 2,
+      "prompt": "Quel sacrement chrétien fait entrer dans l'Église avec de l'eau ?",
+      "answers": ["Baptême", "Bapteme", "Le baptême"],
+      "source": "https://fr.wikipedia.org/wiki/Bapt%C3%AAme"
+    },
+    {
+      "id": "rel-035",
+      "difficulty": 2,
+      "prompt": "Comment appelle-t-on la période de 40 jours avant Pâques ?",
+      "answers": ["Carême", "Careme", "Le carême"],
+      "source": "https://fr.wikipedia.org/wiki/Car%C3%AAme"
+    },
+    {
+      "id": "rel-036",
+      "difficulty": 2,
+      "prompt": "Quelle religion antique perse a pour prophète Zarathoustra ?",
+      "answers": ["Zoroastrisme", "Mazdéisme", "Mazdeisme"],
+      "source": "https://fr.wikipedia.org/wiki/Zoroastrisme"
+    },
+    {
+      "id": "rel-037",
+      "difficulty": 2,
+      "prompt": "Comment appelle-t-on une personne qui ne croit en aucun dieu ?",
+      "answers": ["Athée", "Athee", "Un athée"],
+      "reject": ["Agnostique"],
+      "source": "https://fr.wikipedia.org/wiki/Ath%C3%A9isme"
+    }
+  ]
+}

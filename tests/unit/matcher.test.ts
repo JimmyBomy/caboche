@@ -2,6 +2,7 @@ import { describe, expect, it } from 'vitest';
 import {
   distance,
   matchAnswer,
+  rememberAnswers,
   mentionsAnswer,
   normalize,
   safeToShow,
@@ -98,6 +99,22 @@ describe('matchAnswer', () => {
     expect(matchAnswer('Lunne', { answers: ['Lune'] })).toBe('correct');
     expect(matchAnswer('Luxxe', { answers: ['Lune'] })).toBe('close');
     expect(matchAnswer('Kanbarrra', { answers: ['Canberra'] })).toBe('close');
+  });
+
+  it("une faute tolérée garde la première lettre : « triathlon » n'est pas « biathlon »", () => {
+    const biathlon = { answers: ['Biathlon'] };
+    expect(matchAnswer('Biatlon', biathlon)).toBe('correct');
+    expect(matchAnswer('triathlon', biathlon)).not.toBe('correct');
+    expect(matchAnswer('Kanbera', { answers: ['Canberra'] })).toBe('close');
+  });
+
+  it("une saisie qui est la réponse d'une autre question n'est jamais une faute de frappe", () => {
+    rememberAnswers([{ answers: ['Pluton'] }, { answers: ['Basketball'] }, { answers: ['Bleu'] }]);
+    expect(matchAnswer('Pluton', { answers: ['Platon'] })).toBe('wrong');
+    expect(matchAnswer('Plton', { answers: ['Platon'] })).toBe('correct');
+    expect(matchAnswer('basketball', { answers: ['Baseball'] })).toBe('wrong');
+    // Un pluriel reste une faute de frappe acceptable.
+    expect(matchAnswer('Bleu', { answers: ['Les Bleus'] })).toBe('correct');
   });
 });
 

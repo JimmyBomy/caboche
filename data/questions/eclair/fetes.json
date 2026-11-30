@@ -1,0 +1,334 @@
+{
+  "theme": "fetes",
+  "questions": [
+    {
+      "id": "fet-001",
+      "difficulty": 1,
+      "prompt": "Quelle fête célèbre-t-on le 25 décembre ?",
+      "answers": ["Noël", "Noel"],
+      "source": "https://fr.wikipedia.org/wiki/No%C3%ABl"
+    },
+    {
+      "id": "fet-002",
+      "difficulty": 2,
+      "prompt": "Quel jour fête-t-on la Saint-Valentin ?",
+      "answers": ["14 février", "14 fevrier", "14/02"],
+      "source": "https://fr.wikipedia.org/wiki/Saint-Valentin"
+    },
+    {
+      "id": "fet-003",
+      "difficulty": 2,
+      "prompt": "Quelle fête du 1er novembre honore tous les saints ?",
+      "answers": ["Toussaint", "La Toussaint"],
+      "reject": ["Halloween"],
+      "source": "https://fr.wikipedia.org/wiki/Toussaint"
+    },
+    {
+      "id": "fet-004",
+      "difficulty": 2,
+      "prompt": "Quelle fête, la veille de la Toussaint, fait sortir les enfants déguisés ?",
+      "answers": ["Halloween"],
+      "source": "https://fr.wikipedia.org/wiki/Halloween"
+    },
+    {
+      "id": "fet-005",
+      "difficulty": 2,
+      "prompt": "Que réclament les enfants à Halloween en disant « Des bonbons ou… » ?",
+      "answers": ["Un sort", "Sort", "Une farce", "Farce"],
+      "source": "https://fr.wikipedia.org/wiki/Halloween"
+    },
+    {
+      "id": "fet-006",
+      "difficulty": 2,
+      "prompt": "Quel légume creusé sert de lanterne à Halloween ?",
+      "answers": ["Citrouille", "Potiron", "Courge"],
+      "source": "https://fr.wikipedia.org/wiki/Jack-o%27-lantern"
+    },
+    {
+      "id": "fet-007",
+      "difficulty": 2,
+      "prompt": "Quelle fête chrétienne célèbre la résurrection de Jésus au printemps ?",
+      "answers": ["Pâques", "Paques"],
+      "source": "https://fr.wikipedia.org/wiki/P%C3%A2ques"
+    },
+    {
+      "id": "fet-008",
+      "difficulty": 2,
+      "prompt": "Quel jour de la semaine tombe toujours la fête de Pâques ?",
+      "answers": ["Dimanche", "Le dimanche"],
+      "source": "https://fr.wikipedia.org/wiki/P%C3%A2ques"
+    },
+    {
+      "id": "fet-009",
+      "difficulty": 2,
+      "prompt": "Quelle fête de février fait manger des crêpes en France ?",
+      "answers": ["Chandeleur", "La Chandeleur"],
+      "source": "https://fr.wikipedia.org/wiki/Chandeleur"
+    },
+    {
+      "id": "fet-010",
+      "difficulty": 2,
+      "prompt": "Quelle fête du 6 janvier fait tirer les rois avec une galette ?",
+      "answers": ["Épiphanie", "Epiphanie", "L'Épiphanie", "Fête des Rois"],
+      "source": "https://fr.wikipedia.org/wiki/%C3%89piphanie"
+    },
+    {
+      "id": "fet-011",
+      "difficulty": 2,
+      "prompt": "Quel jour gras précède le mercredi des Cendres et marque le carnaval ?",
+      "answers": ["Mardi gras", "Mardi"],
+      "source": "https://fr.wikipedia.org/wiki/Mardi_gras"
+    },
+    {
+      "id": "fet-012",
+      "difficulty": 2,
+      "prompt": "Quel jour fait-on des blagues en accrochant un poisson dans le dos ?",
+      "answers": ["1er avril", "Premier avril", "1 avril", "Poisson d'avril"],
+      "source": "https://fr.wikipedia.org/wiki/Poisson_d%27avril"
+    },
+    {
+      "id": "fet-013",
+      "difficulty": 2,
+      "prompt": "Quelle fête internationale a lieu le 1er mai ?",
+      "answers": ["Fête du Travail", "Fete du travail", "Fête des travailleurs"],
+      "source": "https://fr.wikipedia.org/wiki/F%C3%AAte_du_Travail"
+    },
+    {
+      "id": "fet-014",
+      "difficulty": 2,
+      "prompt": "Quelle date commémore la victoire de 1945 en France ?",
+      "answers": ["8 mai", "8 mai 1945"],
+      "source": "https://fr.wikipedia.org/wiki/8_Mai_1945"
+    },
+    {
+      "id": "fet-015",
+      "difficulty": 2,
+      "prompt": "Quel jour célèbre la fête de la musique en France ?",
+      "answers": ["21 juin"],
+      "source": "https://fr.wikipedia.org/wiki/F%C3%AAte_de_la_musique"
+    },
+    {
+      "id": "fet-016",
+      "difficulty": 2,
+      "prompt": "Quelle fête marque la fin du ramadan ?",
+      "answers": ["Aïd el-Fitr", "Aid el-Fitr", "Aïd", "Aid el Fitr", "Aïd al-Fitr"],
+      "source": "https://fr.wikipedia.org/wiki/A%C3%AFd_al-Fitr"
+    },
+    {
+      "id": "fet-017",
+      "difficulty": 2,
+      "prompt": "Quelle fête juive des lumières dure huit jours avec un chandelier ?",
+      "answers": ["Hanoukka", "Hanouka", "Hanukkah", "Hanoukah"],
+      "source": "https://fr.wikipedia.org/wiki/Hanoukka"
+    },
+    {
+      "id": "fet-018",
+      "difficulty": 2,
+      "prompt": "Comment s'appelle le chandelier à neuf branches de Hanoukka ?",
+      "answers": ["Hanoukia", "Hanoukiah", "Ménora", "Menorah"],
+      "source": "https://fr.wikipedia.org/wiki/Hanoukia"
+    },
+    {
+      "id": "fet-019",
+      "difficulty": 2,
+      "prompt": "Quelle fête hindoue des lumières est la plus célébrée en Inde ?",
+      "answers": ["Diwali", "Divali", "Dipavali"],
+      "source": "https://fr.wikipedia.org/wiki/Diwali"
+    },
+    {
+      "id": "fet-020",
+      "difficulty": 2,
+      "prompt": "Quelle fête hindoue fait lancer des poudres colorées au printemps ?",
+      "answers": ["Holi"],
+      "source": "https://fr.wikipedia.org/wiki/Holi"
+    },
+    {
+      "id": "fet-021",
+      "difficulty": 2,
+      "prompt": "Quel nouvel an est fêté avec des dragons et des lanternes, selon le calendrier lunaire ?",
+      "answers": [
+        "Nouvel An chinois",
+        "Nouvel an chinois",
+        "Fête du Printemps",
+        "Nouvel an lunaire"
+      ],
+      "source": "https://fr.wikipedia.org/wiki/Nouvel_An_chinois"
+    },
+    {
+      "id": "fet-022",
+      "difficulty": 2,
+      "prompt": "Combien d'animaux compte le zodiaque chinois ?",
+      "answers": ["12", "douze"],
+      "source": "https://fr.wikipedia.org/wiki/Zodiaque_chinois"
+    },
+    {
+      "id": "fet-023",
+      "difficulty": 2,
+      "prompt": "Quelle fête américaine du quatrième jeudi de novembre se célèbre avec une dinde ?",
+      "answers": ["Thanksgiving", "Action de grâce", "Action de grâces"],
+      "source": "https://fr.wikipedia.org/wiki/Thanksgiving"
+    },
+    {
+      "id": "fet-024",
+      "difficulty": 2,
+      "prompt": "Quelle date est la fête nationale des États-Unis ?",
+      "answers": ["4 juillet", "4 juillet 1776", "Independence Day"],
+      "source": "https://fr.wikipedia.org/wiki/Jour_de_l%27Ind%C3%A9pendance_%28%C3%89tats-Unis%29"
+    },
+    {
+      "id": "fet-025",
+      "difficulty": 2,
+      "prompt": "Quel saint patron de l'Irlande est fêté le 17 mars en vert ?",
+      "answers": ["Saint Patrick", "Saint-Patrick", "Patrick"],
+      "source": "https://fr.wikipedia.org/wiki/Saint-Patrick"
+    },
+    {
+      "id": "fet-026",
+      "difficulty": 2,
+      "prompt": "Quelle fête mexicaine honore les défunts avec des crânes en sucre ?",
+      "answers": ["Jour des morts", "Día de los Muertos", "Dia de los Muertos", "Fête des morts"],
+      "source": "https://fr.wikipedia.org/wiki/Jour_des_morts_%28Mexique%29"
+    },
+    {
+      "id": "fet-027",
+      "difficulty": 2,
+      "prompt": "Dans quelle ville a lieu le plus célèbre carnaval du monde, avec ses écoles de samba ?",
+      "answers": ["Rio de Janeiro", "Rio"],
+      "source": "https://fr.wikipedia.org/wiki/Carnaval_de_Rio_de_Janeiro"
+    },
+    {
+      "id": "fet-028",
+      "difficulty": 2,
+      "prompt": "Dans quelle ville italienne a lieu un carnaval aux masques célèbres ?",
+      "answers": ["Venise"],
+      "source": "https://fr.wikipedia.org/wiki/Carnaval_de_Venise"
+    },
+    {
+      "id": "fet-029",
+      "difficulty": 2,
+      "prompt": "Quelle fête de la bière a lieu chaque automne à Munich ?",
+      "answers": ["Oktoberfest", "Fête de la bière"],
+      "source": "https://fr.wikipedia.org/wiki/Oktoberfest"
+    },
+    {
+      "id": "fet-030",
+      "difficulty": 2,
+      "prompt": "Quelle fête espagnole de Buñol fait se lancer des tomates ?",
+      "answers": ["Tomatina", "La Tomatina"],
+      "source": "https://fr.wikipedia.org/wiki/La_Tomatina"
+    },
+    {
+      "id": "fet-031",
+      "difficulty": 2,
+      "prompt": "Quelle fête de Pampelune est célèbre pour ses lâchers de taureaux ?",
+      "answers": ["San Fermín", "San Fermin", "Fêtes de San Fermín", "Sanfermines"],
+      "source": "https://fr.wikipedia.org/wiki/F%C3%AAtes_de_San_Ferm%C3%ADn"
+    },
+    {
+      "id": "fet-032",
+      "difficulty": 2,
+      "prompt": "Quelle ville de la Côte d'Azur a une fête du Citron ?",
+      "answers": ["Menton"],
+      "source": "https://fr.wikipedia.org/wiki/F%C3%AAte_du_citron"
+    },
+    {
+      "id": "fet-033",
+      "difficulty": 2,
+      "prompt": "Quelle ville du Nord est célèbre pour ses géants lors de son carnaval, avec la bande des pêcheurs ?",
+      "answers": ["Dunkerque"],
+      "source": "https://fr.wikipedia.org/wiki/Carnaval_de_Dunkerque"
+    },
+    {
+      "id": "fet-034",
+      "difficulty": 2,
+      "prompt": "Quel personnage apporte des cadeaux aux enfants dans la nuit de Noël ?",
+      "answers": ["Père Noël", "Pere Noel", "Le Père Noël", "Santa Claus"],
+      "source": "https://fr.wikipedia.org/wiki/P%C3%A8re_No%C3%ABl"
+    },
+    {
+      "id": "fet-035",
+      "difficulty": 2,
+      "prompt": "Quel animal tire le traîneau du Père Noël ?",
+      "answers": ["Renne", "Rennes", "Les rennes"],
+      "source": "https://fr.wikipedia.org/wiki/Renne"
+    },
+    {
+      "id": "fet-036",
+      "difficulty": 2,
+      "prompt": "Comment s'appelle le renne au nez rouge du Père Noël ?",
+      "answers": ["Rudolph", "Rodolphe"],
+      "source": "https://fr.wikipedia.org/wiki/Rudolph_le_renne_au_nez_rouge"
+    },
+    {
+      "id": "fet-037",
+      "difficulty": 2,
+      "prompt": "Quel saint apporte des cadeaux aux enfants du nord-est de la France le 6 décembre ?",
+      "answers": ["Saint Nicolas", "Saint-Nicolas", "Nicolas"],
+      "source": "https://fr.wikipedia.org/wiki/Saint_Nicolas"
+    },
+    {
+      "id": "fet-038",
+      "difficulty": 2,
+      "prompt": "Quel compagnon effrayant accompagne Saint Nicolas pour punir les enfants pas sages ?",
+      "answers": ["Père Fouettard", "Pere Fouettard"],
+      "source": "https://fr.wikipedia.org/wiki/P%C3%A8re_Fouettard"
+    },
+    {
+      "id": "fet-039",
+      "difficulty": 2,
+      "prompt": "Quel petit calendrier fait ouvrir une case par jour avant Noël ?",
+      "answers": ["Calendrier de l'Avent", "Calendrier de l'avent", "Avent"],
+      "source": "https://fr.wikipedia.org/wiki/Calendrier_de_l%27Avent"
+    },
+    {
+      "id": "fet-040",
+      "difficulty": 2,
+      "prompt": "Quelle plante d'hiver fait s'embrasser ceux qui passent dessous au Nouvel An ?",
+      "answers": ["Gui", "Le gui"],
+      "source": "https://fr.wikipedia.org/wiki/Gui"
+    },
+    {
+      "id": "fet-041",
+      "difficulty": 2,
+      "prompt": "Comment appelle-t-on le repas de fête du 24 décembre au soir ?",
+      "answers": ["Réveillon", "Reveillon", "Le réveillon"],
+      "source": "https://fr.wikipedia.org/wiki/R%C3%A9veillon"
+    },
+    {
+      "id": "fet-042",
+      "difficulty": 2,
+      "prompt": "Quels œufs cache-t-on dans les jardins à Pâques ?",
+      "answers": ["Œufs en chocolat", "Oeufs en chocolat", "Chocolat", "Œufs de Pâques"],
+      "source": "https://fr.wikipedia.org/wiki/%C5%92uf_de_P%C3%A2ques"
+    },
+    {
+      "id": "fet-043",
+      "difficulty": 2,
+      "prompt": "Selon la tradition française, qui rapporte les œufs de Pâques en revenant de Rome ?",
+      "answers": ["Les cloches", "Cloches", "Cloche"],
+      "reject": ["Lapin"],
+      "source": "https://fr.wikipedia.org/wiki/Cloches_de_P%C3%A2ques"
+    },
+    {
+      "id": "fet-044",
+      "difficulty": 2,
+      "prompt": "Quel anniversaire de mariage correspond à 50 ans ?",
+      "answers": ["Noces d'or", "Or"],
+      "source": "https://fr.wikipedia.org/wiki/Anniversaire_de_mariage"
+    },
+    {
+      "id": "fet-045",
+      "difficulty": 3,
+      "prompt": "Quel anniversaire de mariage correspond à 25 ans ?",
+      "answers": ["Noces d'argent", "Argent"],
+      "source": "https://fr.wikipedia.org/wiki/Anniversaire_de_mariage"
+    },
+    {
+      "id": "fet-046",
+      "difficulty": 2,
+      "prompt": "En France, la fête des mères a lieu le plus souvent le dernier dimanche de quel mois ?",
+      "answers": ["Mai"],
+      "source": "https://fr.wikipedia.org/wiki/F%C3%AAte_des_m%C3%A8res"
+    }
+  ]
+}

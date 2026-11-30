@@ -68,7 +68,9 @@ describe('banque de questions Éclair', () => {
   it('en enchaînant les parties, aucune question ne revient avant que la banque soit épuisée', () => {
     const settings: GameSettings = { rounds: 15, timeSec: 15, difficulty: 'melange', themes: [] };
     const seen = new Map<string, number>();
-    const games = Math.floor(bank.length / settings.rounds);
+    // Sur la toute fin, les questions neuves restantes sont dans peu de thèmes : le tirage
+    // préfère alors ressortir une question plutôt que d'enchaîner deux fois le même thème.
+    const games = Math.floor((bank.length / settings.rounds) * 0.9);
     for (let g = 0; g < games; g++) {
       const drawn = drawQuestions(bank, settings, seen, g + 7);
       expect(drawn).toHaveLength(15);
@@ -92,6 +94,24 @@ describe('banque de questions Éclair', () => {
     const seen = new Map(easy.map((q) => [q.id, 1]));
     const drawn = drawQuestions(bank, settings, seen, 3);
     expect(drawn.every((q) => !seen.has(q.id))).toBe(true);
+  });
+
+  it("deux questions de suite n'ont jamais le même thème", () => {
+    for (const themes of [
+      [],
+      ['sport', 'cinema'],
+      ['sport', 'cinema', 'histoire'],
+    ] as GameSettings['themes'][]) {
+      const settings: GameSettings = { rounds: 20, timeSec: 15, difficulty: 'normal', themes };
+      const seen = new Map<string, number>();
+      for (let g = 0; g < 30; g++) {
+        const drawn = drawQuestions(bank, settings, seen, g + 11);
+        const themesInOrder = drawn.map((q) => q.theme);
+        themesInOrder.forEach((th, i) => expect(th).not.toBe(themesInOrder[i - 1]));
+        if (themes.length === 0) expect(new Set(drawn.map((q) => q.theme)).size).toBe(20);
+        for (const q of drawn) seen.set(q.id, (seen.get(q.id) ?? 0) + 1);
+      }
+    }
   });
 
   it('à vue égale, le bon niveau passe en premier', () => {

@@ -424,8 +424,10 @@ export function drawQuestions(
   const themes = new Set(settings.themes.length ? settings.themes : bank.map((q) => q.theme));
   const inThemes = bank.filter((q) => themes.has(q.theme));
   const level = settings.difficulty === 'melange' ? null : DIFFICULTY_LEVEL[settings.difficulty];
-  const tierOf = (q: EclairQuestion) =>
-    (seen.get(q.id) ?? 0) * 2 + (level === null || q.difficulty === level ? 0 : 1);
+  // Le niveau compte moins que la variété : à vue égale, une question d'un autre niveau
+  // passe avant un deuxième tour du même thème.
+  const tierOf = (q: EclairQuestion) => seen.get(q.id) ?? 0;
+  const offLevel = (q: EclairQuestion) => (level === null || q.difficulty === level ? 0 : 1);
 
   const tiers = new Map<number, EclairQuestion[]>();
   for (const q of shuffle(inThemes, random)) {
@@ -444,21 +446,88 @@ export function drawQuestions(
       list.push(q);
       byTheme.set(q.theme, list);
     }
-    // Les thèmes déjà servis dans la partie passent après les autres.
-    const used = new Set(out.map((q) => q.theme));
-    let order = shuffle([...byTheme.keys()], random).sort(
-      (a, b) => Number(used.has(a)) - Number(used.has(b)),
-    );
-    while (out.length < settings.rounds && order.length) {
-      for (const theme of order) {
-        const q = byTheme.get(theme)?.pop();
-        if (q && out.length < settings.rounds) out.push(q);
-      }
-      order = shuffle(
-        order.filter((th) => (byTheme.get(th)?.length ?? 0) > 0),
+    // Le bon niveau en fin de liste, pour sortir en premier avec pop().
+    for (const list of byTheme.values()) list.sort((a, b) => offLevel(b) - offLevel(a));
+    // On sert toujours un des thèmes les moins présents dans la partie : les thèmes
+    // se répartissent au mieux, même d'un palier à l'autre.
+    const count = new Map<Theme, number>();
+    for (const q of out) count.set(q.theme, (count.get(q.theme) ?? 0) + 1);
+    while (out.length < settings.rounds) {
+      const open = shuffle(
+        [...byTheme.values()].filter((list) => list.length > 0),
         random,
       );
+      const fewest = Math.min(...open.map((list) => count.get(list[0]?.theme as Theme) ?? 0));
+      const rank = (list: EclairQuestion[]) => {
+        const q = list.at(-1);
+        return !q || (count.get(q.theme) ?? 0) > fewest ? 9 : offLevel(q);
+      };
+      const q = open.sort((a, b) => rank(a) - rank(b))[0]?.pop();
+      if (!q) break;
+      out.push(q);
+      count.set(q.theme, fewest + 1);
     }
+  }
+  // Si un thème prend plus de la moitié de la partie, il se suivrait forcément : on
+  // échange ses dernières questions contre celles d'autres thèmes, même déjà vues.
+  const chosen = new Set(out);
+  const spare = shuffle(
+    inThemes.filter((q) => !chosen.has(q)),
+    random,
+  ).sort((a, b) => tierOf(a) * 2 + offLevel(a) - (tierOf(b) * 2 + offLevel(b)));
+  for (;;) {
+    const count = new Map<Theme, number>();
+    for (const q of out) count.set(q.theme, (count.get(q.theme) ?? 0) + 1);
+    const [heavy, most] = [...count.entries()].sort((a, b) => b[1] - a[1])[0] ?? [null, 0];
+    if (!heavy || most <= Math.ceil(out.length / 2)) break;
+    const i = spare.findIndex((q) => q.theme !== heavy);
+    const swap = spare.splice(i, 1)[0];
+    if (i < 0 || !swap) break;
+    out[out.map((q) => q.theme).lastIndexOf(heavy)] = swap;
+  }
+  return spreadThemes(out);
+}
+
+/**
+ * Remet les questions dans un ordre où deux questions de suite n'ont jamais le même thème,
+ * quand c'est possible. L'ordre du tirage est gardé au mieux (les questions neuves d'abord) :
+ * on prend la première question qui ne suit pas son propre thème et ne bloque pas la suite.
+ */
+export function spreadThemes<T extends { theme: string }>(items: T[]): T[] {
+  const left = [...items];
+  const out: T[] = [];
+  const counts = () => {
+    const c = new Map<string, number>();
+    for (const q of left) c.set(q.theme, (c.get(q.theme) ?? 0) + 1);
+    return c;
+  };
+  // Après avoir posé `placed`, reste-t-il un ordre possible pour `left` ?
+  const stillPossible = (placed: string) => {
+    const r = left.length;
+    for (const [th, n] of counts()) {
+      if (n > (th === placed ? Math.floor(r / 2) : Math.ceil(r / 2))) return false;
+    }
+    return true;
+  };
+  while (left.length) {
+    const previous = out.at(-1)?.theme;
+    let pick = -1;
+    for (let i = 0; i < left.length && pick < 0; i++) {
+      const q = left[i];
+      if (!q || q.theme === previous) continue;
+      left.splice(i, 1);
+      if (stillPossible(q.theme)) pick = i;
+      left.splice(i, 0, q);
+    }
+    if (pick < 0) {
+      // Impossible d'éviter la répétition : on prend le thème le plus chargé.
+      const c = counts();
+      const most = Math.max(...c.values());
+      pick = left.findIndex((q) => q.theme !== previous && c.get(q.theme) === most);
+      if (pick < 0) pick = 0;
+    }
+    const [q] = left.splice(pick, 1);
+    if (q) out.push(q);
   }
   return out;
 }

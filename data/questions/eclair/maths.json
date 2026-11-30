@@ -1,0 +1,438 @@
+{
+  "theme": "maths",
+  "questions": [
+    {
+      "id": "mat-001",
+      "difficulty": 2,
+      "prompt": "Combien font 9 fois 7 ?",
+      "answers": ["63"],
+      "source": "https://fr.wikipedia.org/wiki/Table_de_multiplication"
+    },
+    {
+      "id": "mat-002",
+      "difficulty": 2,
+      "prompt": "Combien font 8 fois 9 ?",
+      "answers": ["72"],
+      "source": "https://fr.wikipedia.org/wiki/Table_de_multiplication"
+    },
+    {
+      "id": "mat-003",
+      "difficulty": 2,
+      "prompt": "Combien font 15 fois 4 ?",
+      "answers": ["60"],
+      "source": "https://fr.wikipedia.org/wiki/Multiplication"
+    },
+    {
+      "id": "mat-004",
+      "difficulty": 2,
+      "prompt": "Combien font 25 fois 4 ?",
+      "answers": ["100"],
+      "source": "https://fr.wikipedia.org/wiki/Multiplication"
+    },
+    {
+      "id": "mat-005",
+      "difficulty": 2,
+      "prompt": "Combien font 1 000 divisé par 8 ?",
+      "answers": ["125"],
+      "source": "https://fr.wikipedia.org/wiki/Division"
+    },
+    {
+      "id": "mat-006",
+      "difficulty": 2,
+      "prompt": "Combien vaut 2 puissance 10 ?",
+      "answers": ["1024"],
+      "source": "https://fr.wikipedia.org/wiki/Puissance_de_deux"
+    },
+    {
+      "id": "mat-007",
+      "difficulty": 2,
+      "prompt": "Combien vaut 3 au carré ?",
+      "answers": ["9", "neuf"],
+      "source": "https://fr.wikipedia.org/wiki/Carr%C3%A9_%28alg%C3%A8bre%29"
+    },
+    {
+      "id": "mat-008",
+      "difficulty": 2,
+      "prompt": "Combien vaut 5 au cube ?",
+      "answers": ["125"],
+      "source": "https://fr.wikipedia.org/wiki/Cube_%28alg%C3%A8bre%29"
+    },
+    {
+      "id": "mat-009",
+      "difficulty": 2,
+      "prompt": "Quelle est la racine carrée de 81 ?",
+      "answers": ["9", "neuf"],
+      "source": "https://fr.wikipedia.org/wiki/Racine_carr%C3%A9e"
+    },
+    {
+      "id": "mat-010",
+      "difficulty": 2,
+      "prompt": "Quelle est la racine carrée de 169 ?",
+      "answers": ["13", "treize"],
+      "source": "https://fr.wikipedia.org/wiki/Racine_carr%C3%A9e"
+    },
+    {
+      "id": "mat-011",
+      "difficulty": 2,
+      "prompt": "Combien font 50 % de 80 ?",
+      "answers": ["40"],
+      "source": "https://fr.wikipedia.org/wiki/Pourcentage"
+    },
+    {
+      "id": "mat-012",
+      "difficulty": 2,
+      "prompt": "Combien font 10 % de 250 ?",
+      "answers": ["25"],
+      "source": "https://fr.wikipedia.org/wiki/Pourcentage"
+    },
+    {
+      "id": "mat-013",
+      "difficulty": 2,
+      "prompt": "Combien font 25 % de 200 ?",
+      "answers": ["50"],
+      "source": "https://fr.wikipedia.org/wiki/Pourcentage"
+    },
+    {
+      "id": "mat-014",
+      "difficulty": 2,
+      "prompt": "Quelle fraction correspond à 0,5 ?",
+      "answers": ["1/2", "Un demi", "Une demie", "1 sur 2"],
+      "source": "https://fr.wikipedia.org/wiki/Fraction_%28math%C3%A9matiques%29"
+    },
+    {
+      "id": "mat-015",
+      "difficulty": 2,
+      "prompt": "Quelle fraction correspond à 0,25 ?",
+      "answers": ["1/4", "Un quart", "1 sur 4"],
+      "source": "https://fr.wikipedia.org/wiki/Fraction_%28math%C3%A9matiques%29"
+    },
+    {
+      "id": "mat-016",
+      "difficulty": 2,
+      "prompt": "Combien y a-t-il de minutes dans une journée ?",
+      "answers": ["1440"],
+      "source": "https://fr.wikipedia.org/wiki/Jour"
+    },
+    {
+      "id": "mat-017",
+      "difficulty": 2,
+      "prompt": "Combien y a-t-il de jours dans une année bissextile ?",
+      "answers": ["366"],
+      "source": "https://fr.wikipedia.org/wiki/Ann%C3%A9e_bissextile"
+    },
+    {
+      "id": "mat-018",
+      "difficulty": 2,
+      "prompt": "Tous les combien d'années revient une année bissextile, en général ?",
+      "answers": ["4", "quatre"],
+      "source": "https://fr.wikipedia.org/wiki/Ann%C3%A9e_bissextile"
+    },
+    {
+      "id": "mat-019",
+      "difficulty": 2,
+      "prompt": "Combien de semaines compte une année, à peu près ?",
+      "answers": ["52", "cinquante-deux"],
+      "source": "https://fr.wikipedia.org/wiki/Semaine"
+    },
+    {
+      "id": "mat-020",
+      "difficulty": 2,
+      "prompt": "Combien de mois de l'année comptent 31 jours ?",
+      "answers": ["7", "sept"],
+      "source": "https://fr.wikipedia.org/wiki/Mois"
+    },
+    {
+      "id": "mat-021",
+      "difficulty": 2,
+      "prompt": "Combien de zéros compte un million ?",
+      "answers": ["6", "six"],
+      "source": "https://fr.wikipedia.org/wiki/Million"
+    },
+    {
+      "id": "mat-022",
+      "difficulty": 2,
+      "prompt": "Combien de zéros compte un milliard ?",
+      "answers": ["9", "neuf"],
+      "source": "https://fr.wikipedia.org/wiki/Milliard"
+    },
+    {
+      "id": "mat-023",
+      "difficulty": 2,
+      "prompt": "Combien de millions y a-t-il dans un milliard ?",
+      "answers": ["1000", "mille"],
+      "source": "https://fr.wikipedia.org/wiki/Milliard"
+    },
+    {
+      "id": "mat-024",
+      "difficulty": 2,
+      "prompt": "Comment appelle-t-on un nombre divisible seulement par 1 et par lui-même ?",
+      "answers": ["Nombre premier", "Premier", "Un nombre premier"],
+      "source": "https://fr.wikipedia.org/wiki/Nombre_premier"
+    },
+    {
+      "id": "mat-025",
+      "difficulty": 2,
+      "prompt": "Quel nombre vient après 1, 1, 2, 3, 5, 8, 13 dans la suite de Fibonacci ?",
+      "answers": ["21", "vingt et un", "vingt-et-un"],
+      "source": "https://fr.wikipedia.org/wiki/Suite_de_Fibonacci"
+    },
+    {
+      "id": "mat-026",
+      "difficulty": 2,
+      "prompt": "Quel nombre suit 2, 4, 8, 16 ?",
+      "answers": ["32"],
+      "source": "https://fr.wikipedia.org/wiki/Suite_g%C3%A9om%C3%A9trique"
+    },
+    {
+      "id": "mat-027",
+      "difficulty": 2,
+      "prompt": "Comment appelle-t-on le résultat d'une addition ?",
+      "answers": ["Somme", "La somme"],
+      "source": "https://fr.wikipedia.org/wiki/Addition"
+    },
+    {
+      "id": "mat-028",
+      "difficulty": 2,
+      "prompt": "Comment appelle-t-on le résultat d'une multiplication ?",
+      "answers": ["Produit", "Le produit"],
+      "source": "https://fr.wikipedia.org/wiki/Multiplication"
+    },
+    {
+      "id": "mat-029",
+      "difficulty": 2,
+      "prompt": "Comment appelle-t-on le résultat d'une division ?",
+      "answers": ["Quotient", "Le quotient"],
+      "source": "https://fr.wikipedia.org/wiki/Division"
+    },
+    {
+      "id": "mat-030",
+      "difficulty": 2,
+      "prompt": "Comment appelle-t-on le résultat d'une soustraction ?",
+      "answers": ["Différence", "Difference", "La différence"],
+      "source": "https://fr.wikipedia.org/wiki/Soustraction"
+    },
+    {
+      "id": "mat-031",
+      "difficulty": 2,
+      "prompt": "Quel symbole mathématique ressemble à un 8 couché ?",
+      "answers": ["Infini", "L'infini"],
+      "source": "https://fr.wikipedia.org/wiki/Infini"
+    },
+    {
+      "id": "mat-032",
+      "difficulty": 2,
+      "prompt": "Combien de degrés compte un tour complet ?",
+      "answers": ["360"],
+      "source": "https://fr.wikipedia.org/wiki/Degr%C3%A9_%28angle%29"
+    },
+    {
+      "id": "mat-033",
+      "difficulty": 2,
+      "prompt": "Comment appelle-t-on un angle de plus de 90 degrés et de moins de 180 ?",
+      "answers": ["Obtus", "Angle obtus"],
+      "reject": ["Aigu"],
+      "source": "https://fr.wikipedia.org/wiki/Angle_obtus"
+    },
+    {
+      "id": "mat-034",
+      "difficulty": 2,
+      "prompt": "Comment appelle-t-on un angle de moins de 90 degrés ?",
+      "answers": ["Aigu", "Angle aigu"],
+      "reject": ["Obtus"],
+      "source": "https://fr.wikipedia.org/wiki/Angle_aigu"
+    },
+    {
+      "id": "mat-035",
+      "difficulty": 2,
+      "prompt": "Comment appelle-t-on un triangle qui a deux côtés égaux ?",
+      "answers": ["Isocèle", "Isocele", "Triangle isocèle"],
+      "reject": ["Équilatéral"],
+      "source": "https://fr.wikipedia.org/wiki/Triangle_isoc%C3%A8le"
+    },
+    {
+      "id": "mat-036",
+      "difficulty": 2,
+      "prompt": "Comment appelle-t-on la distance du centre d'un cercle à son bord ?",
+      "answers": ["Rayon", "Le rayon"],
+      "reject": ["Diamètre"],
+      "source": "https://fr.wikipedia.org/wiki/Rayon_%28g%C3%A9om%C3%A9trie%29"
+    },
+    {
+      "id": "mat-037",
+      "difficulty": 2,
+      "prompt": "Comment appelle-t-on le contour d'un cercle ?",
+      "answers": ["Circonférence", "Circonference", "Périmètre"],
+      "source": "https://fr.wikipedia.org/wiki/Cercle"
+    },
+    {
+      "id": "mat-038",
+      "difficulty": 2,
+      "prompt": "Combien d'arêtes possède un cube ?",
+      "answers": ["12", "douze"],
+      "source": "https://fr.wikipedia.org/wiki/Cube"
+    },
+    {
+      "id": "mat-039",
+      "difficulty": 2,
+      "prompt": "Combien de sommets possède un cube ?",
+      "answers": ["8", "huit"],
+      "source": "https://fr.wikipedia.org/wiki/Cube"
+    },
+    {
+      "id": "mat-040",
+      "difficulty": 2,
+      "prompt": "Quel solide a la forme d'un ballon ?",
+      "answers": ["Sphère", "Sphere", "Boule"],
+      "source": "https://fr.wikipedia.org/wiki/Sph%C3%A8re"
+    },
+    {
+      "id": "mat-041",
+      "difficulty": 2,
+      "prompt": "Quel solide a la forme d'une boîte de conserve ?",
+      "answers": ["Cylindre", "Le cylindre"],
+      "source": "https://fr.wikipedia.org/wiki/Cylindre"
+    },
+    {
+      "id": "mat-042",
+      "difficulty": 2,
+      "prompt": "Quel solide a une base et un sommet, comme un cornet de glace ?",
+      "answers": ["Cône", "Cone", "Le cône"],
+      "source": "https://fr.wikipedia.org/wiki/C%C3%B4ne_%28g%C3%A9om%C3%A9trie%29"
+    },
+    {
+      "id": "mat-043",
+      "difficulty": 2,
+      "prompt": "Comment appelle-t-on un polygone à dix côtés ?",
+      "answers": ["Décagone", "Decagone"],
+      "source": "https://fr.wikipedia.org/wiki/D%C3%A9cagone"
+    },
+    {
+      "id": "mat-044",
+      "difficulty": 2,
+      "prompt": "Quel mathématicien grec est l'auteur des « Éléments », base de la géométrie ?",
+      "answers": ["Euclide"],
+      "source": "https://fr.wikipedia.org/wiki/Euclide"
+    },
+    {
+      "id": "mat-045",
+      "difficulty": 2,
+      "prompt": "Quel mathématicien grec a donné son nom à un théorème sur les droites parallèles dans un triangle ?",
+      "answers": ["Thalès", "Thales"],
+      "reject": ["Pythagore"],
+      "source": "https://fr.wikipedia.org/wiki/Th%C3%A9or%C3%A8me_de_Thal%C3%A8s"
+    },
+    {
+      "id": "mat-046",
+      "difficulty": 2,
+      "prompt": "Quel mathématicien français a inventé le repère avec abscisses et ordonnées ?",
+      "answers": ["René Descartes", "Descartes", "Rene Descartes"],
+      "lastNameOk": true,
+      "source": "https://fr.wikipedia.org/wiki/Ren%C3%A9_Descartes"
+    },
+    {
+      "id": "mat-047",
+      "difficulty": 3,
+      "prompt": "Quel théorème de Fermat n'a été démontré qu'en 1994 par Andrew Wiles ?",
+      "answers": [
+        "Dernier théorème de Fermat",
+        "Grand théorème de Fermat",
+        "Dernier theoreme de Fermat",
+        "Grand theoreme de Fermat"
+      ],
+      "source": "https://fr.wikipedia.org/wiki/Dernier_th%C3%A9or%C3%A8me_de_Fermat"
+    },
+    {
+      "id": "mat-048",
+      "difficulty": 2,
+      "prompt": "Quels chiffres utilisons-nous aujourd'hui, venus d'Inde par le monde arabe ?",
+      "answers": ["Chiffres arabes", "Arabes"],
+      "reject": ["Romains"],
+      "source": "https://fr.wikipedia.org/wiki/Chiffres_arabes"
+    },
+    {
+      "id": "mat-049",
+      "difficulty": 2,
+      "prompt": "Combien vaut le chiffre romain X ?",
+      "answers": ["10", "dix"],
+      "source": "https://fr.wikipedia.org/wiki/Num%C3%A9ration_romaine"
+    },
+    {
+      "id": "mat-050",
+      "difficulty": 2,
+      "prompt": "Comment s'écrit 2024 en chiffres romains ?",
+      "answers": ["MMXXIV"],
+      "source": "https://fr.wikipedia.org/wiki/Num%C3%A9ration_romaine"
+    },
+    {
+      "id": "mat-051",
+      "difficulty": 2,
+      "prompt": "Combien vaut le nombre romain XIV ? Donne-le en chiffres.",
+      "answers": ["14"],
+      "source": "https://fr.wikipedia.org/wiki/Num%C3%A9ration_romaine"
+    },
+    {
+      "id": "mat-052",
+      "difficulty": 2,
+      "prompt": "Combien de chiffres différents utilise le système décimal ?",
+      "answers": ["10", "dix"],
+      "source": "https://fr.wikipedia.org/wiki/Syst%C3%A8me_d%C3%A9cimal"
+    },
+    {
+      "id": "mat-053",
+      "difficulty": 2,
+      "prompt": "Combien vaut la moitié d'un tiers ?",
+      "answers": ["1/6", "Un sixième", "1 sur 6"],
+      "source": "https://fr.wikipedia.org/wiki/Fraction_%28math%C3%A9matiques%29"
+    },
+    {
+      "id": "mat-054",
+      "difficulty": 2,
+      "prompt": "Combien de secondes y a-t-il dans 3 minutes ?",
+      "answers": ["180"],
+      "source": "https://fr.wikipedia.org/wiki/Minute"
+    },
+    {
+      "id": "mat-055",
+      "difficulty": 2,
+      "prompt": "Combien font 7 + 7 × 7 ?",
+      "answers": ["56"],
+      "fact": "On multiplie avant d'additionner.",
+      "source": "https://fr.wikipedia.org/wiki/Ordre_des_op%C3%A9rations"
+    },
+    {
+      "id": "mat-056",
+      "difficulty": 2,
+      "prompt": "Combien font 100 - 4 × 5 ?",
+      "answers": ["80"],
+      "source": "https://fr.wikipedia.org/wiki/Ordre_des_op%C3%A9rations"
+    },
+    {
+      "id": "mat-057",
+      "difficulty": 2,
+      "prompt": "Combien de mètres compte un kilomètre ?",
+      "answers": ["1000", "mille"],
+      "source": "https://fr.wikipedia.org/wiki/Kilom%C3%A8tre"
+    },
+    {
+      "id": "mat-058",
+      "difficulty": 2,
+      "prompt": "Combien de litres compte un mètre cube ?",
+      "answers": ["1000", "mille"],
+      "source": "https://fr.wikipedia.org/wiki/M%C3%A8tre_cube"
+    },
+    {
+      "id": "mat-059",
+      "difficulty": 2,
+      "prompt": "Combien de mètres carrés compte un hectare ?",
+      "answers": ["10000", "10 000"],
+      "source": "https://fr.wikipedia.org/wiki/Hectare"
+    },
+    {
+      "id": "mat-060",
+      "difficulty": 2,
+      "prompt": "Combien de centimètres compte un pouce, environ ?",
+      "answers": ["2,54", "2.54", "2,5", "2.5"],
+      "source": "https://fr.wikipedia.org/wiki/Pouce_%28unit%C3%A9%29"
+    }
+  ]
+}
