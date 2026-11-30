@@ -88,10 +88,22 @@ export function createCabocheServer(
 
   app.get('/s/:code', (req, res, next) => {
     if (!CODE_PATTERN.test(req.params.code.toUpperCase())) return next();
+    res.setHeader('Cache-Control', 'no-cache');
     res.sendFile(join(dir, 'room.html'));
   });
 
-  app.use(express.static(dir, { index: 'index.html', maxAge: '1h' }));
+  app.use(
+    express.static(dir, {
+      index: 'index.html',
+      setHeaders: (res, path) => {
+        // Les pages sont toujours revalidées ; les fichiers à empreinte ne changent jamais.
+        if (path.endsWith('.html')) res.setHeader('Cache-Control', 'no-cache');
+        else if (/-[A-Za-z0-9]{8,}\.(js|css)(\.map)?$/.test(path)) {
+          res.setHeader('Cache-Control', 'public, max-age=31536000, immutable');
+        } else res.setHeader('Cache-Control', 'public, max-age=3600');
+      },
+    }),
+  );
 
   return {
     httpServer,
