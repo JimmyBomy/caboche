@@ -67,3 +67,11 @@ Aucun `helmet` : les quatre en têtes de sécurité tiennent en quinze lignes da
 - **Ce qui compte** : seulement une partie arrivée au podium, avec au moins deux appareils différents qui ont tenté au moins une réponse. Deux onglets du même appareil comptent pour un. Au plus 40 parties comptées par heure et par appareil. Une victoire, c'est la 1re place avec plus de 0 point. Le temps de jeu est la durée de la partie, du compte à rebours au podium.
 - **Triche possible** : deux navigateurs sur le même ordinateur font deux « appareils ». On l'accepte : c'est un classement entre potes, pas une compétition à enjeu.
 - **Classements** : victoires (par défaut), parties, temps de jeu, bonnes réponses, points. Ex aequo au même rang ; les lignes à zéro ne sont pas listées. 100 premiers affichés, plus la fiche du joueur sur cet appareil avec son rang.
+
+## Logo
+
+- **La carte** : une carte du jeu, penchée, bandeau moutarde, un grand C à l'encre et l'ombre portée dure du site. C'est l'objet central de Caboche (les cartes de l'accueil et des questions) et la seule piste testée qui reste lisible à 16 px dans un onglet. Écartées : un C avec un pion moutarde (ressemble à un « G » en petit) et un mini éventail de trois cartes (illisible en favicon).
+- Le mot « Caboche » garde Bricolage Grotesque 800 et son ombre, comme avant : on ajoute une marque, on ne change pas l'identité.
+- Les SVG sont générés par `scripts/logo/dessiner.py` : les lettres y sont converties en tracés, donc le favicon et `logo.svg` s'affichent pareil sans la police. Les PNG, `favicon.ico` et `og.jpg` sont tirés par `scripts/logo/rendre.mjs` (Playwright, hors de `npm run check`) et versionnés.
+- Favicon sur fond tapis (lisible sur les onglets clairs et sombres). Icônes d'application en carré plein : le téléphone arrondit lui-même, et la carte tient dans la zone sûre des icônes « maskable ».
+- `og.jpg` refaite dans le style « table de jeu » : l'ancienne datait du premier design (fond noir, autre police).

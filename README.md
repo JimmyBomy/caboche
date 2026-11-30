@@ -1,5 +1,7 @@
 # Caboche
 
+<img src="client/img/logo.svg" alt="Caboche" width="320">
+
 Jeu de culture générale multijoueur en direct, entre potes, dans le navigateur. Sans compte, sur ordinateur et téléphone.
 
 > État : **étape 1 sur 12** (socle). On crée un salon, on partage le code ou le lien, la liste des joueurs se met à jour en direct. Pas encore de questions.
@@ -50,6 +52,7 @@ Voir la section 15 du cahier des charges. Points clés :
 - `server/net/events.ts` : schémas Zod de tous les événements ; `docs/protocole.md` les décrit.
 - `server/stats/` : classement (stockage, règles anti-triche, pseudos masqués).
 - `client/` : HTML, CSS, JS sans framework, compilé par esbuild dans `dist/client`.
+- `scripts/logo/` : le logo, le favicon et l'image de partage (`dessiner.py`, puis `rendre.mjs`).
 
 Les choix techniques sont dans [DECISIONS.md](DECISIONS.md).
 

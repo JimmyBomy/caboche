@@ -9,7 +9,16 @@ const watch = process.argv.includes('--watch');
 await rm(out, { recursive: true, force: true });
 await mkdir(out, { recursive: true });
 
-await cp('client/og.jpg', `${out}/og.jpg`);
+for (const file of [
+  'og.jpg',
+  'favicon.svg',
+  'favicon.ico',
+  'apple-touch-icon.png',
+  'site.webmanifest',
+]) {
+  await cp(`client/${file}`, `${out}/${file}`);
+}
+await cp('client/icons', `${out}/icons`, { recursive: true });
 await cp('client/fonts', `${out}/fonts`, { recursive: true });
 await cp('client/img', `${out}/img`, {
   recursive: true,
