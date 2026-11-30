@@ -66,6 +66,103 @@ CHILI = svg(900, 600, '<rect width="900" height="600" fill="#fff"/><rect y="300"
 TCHEQUIE = svg(900, 600, '<rect width="900" height="300" fill="#fff"/><rect y="300" width="900" height="300" fill="#D7141A"/>'
     '<polygon points="0,0 450,300 0,600" fill="#11457E"/>')
 
+def star_flag(w, h, bg, cx, cy, r, fill, extra=''):
+    return svg(w, h, f'<rect width="{w}" height="{h}" fill="{bg}"/>' + extra + star(cx, cy, r, fill))
+
+def with_star(base, cx, cy, r, fill):
+    # Ajoute une étoile à un drapeau déjà dessiné (avant la balise fermante).
+    return base.replace('</svg>', star(cx, cy, r, fill) + '</svg>')
+
+def chine():
+    u = 30
+    out = '<rect width="900" height="600" fill="#EE1C25"/>' + star(5*u, 5*u, 3*u, '#FFFF00')
+    for x, y in [(10, 2), (12, 4), (12, 7), (10, 9)]:
+        rot = math.degrees(math.atan2(5 - y, 5 - x))
+        out += star(x*u, y*u, u, '#FFFF00', rot=rot)
+    return svg(900, 600, out)
+
+def pentagramme(cx, cy, r, color, width):
+    pts = [(cx + r*math.cos(math.radians(-90 + i*72)), cy + r*math.sin(math.radians(-90 + i*72))) for i in range(5)]
+    order = [0, 2, 4, 1, 3, 0]
+    d = 'M' + ' L'.join(f'{pts[i][0]:.1f},{pts[i][1]:.1f}' for i in order) + 'Z'
+    return f'<path d="{d}" fill="none" stroke="{color}" stroke-width="{width}" stroke-linejoin="miter"/>'
+
+MAROC = svg(900, 600, '<rect width="900" height="600" fill="#C1272D"/>' + pentagramme(450, 300, 150, '#006233', 22))
+
+TUNISIE = svg(900, 600, '<rect width="900" height="600" fill="#E70013"/><circle cx="450" cy="300" r="150" fill="#fff"/>'
+    '<circle cx="430" cy="300" r="112" fill="#E70013"/><circle cx="458" cy="300" r="90" fill="#fff"/>' + star(478, 300, 68, '#E70013', rot=180))
+
+ALGERIE = svg(900, 600, '<rect width="450" height="600" fill="#006233"/><rect x="450" width="450" height="600" fill="#fff"/>'
+    '<circle cx="450" cy="300" r="150" fill="#D21034"/><circle cx="490" cy="300" r="120" fill="#fff"/>'
+    + star(510, 300, 75, '#D21034', rot=180))
+
+PAKISTAN = svg(900, 600, '<rect width="900" height="600" fill="#fff"/><rect x="225" width="675" height="600" fill="#01411C"/>'
+    '<circle cx="562" cy="300" r="180" fill="#fff"/><circle cx="610" cy="250" r="160" fill="#01411C"/>' + star(660, 210, 60, '#fff', rot=-45))
+
+ISRAEL = svg(880, 640, '<rect width="880" height="640" fill="#fff"/><rect y="60" width="880" height="100" fill="#0038B8"/><rect y="480" width="880" height="100" fill="#0038B8"/>'
+    '<path d="M440,205 L540,378 L340,378 Z M440,435 L340,262 L540,262 Z" fill="none" stroke="#0038B8" stroke-width="20"/>')
+
+BRESIL = svg(1000, 700, '<rect width="1000" height="700" fill="#009C3B"/><polygon points="500,85 915,350 500,615 85,350" fill="#FFDF00"/>'
+    '<circle cx="500" cy="350" r="175" fill="#002776"/><path d="M330,320 Q500,280 668,400" fill="none" stroke="#fff" stroke-width="28"/>')
+
+def argentine():
+    rays = ''.join(f'<line x1="450" y1="300" x2="{450 + 75*math.cos(math.radians(a)):.1f}" y2="{300 + 75*math.sin(math.radians(a)):.1f}" stroke="#F6B40E" stroke-width="8"/>' for a in range(0, 360, 22))
+    return svg(900, 600, '<rect width="900" height="600" fill="#74ACDF"/><rect y="200" width="900" height="200" fill="#fff"/>' + rays + '<circle cx="450" cy="300" r="42" fill="#F6B40E"/>')
+
+def usa():
+    out = ''.join(f'<rect y="{i*600/13:.2f}" width="1140" height="{600/13+0.5:.2f}" fill="{"#B22234" if i % 2 == 0 else "#fff"}"/>' for i in range(13))
+    out += '<rect width="456" height="323.1" fill="#3C3B6E"/>'
+    for row in range(9):
+        cols = 6 if row % 2 == 0 else 5
+        for c in range(cols):
+            x = 38 + c*76 + (0 if row % 2 == 0 else 38)
+            y = 32.3 + row*32.3
+            out += star(x, y, 12.3, '#fff')
+    return svg(1140, 600, out)
+
+def cuba():
+    out = ''.join(f'<rect y="{i*120}" width="1200" height="120.5" fill="{"#002A8F" if i % 2 == 0 else "#fff"}"/>' for i in range(5))
+    out += '<polygon points="0,0 520,300 0,600" fill="#CF142B"/>' + star(173, 300, 75, '#fff')
+    return svg(1200, 600, out)
+
+SEYCHELLES = svg(1200, 600, '<polygon points="0,600 0,0 400,0" fill="#003F87"/><polygon points="0,600 400,0 800,0" fill="#FCD856"/>'
+    '<polygon points="0,600 800,0 1200,0 1200,200" fill="#D62828"/><polygon points="0,600 1200,200 1200,400" fill="#fff"/>'
+    '<polygon points="0,600 1200,400 1200,600" fill="#007A3D"/>')
+
+BENIN = svg(900, 600, '<rect width="900" height="600" fill="#E8112D"/><rect width="900" height="300" fill="#FCD116"/><rect width="360" height="600" fill="#008751"/>')
+MADAGASCAR = svg(900, 600, '<rect width="900" height="600" fill="#007E3A"/><rect width="900" height="300" fill="#FC3D32"/><rect width="300" height="600" fill="#fff"/>')
+EMIRATS = svg(1200, 600, '<rect width="1200" height="200" fill="#00732F"/><rect y="200" width="1200" height="200" fill="#fff"/><rect y="400" width="1200" height="200" fill="#000"/><rect width="300" height="600" fill="#FF0000"/>')
+CONGO = svg(900, 600, '<rect width="900" height="600" fill="#FBDE4A"/><polygon points="0,0 600,0 0,600" fill="#009543"/><polygon points="900,0 900,600 300,600" fill="#DC241F"/>')
+TANZANIE = svg(900, 600, '<polygon points="0,0 900,0 0,600" fill="#1EB53A"/><polygon points="900,0 900,600 0,600" fill="#00A3DD"/>'
+    '<path d="M0,600 L900,0" stroke="#FCD116" stroke-width="210"/><path d="M0,600 L900,0" stroke="#000" stroke-width="150"/>')
+BOTSWANA = svg(900, 600, '<rect width="900" height="600" fill="#6DA9D2"/><rect y="250" width="900" height="100" fill="#fff"/><rect y="262" width="900" height="76" fill="#000"/>')
+
+def macedoine():
+    cx, cy, rays = 450, 225, ''
+    for i in range(8):
+        a = math.radians(i*45)
+        b1 = a - math.radians(7); b2 = a + math.radians(7)
+        rays += f'<polygon points="{cx},{cy} {cx + 900*math.cos(b1):.1f},{cy + 900*math.sin(b1):.1f} {cx + 900*math.cos(b2):.1f},{cy + 900*math.sin(b2):.1f}" fill="#F8E92E"/>'
+    return svg(900, 450, '<rect width="900" height="450" fill="#D20000"/>' + rays + f'<circle cx="{cx}" cy="{cy}" r="75" fill="#D20000"/><circle cx="{cx}" cy="{cy}" r="62" fill="#F8E92E"/>')
+
+PALAOS = svg(800, 500, '<rect width="800" height="500" fill="#0099FF"/><circle cx="360" cy="250" r="150" fill="#FFDE00"/>')
+
+def inde():
+    spokes = ''.join(f'<line x1="450" y1="300" x2="{450 + 85*math.cos(math.radians(i*15)):.1f}" y2="{300 + 85*math.sin(math.radians(i*15)):.1f}" stroke="#06038D" stroke-width="4"/>' for i in range(24))
+    return svg(900, 600, '<rect width="900" height="200" fill="#FF9933"/><rect y="200" width="900" height="200" fill="#fff"/><rect y="400" width="900" height="200" fill="#138808"/>'
+        '<circle cx="450" cy="300" r="88" fill="none" stroke="#06038D" stroke-width="10"/>' + spokes)
+
+def qatar():
+    pts = '0,0 320,0'
+    n = 9; h = 400/n
+    for i in range(n):
+        pts += f' 440,{i*h + h/2:.1f} 320,{(i+1)*h:.1f}'
+    pts += ' 0,400'
+    return svg(1100, 400, '<rect width="1100" height="400" fill="#8A1538"/>' + f'<polygon points="{pts}" fill="#fff"/>')
+
+TRINITE = svg(1000, 600, '<rect width="1000" height="600" fill="#DA1A35"/><path d="M80,0 L920,600" stroke="#fff" stroke-width="230"/><path d="M80,0 L920,600" stroke="#000" stroke-width="160"/>')
+BAHAMAS = svg(1200, 600, '<rect width="1200" height="600" fill="#00778B"/><rect y="200" width="1200" height="200" fill="#FFC72C"/><polygon points="0,0 520,300 0,600" fill="#000"/>')
+
 D = "De quel pays est ce drapeau ?"
 FLAGS = [
  ('japon', 1, ['Japon'], svg(900, 600, '<rect width="900" height="600" fill="#fff"/><circle cx="450" cy="300" r="180" fill="#BC002D"/>'), ['Bangladesh']),
@@ -108,6 +205,41 @@ FLAGS = [
  ('chili', 2, ['Chili'], CHILI, ['Texas']),
  ('tchequie', 3, ['Tchéquie', 'Tchequie', 'République tchèque', 'Republique tcheque'], TCHEQUIE, ['Philippines', 'Slovaquie']),
  ('france', 1, ['France'], vert('#002654', '#fff', '#ED2939'), None),
+ ('espagne', 1, ['Espagne'], bands([('#AA151B', 1), ('#F1BF00', 2), ('#AA151B', 1)]), None),
+ ('perou', 2, ['Pérou', 'Perou'], vert('#D91023', '#fff', '#D91023'), ['Canada']),
+ ('luxembourg', 3, ['Luxembourg'], horiz('#EF3340', '#fff', '#00A3E0'), ['Pays-Bas']),
+ ('lettonie', 3, ['Lettonie'], bands([('#9E3039', 2), ('#fff', 1), ('#9E3039', 2)]), ['Autriche']),
+ ('sierra-leone', 3, ['Sierra Leone', 'Sierra-Leone'], horiz('#1EB53A', '#fff', '#0072C6'), None),
+ ('bolivie', 3, ['Bolivie'], horiz('#D52B1E', '#F9E300', '#007934'), ['Ghana', 'Lituanie']),
+ ('senegal', 2, ['Sénégal', 'Senegal'], with_star(vert('#00853F', '#FDEF42', '#E31B23'), 450, 300, 90, '#00853F'), ['Mali', 'Cameroun']),
+ ('cameroun', 2, ['Cameroun'], with_star(vert('#007A5E', '#CE1126', '#FCD116'), 450, 300, 90, '#FCD116'), ['Sénégal', 'Guinée']),
+ ('ghana', 2, ['Ghana'], with_star(horiz('#CE1126', '#FCD116', '#006B3F'), 450, 300, 90, '#000'), ['Bolivie']),
+ ('vietnam', 2, ['Vietnam', 'Viêt Nam', 'Viet Nam'], star_flag(900, 600, '#DA251D', 450, 300, 180, '#FFFF00'), ['Chine']),
+ ('chine', 1, ['Chine'], chine(), ['Vietnam']),
+ ('somalie', 3, ['Somalie'], star_flag(900, 600, '#4189DD', 450, 300, 150, '#fff'), None),
+ ('burkina-faso', 3, ['Burkina Faso', 'Burkina'], with_star(horiz('#EF2B2D', '#009E49'), 450, 300, 100, '#FCD116'), None),
+ ('maroc', 2, ['Maroc'], MAROC, None),
+ ('tunisie', 2, ['Tunisie'], TUNISIE, ['Turquie']),
+ ('algerie', 2, ['Algérie', 'Algerie'], ALGERIE, None),
+ ('pakistan', 3, ['Pakistan'], PAKISTAN, None),
+ ('israel', 2, ['Israël', 'Israel'], ISRAEL, None),
+ ('bresil', 1, ['Brésil', 'Bresil'], BRESIL, None),
+ ('argentine', 2, ['Argentine'], argentine(), ['Uruguay']),
+ ('etats-unis', 1, ['États-Unis', 'Etats-Unis', 'USA', 'Amérique'], usa(), ['Libéria', 'Liberia']),
+ ('cuba', 2, ['Cuba'], cuba(), ['Porto Rico']),
+ ('seychelles', 3, ['Seychelles'], SEYCHELLES, None),
+ ('benin', 3, ['Bénin', 'Benin'], BENIN, None),
+ ('madagascar', 3, ['Madagascar'], MADAGASCAR, None),
+ ('emirats', 3, ['Émirats arabes unis', 'Emirats arabes unis', 'Émirats', 'Emirats', 'EAU'], EMIRATS, ['Koweït', 'Jordanie']),
+ ('congo', 3, ['Congo', 'République du Congo', 'Congo-Brazzaville'], CONGO, None),
+ ('tanzanie', 3, ['Tanzanie'], TANZANIE, None),
+ ('botswana', 3, ['Botswana'], BOTSWANA, None),
+ ('macedoine-nord', 3, ['Macédoine du Nord', 'Macedoine du Nord', 'Macédoine', 'Macedoine'], macedoine(), None),
+ ('palaos', 3, ['Palaos', 'Palau'], PALAOS, ['Japon', 'Bangladesh']),
+ ('inde', 1, ['Inde'], inde(), ['Niger']),
+ ('qatar', 3, ['Qatar'], qatar(), ['Bahreïn', 'Bahrein']),
+ ('trinite-et-tobago', 3, ['Trinité-et-Tobago', 'Trinite et Tobago', 'Trinidad'], TRINITE, None),
+ ('bahamas', 3, ['Bahamas'], BAHAMAS, ['Jamaïque']),
 ]
 
 questions = []

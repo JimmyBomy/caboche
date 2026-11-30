@@ -283,6 +283,406 @@
       "prompt": "Quel chanteur a sorti « Blinding Lights » en 2019 ?",
       "answers": ["The Weeknd", "Weeknd"],
       "source": "https://fr.wikipedia.org/wiki/Blinding_Lights"
+    },
+    {
+      "id": "mus3-001",
+      "difficulty": 2,
+      "prompt": "Combien de notes compte la gamme do, ré, mi, fa, sol, la, si ?",
+      "answers": ["7", "sept"],
+      "source": "https://fr.wikipedia.org/wiki/Gamme"
+    },
+    {
+      "id": "mus3-002",
+      "difficulty": 2,
+      "prompt": "Quelle note vient juste après « sol » dans la gamme ?",
+      "answers": ["La"],
+      "source": "https://fr.wikipedia.org/wiki/Note_de_musique"
+    },
+    {
+      "id": "mus3-003",
+      "difficulty": 2,
+      "prompt": "Combien de temps vaut une ronde par rapport à une noire ?",
+      "answers": ["4", "quatre"],
+      "source": "https://fr.wikipedia.org/wiki/Ronde_%28musique%29"
+    },
+    {
+      "id": "mus3-004",
+      "difficulty": 2,
+      "prompt": "Quel instrument à vent en cuivre a une coulisse ?",
+      "answers": ["Trombone", "Le trombone"],
+      "source": "https://fr.wikipedia.org/wiki/Trombone"
+    },
+    {
+      "id": "mus3-005",
+      "difficulty": 2,
+      "prompt": "Quel instrument à cordes frottées est le plus grand de l'orchestre ?",
+      "answers": ["Contrebasse", "La contrebasse"],
+      "reject": ["Violoncelle"],
+      "source": "https://fr.wikipedia.org/wiki/Contrebasse"
+    },
+    {
+      "id": "mus3-006",
+      "difficulty": 2,
+      "prompt": "Quel instrument à vent, inventé par un Belge, porte le nom de son créateur, Adolphe Sax ?",
+      "answers": ["Saxophone", "Sax", "Le saxophone"],
+      "source": "https://fr.wikipedia.org/wiki/Saxophone"
+    },
+    {
+      "id": "mus3-007",
+      "difficulty": 2,
+      "prompt": "Quel instrument écossais se compose d'un sac et de tuyaux ?",
+      "answers": ["Cornemuse", "La cornemuse"],
+      "source": "https://fr.wikipedia.org/wiki/Cornemuse"
+    },
+    {
+      "id": "mus3-008",
+      "difficulty": 2,
+      "prompt": "Quel instrument de percussion des Caraïbes est fabriqué à partir de bidons de pétrole ?",
+      "answers": ["Steel drum", "Steelpan", "Steel pan", "Pan"],
+      "source": "https://fr.wikipedia.org/wiki/Steelpan"
+    },
+    {
+      "id": "mus3-009",
+      "difficulty": 2,
+      "prompt": "Quel instrument aborigène d'Australie est un long tube en bois ?",
+      "answers": ["Didgeridoo", "Didjeridoo"],
+      "source": "https://fr.wikipedia.org/wiki/Didgeridoo"
+    },
+    {
+      "id": "mus3-010",
+      "difficulty": 3,
+      "prompt": "Quel instrument à clavier ancêtre du piano pince les cordes ?",
+      "answers": ["Clavecin", "Le clavecin"],
+      "source": "https://fr.wikipedia.org/wiki/Clavecin"
+    },
+    {
+      "id": "mus3-011",
+      "difficulty": 2,
+      "prompt": "Combien de cordes a un violon ?",
+      "answers": ["4", "quatre"],
+      "source": "https://fr.wikipedia.org/wiki/Violon"
+    },
+    {
+      "id": "mus3-012",
+      "difficulty": 2,
+      "prompt": "Quel compositeur polonais a écrit de nombreuses mazurkas et nocturnes pour piano ?",
+      "answers": ["Frédéric Chopin", "Chopin", "Frederic Chopin"],
+      "lastNameOk": true,
+      "source": "https://fr.wikipedia.org/wiki/Fr%C3%A9d%C3%A9ric_Chopin"
+    },
+    {
+      "id": "mus3-013",
+      "difficulty": 2,
+      "prompt": "Quel compositeur russe a écrit la musique du ballet « Le Lac des cygnes » ?",
+      "answers": ["Tchaïkovski", "Tchaikovski", "Piotr Ilitch Tchaïkovski", "Tchaikovsky"],
+      "lastNameOk": true,
+      "source": "https://fr.wikipedia.org/wiki/Le_Lac_des_cygnes"
+    },
+    {
+      "id": "mus3-014",
+      "difficulty": 3,
+      "prompt": "Quel compositeur français a écrit le « Boléro » en 1928 ?",
+      "answers": ["Maurice Ravel", "Ravel"],
+      "reject": ["Debussy"],
+      "lastNameOk": true,
+      "source": "https://fr.wikipedia.org/wiki/Bol%C3%A9ro_%28Ravel%29"
+    },
+    {
+      "id": "mus3-015",
+      "difficulty": 3,
+      "prompt": "Quel compositeur français a écrit « Clair de lune » ?",
+      "answers": ["Claude Debussy", "Debussy"],
+      "reject": ["Ravel"],
+      "lastNameOk": true,
+      "source": "https://fr.wikipedia.org/wiki/Clair_de_lune_%28Debussy%29"
+    },
+    {
+      "id": "mus3-016",
+      "difficulty": 3,
+      "prompt": "Quel compositeur allemand a écrit les « Concertos brandebourgeois » ?",
+      "answers": ["Jean-Sébastien Bach", "Bach", "Johann Sebastian Bach", "JS Bach"],
+      "lastNameOk": true,
+      "source": "https://fr.wikipedia.org/wiki/Concertos_brandebourgeois"
+    },
+    {
+      "id": "mus3-017",
+      "difficulty": 3,
+      "prompt": "Quel compositeur français a écrit l'opéra « Carmen » ?",
+      "answers": ["Georges Bizet", "Bizet"],
+      "lastNameOk": true,
+      "source": "https://fr.wikipedia.org/wiki/Carmen_%28op%C3%A9ra%29"
+    },
+    {
+      "id": "mus3-018",
+      "difficulty": 3,
+      "prompt": "Quel compositeur italien a écrit l'opéra « La Traviata » ?",
+      "answers": ["Giuseppe Verdi", "Verdi"],
+      "reject": ["Puccini"],
+      "lastNameOk": true,
+      "source": "https://fr.wikipedia.org/wiki/La_traviata"
+    },
+    {
+      "id": "mus3-019",
+      "difficulty": 2,
+      "prompt": "Quel chanteur britannique est le leader de Queen ?",
+      "answers": ["Freddie Mercury", "Mercury"],
+      "lastNameOk": true,
+      "source": "https://fr.wikipedia.org/wiki/Freddie_Mercury"
+    },
+    {
+      "id": "mus3-020",
+      "difficulty": 2,
+      "prompt": "Quel chanteur américain est surnommé le King, avec ses déhanchés des années 1950 ?",
+      "answers": ["Elvis Presley", "Elvis", "Presley"],
+      "source": "https://fr.wikipedia.org/wiki/Elvis_Presley"
+    },
+    {
+      "id": "mus3-021",
+      "difficulty": 2,
+      "prompt": "Quel groupe a chanté « Satisfaction » en 1965, avec Mick Jagger ?",
+      "answers": ["Rolling Stones", "The Rolling Stones", "Les Rolling Stones"],
+      "source": "https://fr.wikipedia.org/wiki/The_Rolling_Stones"
+    },
+    {
+      "id": "mus3-022",
+      "difficulty": 2,
+      "prompt": "Quel chanteur jamaïcain est la grande star du reggae ?",
+      "answers": ["Bob Marley", "Marley"],
+      "lastNameOk": true,
+      "source": "https://fr.wikipedia.org/wiki/Bob_Marley"
+    },
+    {
+      "id": "mus3-023",
+      "difficulty": 2,
+      "prompt": "Quelle chanteuse américaine est surnommée la reine de la pop ?",
+      "answers": ["Madonna"],
+      "source": "https://fr.wikipedia.org/wiki/Madonna"
+    },
+    {
+      "id": "mus3-024",
+      "difficulty": 2,
+      "prompt": "Quel groupe de hard rock australien a sorti « Highway to Hell » ?",
+      "answers": ["AC/DC", "ACDC", "AC DC"],
+      "source": "https://fr.wikipedia.org/wiki/AC/DC"
+    },
+    {
+      "id": "mus3-025",
+      "difficulty": 2,
+      "prompt": "Quel guitariste américain gaucher a joué l'hymne américain à Woodstock en 1969 ?",
+      "answers": ["Jimi Hendrix", "Hendrix"],
+      "lastNameOk": true,
+      "source": "https://fr.wikipedia.org/wiki/Jimi_Hendrix"
+    },
+    {
+      "id": "mus3-026",
+      "difficulty": 2,
+      "prompt": "Quel chanteur britannique a sorti « Shape of You » en 2017 ?",
+      "answers": ["Ed Sheeran", "Sheeran"],
+      "lastNameOk": true,
+      "source": "https://fr.wikipedia.org/wiki/Ed_Sheeran"
+    },
+    {
+      "id": "mus3-027",
+      "difficulty": 2,
+      "prompt": "Quel chanteur canadien a sorti « Baby » et « Sorry » ?",
+      "answers": ["Justin Bieber", "Bieber"],
+      "lastNameOk": true,
+      "source": "https://fr.wikipedia.org/wiki/Justin_Bieber"
+    },
+    {
+      "id": "mus3-028",
+      "difficulty": 2,
+      "prompt": "Quelle chanteuse barbadienne a chanté « Umbrella » ?",
+      "answers": ["Rihanna"],
+      "source": "https://fr.wikipedia.org/wiki/Rihanna"
+    },
+    {
+      "id": "mus3-029",
+      "difficulty": 2,
+      "prompt": "Quel chanteur portoricain a interprété « Despacito » avec Daddy Yankee ?",
+      "answers": ["Luis Fonsi", "Fonsi"],
+      "lastNameOk": true,
+      "source": "https://fr.wikipedia.org/wiki/Despacito"
+    },
+    {
+      "id": "mus3-030",
+      "difficulty": 2,
+      "prompt": "Quel groupe coréen de K-pop a sorti « Dynamite » en 2020 ?",
+      "answers": ["BTS"],
+      "source": "https://fr.wikipedia.org/wiki/BTS_%28groupe%29"
+    },
+    {
+      "id": "mus3-031",
+      "difficulty": 2,
+      "prompt": "Quel chanteur sud-coréen a fait danser le monde avec « Gangnam Style » ?",
+      "answers": ["Psy"],
+      "source": "https://fr.wikipedia.org/wiki/Gangnam_Style"
+    },
+    {
+      "id": "mus3-032",
+      "difficulty": 2,
+      "prompt": "Quelle chanteuse américaine a sorti « Bad Guy » en 2019 ?",
+      "answers": ["Billie Eilish", "Billie Eilish", "Eilish"],
+      "source": "https://fr.wikipedia.org/wiki/Billie_Eilish"
+    },
+    {
+      "id": "mus3-033",
+      "difficulty": 2,
+      "prompt": "Quel chanteur belge a écrit « Ne me quitte pas » et « Amsterdam » ?",
+      "answers": ["Jacques Brel", "Brel"],
+      "lastNameOk": true,
+      "source": "https://fr.wikipedia.org/wiki/Jacques_Brel"
+    },
+    {
+      "id": "mus3-034",
+      "difficulty": 2,
+      "prompt": "Quel chanteur à la pipe a écrit « Le Poinçonneur des Lilas » et « La Javanaise » ?",
+      "answers": ["Serge Gainsbourg", "Gainsbourg"],
+      "lastNameOk": true,
+      "source": "https://fr.wikipedia.org/wiki/Serge_Gainsbourg"
+    },
+    {
+      "id": "mus3-035",
+      "difficulty": 2,
+      "prompt": "Quel chanteur sétois a écrit « Les Copains d'abord » ?",
+      "answers": ["Georges Brassens", "Brassens"],
+      "lastNameOk": true,
+      "source": "https://fr.wikipedia.org/wiki/Georges_Brassens"
+    },
+    {
+      "id": "mus3-036",
+      "difficulty": 2,
+      "prompt": "Quelle chanteuse a chanté « Je ne regrette rien » ?",
+      "answers": ["Édith Piaf", "Edith Piaf", "Piaf"],
+      "lastNameOk": true,
+      "source": "https://fr.wikipedia.org/wiki/Non%2C_je_ne_regrette_rien"
+    },
+    {
+      "id": "mus3-037",
+      "difficulty": 2,
+      "prompt": "Quel rappeur belge a sorti « Tout oublier » avec Angèle ?",
+      "answers": ["Roméo Elvis", "Romeo Elvis"],
+      "source": "https://fr.wikipedia.org/wiki/Rom%C3%A9o_Elvis"
+    },
+    {
+      "id": "mus3-038",
+      "difficulty": 2,
+      "prompt": "Quel chanteur français a interprété « Les lacs du Connemara » ?",
+      "answers": ["Michel Sardou", "Sardou"],
+      "lastNameOk": true,
+      "source": "https://fr.wikipedia.org/wiki/Les_Lacs_du_Connemara"
+    },
+    {
+      "id": "mus3-039",
+      "difficulty": 2,
+      "prompt": "Quel chanteur a sorti « Allumer le feu » en 1998 ?",
+      "answers": ["Johnny Hallyday", "Johnny", "Hallyday"],
+      "source": "https://fr.wikipedia.org/wiki/Allumer_le_feu"
+    },
+    {
+      "id": "mus3-040",
+      "difficulty": 2,
+      "prompt": "Quel groupe français a chanté « L'Aventurier » en 1982 ?",
+      "answers": ["Indochine"],
+      "source": "https://fr.wikipedia.org/wiki/L%27Aventurier_%28chanson%29"
+    },
+    {
+      "id": "mus3-041",
+      "difficulty": 2,
+      "prompt": "Quel chanteur français a chanté « Foule sentimentale » ?",
+      "answers": ["Alain Souchon", "Souchon"],
+      "lastNameOk": true,
+      "source": "https://fr.wikipedia.org/wiki/Foule_sentimentale"
+    },
+    {
+      "id": "mus3-042",
+      "difficulty": 2,
+      "prompt": "Quel chanteur a écrit « Je te donne » et « Encore un matin » ?",
+      "answers": ["Jean-Jacques Goldman", "Goldman", "JJG"],
+      "lastNameOk": true,
+      "source": "https://fr.wikipedia.org/wiki/Jean-Jacques_Goldman"
+    },
+    {
+      "id": "mus3-043",
+      "difficulty": 3,
+      "prompt": "Quelle chanteuse québécoise a chanté « My Heart Will Go On » ?",
+      "answers": ["Céline Dion", "Celine Dion", "Dion"],
+      "lastNameOk": true,
+      "source": "https://fr.wikipedia.org/wiki/My_Heart_Will_Go_On"
+    },
+    {
+      "id": "mus3-044",
+      "difficulty": 2,
+      "prompt": "Quel concours européen de la chanson est diffusé chaque année au printemps ?",
+      "answers": ["Eurovision", "Concours Eurovision de la chanson"],
+      "source": "https://fr.wikipedia.org/wiki/Concours_Eurovision_de_la_chanson"
+    },
+    {
+      "id": "mus3-045",
+      "difficulty": 3,
+      "prompt": "Quel groupe suédois a gagné l'Eurovision en 1974 avec « Waterloo » ?",
+      "answers": ["ABBA"],
+      "source": "https://fr.wikipedia.org/wiki/Waterloo_%28chanson_d%27ABBA%29"
+    },
+    {
+      "id": "mus3-046",
+      "difficulty": 2,
+      "prompt": "Quel festival de musique de 1969 a rassemblé près d'un demi-million de personnes dans l'État de New York ?",
+      "answers": ["Woodstock"],
+      "source": "https://fr.wikipedia.org/wiki/Festival_de_Woodstock"
+    },
+    {
+      "id": "mus3-047",
+      "difficulty": 2,
+      "prompt": "Quel style musical est né en Jamaïque dans les années 1960, après le ska ?",
+      "answers": ["Reggae", "Le reggae", "Rocksteady"],
+      "source": "https://fr.wikipedia.org/wiki/Reggae"
+    },
+    {
+      "id": "mus3-048",
+      "difficulty": 2,
+      "prompt": "Quel style musical est né à La Nouvelle-Orléans au début du XXe siècle ?",
+      "answers": ["Jazz", "Le jazz"],
+      "source": "https://fr.wikipedia.org/wiki/Jazz"
+    },
+    {
+      "id": "mus3-049",
+      "difficulty": 2,
+      "prompt": "Quel style de danse et de musique est né à Buenos Aires ?",
+      "answers": ["Tango", "Le tango"],
+      "source": "https://fr.wikipedia.org/wiki/Tango"
+    },
+    {
+      "id": "mus3-050",
+      "difficulty": 2,
+      "prompt": "Quel style musical andalou mêle chant, guitare et claquements de talons ?",
+      "answers": ["Flamenco", "Le flamenco"],
+      "source": "https://fr.wikipedia.org/wiki/Flamenco"
+    },
+    {
+      "id": "mus3-051",
+      "difficulty": 2,
+      "prompt": "Quel trompettiste et chanteur américain a chanté « What a Wonderful World » ?",
+      "answers": ["Louis Armstrong", "Armstrong"],
+      "lastNameOk": true,
+      "source": "https://fr.wikipedia.org/wiki/Louis_Armstrong"
+    },
+    {
+      "id": "mus3-052",
+      "difficulty": 2,
+      "prompt": "Quel compositeur a écrit la musique de « Star Wars », des « Dents de la mer » et d'« Indiana Jones » ?",
+      "answers": ["John Williams", "Williams"],
+      "reject": ["Hans Zimmer"],
+      "lastNameOk": true,
+      "source": "https://fr.wikipedia.org/wiki/John_Williams_%28compositeur%29"
+    },
+    {
+      "id": "mus3-053",
+      "difficulty": 2,
+      "prompt": "Quel compositeur allemand a signé la musique du « Roi lion » et d'« Inception » ?",
+      "answers": ["Hans Zimmer", "Zimmer"],
+      "lastNameOk": true,
+      "source": "https://fr.wikipedia.org/wiki/Hans_Zimmer"
     }
   ]
 }

@@ -17,6 +17,13 @@ export const THEMES = [
   'animaux',
   'marques',
   'monuments',
+  'france',
+  'mythologie',
+  'espace',
+  'corps',
+  'inventions',
+  'bd',
+  'transports',
 ] as const;
 export type Theme = (typeof THEMES)[number];
 

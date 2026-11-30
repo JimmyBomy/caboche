@@ -67,6 +67,34 @@ export const THEME_LOOK = {
     color: '#d6cbb8',
     icon: '<path d="M3 9h18L12 3zM4 21h16M6 18h12M7 9v9M10.3 9v9M13.7 9v9M17 9v9"/>',
   },
+  france: {
+    color: '#7fa7e8',
+    icon: '<path d="M12 3l7.8 4.5v9L12 21l-7.8-4.5v-9z"/><circle cx="12" cy="12" r="1.6"/>',
+  },
+  mythologie: {
+    color: '#e6b85c',
+    icon: '<path d="M13 2 6 13h5l-1 9 8-12h-5z"/>',
+  },
+  espace: {
+    color: '#a9b8ff',
+    icon: '<circle cx="12" cy="12" r="5"/><path d="M3.5 15.5c-1.5 2.5 1 3.5 5.5 2.2 4.4-1.3 9.4-4.6 11-7.4 1.4-2.5-.9-3.4-5-2.4"/>',
+  },
+  corps: {
+    color: '#ff8fa3',
+    icon: '<path d="M12 20s-7.5-4.6-7.5-10A4.3 4.3 0 0 1 12 7.4 4.3 4.3 0 0 1 19.5 10c0 5.4-7.5 10-7.5 10z"/><path d="M6 12h3l1.5-2.5 2 5 1.5-2.5H18"/>',
+  },
+  inventions: {
+    color: '#f2d06b',
+    icon: '<path d="M9 18h6M10 21h4M12 3a6 6 0 0 0-3.5 10.9c.6.5 1 1.2 1 2.1h5c0-.9.4-1.6 1-2.1A6 6 0 0 0 12 3z"/>',
+  },
+  bd: {
+    color: '#ffb48a',
+    icon: '<path d="M4 4h16v11H11l-5 4v-4H4z"/><path d="M8 8.5h8M8 11.5h5"/>',
+  },
+  transports: {
+    color: '#9fd3c7',
+    icon: '<rect x="5" y="3" width="14" height="14" rx="3"/><path d="M5 11h14M8 21l1.5-4M16 21l-1.5-4"/><circle cx="8.5" cy="14" r=".8"/><circle cx="15.5" cy="14" r=".8"/>',
+  },
 };
 
 /** Pictogramme d'un thème, décoratif (le nom du thème est toujours écrit à côté). */

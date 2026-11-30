@@ -248,6 +248,422 @@
       "prompt": "Quelle viande est traditionnellement utilisée dans le bœuf bourguignon ?",
       "answers": ["Bœuf", "Boeuf"],
       "source": "https://fr.wikipedia.org/wiki/B%C5%93uf_bourguignon"
+    },
+    {
+      "id": "gas3-001",
+      "difficulty": 2,
+      "prompt": "Quel fromage jurassien à pâte pressée cuite est le plus produit en AOP en France ?",
+      "answers": ["Comté", "Comte"],
+      "source": "https://fr.wikipedia.org/wiki/Comt%C3%A9_%28fromage%29"
+    },
+    {
+      "id": "gas3-002",
+      "difficulty": 2,
+      "prompt": "Quel fromage du Nord, à croûte orange, sent très fort ?",
+      "answers": ["Maroilles"],
+      "source": "https://fr.wikipedia.org/wiki/Maroilles_%28fromage%29"
+    },
+    {
+      "id": "gas3-003",
+      "difficulty": 2,
+      "prompt": "Quel fromage italien râpé accompagne les pâtes, avec le pecorino ?",
+      "answers": ["Parmesan", "Parmigiano", "Parmigiano Reggiano"],
+      "source": "https://fr.wikipedia.org/wiki/Parmigiano_reggiano"
+    },
+    {
+      "id": "gas3-004",
+      "difficulty": 2,
+      "prompt": "Quel fromage grec à base de lait de brebis entre dans la salade grecque ?",
+      "answers": ["Feta", "Féta"],
+      "source": "https://fr.wikipedia.org/wiki/Feta"
+    },
+    {
+      "id": "gas3-005",
+      "difficulty": 2,
+      "prompt": "Quel fromage suisse est célèbre pour ses trous ?",
+      "answers": ["Emmental", "Emmenthal"],
+      "source": "https://fr.wikipedia.org/wiki/Emmental"
+    },
+    {
+      "id": "gas3-006",
+      "difficulty": 2,
+      "prompt": "Quel fromage fondu sur des pommes de terre donne un plat portant son nom ?",
+      "answers": ["Raclette"],
+      "source": "https://fr.wikipedia.org/wiki/Raclette"
+    },
+    {
+      "id": "gas3-007",
+      "difficulty": 2,
+      "prompt": "Quel plat de Toulouse et Castelnaudary mijote haricots blancs, saucisse et confit ?",
+      "answers": ["Cassoulet", "Le cassoulet"],
+      "source": "https://fr.wikipedia.org/wiki/Cassoulet"
+    },
+    {
+      "id": "gas3-008",
+      "difficulty": 2,
+      "prompt": "Quelle soupe à l'oignon gratinée est un classique parisien ?",
+      "answers": ["Gratinée", "Soupe à l'oignon", "Soupe a l'oignon"],
+      "source": "https://fr.wikipedia.org/wiki/Soupe_%C3%A0_l%27oignon"
+    },
+    {
+      "id": "gas3-009",
+      "difficulty": 2,
+      "prompt": "Quel plat niçois associe thon, œufs, tomates et olives ?",
+      "answers": ["Salade niçoise", "Niçoise", "Salade nicoise"],
+      "source": "https://fr.wikipedia.org/wiki/Salade_ni%C3%A7oise"
+    },
+    {
+      "id": "gas3-010",
+      "difficulty": 2,
+      "prompt": "Quel gâteau de Noël a la forme d'un tronc d'arbre ?",
+      "answers": ["Bûche de Noël", "Buche de Noel", "Bûche"],
+      "source": "https://fr.wikipedia.org/wiki/B%C3%BBche_de_No%C3%ABl"
+    },
+    {
+      "id": "gas3-011",
+      "difficulty": 2,
+      "prompt": "Quel gâteau de l'Épiphanie cache une fève ?",
+      "answers": ["Galette des rois", "Galette des Rois", "Galette"],
+      "reject": ["Gâteau des rois"],
+      "source": "https://fr.wikipedia.org/wiki/Galette_des_rois"
+    },
+    {
+      "id": "gas3-012",
+      "difficulty": 2,
+      "prompt": "Quelle pâtisserie en forme de petit coquillage est associée à Commercy ?",
+      "answers": ["Madeleine", "La madeleine"],
+      "source": "https://fr.wikipedia.org/wiki/Madeleine_%28g%C3%A2teau%29"
+    },
+    {
+      "id": "gas3-013",
+      "difficulty": 2,
+      "prompt": "Quelle pâtisserie allongée est fourrée de crème et glacée au chocolat ou au café ?",
+      "answers": ["Éclair", "Eclair"],
+      "source": "https://fr.wikipedia.org/wiki/%C3%89clair_%28p%C3%A2tisserie%29"
+    },
+    {
+      "id": "gas3-014",
+      "difficulty": 2,
+      "prompt": "Quel gâteau en pièce montée est fait de choux caramélisés ?",
+      "answers": ["Croquembouche", "Pièce montée", "Piece montee"],
+      "source": "https://fr.wikipedia.org/wiki/Croquembouche"
+    },
+    {
+      "id": "gas3-015",
+      "difficulty": 3,
+      "prompt": "Quelle pâtisserie bordelaise cannelée a une croûte caramélisée ?",
+      "answers": ["Canelé", "Canele", "Cannelé", "Cannele"],
+      "source": "https://fr.wikipedia.org/wiki/Canel%C3%A9"
+    },
+    {
+      "id": "gas3-016",
+      "difficulty": 2,
+      "prompt": "Quels petits biscuits ronds et colorés, fourrés de ganache, sont associés à Ladurée ?",
+      "answers": ["Macarons", "Macaron"],
+      "source": "https://fr.wikipedia.org/wiki/Macaron"
+    },
+    {
+      "id": "gas3-017",
+      "difficulty": 2,
+      "prompt": "Quelle crème est caramélisée au chalumeau sur le dessus ?",
+      "answers": ["Crème brûlée", "Creme brulee"],
+      "source": "https://fr.wikipedia.org/wiki/Cr%C3%A8me_br%C3%BBl%C3%A9e"
+    },
+    {
+      "id": "gas3-018",
+      "difficulty": 2,
+      "prompt": "Quel dessert est fait de blancs d'œufs flottant sur une crème anglaise ?",
+      "answers": ["Île flottante", "Ile flottante", "Œufs à la neige", "Oeufs a la neige"],
+      "source": "https://fr.wikipedia.org/wiki/%C3%8Ele_flottante"
+    },
+    {
+      "id": "gas3-019",
+      "difficulty": 2,
+      "prompt": "Quelle viennoiserie au chocolat s'appelle aussi chocolatine dans le Sud-Ouest ?",
+      "answers": ["Pain au chocolat", "Pain au chocolat"],
+      "source": "https://fr.wikipedia.org/wiki/Pain_au_chocolat"
+    },
+    {
+      "id": "gas3-020",
+      "difficulty": 2,
+      "prompt": "Quel pain français long et fin est inscrit au patrimoine immatériel de l'Unesco depuis 2022 ?",
+      "answers": ["Baguette", "La baguette"],
+      "source": "https://fr.wikipedia.org/wiki/Baguette"
+    },
+    {
+      "id": "gas3-021",
+      "difficulty": 2,
+      "prompt": "Quel champignon noir très cher est cultivé dans le Périgord ?",
+      "answers": ["Truffe", "Truffe noire", "La truffe"],
+      "source": "https://fr.wikipedia.org/wiki/Truffe_noire_du_P%C3%A9rigord"
+    },
+    {
+      "id": "gas3-022",
+      "difficulty": 2,
+      "prompt": "Quel foie engraissé de canard ou d'oie est une spécialité du Sud-Ouest ?",
+      "answers": ["Foie gras", "Le foie gras"],
+      "source": "https://fr.wikipedia.org/wiki/Foie_gras"
+    },
+    {
+      "id": "gas3-023",
+      "difficulty": 2,
+      "prompt": "Quels gastéropodes se mangent au beurre persillé en Bourgogne ?",
+      "answers": ["Escargots", "Escargot", "Escargots de Bourgogne"],
+      "source": "https://fr.wikipedia.org/wiki/Escargot_de_Bourgogne"
+    },
+    {
+      "id": "gas3-024",
+      "difficulty": 2,
+      "prompt": "Quel plat japonais est une soupe de nouilles dans un bouillon ?",
+      "answers": ["Ramen", "Râmen", "Ramens"],
+      "source": "https://fr.wikipedia.org/wiki/Ramen"
+    },
+    {
+      "id": "gas3-025",
+      "difficulty": 2,
+      "prompt": "Quelles boulettes de pâte farcies, cuites à la vapeur, sont typiques de la cuisine chinoise ?",
+      "answers": ["Raviolis", "Dim sum", "Raviolis chinois", "Jiaozi", "Ravioli"],
+      "source": "https://fr.wikipedia.org/wiki/Dim_sum"
+    },
+    {
+      "id": "gas3-026",
+      "difficulty": 2,
+      "prompt": "Quel plat vietnamien est une soupe de nouilles de riz au bœuf ?",
+      "answers": ["Phở", "Pho"],
+      "source": "https://fr.wikipedia.org/wiki/Ph%E1%BB%9F"
+    },
+    {
+      "id": "gas3-027",
+      "difficulty": 2,
+      "prompt": "Quel plat indien est un mélange d'épices en sauce, souvent avec du poulet ?",
+      "answers": ["Curry", "Cari", "Carry"],
+      "source": "https://fr.wikipedia.org/wiki/Curry"
+    },
+    {
+      "id": "gas3-028",
+      "difficulty": 2,
+      "prompt": "Quel plat d'Afrique du Nord est fait de semoule, de légumes et de viande ?",
+      "answers": ["Couscous", "Le couscous"],
+      "source": "https://fr.wikipedia.org/wiki/Couscous"
+    },
+    {
+      "id": "gas3-029",
+      "difficulty": 2,
+      "prompt": "Quel plat marocain mijote dans un plat en terre cuite au couvercle conique ?",
+      "answers": ["Tajine", "Tagine"],
+      "source": "https://fr.wikipedia.org/wiki/Tajine"
+    },
+    {
+      "id": "gas3-030",
+      "difficulty": 2,
+      "prompt": "Quel plat turc est fait de viande grillée tranchée sur une broche verticale ?",
+      "answers": ["Kebab", "Döner kebab", "Doner kebab", "Kébab"],
+      "source": "https://fr.wikipedia.org/wiki/D%C3%B6ner_kebab"
+    },
+    {
+      "id": "gas3-031",
+      "difficulty": 2,
+      "prompt": "Quel plat grec est un gratin d'aubergines à la viande et à la béchamel ?",
+      "answers": ["Moussaka"],
+      "source": "https://fr.wikipedia.org/wiki/Moussaka"
+    },
+    {
+      "id": "gas3-032",
+      "difficulty": 2,
+      "prompt": "Quel plat italien est fait de riz crémeux cuit lentement au bouillon ?",
+      "answers": ["Risotto"],
+      "source": "https://fr.wikipedia.org/wiki/Risotto"
+    },
+    {
+      "id": "gas3-033",
+      "difficulty": 2,
+      "prompt": "Quelles pâtes italiennes en feuilles sont superposées avec de la sauce bolognaise ?",
+      "answers": ["Lasagnes", "Lasagne"],
+      "source": "https://fr.wikipedia.org/wiki/Lasagnes"
+    },
+    {
+      "id": "gas3-034",
+      "difficulty": 2,
+      "prompt": "Quelle recette de pâtes romaines associe œuf, guanciale et pecorino ?",
+      "answers": ["Carbonara", "Carbonara", "Pâtes à la carbonara"],
+      "fact": "La vraie recette ne contient pas de crème.",
+      "source": "https://fr.wikipedia.org/wiki/Spaghetti_alla_carbonara"
+    },
+    {
+      "id": "gas3-035",
+      "difficulty": 2,
+      "prompt": "Quel plat mexicain est une galette de maïs garnie et pliée ?",
+      "answers": ["Taco", "Tacos"],
+      "reject": ["Burrito"],
+      "source": "https://fr.wikipedia.org/wiki/Taco"
+    },
+    {
+      "id": "gas3-036",
+      "difficulty": 2,
+      "prompt": "Quelle boisson japonaise est obtenue par fermentation du riz ?",
+      "answers": ["Saké", "Sake"],
+      "source": "https://fr.wikipedia.org/wiki/Sak%C3%A9"
+    },
+    {
+      "id": "gas3-037",
+      "difficulty": 2,
+      "prompt": "Quelle boisson mexicaine est distillée à partir de l'agave bleu ?",
+      "answers": ["Tequila", "Téquila"],
+      "source": "https://fr.wikipedia.org/wiki/Tequila"
+    },
+    {
+      "id": "gas3-038",
+      "difficulty": 2,
+      "prompt": "Quel thé vert japonais en poudre est utilisé dans la cérémonie du thé ?",
+      "answers": ["Matcha"],
+      "source": "https://fr.wikipedia.org/wiki/Matcha"
+    },
+    {
+      "id": "gas3-039",
+      "difficulty": 2,
+      "prompt": "Quel arbre produit les fèves qui servent à faire le chocolat ?",
+      "answers": ["Cacaoyer", "Cacao", "Cacaotier"],
+      "source": "https://fr.wikipedia.org/wiki/Cacaoyer"
+    },
+    {
+      "id": "gas3-040",
+      "difficulty": 3,
+      "prompt": "Quel pays est le premier producteur mondial de cacao ?",
+      "answers": ["Côte d'Ivoire", "Cote d'Ivoire"],
+      "reject": ["Ghana"],
+      "source": "https://fr.wikipedia.org/wiki/Cacao"
+    },
+    {
+      "id": "gas3-041",
+      "difficulty": 2,
+      "prompt": "Quel pays est le premier producteur mondial de café ?",
+      "answers": ["Brésil", "Bresil"],
+      "reject": ["Colombie", "Vietnam"],
+      "source": "https://fr.wikipedia.org/wiki/Caf%C3%A9"
+    },
+    {
+      "id": "gas3-042",
+      "difficulty": 2,
+      "prompt": "Quelle variété de café représente la majorité de la production mondiale, devant le robusta ?",
+      "answers": ["Arabica"],
+      "source": "https://fr.wikipedia.org/wiki/Coffea_arabica"
+    },
+    {
+      "id": "gas3-043",
+      "difficulty": 2,
+      "prompt": "Quel fruit tropical a une couronne de feuilles et une chair jaune ?",
+      "answers": ["Ananas", "L'ananas"],
+      "source": "https://fr.wikipedia.org/wiki/Ananas"
+    },
+    {
+      "id": "gas3-044",
+      "difficulty": 2,
+      "prompt": "Quel fruit rouge pousse sur un fraisier ?",
+      "answers": ["Fraise", "La fraise"],
+      "source": "https://fr.wikipedia.org/wiki/Fraise"
+    },
+    {
+      "id": "gas3-045",
+      "difficulty": 2,
+      "prompt": "Quel agrume jaune très acide sert à faire de la limonade ?",
+      "answers": ["Citron", "Le citron"],
+      "source": "https://fr.wikipedia.org/wiki/Citron"
+    },
+    {
+      "id": "gas3-046",
+      "difficulty": 2,
+      "prompt": "Quel légume vert est l'aliment favori de Popeye ?",
+      "answers": ["Épinards", "Epinards", "Épinard"],
+      "source": "https://fr.wikipedia.org/wiki/Popeye"
+    },
+    {
+      "id": "gas3-047",
+      "difficulty": 3,
+      "prompt": "Quelle épice jaune donne sa couleur au curry ?",
+      "answers": ["Curcuma", "Le curcuma"],
+      "reject": ["Safran"],
+      "source": "https://fr.wikipedia.org/wiki/Curcuma"
+    },
+    {
+      "id": "gas3-048",
+      "difficulty": 2,
+      "prompt": "Quelle épice provient de l'écorce d'un arbre et parfume les biscuits de Noël ?",
+      "answers": ["Cannelle", "La cannelle"],
+      "source": "https://fr.wikipedia.org/wiki/Cannelle"
+    },
+    {
+      "id": "gas3-049",
+      "difficulty": 3,
+      "prompt": "Quel est le nom du pain plat indien cuit au four tandoor ?",
+      "answers": ["Naan", "Nan"],
+      "source": "https://fr.wikipedia.org/wiki/Naan"
+    },
+    {
+      "id": "gas3-050",
+      "difficulty": 2,
+      "prompt": "Quelle chaîne de restauration rapide américaine vend le Whopper ?",
+      "answers": ["Burger King", "BK"],
+      "reject": ["McDonald's"],
+      "source": "https://fr.wikipedia.org/wiki/Burger_King"
+    },
+    {
+      "id": "gas3-051",
+      "difficulty": 2,
+      "prompt": "Quel guide gastronomique attribue des étoiles aux restaurants ?",
+      "answers": ["Michelin", "Guide Michelin", "Le guide Michelin"],
+      "reject": ["Gault et Millau"],
+      "source": "https://fr.wikipedia.org/wiki/Guide_Michelin"
+    },
+    {
+      "id": "gas3-052",
+      "difficulty": 3,
+      "prompt": "Combien d'étoiles au maximum un restaurant peut-il recevoir dans le guide Michelin ?",
+      "answers": ["3", "trois"],
+      "source": "https://fr.wikipedia.org/wiki/Guide_Michelin"
+    },
+    {
+      "id": "gas3-053",
+      "difficulty": 2,
+      "prompt": "Quelle sauce chaude se fait avec du beurre, du lait et de la farine ?",
+      "answers": ["Béchamel", "Bechamel", "Sauce béchamel"],
+      "source": "https://fr.wikipedia.org/wiki/Sauce_b%C3%A9chamel"
+    },
+    {
+      "id": "gas3-054",
+      "difficulty": 3,
+      "prompt": "Quelle sauce à base de beurre, d'échalote et d'estragon accompagne souvent la viande ?",
+      "answers": ["Béarnaise", "Bearnaise", "Sauce béarnaise"],
+      "reject": ["Hollandaise"],
+      "source": "https://fr.wikipedia.org/wiki/Sauce_b%C3%A9arnaise"
+    },
+    {
+      "id": "gas3-055",
+      "difficulty": 2,
+      "prompt": "Quel produit est la base du tofu ?",
+      "answers": ["Soja", "Le soja", "Lait de soja"],
+      "source": "https://fr.wikipedia.org/wiki/Tofu"
+    },
+    {
+      "id": "gas3-056",
+      "difficulty": 2,
+      "prompt": "Quelle céréale sert à fabriquer le pop-corn ?",
+      "answers": ["Maïs", "Mais"],
+      "source": "https://fr.wikipedia.org/wiki/Pop-corn"
+    },
+    {
+      "id": "gas3-057",
+      "difficulty": 2,
+      "prompt": "Quelle céréale est la base de la bière, sous forme de malt ?",
+      "answers": ["Orge", "L'orge"],
+      "reject": ["Blé"],
+      "source": "https://fr.wikipedia.org/wiki/Bi%C3%A8re"
+    },
+    {
+      "id": "gas3-058",
+      "difficulty": 2,
+      "prompt": "Quelle boisson est obtenue en fermentant du jus de raisin ?",
+      "answers": ["Vin", "Le vin"],
+      "source": "https://fr.wikipedia.org/wiki/Vin"
     }
   ]
 }

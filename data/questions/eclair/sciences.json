@@ -354,6 +354,442 @@
       "prompt": "Combien d'éléments compte le tableau périodique en 2024 ?",
       "answers": ["118"],
       "source": "https://fr.wikipedia.org/wiki/Tableau_p%C3%A9riodique_des_%C3%A9l%C3%A9ments"
+    },
+    {
+      "id": "sci3-001",
+      "difficulty": 2,
+      "prompt": "Quel est le symbole chimique de l'oxygène ?",
+      "answers": ["O"],
+      "source": "https://fr.wikipedia.org/wiki/Oxyg%C3%A8ne"
+    },
+    {
+      "id": "sci3-002",
+      "difficulty": 2,
+      "prompt": "Quel est le symbole chimique du carbone ?",
+      "answers": ["C"],
+      "source": "https://fr.wikipedia.org/wiki/Carbone"
+    },
+    {
+      "id": "sci3-003",
+      "difficulty": 2,
+      "prompt": "Quel est le symbole chimique du potassium ?",
+      "answers": ["K"],
+      "reject": ["P"],
+      "fact": "Du latin kalium.",
+      "source": "https://fr.wikipedia.org/wiki/Potassium"
+    },
+    {
+      "id": "sci3-004",
+      "difficulty": 3,
+      "prompt": "Quel est le symbole chimique du plomb ?",
+      "answers": ["Pb"],
+      "fact": "Du latin plumbum.",
+      "source": "https://fr.wikipedia.org/wiki/Plomb"
+    },
+    {
+      "id": "sci3-005",
+      "difficulty": 3,
+      "prompt": "Quel est le symbole chimique du cuivre ?",
+      "answers": ["Cu"],
+      "fact": "Du latin cuprum.",
+      "source": "https://fr.wikipedia.org/wiki/Cuivre"
+    },
+    {
+      "id": "sci3-006",
+      "difficulty": 2,
+      "prompt": "Quel élément chimique a pour symbole He et fait voler les ballons ?",
+      "answers": ["Hélium", "Helium"],
+      "source": "https://fr.wikipedia.org/wiki/H%C3%A9lium"
+    },
+    {
+      "id": "sci3-007",
+      "difficulty": 2,
+      "prompt": "Quel gaz respirons-nous pour vivre ?",
+      "answers": ["Oxygène", "Oxygene", "Dioxygène", "O2"],
+      "source": "https://fr.wikipedia.org/wiki/Dioxyg%C3%A8ne"
+    },
+    {
+      "id": "sci3-008",
+      "difficulty": 2,
+      "prompt": "Quelle est la formule chimique du dioxyde de carbone ?",
+      "answers": ["CO2"],
+      "source": "https://fr.wikipedia.org/wiki/Dioxyde_de_carbone"
+    },
+    {
+      "id": "sci3-009",
+      "difficulty": 2,
+      "prompt": "Quelle est la formule chimique du sel de table ?",
+      "answers": ["NaCl"],
+      "source": "https://fr.wikipedia.org/wiki/Chlorure_de_sodium"
+    },
+    {
+      "id": "sci3-010",
+      "difficulty": 2,
+      "prompt": "Quel scientifique a classé les éléments dans un tableau périodique en 1869 ?",
+      "answers": ["Dmitri Mendeleïev", "Mendeleïev", "Mendeleiev", "Mendeleev"],
+      "lastNameOk": true,
+      "source": "https://fr.wikipedia.org/wiki/Dmitri_Mendele%C3%AFev"
+    },
+    {
+      "id": "sci3-011",
+      "difficulty": 2,
+      "prompt": "Quelle scientifique a découvert le radium et le polonium avec son mari ?",
+      "answers": ["Marie Curie", "Curie", "Marie Skłodowska-Curie"],
+      "source": "https://fr.wikipedia.org/wiki/Marie_Curie"
+    },
+    {
+      "id": "sci3-012",
+      "difficulty": 3,
+      "prompt": "Quel chimiste français est célèbre pour « Rien ne se perd, rien ne se crée, tout se transforme » ?",
+      "answers": ["Antoine Lavoisier", "Lavoisier"],
+      "lastNameOk": true,
+      "source": "https://fr.wikipedia.org/wiki/Antoine_Lavoisier"
+    },
+    {
+      "id": "sci3-013",
+      "difficulty": 2,
+      "prompt": "À quelle température l'eau gèle-t-elle, en degrés Celsius ?",
+      "answers": ["0", "zéro"],
+      "source": "https://fr.wikipedia.org/wiki/Glace"
+    },
+    {
+      "id": "sci3-014",
+      "difficulty": 3,
+      "prompt": "À combien de degrés Celsius correspond le zéro absolu, à l'unité près ?",
+      "answers": ["-273", "−273", "-273,15", "-273.15"],
+      "source": "https://fr.wikipedia.org/wiki/Z%C3%A9ro_absolu"
+    },
+    {
+      "id": "sci3-015",
+      "difficulty": 2,
+      "prompt": "Quelle unité mesure la température dans le Système international ?",
+      "answers": ["Kelvin", "Le kelvin"],
+      "reject": ["Celsius"],
+      "source": "https://fr.wikipedia.org/wiki/Kelvin"
+    },
+    {
+      "id": "sci3-016",
+      "difficulty": 2,
+      "prompt": "Quelle unité mesure l'énergie dans le Système international ?",
+      "answers": ["Joule", "Le joule"],
+      "source": "https://fr.wikipedia.org/wiki/Joule"
+    },
+    {
+      "id": "sci3-017",
+      "difficulty": 2,
+      "prompt": "Quelle unité mesure l'intensité du courant électrique ?",
+      "answers": ["Ampère", "Ampere"],
+      "source": "https://fr.wikipedia.org/wiki/Amp%C3%A8re_%28unit%C3%A9%29"
+    },
+    {
+      "id": "sci3-018",
+      "difficulty": 2,
+      "prompt": "Quelle unité mesure la tension électrique ?",
+      "answers": ["Volt", "Le volt"],
+      "source": "https://fr.wikipedia.org/wiki/Volt"
+    },
+    {
+      "id": "sci3-019",
+      "difficulty": 2,
+      "prompt": "Quelle unité mesure la puissance ?",
+      "answers": ["Watt", "Le watt"],
+      "source": "https://fr.wikipedia.org/wiki/Watt"
+    },
+    {
+      "id": "sci3-020",
+      "difficulty": 2,
+      "prompt": "Combien de centimètres y a-t-il dans un mètre ?",
+      "answers": ["100", "cent"],
+      "source": "https://fr.wikipedia.org/wiki/M%C3%A8tre"
+    },
+    {
+      "id": "sci3-021",
+      "difficulty": 2,
+      "prompt": "Combien de grammes y a-t-il dans un kilogramme ?",
+      "answers": ["1000", "mille"],
+      "source": "https://fr.wikipedia.org/wiki/Kilogramme"
+    },
+    {
+      "id": "sci3-022",
+      "difficulty": 2,
+      "prompt": "Combien de secondes compte une heure ?",
+      "answers": ["3600"],
+      "source": "https://fr.wikipedia.org/wiki/Heure"
+    },
+    {
+      "id": "sci3-023",
+      "difficulty": 2,
+      "prompt": "Combien de degrés mesure un angle droit ?",
+      "answers": ["90"],
+      "source": "https://fr.wikipedia.org/wiki/Angle_droit"
+    },
+    {
+      "id": "sci3-024",
+      "difficulty": 2,
+      "prompt": "Combien vaut la somme des angles d'un triangle, en degrés ?",
+      "answers": ["180"],
+      "source": "https://fr.wikipedia.org/wiki/Triangle"
+    },
+    {
+      "id": "sci3-025",
+      "difficulty": 2,
+      "prompt": "Comment appelle-t-on un triangle qui a trois côtés égaux ?",
+      "answers": ["Équilatéral", "Equilateral", "Triangle équilatéral"],
+      "reject": ["Isocèle"],
+      "source": "https://fr.wikipedia.org/wiki/Triangle_%C3%A9quilat%C3%A9ral"
+    },
+    {
+      "id": "sci3-026",
+      "difficulty": 3,
+      "prompt": "Quel théorème relie les côtés d'un triangle rectangle : a² + b² = c² ?",
+      "answers": ["Pythagore", "Théorème de Pythagore"],
+      "reject": ["Thalès"],
+      "source": "https://fr.wikipedia.org/wiki/Th%C3%A9or%C3%A8me_de_Pythagore"
+    },
+    {
+      "id": "sci3-027",
+      "difficulty": 2,
+      "prompt": "Combien font 7 fois 8 ?",
+      "answers": ["56"],
+      "source": "https://fr.wikipedia.org/wiki/Table_de_multiplication"
+    },
+    {
+      "id": "sci3-028",
+      "difficulty": 2,
+      "prompt": "Combien font 12 fois 12 ?",
+      "answers": ["144"],
+      "source": "https://fr.wikipedia.org/wiki/Table_de_multiplication"
+    },
+    {
+      "id": "sci3-029",
+      "difficulty": 2,
+      "prompt": "Quel est le seul nombre premier pair ?",
+      "answers": ["2", "deux"],
+      "source": "https://fr.wikipedia.org/wiki/Nombre_premier"
+    },
+    {
+      "id": "sci3-030",
+      "difficulty": 3,
+      "prompt": "Quel est le plus petit nombre premier à deux chiffres ?",
+      "answers": ["11", "onze"],
+      "source": "https://fr.wikipedia.org/wiki/Nombre_premier"
+    },
+    {
+      "id": "sci3-031",
+      "difficulty": 2,
+      "prompt": "Combien de côtés a un octogone ?",
+      "answers": ["8", "huit"],
+      "source": "https://fr.wikipedia.org/wiki/Octogone"
+    },
+    {
+      "id": "sci3-032",
+      "difficulty": 2,
+      "prompt": "Comment appelle-t-on un polygone à cinq côtés ?",
+      "answers": ["Pentagone", "Un pentagone"],
+      "source": "https://fr.wikipedia.org/wiki/Pentagone_%28figure%29"
+    },
+    {
+      "id": "sci3-033",
+      "difficulty": 2,
+      "prompt": "Combien de faces a un cube ?",
+      "answers": ["6", "six"],
+      "source": "https://fr.wikipedia.org/wiki/Cube"
+    },
+    {
+      "id": "sci3-034",
+      "difficulty": 2,
+      "prompt": "Quelle lettre grecque désigne le nombre 3,14159… ?",
+      "answers": ["Pi", "π"],
+      "source": "https://fr.wikipedia.org/wiki/Pi"
+    },
+    {
+      "id": "sci3-035",
+      "difficulty": 2,
+      "prompt": "Quel chiffre romain vaut 50 ?",
+      "answers": ["L"],
+      "source": "https://fr.wikipedia.org/wiki/Num%C3%A9ration_romaine"
+    },
+    {
+      "id": "sci3-036",
+      "difficulty": 2,
+      "prompt": "Quel chiffre romain vaut 100 ?",
+      "answers": ["C"],
+      "source": "https://fr.wikipedia.org/wiki/Num%C3%A9ration_romaine"
+    },
+    {
+      "id": "sci3-037",
+      "difficulty": 3,
+      "prompt": "Quel chiffre romain vaut 1000 ?",
+      "answers": ["M"],
+      "source": "https://fr.wikipedia.org/wiki/Num%C3%A9ration_romaine"
+    },
+    {
+      "id": "sci3-038",
+      "difficulty": 2,
+      "prompt": "Quels organites des cellules végétales réalisent la photosynthèse ?",
+      "answers": ["Chloroplastes", "Chloroplaste", "Les chloroplastes"],
+      "source": "https://fr.wikipedia.org/wiki/Chloroplaste"
+    },
+    {
+      "id": "sci3-039",
+      "difficulty": 2,
+      "prompt": "Quel pigment vert des plantes capte la lumière ?",
+      "answers": ["Chlorophylle", "La chlorophylle"],
+      "source": "https://fr.wikipedia.org/wiki/Chlorophylle"
+    },
+    {
+      "id": "sci3-040",
+      "difficulty": 2,
+      "prompt": "Quel gaz les plantes rejettent-elles grâce à la photosynthèse ?",
+      "answers": ["Oxygène", "Oxygene", "Dioxygène", "O2"],
+      "reject": ["Dioxyde de carbone", "CO2"],
+      "source": "https://fr.wikipedia.org/wiki/Photosynth%C3%A8se"
+    },
+    {
+      "id": "sci3-041",
+      "difficulty": 2,
+      "prompt": "Quel moine autrichien est considéré comme le père de la génétique grâce aux petits pois ?",
+      "answers": ["Gregor Mendel", "Mendel"],
+      "lastNameOk": true,
+      "source": "https://fr.wikipedia.org/wiki/Gregor_Mendel"
+    },
+    {
+      "id": "sci3-042",
+      "difficulty": 3,
+      "prompt": "Comment s'appelle la brebis, premier mammifère cloné, née en 1996 ?",
+      "answers": ["Dolly"],
+      "source": "https://fr.wikipedia.org/wiki/Dolly_%28brebis%29"
+    },
+    {
+      "id": "sci3-043",
+      "difficulty": 2,
+      "prompt": "Quelle est la plus petite unité du vivant ?",
+      "answers": ["Cellule", "La cellule"],
+      "source": "https://fr.wikipedia.org/wiki/Cellule_%28biologie%29"
+    },
+    {
+      "id": "sci3-044",
+      "difficulty": 2,
+      "prompt": "Quel phénomène est mesuré sur l'échelle de Richter ?",
+      "answers": ["Séisme", "Seisme", "Tremblement de terre", "Séismes"],
+      "source": "https://fr.wikipedia.org/wiki/%C3%89chelle_de_Richter"
+    },
+    {
+      "id": "sci3-045",
+      "difficulty": 2,
+      "prompt": "Quel instrument mesure les séismes ?",
+      "answers": ["Sismographe", "Sismomètre", "Sismometre"],
+      "source": "https://fr.wikipedia.org/wiki/Sismom%C3%A8tre"
+    },
+    {
+      "id": "sci3-046",
+      "difficulty": 2,
+      "prompt": "Comment appelle-t-on la roche en fusion qui sort d'un volcan ?",
+      "answers": ["Lave", "La lave", "Magma"],
+      "source": "https://fr.wikipedia.org/wiki/Lave"
+    },
+    {
+      "id": "sci3-047",
+      "difficulty": 2,
+      "prompt": "Quelle est la couche de gaz qui nous protège des rayons ultraviolets ?",
+      "answers": ["Couche d'ozone", "Ozone", "La couche d'ozone"],
+      "source": "https://fr.wikipedia.org/wiki/Couche_d%27ozone"
+    },
+    {
+      "id": "sci3-048",
+      "difficulty": 2,
+      "prompt": "Quel phénomène climatique est lié aux gaz qui piègent la chaleur dans l'atmosphère ?",
+      "answers": ["Effet de serre", "L'effet de serre"],
+      "source": "https://fr.wikipedia.org/wiki/Effet_de_serre"
+    },
+    {
+      "id": "sci3-049",
+      "difficulty": 2,
+      "prompt": "Combien de couleurs compte un arc-en-ciel selon la tradition ?",
+      "answers": ["7", "sept"],
+      "source": "https://fr.wikipedia.org/wiki/Arc-en-ciel"
+    },
+    {
+      "id": "sci3-050",
+      "difficulty": 2,
+      "prompt": "Quelle couleur de l'arc-en-ciel se trouve tout à l'extérieur ?",
+      "answers": ["Rouge"],
+      "reject": ["Violet"],
+      "source": "https://fr.wikipedia.org/wiki/Arc-en-ciel"
+    },
+    {
+      "id": "sci3-051",
+      "difficulty": 2,
+      "prompt": "Quel phénomène fait qu'un bâton semble cassé dans un verre d'eau ?",
+      "answers": ["Réfraction", "Refraction", "La réfraction"],
+      "source": "https://fr.wikipedia.org/wiki/R%C3%A9fraction"
+    },
+    {
+      "id": "sci3-052",
+      "difficulty": 2,
+      "prompt": "Qu'est-ce qui va le plus vite : le son ou la lumière ?",
+      "answers": ["Lumière", "La lumière"],
+      "reject": ["Son"],
+      "source": "https://fr.wikipedia.org/wiki/Vitesse_de_la_lumi%C3%A8re"
+    },
+    {
+      "id": "sci3-053",
+      "difficulty": 3,
+      "prompt": "Quelle est la vitesse du son dans l'air, environ, en mètres par seconde ?",
+      "answers": ["340", "343"],
+      "source": "https://fr.wikipedia.org/wiki/Vitesse_du_son"
+    },
+    {
+      "id": "sci3-054",
+      "difficulty": 2,
+      "prompt": "Quel métal est attiré par un aimant ?",
+      "answers": ["Fer", "Le fer"],
+      "source": "https://fr.wikipedia.org/wiki/Ferromagn%C3%A9tisme"
+    },
+    {
+      "id": "sci3-055",
+      "difficulty": 2,
+      "prompt": "Quel métal précieux est le meilleur conducteur électrique ?",
+      "answers": ["Argent", "L'argent"],
+      "reject": ["Cuivre", "Or"],
+      "source": "https://fr.wikipedia.org/wiki/Argent_%28m%C3%A9tal%29"
+    },
+    {
+      "id": "sci3-056",
+      "difficulty": 3,
+      "prompt": "Quel alliage est fait de cuivre et d'étain ?",
+      "answers": ["Bronze", "Le bronze"],
+      "reject": ["Laiton"],
+      "source": "https://fr.wikipedia.org/wiki/Bronze"
+    },
+    {
+      "id": "sci3-057",
+      "difficulty": 3,
+      "prompt": "Quel alliage est fait de cuivre et de zinc ?",
+      "answers": ["Laiton", "Le laiton"],
+      "reject": ["Bronze"],
+      "source": "https://fr.wikipedia.org/wiki/Laiton"
+    },
+    {
+      "id": "sci3-058",
+      "difficulty": 2,
+      "prompt": "Quel alliage est principalement composé de fer et de carbone ?",
+      "answers": ["Acier", "L'acier"],
+      "source": "https://fr.wikipedia.org/wiki/Acier"
+    },
+    {
+      "id": "sci3-059",
+      "difficulty": 2,
+      "prompt": "Quel est le matériau naturel le plus dur ?",
+      "answers": ["Diamant", "Le diamant"],
+      "source": "https://fr.wikipedia.org/wiki/Diamant"
+    },
+    {
+      "id": "sci3-060",
+      "difficulty": 2,
+      "prompt": "De quel élément chimique est fait le diamant ?",
+      "answers": ["Carbone", "Le carbone"],
+      "source": "https://fr.wikipedia.org/wiki/Diamant"
     }
   ]
 }

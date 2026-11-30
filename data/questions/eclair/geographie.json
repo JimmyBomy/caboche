@@ -489,6 +489,700 @@
       "answers": ["Édimbourg", "Edimbourg", "Edinburgh"],
       "reject": ["Glasgow"],
       "source": "https://fr.wikipedia.org/wiki/%C3%89dimbourg"
+    },
+    {
+      "id": "geo3-001",
+      "difficulty": 1,
+      "prompt": "Quelle est la capitale de l'Italie ?",
+      "answers": ["Rome"],
+      "source": "https://fr.wikipedia.org/wiki/Rome"
+    },
+    {
+      "id": "geo3-002",
+      "difficulty": 1,
+      "prompt": "Quelle est la capitale du Royaume-Uni ?",
+      "answers": ["Londres"],
+      "source": "https://fr.wikipedia.org/wiki/Londres"
+    },
+    {
+      "id": "geo3-003",
+      "difficulty": 2,
+      "prompt": "Quelle est la capitale des Pays-Bas ?",
+      "answers": ["Amsterdam"],
+      "reject": ["La Haye", "Rotterdam"],
+      "fact": "Le gouvernement siège pourtant à La Haye.",
+      "source": "https://fr.wikipedia.org/wiki/Amsterdam"
+    },
+    {
+      "id": "geo3-004",
+      "difficulty": 2,
+      "prompt": "Quelle est la capitale de la Suède ?",
+      "answers": ["Stockholm"],
+      "source": "https://fr.wikipedia.org/wiki/Stockholm"
+    },
+    {
+      "id": "geo3-005",
+      "difficulty": 2,
+      "prompt": "Quelle est la capitale du Danemark ?",
+      "answers": ["Copenhague"],
+      "source": "https://fr.wikipedia.org/wiki/Copenhague"
+    },
+    {
+      "id": "geo3-006",
+      "difficulty": 2,
+      "prompt": "Quelle est la capitale de la Finlande ?",
+      "answers": ["Helsinki"],
+      "source": "https://fr.wikipedia.org/wiki/Helsinki"
+    },
+    {
+      "id": "geo3-007",
+      "difficulty": 2,
+      "prompt": "Quelle est la capitale de la Pologne ?",
+      "answers": ["Varsovie"],
+      "reject": ["Cracovie"],
+      "source": "https://fr.wikipedia.org/wiki/Varsovie"
+    },
+    {
+      "id": "geo3-008",
+      "difficulty": 2,
+      "prompt": "Quelle est la capitale de l'Autriche ?",
+      "answers": ["Vienne"],
+      "source": "https://fr.wikipedia.org/wiki/Vienne_%28Autriche%29"
+    },
+    {
+      "id": "geo3-009",
+      "difficulty": 2,
+      "prompt": "Quelle est la capitale de la Hongrie ?",
+      "answers": ["Budapest"],
+      "source": "https://fr.wikipedia.org/wiki/Budapest"
+    },
+    {
+      "id": "geo3-010",
+      "difficulty": 2,
+      "prompt": "Quelle est la capitale de la Tchéquie ?",
+      "answers": ["Prague"],
+      "source": "https://fr.wikipedia.org/wiki/Prague"
+    },
+    {
+      "id": "geo3-011",
+      "difficulty": 3,
+      "prompt": "Quelle est la capitale de la Roumanie ?",
+      "answers": ["Bucarest"],
+      "reject": ["Budapest"],
+      "source": "https://fr.wikipedia.org/wiki/Bucarest"
+    },
+    {
+      "id": "geo3-012",
+      "difficulty": 3,
+      "prompt": "Quelle est la capitale de la Bulgarie ?",
+      "answers": ["Sofia"],
+      "source": "https://fr.wikipedia.org/wiki/Sofia"
+    },
+    {
+      "id": "geo3-013",
+      "difficulty": 3,
+      "prompt": "Quelle est la capitale de la Croatie ?",
+      "answers": ["Zagreb"],
+      "reject": ["Split", "Dubrovnik"],
+      "source": "https://fr.wikipedia.org/wiki/Zagreb"
+    },
+    {
+      "id": "geo3-014",
+      "difficulty": 3,
+      "prompt": "Quelle est la capitale de la Serbie ?",
+      "answers": ["Belgrade"],
+      "source": "https://fr.wikipedia.org/wiki/Belgrade"
+    },
+    {
+      "id": "geo3-015",
+      "difficulty": 2,
+      "prompt": "Quelle est la capitale de l'Ukraine ?",
+      "answers": ["Kiev", "Kyiv", "Kyïv"],
+      "source": "https://fr.wikipedia.org/wiki/Kiev"
+    },
+    {
+      "id": "geo3-016",
+      "difficulty": 3,
+      "prompt": "Quelle est la capitale de la Slovaquie ?",
+      "answers": ["Bratislava"],
+      "source": "https://fr.wikipedia.org/wiki/Bratislava"
+    },
+    {
+      "id": "geo3-017",
+      "difficulty": 3,
+      "prompt": "Quelle est la capitale de la Slovénie ?",
+      "answers": ["Ljubljana"],
+      "source": "https://fr.wikipedia.org/wiki/Ljubljana"
+    },
+    {
+      "id": "geo3-018",
+      "difficulty": 3,
+      "prompt": "Quelle est la capitale de l'Islande ?",
+      "answers": ["Reykjavik", "Reykjavík"],
+      "source": "https://fr.wikipedia.org/wiki/Reykjavik"
+    },
+    {
+      "id": "geo3-019",
+      "difficulty": 3,
+      "prompt": "Quelle est la capitale de la Lettonie ?",
+      "answers": ["Riga"],
+      "source": "https://fr.wikipedia.org/wiki/Riga"
+    },
+    {
+      "id": "geo3-020",
+      "difficulty": 3,
+      "prompt": "Quelle est la capitale de la Lituanie ?",
+      "answers": ["Vilnius"],
+      "source": "https://fr.wikipedia.org/wiki/Vilnius"
+    },
+    {
+      "id": "geo3-021",
+      "difficulty": 3,
+      "prompt": "Quelle est la capitale de l'Estonie ?",
+      "answers": ["Tallinn"],
+      "source": "https://fr.wikipedia.org/wiki/Tallinn"
+    },
+    {
+      "id": "geo3-022",
+      "difficulty": 2,
+      "prompt": "Quelle est la capitale de la Russie ?",
+      "answers": ["Moscou"],
+      "reject": ["Saint-Pétersbourg"],
+      "source": "https://fr.wikipedia.org/wiki/Moscou"
+    },
+    {
+      "id": "geo3-023",
+      "difficulty": 2,
+      "prompt": "Quelle est la capitale des États-Unis ?",
+      "answers": ["Washington", "Washington DC", "Washington D.C."],
+      "reject": ["New York"],
+      "source": "https://fr.wikipedia.org/wiki/Washington"
+    },
+    {
+      "id": "geo3-024",
+      "difficulty": 2,
+      "prompt": "Quelle est la capitale du Mexique ?",
+      "answers": ["Mexico"],
+      "source": "https://fr.wikipedia.org/wiki/Mexico"
+    },
+    {
+      "id": "geo3-025",
+      "difficulty": 2,
+      "prompt": "Quelle est la capitale du Pérou ?",
+      "answers": ["Lima"],
+      "source": "https://fr.wikipedia.org/wiki/Lima"
+    },
+    {
+      "id": "geo3-026",
+      "difficulty": 2,
+      "prompt": "Quelle est la capitale du Chili ?",
+      "answers": ["Santiago", "Santiago du Chili"],
+      "source": "https://fr.wikipedia.org/wiki/Santiago_%28Chili%29"
+    },
+    {
+      "id": "geo3-027",
+      "difficulty": 3,
+      "prompt": "Quelle est la capitale du Venezuela ?",
+      "answers": ["Caracas"],
+      "source": "https://fr.wikipedia.org/wiki/Caracas"
+    },
+    {
+      "id": "geo3-028",
+      "difficulty": 3,
+      "prompt": "Quelle est la capitale de Cuba ?",
+      "answers": ["La Havane", "Havane"],
+      "source": "https://fr.wikipedia.org/wiki/La_Havane"
+    },
+    {
+      "id": "geo3-029",
+      "difficulty": 3,
+      "prompt": "Quelle est la capitale de l'Uruguay ?",
+      "answers": ["Montevideo"],
+      "source": "https://fr.wikipedia.org/wiki/Montevideo"
+    },
+    {
+      "id": "geo3-030",
+      "difficulty": 3,
+      "prompt": "Quelle est la capitale de l'Équateur ?",
+      "answers": ["Quito"],
+      "reject": ["Guayaquil"],
+      "source": "https://fr.wikipedia.org/wiki/Quito"
+    },
+    {
+      "id": "geo3-031",
+      "difficulty": 2,
+      "prompt": "Quelle est la capitale de la Chine ?",
+      "answers": ["Pékin", "Pekin", "Beijing"],
+      "reject": ["Shanghai"],
+      "source": "https://fr.wikipedia.org/wiki/P%C3%A9kin"
+    },
+    {
+      "id": "geo3-032",
+      "difficulty": 2,
+      "prompt": "Quelle est la capitale de la Corée du Sud ?",
+      "answers": ["Séoul", "Seoul"],
+      "source": "https://fr.wikipedia.org/wiki/S%C3%A9oul"
+    },
+    {
+      "id": "geo3-033",
+      "difficulty": 2,
+      "prompt": "Quelle est la capitale de l'Inde ?",
+      "answers": ["New Delhi", "Delhi", "New Dehli"],
+      "reject": ["Bombay", "Mumbai"],
+      "source": "https://fr.wikipedia.org/wiki/New_Delhi"
+    },
+    {
+      "id": "geo3-034",
+      "difficulty": 2,
+      "prompt": "Quelle est la capitale de la Thaïlande ?",
+      "answers": ["Bangkok"],
+      "source": "https://fr.wikipedia.org/wiki/Bangkok"
+    },
+    {
+      "id": "geo3-035",
+      "difficulty": 3,
+      "prompt": "Quelle est la capitale de l'Indonésie ?",
+      "answers": ["Jakarta"],
+      "fact": "Une nouvelle capitale, Nusantara, est en construction.",
+      "source": "https://fr.wikipedia.org/wiki/Jakarta"
+    },
+    {
+      "id": "geo3-036",
+      "difficulty": 3,
+      "prompt": "Quelle est la capitale des Philippines ?",
+      "answers": ["Manille"],
+      "source": "https://fr.wikipedia.org/wiki/Manille"
+    },
+    {
+      "id": "geo3-037",
+      "difficulty": 3,
+      "prompt": "Quelle est la capitale du Pakistan ?",
+      "answers": ["Islamabad"],
+      "reject": ["Karachi"],
+      "source": "https://fr.wikipedia.org/wiki/Islamabad"
+    },
+    {
+      "id": "geo3-038",
+      "difficulty": 2,
+      "prompt": "Quelle est la capitale de l'Iran ?",
+      "answers": ["Téhéran", "Teheran"],
+      "source": "https://fr.wikipedia.org/wiki/T%C3%A9h%C3%A9ran"
+    },
+    {
+      "id": "geo3-039",
+      "difficulty": 3,
+      "prompt": "Quelle est la capitale de l'Irak ?",
+      "answers": ["Bagdad"],
+      "source": "https://fr.wikipedia.org/wiki/Bagdad"
+    },
+    {
+      "id": "geo3-040",
+      "difficulty": 3,
+      "prompt": "Quelle est la capitale de l'Arabie saoudite ?",
+      "answers": ["Riyad", "Riad"],
+      "reject": ["La Mecque", "Djeddah"],
+      "source": "https://fr.wikipedia.org/wiki/Riyad"
+    },
+    {
+      "id": "geo3-041",
+      "difficulty": 3,
+      "prompt": "Quelle est la capitale du Liban ?",
+      "answers": ["Beyrouth"],
+      "source": "https://fr.wikipedia.org/wiki/Beyrouth"
+    },
+    {
+      "id": "geo3-042",
+      "difficulty": 2,
+      "prompt": "Quelle est la capitale de l'Algérie ?",
+      "answers": ["Alger"],
+      "source": "https://fr.wikipedia.org/wiki/Alger"
+    },
+    {
+      "id": "geo3-043",
+      "difficulty": 2,
+      "prompt": "Quelle est la capitale de la Tunisie ?",
+      "answers": ["Tunis"],
+      "source": "https://fr.wikipedia.org/wiki/Tunis"
+    },
+    {
+      "id": "geo3-044",
+      "difficulty": 2,
+      "prompt": "Quelle est la capitale du Sénégal ?",
+      "answers": ["Dakar"],
+      "source": "https://fr.wikipedia.org/wiki/Dakar"
+    },
+    {
+      "id": "geo3-045",
+      "difficulty": 3,
+      "prompt": "Quelle est la capitale du Mali ?",
+      "answers": ["Bamako"],
+      "source": "https://fr.wikipedia.org/wiki/Bamako"
+    },
+    {
+      "id": "geo3-046",
+      "difficulty": 3,
+      "prompt": "Quelle est la capitale du Kenya ?",
+      "answers": ["Nairobi"],
+      "source": "https://fr.wikipedia.org/wiki/Nairobi"
+    },
+    {
+      "id": "geo3-047",
+      "difficulty": 3,
+      "prompt": "Quelle est la capitale de l'Éthiopie ?",
+      "answers": ["Addis-Abeba", "Addis Abeba"],
+      "source": "https://fr.wikipedia.org/wiki/Addis-Abeba"
+    },
+    {
+      "id": "geo3-048",
+      "difficulty": 3,
+      "prompt": "Quelle est la capitale de Madagascar ?",
+      "answers": ["Antananarivo", "Tananarive"],
+      "source": "https://fr.wikipedia.org/wiki/Antananarivo"
+    },
+    {
+      "id": "geo3-049",
+      "difficulty": 3,
+      "prompt": "Quelle est la capitale du Cameroun ?",
+      "answers": ["Yaoundé", "Yaounde"],
+      "reject": ["Douala"],
+      "source": "https://fr.wikipedia.org/wiki/Yaound%C3%A9"
+    },
+    {
+      "id": "geo3-050",
+      "difficulty": 3,
+      "prompt": "Quelle est la capitale de la république démocratique du Congo ?",
+      "answers": ["Kinshasa"],
+      "reject": ["Brazzaville"],
+      "source": "https://fr.wikipedia.org/wiki/Kinshasa"
+    },
+    {
+      "id": "geo3-051",
+      "difficulty": 3,
+      "prompt": "Quelle est la capitale du Ghana ?",
+      "answers": ["Accra"],
+      "source": "https://fr.wikipedia.org/wiki/Accra"
+    },
+    {
+      "id": "geo3-052",
+      "difficulty": 3,
+      "prompt": "Quelle est la capitale de la Côte d'Ivoire ?",
+      "answers": ["Yamoussoukro"],
+      "reject": ["Abidjan"],
+      "fact": "Abidjan reste la plus grande ville et le centre économique.",
+      "source": "https://fr.wikipedia.org/wiki/Yamoussoukro"
+    },
+    {
+      "id": "geo3-053",
+      "difficulty": 3,
+      "prompt": "Quel pays d'Afrique a trois capitales : Pretoria, Le Cap et Bloemfontein ?",
+      "answers": ["Afrique du Sud"],
+      "source": "https://fr.wikipedia.org/wiki/Afrique_du_Sud"
+    },
+    {
+      "id": "geo3-054",
+      "difficulty": 2,
+      "prompt": "Quel est le plus long fleuve du monde selon la plupart des classements ?",
+      "answers": ["Nil", "Le Nil", "Amazone"],
+      "fact": "Certaines mesures donnent l'avantage à l'Amazone.",
+      "source": "https://fr.wikipedia.org/wiki/Nil"
+    },
+    {
+      "id": "geo3-055",
+      "difficulty": 2,
+      "prompt": "Quel fleuve traverse la forêt amazonienne ?",
+      "answers": ["Amazone", "L'Amazone"],
+      "source": "https://fr.wikipedia.org/wiki/Amazone_%28fleuve%29"
+    },
+    {
+      "id": "geo3-056",
+      "difficulty": 2,
+      "prompt": "Quel fleuve sacré de l'Inde se jette dans le golfe du Bengale ?",
+      "answers": ["Gange", "Le Gange"],
+      "source": "https://fr.wikipedia.org/wiki/Gange"
+    },
+    {
+      "id": "geo3-057",
+      "difficulty": 3,
+      "prompt": "Quel fleuve traverse Rome ?",
+      "answers": ["Tibre", "Le Tibre"],
+      "source": "https://fr.wikipedia.org/wiki/Tibre"
+    },
+    {
+      "id": "geo3-058",
+      "difficulty": 3,
+      "prompt": "Quel fleuve traverse Berlin ?",
+      "answers": ["Spree", "La Spree"],
+      "source": "https://fr.wikipedia.org/wiki/Spree"
+    },
+    {
+      "id": "geo3-059",
+      "difficulty": 2,
+      "prompt": "Quel est le plus grand pays d'Amérique du Sud ?",
+      "answers": ["Brésil", "Bresil"],
+      "source": "https://fr.wikipedia.org/wiki/Br%C3%A9sil"
+    },
+    {
+      "id": "geo3-060",
+      "difficulty": 2,
+      "prompt": "Quel pays est à la fois en Europe et en Asie, avec Istanbul de part et d'autre du Bosphore ?",
+      "answers": ["Turquie"],
+      "source": "https://fr.wikipedia.org/wiki/Istanbul"
+    },
+    {
+      "id": "geo3-061",
+      "difficulty": 2,
+      "prompt": "Quel continent est le plus froid du monde ?",
+      "answers": ["Antarctique", "Antarctica", "L'Antarctique"],
+      "reject": ["Arctique"],
+      "source": "https://fr.wikipedia.org/wiki/Antarctique"
+    },
+    {
+      "id": "geo3-062",
+      "difficulty": 2,
+      "prompt": "Quel océan se trouve entre l'Afrique et l'Australie ?",
+      "answers": ["Indien", "Océan Indien", "Ocean Indien"],
+      "source": "https://fr.wikipedia.org/wiki/Oc%C3%A9an_Indien"
+    },
+    {
+      "id": "geo3-063",
+      "difficulty": 2,
+      "prompt": "Quelle chaîne de montagnes traverse l'Amérique du Sud du nord au sud ?",
+      "answers": ["Andes", "Cordillère des Andes", "Les Andes"],
+      "source": "https://fr.wikipedia.org/wiki/Cordill%C3%A8re_des_Andes"
+    },
+    {
+      "id": "geo3-064",
+      "difficulty": 2,
+      "prompt": "Quelle chaîne abrite l'Everest ?",
+      "answers": ["Himalaya", "L'Himalaya"],
+      "source": "https://fr.wikipedia.org/wiki/Himalaya"
+    },
+    {
+      "id": "geo3-065",
+      "difficulty": 3,
+      "prompt": "Quel est le plus haut sommet d'Afrique ?",
+      "answers": ["Kilimandjaro", "Kibo", "Le Kilimandjaro"],
+      "source": "https://fr.wikipedia.org/wiki/Kilimandjaro"
+    },
+    {
+      "id": "geo3-066",
+      "difficulty": 3,
+      "prompt": "Quel est le plus haut sommet d'Amérique du Nord, en Alaska ?",
+      "answers": ["Denali", "Mont McKinley", "McKinley"],
+      "source": "https://fr.wikipedia.org/wiki/Denali"
+    },
+    {
+      "id": "geo3-067",
+      "difficulty": 3,
+      "prompt": "Quel est le plus haut sommet d'Amérique du Sud ?",
+      "answers": ["Aconcagua"],
+      "source": "https://fr.wikipedia.org/wiki/Aconcagua"
+    },
+    {
+      "id": "geo3-068",
+      "difficulty": 2,
+      "prompt": "Quel désert, le plus aride du monde hors pôles, se trouve au Chili ?",
+      "answers": ["Atacama", "Désert d'Atacama"],
+      "source": "https://fr.wikipedia.org/wiki/D%C3%A9sert_d%27Atacama"
+    },
+    {
+      "id": "geo3-069",
+      "difficulty": 2,
+      "prompt": "Quel grand récif de corail longe la côte nord-est de l'Australie ?",
+      "answers": ["Grande Barrière de corail", "Grande barrière", "Grande Barriere de corail"],
+      "source": "https://fr.wikipedia.org/wiki/Grande_Barri%C3%A8re_de_corail"
+    },
+    {
+      "id": "geo3-070",
+      "difficulty": 2,
+      "prompt": "Quelles chutes d'eau se trouvent à la frontière entre le Canada et les États-Unis ?",
+      "answers": ["Niagara", "Chutes du Niagara"],
+      "source": "https://fr.wikipedia.org/wiki/Chutes_du_Niagara"
+    },
+    {
+      "id": "geo3-071",
+      "difficulty": 3,
+      "prompt": "Quelle est la plus haute chute d'eau du monde, au Venezuela ?",
+      "answers": ["Salto Angel", "Salto Ángel", "Angel Falls", "Chutes Angel"],
+      "source": "https://fr.wikipedia.org/wiki/Salto_%C3%81ngel"
+    },
+    {
+      "id": "geo3-072",
+      "difficulty": 2,
+      "prompt": "Quel État américain est formé d'îles volcaniques au milieu du Pacifique ?",
+      "answers": ["Hawaï", "Hawaii", "Hawai"],
+      "source": "https://fr.wikipedia.org/wiki/Hawa%C3%AF"
+    },
+    {
+      "id": "geo3-073",
+      "difficulty": 2,
+      "prompt": "Quel est le plus grand État des États-Unis par la superficie ?",
+      "answers": ["Alaska"],
+      "reject": ["Texas"],
+      "source": "https://fr.wikipedia.org/wiki/Alaska"
+    },
+    {
+      "id": "geo3-074",
+      "difficulty": 2,
+      "prompt": "Quelle ville américaine est surnommée la cité des anges ?",
+      "answers": ["Los Angeles", "LA"],
+      "source": "https://fr.wikipedia.org/wiki/Los_Angeles"
+    },
+    {
+      "id": "geo3-075",
+      "difficulty": 2,
+      "prompt": "Quelle ville américaine est célèbre pour ses casinos dans le désert du Nevada ?",
+      "answers": ["Las Vegas", "Vegas"],
+      "source": "https://fr.wikipedia.org/wiki/Las_Vegas"
+    },
+    {
+      "id": "geo3-076",
+      "difficulty": 3,
+      "prompt": "Quel pays partage l'île d'Hispaniola avec la République dominicaine ?",
+      "answers": ["Haïti", "Haiti"],
+      "source": "https://fr.wikipedia.org/wiki/Hispaniola"
+    },
+    {
+      "id": "geo3-077",
+      "difficulty": 2,
+      "prompt": "Quelle ville turque s'appelait autrefois Constantinople ?",
+      "answers": ["Istanbul"],
+      "source": "https://fr.wikipedia.org/wiki/Istanbul"
+    },
+    {
+      "id": "geo3-078",
+      "difficulty": 2,
+      "prompt": "Quelle ville russe s'est appelée Leningrad ?",
+      "answers": ["Saint-Pétersbourg", "Saint-Petersbourg", "Saint Petersbourg"],
+      "source": "https://fr.wikipedia.org/wiki/Saint-P%C3%A9tersbourg"
+    },
+    {
+      "id": "geo3-079",
+      "difficulty": 3,
+      "prompt": "Dans quel pays se trouve la ville de Tombouctou ?",
+      "answers": ["Mali"],
+      "source": "https://fr.wikipedia.org/wiki/Tombouctou"
+    },
+    {
+      "id": "geo3-080",
+      "difficulty": 3,
+      "prompt": "Dans quel pays se trouve la ville de Casablanca ?",
+      "answers": ["Maroc"],
+      "source": "https://fr.wikipedia.org/wiki/Casablanca"
+    },
+    {
+      "id": "geo3-081",
+      "difficulty": 3,
+      "prompt": "Dans quel pays se trouve la ville de Cracovie ?",
+      "answers": ["Pologne"],
+      "source": "https://fr.wikipedia.org/wiki/Cracovie"
+    },
+    {
+      "id": "geo3-082",
+      "difficulty": 3,
+      "prompt": "Dans quel pays se trouve la ville de Porto ?",
+      "answers": ["Portugal"],
+      "source": "https://fr.wikipedia.org/wiki/Porto"
+    },
+    {
+      "id": "geo3-083",
+      "difficulty": 3,
+      "prompt": "Dans quel pays se trouve la ville de Göteborg ?",
+      "answers": ["Suède", "Suede"],
+      "source": "https://fr.wikipedia.org/wiki/G%C3%B6teborg"
+    },
+    {
+      "id": "geo3-084",
+      "difficulty": 3,
+      "prompt": "Quel pays a pour langues officielles l'allemand, le français, l'italien et le romanche ?",
+      "answers": ["Suisse"],
+      "source": "https://fr.wikipedia.org/wiki/Langues_en_Suisse"
+    },
+    {
+      "id": "geo3-085",
+      "difficulty": 2,
+      "prompt": "Quelle langue parle-t-on officiellement au Brésil ?",
+      "answers": ["Portugais", "Le portugais"],
+      "reject": ["Espagnol", "Brésilien"],
+      "source": "https://fr.wikipedia.org/wiki/Br%C3%A9sil"
+    },
+    {
+      "id": "geo3-086",
+      "difficulty": 2,
+      "prompt": "Quelle est la monnaie du Japon ?",
+      "answers": ["Yen", "Le yen"],
+      "source": "https://fr.wikipedia.org/wiki/Yen"
+    },
+    {
+      "id": "geo3-087",
+      "difficulty": 2,
+      "prompt": "Quelle est la monnaie du Royaume-Uni ?",
+      "answers": ["Livre sterling", "Livre", "Sterling"],
+      "source": "https://fr.wikipedia.org/wiki/Livre_sterling"
+    },
+    {
+      "id": "geo3-088",
+      "difficulty": 3,
+      "prompt": "Quelle est la monnaie de la Suisse ?",
+      "answers": ["Franc suisse", "Franc"],
+      "source": "https://fr.wikipedia.org/wiki/Franc_suisse"
+    },
+    {
+      "id": "geo3-089",
+      "difficulty": 3,
+      "prompt": "Quelle est la monnaie de l'Inde ?",
+      "answers": ["Roupie", "Roupie indienne"],
+      "source": "https://fr.wikipedia.org/wiki/Roupie_indienne"
+    },
+    {
+      "id": "geo3-090",
+      "difficulty": 2,
+      "prompt": "Quelle ligne imaginaire partage la Terre en hémisphère Nord et hémisphère Sud ?",
+      "answers": ["Équateur", "Equateur", "L'équateur"],
+      "source": "https://fr.wikipedia.org/wiki/%C3%89quateur_%28ligne%29"
+    },
+    {
+      "id": "geo3-091",
+      "difficulty": 3,
+      "prompt": "Quel méridien sert de référence pour les longitudes ?",
+      "answers": ["Greenwich", "Méridien de Greenwich"],
+      "source": "https://fr.wikipedia.org/wiki/M%C3%A9ridien_de_Greenwich"
+    },
+    {
+      "id": "geo3-092",
+      "difficulty": 3,
+      "prompt": "Quel est le pays le moins peuplé d'Europe ?",
+      "answers": ["Vatican", "Le Vatican"],
+      "source": "https://fr.wikipedia.org/wiki/Vatican"
+    },
+    {
+      "id": "geo3-093",
+      "difficulty": 3,
+      "prompt": "Quelle mer sépare l'Italie des Balkans ?",
+      "answers": ["Adriatique", "Mer Adriatique"],
+      "source": "https://fr.wikipedia.org/wiki/Mer_Adriatique"
+    },
+    {
+      "id": "geo3-094",
+      "difficulty": 3,
+      "prompt": "Quelle mer, fermée, est la plus grande étendue d'eau intérieure du monde ?",
+      "answers": ["Caspienne", "Mer Caspienne"],
+      "source": "https://fr.wikipedia.org/wiki/Mer_Caspienne"
+    },
+    {
+      "id": "geo3-095",
+      "difficulty": 2,
+      "prompt": "Dans quel pays se trouvent les fjords les plus célèbres d'Europe ?",
+      "answers": ["Norvège", "Norvege"],
+      "source": "https://fr.wikipedia.org/wiki/Fjord"
+    },
+    {
+      "id": "geo3-096",
+      "difficulty": 3,
+      "prompt": "Quel est le plus grand pays d'Europe entièrement situé sur le continent européen ?",
+      "answers": ["Ukraine"],
+      "reject": ["France", "Russie"],
+      "source": "https://fr.wikipedia.org/wiki/Ukraine"
     }
   ]
 }

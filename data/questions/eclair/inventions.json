@@ -1,0 +1,412 @@
+{
+  "theme": "inventions",
+  "questions": [
+    {
+      "id": "inv-001",
+      "difficulty": 2,
+      "prompt": "Quel orfèvre allemand a mis au point l'imprimerie à caractères mobiles vers 1450 ?",
+      "answers": ["Johannes Gutenberg", "Gutenberg"],
+      "lastNameOk": true,
+      "source": "https://fr.wikipedia.org/wiki/Johannes_Gutenberg"
+    },
+    {
+      "id": "inv-002",
+      "difficulty": 2,
+      "prompt": "Quels frères français ont présenté le cinématographe en 1895 ?",
+      "answers": ["Lumière", "Frères Lumière", "Les frères Lumière", "Auguste et Louis Lumière"],
+      "source": "https://fr.wikipedia.org/wiki/Fr%C3%A8res_Lumi%C3%A8re"
+    },
+    {
+      "id": "inv-003",
+      "difficulty": 2,
+      "prompt": "Quels frères français ont fait voler la première montgolfière en 1783 ?",
+      "answers": ["Montgolfier", "Frères Montgolfier", "Les frères Montgolfier"],
+      "source": "https://fr.wikipedia.org/wiki/Fr%C3%A8res_Montgolfier"
+    },
+    {
+      "id": "inv-004",
+      "difficulty": 2,
+      "prompt": "Quels frères américains ont réalisé le premier vol en avion motorisé en 1903 ?",
+      "answers": ["Wright", "Frères Wright", "Les frères Wright"],
+      "source": "https://fr.wikipedia.org/wiki/Fr%C3%A8res_Wright"
+    },
+    {
+      "id": "inv-005",
+      "difficulty": 2,
+      "prompt": "Quel Français aveugle a inventé une écriture en relief pour les non-voyants ?",
+      "answers": ["Louis Braille", "Braille"],
+      "lastNameOk": true,
+      "source": "https://fr.wikipedia.org/wiki/Louis_Braille"
+    },
+    {
+      "id": "inv-006",
+      "difficulty": 2,
+      "prompt": "Quel inventeur américain a déposé plus de mille brevets, dont le phonographe ?",
+      "answers": ["Thomas Edison", "Edison"],
+      "reject": ["Tesla"],
+      "lastNameOk": true,
+      "source": "https://fr.wikipedia.org/wiki/Thomas_Edison"
+    },
+    {
+      "id": "inv-007",
+      "difficulty": 2,
+      "prompt": "Quel inventeur est crédité du premier brevet du téléphone, en 1876 ?",
+      "answers": ["Graham Bell", "Alexander Graham Bell", "Bell"],
+      "source": "https://fr.wikipedia.org/wiki/Alexander_Graham_Bell"
+    },
+    {
+      "id": "inv-008",
+      "difficulty": 3,
+      "prompt": "Quel chimiste suédois, inventeur de la dynamite, a créé des prix célèbres ?",
+      "answers": ["Alfred Nobel", "Nobel"],
+      "lastNameOk": true,
+      "source": "https://fr.wikipedia.org/wiki/Alfred_Nobel"
+    },
+    {
+      "id": "inv-009",
+      "difficulty": 3,
+      "prompt": "Quel ingénieur écossais a donné son nom à l'unité de puissance ?",
+      "answers": ["James Watt", "Watt"],
+      "lastNameOk": true,
+      "source": "https://fr.wikipedia.org/wiki/James_Watt"
+    },
+    {
+      "id": "inv-010",
+      "difficulty": 3,
+      "prompt": "Quel physicien italien a inventé la pile électrique en 1800 ?",
+      "answers": ["Alessandro Volta", "Volta"],
+      "lastNameOk": true,
+      "source": "https://fr.wikipedia.org/wiki/Alessandro_Volta"
+    },
+    {
+      "id": "inv-011",
+      "difficulty": 3,
+      "prompt": "Quel inventeur italien est connu pour la transmission de signaux par radio à la fin du XIXe siècle ?",
+      "answers": ["Guglielmo Marconi", "Marconi"],
+      "lastNameOk": true,
+      "source": "https://fr.wikipedia.org/wiki/Guglielmo_Marconi"
+    },
+    {
+      "id": "inv-012",
+      "difficulty": 3,
+      "prompt": "Quel Français a pris la plus ancienne photographie connue, vers 1827 ?",
+      "answers": ["Nicéphore Niépce", "Niépce", "Niepce", "Nicephore Niepce"],
+      "reject": ["Daguerre"],
+      "lastNameOk": true,
+      "source": "https://fr.wikipedia.org/wiki/Nic%C3%A9phore_Ni%C3%A9pce"
+    },
+    {
+      "id": "inv-013",
+      "difficulty": 3,
+      "prompt": "Quel ingénieur serbo-américain a donné son nom à une marque de voitures électriques ?",
+      "answers": ["Nikola Tesla", "Tesla"],
+      "lastNameOk": true,
+      "source": "https://fr.wikipedia.org/wiki/Nikola_Tesla"
+    },
+    {
+      "id": "inv-014",
+      "difficulty": 2,
+      "prompt": "Quel savant grec aurait crié « Eurêka » dans son bain ?",
+      "answers": ["Archimède", "Archimede"],
+      "source": "https://fr.wikipedia.org/wiki/Archim%C3%A8de"
+    },
+    {
+      "id": "inv-015",
+      "difficulty": 2,
+      "prompt": "Quel artiste italien de la Renaissance a dessiné des machines volantes ?",
+      "answers": ["Léonard de Vinci", "Leonard de Vinci", "De Vinci", "Vinci"],
+      "source": "https://fr.wikipedia.org/wiki/L%C3%A9onard_de_Vinci"
+    },
+    {
+      "id": "inv-016",
+      "difficulty": 2,
+      "prompt": "Quel Français a inventé une machine à calculer, la Pascaline, en 1642 ?",
+      "answers": ["Blaise Pascal", "Pascal"],
+      "lastNameOk": true,
+      "source": "https://fr.wikipedia.org/wiki/Pascaline"
+    },
+    {
+      "id": "inv-017",
+      "difficulty": 3,
+      "prompt": "Quel chercheur britannique a inventé le World Wide Web au CERN en 1989 ?",
+      "answers": ["Tim Berners-Lee", "Berners-Lee", "Berners Lee"],
+      "lastNameOk": true,
+      "source": "https://fr.wikipedia.org/wiki/Tim_Berners-Lee"
+    },
+    {
+      "id": "inv-018",
+      "difficulty": 2,
+      "prompt": "Quels deux amis ont fondé Apple en 1976, avec Ronald Wayne ? Donne l'un des deux.",
+      "answers": ["Steve Jobs", "Steve Wozniak", "Jobs", "Wozniak"],
+      "source": "https://fr.wikipedia.org/wiki/Apple"
+    },
+    {
+      "id": "inv-019",
+      "difficulty": 2,
+      "prompt": "Quel entrepreneur a fondé Microsoft avec Paul Allen ?",
+      "answers": ["Bill Gates", "Gates"],
+      "lastNameOk": true,
+      "source": "https://fr.wikipedia.org/wiki/Microsoft"
+    },
+    {
+      "id": "inv-020",
+      "difficulty": 2,
+      "prompt": "Quel téléphone d'Apple a été présenté pour la première fois en 2007 ?",
+      "answers": ["iPhone", "Iphone"],
+      "source": "https://fr.wikipedia.org/wiki/iPhone"
+    },
+    {
+      "id": "inv-021",
+      "difficulty": 2,
+      "prompt": "Comment s'appelle le système de navigation par satellites des États-Unis ?",
+      "answers": ["GPS"],
+      "reject": ["Galileo"],
+      "source": "https://fr.wikipedia.org/wiki/Global_Positioning_System"
+    },
+    {
+      "id": "inv-022",
+      "difficulty": 3,
+      "prompt": "Comment s'appelle le système européen de navigation par satellites ?",
+      "answers": ["Galileo"],
+      "reject": ["GPS"],
+      "source": "https://fr.wikipedia.org/wiki/Galileo_%28syst%C3%A8me_de_positionnement%29"
+    },
+    {
+      "id": "inv-023",
+      "difficulty": 2,
+      "prompt": "Quelle technologie sans fil porte le nom d'un roi viking ?",
+      "answers": ["Bluetooth"],
+      "fact": "Harald à la dent bleue, roi du Danemark au Xe siècle.",
+      "source": "https://fr.wikipedia.org/wiki/Bluetooth"
+    },
+    {
+      "id": "inv-024",
+      "difficulty": 3,
+      "prompt": "Quel service français, consulté sur un petit terminal à écran, a fermé en 2012 ?",
+      "answers": ["Minitel", "Le Minitel"],
+      "source": "https://fr.wikipedia.org/wiki/Minitel"
+    },
+    {
+      "id": "inv-025",
+      "difficulty": 2,
+      "prompt": "Quel code de deux dimensions, fait de petits carrés noirs, se scanne avec un téléphone ?",
+      "answers": ["QR code", "Code QR", "QR"],
+      "source": "https://fr.wikipedia.org/wiki/Code_QR"
+    },
+    {
+      "id": "inv-026",
+      "difficulty": 2,
+      "prompt": "Que signifie le « USB » des clés et des câbles, en anglais ? Donne le premier mot.",
+      "answers": ["Universal"],
+      "source": "https://fr.wikipedia.org/wiki/Universal_Serial_Bus"
+    },
+    {
+      "id": "inv-027",
+      "difficulty": 2,
+      "prompt": "Quelle invention de Louis Pasteur permet de conserver le lait en le chauffant ?",
+      "answers": ["Pasteurisation", "La pasteurisation"],
+      "source": "https://fr.wikipedia.org/wiki/Pasteurisation"
+    },
+    {
+      "id": "inv-028",
+      "difficulty": 2,
+      "prompt": "Quel ingénieur allemand a donné son nom au moteur qu'il a inventé à la fin du XIXe siècle ?",
+      "answers": ["Rudolf Diesel", "Diesel"],
+      "lastNameOk": true,
+      "source": "https://fr.wikipedia.org/wiki/Rudolf_Diesel"
+    },
+    {
+      "id": "inv-029",
+      "difficulty": 3,
+      "prompt": "Quel Français a inventé le stéthoscope en 1816 ?",
+      "answers": ["René Laennec", "Laennec", "Laënnec", "Rene Laennec"],
+      "lastNameOk": true,
+      "source": "https://fr.wikipedia.org/wiki/Ren%C3%A9-Th%C3%A9ophile-Hyacinthe_Laennec"
+    },
+    {
+      "id": "inv-030",
+      "difficulty": 3,
+      "prompt": "Quel officier de marine français a co-inventé le scaphandre autonome en 1943 ?",
+      "answers": ["Jacques-Yves Cousteau", "Cousteau", "Commandant Cousteau"],
+      "lastNameOk": true,
+      "source": "https://fr.wikipedia.org/wiki/Jacques-Yves_Cousteau"
+    },
+    {
+      "id": "inv-031",
+      "difficulty": 2,
+      "prompt": "Quel casse-tête coloré a été inventé par un Hongrois en 1974 ?",
+      "answers": ["Rubik's Cube", "Rubik", "Rubiks cube", "Cube de Rubik", "Rubik's cube"],
+      "source": "https://fr.wikipedia.org/wiki/Rubik%27s_Cube"
+    },
+    {
+      "id": "inv-032",
+      "difficulty": 3,
+      "prompt": "Quelle invention de Georges de Mestral imite les crochets de la bardane ?",
+      "answers": ["Velcro", "Scratch", "Le Velcro"],
+      "source": "https://fr.wikipedia.org/wiki/Velcro"
+    },
+    {
+      "id": "inv-033",
+      "difficulty": 2,
+      "prompt": "Quel objet de bureau, en métal plié, sert à tenir des feuilles ensemble ?",
+      "answers": ["Trombone", "Un trombone"],
+      "reject": ["Agrafe"],
+      "source": "https://fr.wikipedia.org/wiki/Trombone_%28papeterie%29"
+    },
+    {
+      "id": "inv-034",
+      "difficulty": 2,
+      "prompt": "Quelle langue de programmation porte le nom d'une troupe de comiques britanniques ?",
+      "answers": ["Python"],
+      "fact": "Un hommage aux Monty Python.",
+      "source": "https://fr.wikipedia.org/wiki/Python_%28langage%29"
+    },
+    {
+      "id": "inv-035",
+      "difficulty": 3,
+      "prompt": "Quel langage du web porte le nom d'une île indonésienne avec un suffixe ?",
+      "answers": ["JavaScript", "Javascript"],
+      "reject": ["Java"],
+      "source": "https://fr.wikipedia.org/wiki/JavaScript"
+    },
+    {
+      "id": "inv-036",
+      "difficulty": 2,
+      "prompt": "Que signifie l'abréviation IA ?",
+      "answers": ["Intelligence artificielle"],
+      "source": "https://fr.wikipedia.org/wiki/Intelligence_artificielle"
+    },
+    {
+      "id": "inv-037",
+      "difficulty": 3,
+      "prompt": "Quel mathématicien britannique a imaginé un test pour savoir si une machine pense ?",
+      "answers": ["Alan Turing", "Turing"],
+      "lastNameOk": true,
+      "source": "https://fr.wikipedia.org/wiki/Alan_Turing"
+    },
+    {
+      "id": "inv-038",
+      "difficulty": 3,
+      "prompt": "Quel programme d'IBM a battu le champion du monde d'échecs Garry Kasparov en 1997 ?",
+      "answers": ["Deep Blue"],
+      "source": "https://fr.wikipedia.org/wiki/Deep_Blue"
+    },
+    {
+      "id": "inv-039",
+      "difficulty": 2,
+      "prompt": "Combien de bits y a-t-il dans un octet ?",
+      "answers": ["8", "huit"],
+      "source": "https://fr.wikipedia.org/wiki/Octet"
+    },
+    {
+      "id": "inv-040",
+      "difficulty": 2,
+      "prompt": "Quel système de numération n'utilise que 0 et 1 ?",
+      "answers": ["Binaire", "Le binaire", "Système binaire"],
+      "source": "https://fr.wikipedia.org/wiki/Syst%C3%A8me_binaire"
+    },
+    {
+      "id": "inv-041",
+      "difficulty": 2,
+      "prompt": "Que veut dire la touche « Ctrl » d'un clavier ?",
+      "answers": ["Contrôle", "Controle", "Control"],
+      "source": "https://fr.wikipedia.org/wiki/Touche_Contr%C3%B4le"
+    },
+    {
+      "id": "inv-042",
+      "difficulty": 3,
+      "prompt": "Quelles six lettres commencent la première rangée d'un clavier français ?",
+      "answers": ["AZERTY"],
+      "reject": ["QWERTY"],
+      "source": "https://fr.wikipedia.org/wiki/AZERTY"
+    },
+    {
+      "id": "inv-043",
+      "difficulty": 2,
+      "prompt": "Quel appareil ménager a été inventé après qu'une barre chocolatée a fondu près d'un radar ?",
+      "answers": ["Micro-ondes", "Four à micro-ondes", "Micro onde", "Micro-onde"],
+      "source": "https://fr.wikipedia.org/wiki/Four_%C3%A0_micro-ondes"
+    },
+    {
+      "id": "inv-044",
+      "difficulty": 2,
+      "prompt": "Quelle invention chinoise sert à s'orienter grâce à une aiguille aimantée ?",
+      "answers": ["Boussole", "La boussole"],
+      "source": "https://fr.wikipedia.org/wiki/Boussole"
+    },
+    {
+      "id": "inv-045",
+      "difficulty": 2,
+      "prompt": "Quelle invention chinoise mélange salpêtre, soufre et charbon ?",
+      "answers": ["Poudre noire", "Poudre", "Poudre à canon"],
+      "source": "https://fr.wikipedia.org/wiki/Poudre_noire"
+    },
+    {
+      "id": "inv-046",
+      "difficulty": 2,
+      "prompt": "Quel matériau d'écriture a été mis au point en Chine par Cai Lun, vers l'an 105 ?",
+      "answers": ["Papier", "Le papier"],
+      "source": "https://fr.wikipedia.org/wiki/Papier"
+    },
+    {
+      "id": "inv-047",
+      "difficulty": 2,
+      "prompt": "Quel instrument de Galilée a permis d'observer les lunes de Jupiter ?",
+      "answers": ["Lunette", "Lunette astronomique", "Télescope"],
+      "source": "https://fr.wikipedia.org/wiki/Lunette_astronomique"
+    },
+    {
+      "id": "inv-048",
+      "difficulty": 3,
+      "prompt": "Quel instrument mesure la pression atmosphérique ?",
+      "answers": ["Baromètre", "Barometre"],
+      "source": "https://fr.wikipedia.org/wiki/Barom%C3%A8tre"
+    },
+    {
+      "id": "inv-049",
+      "difficulty": 3,
+      "prompt": "Quel physicien a inventé le thermomètre à mercure en 1714 et donné son nom à une échelle de température ?",
+      "answers": ["Daniel Gabriel Fahrenheit", "Fahrenheit"],
+      "reject": ["Celsius"],
+      "lastNameOk": true,
+      "source": "https://fr.wikipedia.org/wiki/Daniel_Gabriel_Fahrenheit"
+    },
+    {
+      "id": "inv-050",
+      "difficulty": 3,
+      "prompt": "Quel Français a inventé un métier à tisser programmable avec des cartes perforées ?",
+      "answers": ["Joseph-Marie Jacquard", "Jacquard"],
+      "lastNameOk": true,
+      "source": "https://fr.wikipedia.org/wiki/M%C3%A9tier_Jacquard"
+    },
+    {
+      "id": "inv-051",
+      "difficulty": 3,
+      "prompt": "Quel ingénieur français a construit le premier véhicule automobile, le fardier, en 1769 ?",
+      "answers": ["Nicolas-Joseph Cugnot", "Cugnot", "Nicolas Cugnot"],
+      "lastNameOk": true,
+      "source": "https://fr.wikipedia.org/wiki/Fardier_de_Cugnot"
+    },
+    {
+      "id": "inv-052",
+      "difficulty": 2,
+      "prompt": "Quel assistant vocal d'Apple répond quand on lui parle ?",
+      "answers": ["Siri"],
+      "source": "https://fr.wikipedia.org/wiki/Siri"
+    },
+    {
+      "id": "inv-053",
+      "difficulty": 2,
+      "prompt": "Quel assistant vocal d'Amazon équipe les enceintes Echo ?",
+      "answers": ["Alexa"],
+      "source": "https://fr.wikipedia.org/wiki/Amazon_Alexa"
+    },
+    {
+      "id": "inv-054",
+      "difficulty": 3,
+      "prompt": "Quel objet, inventé par le Hongrois László Bíró, a été commercialisé en France par Bic ?",
+      "answers": ["Stylo à bille", "Stylo bille", "Stylo"],
+      "source": "https://fr.wikipedia.org/wiki/Stylo_%C3%A0_bille"
+    }
+  ]
+}
