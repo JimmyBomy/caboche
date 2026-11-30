@@ -311,6 +311,475 @@
       "prompt": "Quelle compétition oppose chaque année six nations de rugby européennes ?",
       "answers": ["Tournoi des Six Nations", "Six Nations", "6 nations"],
       "source": "https://fr.wikipedia.org/wiki/Tournoi_des_Six_Nations"
+    },
+    {
+      "id": "spo3-001",
+      "difficulty": 2,
+      "prompt": "Combien de joueurs compte une équipe de volley-ball sur le terrain ?",
+      "answers": ["6", "six"],
+      "source": "https://fr.wikipedia.org/wiki/Volley-ball"
+    },
+    {
+      "id": "spo3-002",
+      "difficulty": 2,
+      "prompt": "Combien de joueurs compte une équipe de handball sur le terrain, gardien compris ?",
+      "answers": ["7", "sept"],
+      "source": "https://fr.wikipedia.org/wiki/Handball"
+    },
+    {
+      "id": "spo3-003",
+      "difficulty": 2,
+      "prompt": "Combien de joueurs compte une équipe de rugby à XIII sur le terrain ?",
+      "answers": ["13", "treize"],
+      "source": "https://fr.wikipedia.org/wiki/Rugby_%C3%A0_XIII"
+    },
+    {
+      "id": "spo3-004",
+      "difficulty": 2,
+      "prompt": "Combien de minutes dure un match de football, hors arrêts de jeu et prolongations ?",
+      "answers": ["90", "quatre-vingt-dix"],
+      "source": "https://fr.wikipedia.org/wiki/Football"
+    },
+    {
+      "id": "spo3-005",
+      "difficulty": 2,
+      "prompt": "Combien de minutes dure une mi-temps au rugby à XV ?",
+      "answers": ["40", "quarante"],
+      "source": "https://fr.wikipedia.org/wiki/Rugby_%C3%A0_XV"
+    },
+    {
+      "id": "spo3-006",
+      "difficulty": 2,
+      "prompt": "Combien de rounds compte au maximum un combat de boxe professionnelle pour un titre mondial ?",
+      "answers": ["12", "douze"],
+      "source": "https://fr.wikipedia.org/wiki/Boxe_anglaise"
+    },
+    {
+      "id": "spo3-007",
+      "difficulty": 2,
+      "prompt": "Quelle est la longueur d'une piscine olympique, en mètres ?",
+      "answers": ["50", "cinquante"],
+      "source": "https://fr.wikipedia.org/wiki/Piscine_olympique"
+    },
+    {
+      "id": "spo3-008",
+      "difficulty": 2,
+      "prompt": "Combien d'anneaux compte le drapeau olympique ?",
+      "answers": ["5", "cinq"],
+      "source": "https://fr.wikipedia.org/wiki/Anneaux_olympiques"
+    },
+    {
+      "id": "spo3-009",
+      "difficulty": 2,
+      "prompt": "Quel baron français a rénové les Jeux olympiques modernes ?",
+      "answers": ["Pierre de Coubertin", "Coubertin"],
+      "lastNameOk": true,
+      "source": "https://fr.wikipedia.org/wiki/Pierre_de_Coubertin"
+    },
+    {
+      "id": "spo3-010",
+      "difficulty": 2,
+      "prompt": "Quelle ville a accueilli les Jeux olympiques d'hiver de 1992 en France ?",
+      "answers": ["Albertville"],
+      "reject": ["Grenoble", "Chamonix"],
+      "source": "https://fr.wikipedia.org/wiki/Jeux_olympiques_d%27hiver_de_1992"
+    },
+    {
+      "id": "spo3-011",
+      "difficulty": 3,
+      "prompt": "Quelle ville a accueilli les premiers Jeux olympiques d'hiver en 1924 ?",
+      "answers": ["Chamonix", "Chamonix-Mont-Blanc"],
+      "source": "https://fr.wikipedia.org/wiki/Jeux_olympiques_d%27hiver_de_1924"
+    },
+    {
+      "id": "spo3-012",
+      "difficulty": 3,
+      "prompt": "Quelle ville accueillera les Jeux olympiques d'été de 2028 ?",
+      "answers": ["Los Angeles", "LA"],
+      "source": "https://fr.wikipedia.org/wiki/Jeux_olympiques_d%27%C3%A9t%C3%A9_de_2028"
+    },
+    {
+      "id": "spo3-013",
+      "difficulty": 2,
+      "prompt": "Quel tournoi de tennis du Grand Chelem se joue sur terre battue à Paris ?",
+      "answers": ["Roland-Garros", "Roland Garros", "Internationaux de France"],
+      "source": "https://fr.wikipedia.org/wiki/Internationaux_de_France_de_tennis"
+    },
+    {
+      "id": "spo3-014",
+      "difficulty": 2,
+      "prompt": "Quel tournoi du Grand Chelem se joue en premier dans l'année, en janvier ?",
+      "answers": ["Open d'Australie", "Open d'Australie", "Australian Open", "Melbourne"],
+      "source": "https://fr.wikipedia.org/wiki/Open_d%27Australie"
+    },
+    {
+      "id": "spo3-015",
+      "difficulty": 2,
+      "prompt": "Comment appelle-t-on un score de 40 partout au tennis ?",
+      "answers": ["Égalité", "Egalite", "Deuce"],
+      "source": "https://fr.wikipedia.org/wiki/Tennis"
+    },
+    {
+      "id": "spo3-016",
+      "difficulty": 2,
+      "prompt": "Quel joueur serbe détient le record de titres du Grand Chelem en simple masculin ?",
+      "answers": ["Novak Djokovic", "Djokovic"],
+      "lastNameOk": true,
+      "source": "https://fr.wikipedia.org/wiki/Novak_Djokovic"
+    },
+    {
+      "id": "spo3-017",
+      "difficulty": 3,
+      "prompt": "Quelle joueuse américaine a remporté 23 titres du Grand Chelem en simple ?",
+      "answers": ["Serena Williams", "Serena", "Williams"],
+      "source": "https://fr.wikipedia.org/wiki/Serena_Williams"
+    },
+    {
+      "id": "spo3-018",
+      "difficulty": 3,
+      "prompt": "Quel est le seul Français à avoir gagné Roland-Garros en simple messieurs depuis 1946 ?",
+      "answers": ["Yannick Noah", "Noah"],
+      "lastNameOk": true,
+      "fact": "Il a gagné en 1983.",
+      "source": "https://fr.wikipedia.org/wiki/Yannick_Noah"
+    },
+    {
+      "id": "spo3-019",
+      "difficulty": 2,
+      "prompt": "Quel joueur portugais a remporté cinq Ballons d'or et joué au Real Madrid ?",
+      "answers": ["Cristiano Ronaldo", "Ronaldo", "CR7"],
+      "source": "https://fr.wikipedia.org/wiki/Cristiano_Ronaldo"
+    },
+    {
+      "id": "spo3-020",
+      "difficulty": 2,
+      "prompt": "Quel trophée individuel récompense chaque année le meilleur footballeur du monde ?",
+      "answers": ["Ballon d'or", "Ballon d'Or"],
+      "source": "https://fr.wikipedia.org/wiki/Ballon_d%27or"
+    },
+    {
+      "id": "spo3-021",
+      "difficulty": 2,
+      "prompt": "Quel joueur argentin détient le record de Ballons d'or ?",
+      "answers": ["Lionel Messi", "Messi"],
+      "lastNameOk": true,
+      "fact": "Il en a remporté huit.",
+      "source": "https://fr.wikipedia.org/wiki/Lionel_Messi"
+    },
+    {
+      "id": "spo3-022",
+      "difficulty": 2,
+      "prompt": "Quel attaquant français a reçu le Ballon d'or en 2022 ?",
+      "answers": ["Karim Benzema", "Benzema"],
+      "reject": ["Mbappé"],
+      "lastNameOk": true,
+      "source": "https://fr.wikipedia.org/wiki/Karim_Benzema"
+    },
+    {
+      "id": "spo3-023",
+      "difficulty": 2,
+      "prompt": "Quel club de football est surnommé « les Verts » ?",
+      "answers": ["AS Saint-Étienne", "Saint-Étienne", "Saint-Etienne", "ASSE"],
+      "source": "https://fr.wikipedia.org/wiki/Association_sportive_de_Saint-%C3%89tienne"
+    },
+    {
+      "id": "spo3-024",
+      "difficulty": 2,
+      "prompt": "Dans quel stade joue le Paris Saint-Germain ?",
+      "answers": ["Parc des Princes", "Le Parc des Princes"],
+      "reject": ["Stade de France"],
+      "source": "https://fr.wikipedia.org/wiki/Parc_des_Princes"
+    },
+    {
+      "id": "spo3-025",
+      "difficulty": 2,
+      "prompt": "Dans quel stade joue l'Olympique de Marseille ?",
+      "answers": ["Vélodrome", "Velodrome", "Stade Vélodrome", "Orange Vélodrome"],
+      "source": "https://fr.wikipedia.org/wiki/Stade_V%C3%A9lodrome"
+    },
+    {
+      "id": "spo3-026",
+      "difficulty": 3,
+      "prompt": "Quel club anglais joue à Anfield ?",
+      "answers": ["Liverpool", "Liverpool FC"],
+      "source": "https://fr.wikipedia.org/wiki/Anfield"
+    },
+    {
+      "id": "spo3-027",
+      "difficulty": 3,
+      "prompt": "Quel club de football espagnol joue au Camp Nou ?",
+      "answers": ["FC Barcelone", "Barcelone", "Barça", "Barca"],
+      "source": "https://fr.wikipedia.org/wiki/Camp_Nou"
+    },
+    {
+      "id": "spo3-028",
+      "difficulty": 2,
+      "prompt": "Quel pays a remporté le plus de Coupes du monde de football ?",
+      "answers": ["Brésil", "Bresil"],
+      "fact": "Cinq titres.",
+      "source": "https://fr.wikipedia.org/wiki/Coupe_du_monde_de_football"
+    },
+    {
+      "id": "spo3-029",
+      "difficulty": 2,
+      "prompt": "Quel pays a accueilli la Coupe du monde de football 2022 ?",
+      "answers": ["Qatar"],
+      "source": "https://fr.wikipedia.org/wiki/Coupe_du_monde_de_football_2022"
+    },
+    {
+      "id": "spo3-030",
+      "difficulty": 3,
+      "prompt": "Quels pays co-organisent la Coupe du monde de football 2026 avec les États-Unis ? Donne l'un des deux.",
+      "answers": ["Canada", "Mexique"],
+      "source": "https://fr.wikipedia.org/wiki/Coupe_du_monde_de_football_2026"
+    },
+    {
+      "id": "spo3-031",
+      "difficulty": 2,
+      "prompt": "Quel entraîneur était à la tête des Bleus champions du monde en 2018 ?",
+      "answers": ["Didier Deschamps", "Deschamps"],
+      "lastNameOk": true,
+      "source": "https://fr.wikipedia.org/wiki/Didier_Deschamps"
+    },
+    {
+      "id": "spo3-032",
+      "difficulty": 2,
+      "prompt": "Quel joueur légendaire brésilien a gagné trois Coupes du monde ?",
+      "answers": ["Pelé", "Pele"],
+      "source": "https://fr.wikipedia.org/wiki/Pel%C3%A9"
+    },
+    {
+      "id": "spo3-033",
+      "difficulty": 3,
+      "prompt": "Quel Argentin a marqué « la main de Dieu » en 1986 ?",
+      "answers": ["Diego Maradona", "Maradona"],
+      "lastNameOk": true,
+      "source": "https://fr.wikipedia.org/wiki/Diego_Maradona"
+    },
+    {
+      "id": "spo3-034",
+      "difficulty": 2,
+      "prompt": "Quel coureur cycliste belge a gagné cinq Tours de France ?",
+      "answers": ["Eddy Merckx", "Merckx"],
+      "lastNameOk": true,
+      "source": "https://fr.wikipedia.org/wiki/Eddy_Merckx"
+    },
+    {
+      "id": "spo3-035",
+      "difficulty": 3,
+      "prompt": "Quel maillot porte le meilleur grimpeur du Tour de France ?",
+      "answers": ["Maillot à pois", "A pois", "Pois", "Maillot blanc à pois rouges"],
+      "reject": ["Vert"],
+      "source": "https://fr.wikipedia.org/wiki/Classement_de_la_montagne_du_Tour_de_France"
+    },
+    {
+      "id": "spo3-036",
+      "difficulty": 3,
+      "prompt": "Quel maillot récompense le classement par points du Tour de France ?",
+      "answers": ["Maillot vert", "Vert"],
+      "reject": ["Jaune"],
+      "source": "https://fr.wikipedia.org/wiki/Classement_par_points_du_Tour_de_France"
+    },
+    {
+      "id": "spo3-037",
+      "difficulty": 2,
+      "prompt": "Quelle course à la voile en solitaire autour du monde part des Sables-d'Olonne ?",
+      "answers": ["Vendée Globe", "Vendee Globe"],
+      "source": "https://fr.wikipedia.org/wiki/Vend%C3%A9e_Globe"
+    },
+    {
+      "id": "spo3-038",
+      "difficulty": 3,
+      "prompt": "Quelle course transatlantique en solitaire part de Saint-Malo ?",
+      "answers": ["Route du Rhum", "La Route du Rhum"],
+      "source": "https://fr.wikipedia.org/wiki/Route_du_Rhum"
+    },
+    {
+      "id": "spo3-039",
+      "difficulty": 2,
+      "prompt": "Quel rallye-raid célèbre se court désormais en Arabie saoudite ?",
+      "answers": ["Dakar", "Rallye Dakar", "Paris-Dakar"],
+      "source": "https://fr.wikipedia.org/wiki/Rallye_Dakar"
+    },
+    {
+      "id": "spo3-040",
+      "difficulty": 2,
+      "prompt": "Quel pilote allemand a remporté sept titres de Formule 1, comme Lewis Hamilton ?",
+      "answers": ["Michael Schumacher", "Schumacher"],
+      "lastNameOk": true,
+      "source": "https://fr.wikipedia.org/wiki/Michael_Schumacher"
+    },
+    {
+      "id": "spo3-041",
+      "difficulty": 3,
+      "prompt": "Quel pilote néerlandais a été champion du monde de Formule 1 de 2021 à 2024 ?",
+      "answers": ["Max Verstappen", "Verstappen"],
+      "lastNameOk": true,
+      "source": "https://fr.wikipedia.org/wiki/Max_Verstappen"
+    },
+    {
+      "id": "spo3-042",
+      "difficulty": 3,
+      "prompt": "Quel pilote français a été quatre fois champion du monde de Formule 1, surnommé le Professeur ?",
+      "answers": ["Alain Prost", "Prost"],
+      "lastNameOk": true,
+      "source": "https://fr.wikipedia.org/wiki/Alain_Prost"
+    },
+    {
+      "id": "spo3-043",
+      "difficulty": 3,
+      "prompt": "Sur quel circuit urbain se court le Grand Prix de Formule 1 le plus prestigieux ?",
+      "answers": ["Monaco", "Circuit de Monaco"],
+      "source": "https://fr.wikipedia.org/wiki/Grand_Prix_automobile_de_Monaco"
+    },
+    {
+      "id": "spo3-044",
+      "difficulty": 2,
+      "prompt": "Dans quel sport s'illustrait Michael Phelps, l'athlète le plus médaillé de l'histoire des JO ?",
+      "answers": ["Natation", "La natation"],
+      "source": "https://fr.wikipedia.org/wiki/Michael_Phelps"
+    },
+    {
+      "id": "spo3-045",
+      "difficulty": 2,
+      "prompt": "Dans quel sport s'illustre Simone Biles ?",
+      "answers": ["Gymnastique", "Gymnastique artistique", "La gymnastique"],
+      "source": "https://fr.wikipedia.org/wiki/Simone_Biles"
+    },
+    {
+      "id": "spo3-046",
+      "difficulty": 2,
+      "prompt": "Dans quel sport s'illustre Tony Parker ?",
+      "answers": ["Basket", "Basket-ball", "Basketball"],
+      "source": "https://fr.wikipedia.org/wiki/Tony_Parker"
+    },
+    {
+      "id": "spo3-047",
+      "difficulty": 3,
+      "prompt": "Dans quel sport s'illustre Martin Fourcade ?",
+      "answers": ["Biathlon", "Le biathlon"],
+      "reject": ["Ski"],
+      "source": "https://fr.wikipedia.org/wiki/Martin_Fourcade"
+    },
+    {
+      "id": "spo3-048",
+      "difficulty": 3,
+      "prompt": "Dans quel sport s'illustre Kevin Mayer, recordman du monde en 2018 ?",
+      "answers": ["Décathlon", "Decathlon"],
+      "source": "https://fr.wikipedia.org/wiki/Kevin_Mayer"
+    },
+    {
+      "id": "spo3-049",
+      "difficulty": 2,
+      "prompt": "Quel sport combine ski de fond et tir à la carabine ?",
+      "answers": ["Biathlon", "Le biathlon"],
+      "source": "https://fr.wikipedia.org/wiki/Biathlon"
+    },
+    {
+      "id": "spo3-050",
+      "difficulty": 2,
+      "prompt": "Combien d'épreuves compte un décathlon ?",
+      "answers": ["10", "dix"],
+      "source": "https://fr.wikipedia.org/wiki/D%C3%A9cathlon"
+    },
+    {
+      "id": "spo3-051",
+      "difficulty": 2,
+      "prompt": "Quel sport de combat japonais oppose deux lutteurs très lourds dans un cercle ?",
+      "answers": ["Sumo", "Le sumo"],
+      "source": "https://fr.wikipedia.org/wiki/Sumo"
+    },
+    {
+      "id": "spo3-052",
+      "difficulty": 2,
+      "prompt": "Quel art martial coréen se pratique surtout avec les pieds ?",
+      "answers": ["Taekwondo", "Taekwondo"],
+      "source": "https://fr.wikipedia.org/wiki/Taekwondo"
+    },
+    {
+      "id": "spo3-053",
+      "difficulty": 2,
+      "prompt": "Dans quel sport utilise-t-on un fleuret, une épée ou un sabre ?",
+      "answers": ["Escrime", "L'escrime"],
+      "source": "https://fr.wikipedia.org/wiki/Escrime"
+    },
+    {
+      "id": "spo3-054",
+      "difficulty": 2,
+      "prompt": "Dans quel sport réalise-t-on un « home run » ?",
+      "answers": ["Baseball", "Base-ball"],
+      "source": "https://fr.wikipedia.org/wiki/Baseball"
+    },
+    {
+      "id": "spo3-055",
+      "difficulty": 2,
+      "prompt": "Dans quel sport marque-t-on un « touchdown » ?",
+      "answers": ["Football américain", "Football americain"],
+      "source": "https://fr.wikipedia.org/wiki/Football_am%C3%A9ricain"
+    },
+    {
+      "id": "spo3-056",
+      "difficulty": 2,
+      "prompt": "Comment s'appelle la finale du championnat de football américain ?",
+      "answers": ["Super Bowl", "Superbowl"],
+      "source": "https://fr.wikipedia.org/wiki/Super_Bowl"
+    },
+    {
+      "id": "spo3-057",
+      "difficulty": 2,
+      "prompt": "Dans quel sport joue-t-on avec un palet sur la glace ?",
+      "answers": ["Hockey sur glace", "Hockey"],
+      "source": "https://fr.wikipedia.org/wiki/Hockey_sur_glace"
+    },
+    {
+      "id": "spo3-058",
+      "difficulty": 2,
+      "prompt": "Quel jeu de boules provençal se joue les pieds joints dans un cercle ?",
+      "answers": ["Pétanque", "Petanque", "La pétanque"],
+      "source": "https://fr.wikipedia.org/wiki/P%C3%A9tanque"
+    },
+    {
+      "id": "spo3-059",
+      "difficulty": 2,
+      "prompt": "Comment appelle-t-on la petite boule en bois que l'on vise à la pétanque ?",
+      "answers": ["Cochonnet", "But", "Le cochonnet"],
+      "source": "https://fr.wikipedia.org/wiki/P%C3%A9tanque"
+    },
+    {
+      "id": "spo3-060",
+      "difficulty": 2,
+      "prompt": "Au golf, comment appelle-t-on un trou réussi en un seul coup ?",
+      "answers": ["Trou en un", "Hole in one", "Hole-in-one"],
+      "source": "https://fr.wikipedia.org/wiki/Trou_en_un"
+    },
+    {
+      "id": "spo3-061",
+      "difficulty": 2,
+      "prompt": "Combien de joueurs s'affrontent dans une partie d'échecs ?",
+      "answers": ["2", "deux"],
+      "source": "https://fr.wikipedia.org/wiki/%C3%89checs"
+    },
+    {
+      "id": "spo3-062",
+      "difficulty": 2,
+      "prompt": "Quelle pièce du jeu d'échecs ne peut se déplacer que d'une case à la fois dans toutes les directions ?",
+      "answers": ["Roi", "Le roi"],
+      "source": "https://fr.wikipedia.org/wiki/Roi_%28%C3%A9checs%29"
+    },
+    {
+      "id": "spo3-063",
+      "difficulty": 2,
+      "prompt": "Quelle pièce du jeu d'échecs se déplace en L ?",
+      "answers": ["Cavalier", "Le cavalier"],
+      "source": "https://fr.wikipedia.org/wiki/Cavalier_%28%C3%A9checs%29"
+    },
+    {
+      "id": "spo3-064",
+      "difficulty": 3,
+      "prompt": "Comment appelle-t-on la position où le roi est attaqué sans pouvoir s'échapper ?",
+      "answers": ["Échec et mat", "Echec et mat", "Mat"],
+      "reject": ["Pat"],
+      "source": "https://fr.wikipedia.org/wiki/%C3%89chec_et_mat"
     }
   ]
 }

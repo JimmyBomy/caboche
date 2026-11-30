@@ -182,6 +182,284 @@
       "prompt": "Quel aqueduc romain du Gard enjambe le Gardon ?",
       "answers": ["Pont du Gard"],
       "source": "https://fr.wikipedia.org/wiki/Pont_du_Gard"
+    },
+    {
+      "id": "mon2-001",
+      "difficulty": 2,
+      "prompt": "Dans quelle ville se trouve le Parthénon ?",
+      "answers": ["Athènes", "Athenes"],
+      "source": "https://fr.wikipedia.org/wiki/Parth%C3%A9non"
+    },
+    {
+      "id": "mon2-002",
+      "difficulty": 2,
+      "prompt": "Dans quel pays se trouve la cité maya de Chichén Itzá ?",
+      "answers": ["Mexique"],
+      "source": "https://fr.wikipedia.org/wiki/Chich%C3%A9n_Itz%C3%A1"
+    },
+    {
+      "id": "mon2-003",
+      "difficulty": 2,
+      "prompt": "Sur quelle île du Pacifique se dressent les moaï ?",
+      "answers": ["Île de Pâques", "Ile de Paques", "Rapa Nui"],
+      "source": "https://fr.wikipedia.org/wiki/Moa%C3%AF"
+    },
+    {
+      "id": "mon2-004",
+      "difficulty": 2,
+      "prompt": "Quels présidents américains sont sculptés au mont Rushmore ? Donne l'un des quatre.",
+      "answers": [
+        "Washington",
+        "Jefferson",
+        "Theodore Roosevelt",
+        "Roosevelt",
+        "Lincoln",
+        "George Washington",
+        "Thomas Jefferson",
+        "Abraham Lincoln"
+      ],
+      "source": "https://fr.wikipedia.org/wiki/Mont_Rushmore"
+    },
+    {
+      "id": "mon2-005",
+      "difficulty": 2,
+      "prompt": "Dans quelle ville se trouve l'Atomium ?",
+      "answers": ["Bruxelles"],
+      "source": "https://fr.wikipedia.org/wiki/Atomium"
+    },
+    {
+      "id": "mon2-006",
+      "difficulty": 2,
+      "prompt": "Dans quelle ville se trouve la cathédrale Saint-Basile, aux bulbes colorés ?",
+      "answers": ["Moscou"],
+      "source": "https://fr.wikipedia.org/wiki/Cath%C3%A9drale_Saint-Basile-le-Bienheureux"
+    },
+    {
+      "id": "mon2-007",
+      "difficulty": 2,
+      "prompt": "Quel roi de Bavière a fait construire le château de Neuschwanstein ?",
+      "answers": ["Louis II", "Louis II de Bavière", "Ludwig II"],
+      "source": "https://fr.wikipedia.org/wiki/Ch%C3%A2teau_de_Neuschwanstein"
+    },
+    {
+      "id": "mon2-008",
+      "difficulty": 2,
+      "prompt": "Dans quelle ville se trouve la basilique Saint-Pierre ?",
+      "answers": ["Vatican", "Cité du Vatican", "Rome"],
+      "source": "https://fr.wikipedia.org/wiki/Basilique_Saint-Pierre"
+    },
+    {
+      "id": "mon2-009",
+      "difficulty": 2,
+      "prompt": "Dans quelle ville turque se trouve la basilique Sainte-Sophie ?",
+      "answers": ["Istanbul"],
+      "source": "https://fr.wikipedia.org/wiki/Sainte-Sophie_%28Istanbul%29"
+    },
+    {
+      "id": "mon2-010",
+      "difficulty": 2,
+      "prompt": "Dans quelle ville se trouvent le palais des Doges et le pont du Rialto ?",
+      "answers": ["Venise"],
+      "source": "https://fr.wikipedia.org/wiki/Palais_des_Doges"
+    },
+    {
+      "id": "mon2-011",
+      "difficulty": 2,
+      "prompt": "Dans quelle ville se trouve la fontaine de Trevi ?",
+      "answers": ["Rome"],
+      "source": "https://fr.wikipedia.org/wiki/Fontaine_de_Trevi"
+    },
+    {
+      "id": "mon2-012",
+      "difficulty": 2,
+      "prompt": "Dans quelle ville se trouve le Manneken-Pis ?",
+      "answers": ["Bruxelles"],
+      "source": "https://fr.wikipedia.org/wiki/Manneken-Pis"
+    },
+    {
+      "id": "mon2-013",
+      "difficulty": 2,
+      "prompt": "Dans quelle ville se trouve la Petite Sirène, statue inspirée d'Andersen ?",
+      "answers": ["Copenhague"],
+      "source": "https://fr.wikipedia.org/wiki/La_Petite_Sir%C3%A8ne_%28statue%29"
+    },
+    {
+      "id": "mon2-014",
+      "difficulty": 2,
+      "prompt": "Dans quelle ville se trouve l'Empire State Building ?",
+      "answers": ["New York"],
+      "source": "https://fr.wikipedia.org/wiki/Empire_State_Building"
+    },
+    {
+      "id": "mon2-015",
+      "difficulty": 2,
+      "prompt": "Dans quelle ville se trouve la Maison-Blanche ?",
+      "answers": ["Washington", "Washington DC"],
+      "source": "https://fr.wikipedia.org/wiki/Maison-Blanche"
+    },
+    {
+      "id": "mon2-016",
+      "difficulty": 2,
+      "prompt": "Dans quelle ville se trouve la Cité interdite ?",
+      "answers": ["Pékin", "Pekin", "Beijing"],
+      "source": "https://fr.wikipedia.org/wiki/Cit%C3%A9_interdite"
+    },
+    {
+      "id": "mon2-017",
+      "difficulty": 3,
+      "prompt": "Dans quelle ville se trouve la tour CN, longtemps la plus haute tour du monde ?",
+      "answers": ["Toronto"],
+      "source": "https://fr.wikipedia.org/wiki/Tour_CN"
+    },
+    {
+      "id": "mon2-018",
+      "difficulty": 3,
+      "prompt": "Dans quelle ville se trouvent les tours Petronas ?",
+      "answers": ["Kuala Lumpur"],
+      "source": "https://fr.wikipedia.org/wiki/Tours_Petronas"
+    },
+    {
+      "id": "mon2-019",
+      "difficulty": 3,
+      "prompt": "Dans quel pays se trouve le temple de Borobudur ?",
+      "answers": ["Indonésie", "Indonesie"],
+      "source": "https://fr.wikipedia.org/wiki/Borobudur"
+    },
+    {
+      "id": "mon2-020",
+      "difficulty": 3,
+      "prompt": "Dans quel pays se trouve la mosquée Bleue ?",
+      "answers": ["Turquie"],
+      "source": "https://fr.wikipedia.org/wiki/Mosqu%C3%A9e_Sultan_Ahmet"
+    },
+    {
+      "id": "mon2-021",
+      "difficulty": 2,
+      "prompt": "Dans quel pays se trouve la statue géante du Bouddha de Leshan ?",
+      "answers": ["Chine"],
+      "source": "https://fr.wikipedia.org/wiki/Bouddha_g%C3%A9ant_de_Leshan"
+    },
+    {
+      "id": "mon2-022",
+      "difficulty": 2,
+      "prompt": "Quel monument de Paris est un ancien hôpital militaire qui abrite le tombeau de Napoléon ?",
+      "answers": ["Invalides", "Les Invalides", "Hôtel des Invalides"],
+      "source": "https://fr.wikipedia.org/wiki/H%C3%B4tel_des_Invalides"
+    },
+    {
+      "id": "mon2-023",
+      "difficulty": 2,
+      "prompt": "Quel monument parisien accueille les grands personnages de la Nation ?",
+      "answers": ["Panthéon", "Pantheon", "Le Panthéon"],
+      "source": "https://fr.wikipedia.org/wiki/Panth%C3%A9on_%28Paris%29"
+    },
+    {
+      "id": "mon2-024",
+      "difficulty": 2,
+      "prompt": "Quelle basilique blanche domine Paris au sommet de Montmartre ?",
+      "answers": ["Sacré-Cœur", "Sacre-Coeur", "Basilique du Sacré-Cœur", "Sacré Coeur"],
+      "source": "https://fr.wikipedia.org/wiki/Basilique_du_Sacr%C3%A9-C%C5%93ur_de_Montmartre"
+    },
+    {
+      "id": "mon2-025",
+      "difficulty": 2,
+      "prompt": "Quel musée parisien est installé dans une ancienne gare ?",
+      "answers": ["Musée d'Orsay", "Orsay", "Musee d'Orsay"],
+      "source": "https://fr.wikipedia.org/wiki/Mus%C3%A9e_d%27Orsay"
+    },
+    {
+      "id": "mon2-026",
+      "difficulty": 2,
+      "prompt": "Quel centre culturel parisien a ses tuyaux colorés à l'extérieur ?",
+      "answers": ["Centre Pompidou", "Beaubourg", "Pompidou"],
+      "source": "https://fr.wikipedia.org/wiki/Centre_Pompidou"
+    },
+    {
+      "id": "mon2-027",
+      "difficulty": 2,
+      "prompt": "Quelle chapelle parisienne, aux immenses vitraux, a été bâtie par Saint Louis ?",
+      "answers": ["Sainte-Chapelle", "Sainte Chapelle", "La Sainte-Chapelle"],
+      "source": "https://fr.wikipedia.org/wiki/Sainte-Chapelle"
+    },
+    {
+      "id": "mon2-028",
+      "difficulty": 2,
+      "prompt": "Quel pont est le plus ancien pont de Paris encore debout, malgré son nom ?",
+      "answers": ["Pont Neuf", "Pont-Neuf", "Le Pont-Neuf"],
+      "source": "https://fr.wikipedia.org/wiki/Pont_Neuf"
+    },
+    {
+      "id": "mon2-029",
+      "difficulty": 3,
+      "prompt": "Quelle cité médiévale fortifiée de l'Aude a été restaurée par Viollet-le-Duc ?",
+      "answers": ["Carcassonne", "Cité de Carcassonne"],
+      "source": "https://fr.wikipedia.org/wiki/Cit%C3%A9_de_Carcassonne"
+    },
+    {
+      "id": "mon2-030",
+      "difficulty": 2,
+      "prompt": "Quel château de la Loire enjambe le Cher sur des arches ?",
+      "answers": ["Chenonceau", "Château de Chenonceau"],
+      "reject": ["Chambord"],
+      "source": "https://fr.wikipedia.org/wiki/Ch%C3%A2teau_de_Chenonceau"
+    },
+    {
+      "id": "mon2-031",
+      "difficulty": 2,
+      "prompt": "Quel monument romain de Nîmes est un temple très bien conservé ?",
+      "answers": ["Maison carrée", "Maison Carree", "La Maison carrée"],
+      "source": "https://fr.wikipedia.org/wiki/Maison_carr%C3%A9e"
+    },
+    {
+      "id": "mon2-032",
+      "difficulty": 3,
+      "prompt": "Quels alignements de menhirs bretons sont les plus célèbres au monde ?",
+      "answers": ["Carnac", "Alignements de Carnac"],
+      "source": "https://fr.wikipedia.org/wiki/Alignements_de_Carnac"
+    },
+    {
+      "id": "mon2-033",
+      "difficulty": 2,
+      "prompt": "Dans quelle ville se trouve la Grand-Place et l'hôtel de ville gothique, en Belgique ?",
+      "answers": ["Bruxelles"],
+      "source": "https://fr.wikipedia.org/wiki/Grand-Place_de_Bruxelles"
+    },
+    {
+      "id": "mon2-034",
+      "difficulty": 3,
+      "prompt": "Quel architecte a conçu la Casa Batlló et le parc Güell à Barcelone ?",
+      "answers": ["Antoni Gaudí", "Gaudí", "Gaudi", "Antoni Gaudi"],
+      "lastNameOk": true,
+      "source": "https://fr.wikipedia.org/wiki/Antoni_Gaud%C3%AD"
+    },
+    {
+      "id": "mon2-035",
+      "difficulty": 3,
+      "prompt": "Quel architecte canado-américain a conçu le musée Guggenheim de Bilbao ?",
+      "answers": ["Frank Gehry", "Gehry"],
+      "lastNameOk": true,
+      "source": "https://fr.wikipedia.org/wiki/Mus%C3%A9e_Guggenheim_de_Bilbao"
+    },
+    {
+      "id": "mon2-036",
+      "difficulty": 3,
+      "prompt": "Quel architecte d'origine suisse a construit la chapelle de Ronchamp et la Cité radieuse ?",
+      "answers": ["Le Corbusier", "Corbusier"],
+      "source": "https://fr.wikipedia.org/wiki/Le_Corbusier"
+    },
+    {
+      "id": "mon2-037",
+      "difficulty": 2,
+      "prompt": "Dans quelle ville se trouve la grande mosquée Hassan-II, au bord de l'océan ?",
+      "answers": ["Casablanca"],
+      "source": "https://fr.wikipedia.org/wiki/Mosqu%C3%A9e_Hassan-II"
+    },
+    {
+      "id": "mon2-038",
+      "difficulty": 3,
+      "prompt": "Quelle forteresse de Moscou est le siège du pouvoir russe ?",
+      "answers": ["Kremlin", "Le Kremlin"],
+      "source": "https://fr.wikipedia.org/wiki/Kremlin_de_Moscou"
     }
   ]
 }

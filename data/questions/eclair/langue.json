@@ -188,6 +188,448 @@
       "prompt": "Quel est l'infinitif de « nous fûmes » ?",
       "answers": ["Être", "Etre"],
       "source": "https://fr.wikipedia.org/wiki/%C3%8Atre_%28verbe%29"
+    },
+    {
+      "id": "lan3-001",
+      "difficulty": 2,
+      "prompt": "Quel est le pluriel de « journal » ?",
+      "answers": ["Journaux"],
+      "source": "https://fr.wikipedia.org/wiki/Pluriel_en_fran%C3%A7ais"
+    },
+    {
+      "id": "lan3-002",
+      "difficulty": 2,
+      "prompt": "Quel est le pluriel de « travail » ?",
+      "answers": ["Travaux"],
+      "source": "https://fr.wikipedia.org/wiki/Pluriel_en_fran%C3%A7ais"
+    },
+    {
+      "id": "lan3-003",
+      "difficulty": 3,
+      "prompt": "Quel est le pluriel de « festival » ?",
+      "answers": ["Festivals"],
+      "reject": ["Festivaux"],
+      "source": "https://fr.wikipedia.org/wiki/Pluriel_en_fran%C3%A7ais"
+    },
+    {
+      "id": "lan3-004",
+      "difficulty": 3,
+      "prompt": "Quel est le pluriel de « ciel », en parlant de la voûte céleste en poésie ?",
+      "answers": ["Cieux"],
+      "source": "https://fr.wikipedia.org/wiki/Pluriel_en_fran%C3%A7ais"
+    },
+    {
+      "id": "lan3-005",
+      "difficulty": 2,
+      "prompt": "Quel est le pluriel de « genou » ?",
+      "answers": ["Genoux"],
+      "source": "https://fr.wikipedia.org/wiki/Pluriel_en_fran%C3%A7ais"
+    },
+    {
+      "id": "lan3-006",
+      "difficulty": 2,
+      "prompt": "Quel est le féminin de « roi » ?",
+      "answers": ["Reine"],
+      "source": "https://fr.wikipedia.org/wiki/Roi"
+    },
+    {
+      "id": "lan3-007",
+      "difficulty": 2,
+      "prompt": "Quel est le féminin de « cheval » ?",
+      "answers": ["Jument"],
+      "source": "https://fr.wikipedia.org/wiki/Jument"
+    },
+    {
+      "id": "lan3-008",
+      "difficulty": 2,
+      "prompt": "Quel est le féminin de « coq » ?",
+      "answers": ["Poule"],
+      "source": "https://fr.wikipedia.org/wiki/Poule"
+    },
+    {
+      "id": "lan3-009",
+      "difficulty": 3,
+      "prompt": "Quel est le féminin de « lièvre » ?",
+      "answers": ["Hase"],
+      "source": "https://fr.wikipedia.org/wiki/Li%C3%A8vre"
+    },
+    {
+      "id": "lan3-010",
+      "difficulty": 3,
+      "prompt": "Quel est le féminin de « héros » ?",
+      "answers": ["Héroïne", "Heroine"],
+      "source": "https://fr.wikipedia.org/wiki/H%C3%A9ros"
+    },
+    {
+      "id": "lan3-011",
+      "difficulty": 2,
+      "prompt": "Quel est le contraire de « rapide » ?",
+      "answers": ["Lent"],
+      "source": "https://fr.wikipedia.org/wiki/Antonymie"
+    },
+    {
+      "id": "lan3-012",
+      "difficulty": 2,
+      "prompt": "Quel est le contraire de « courageux » ?",
+      "answers": ["Lâche", "Lache", "Peureux", "Couard", "Poltron"],
+      "source": "https://fr.wikipedia.org/wiki/Antonymie"
+    },
+    {
+      "id": "lan3-013",
+      "difficulty": 2,
+      "prompt": "Comment appelle-t-on un mot de même sens, comme « vélo » et « bicyclette » ?",
+      "answers": ["Synonyme", "Synonymes", "Un synonyme"],
+      "source": "https://fr.wikipedia.org/wiki/Synonymie"
+    },
+    {
+      "id": "lan3-014",
+      "difficulty": 2,
+      "prompt": "Comment appelle-t-on des mots qui se prononcent pareil mais s'écrivent différemment, comme « vert » et « verre » ?",
+      "answers": ["Homophones", "Homophone"],
+      "source": "https://fr.wikipedia.org/wiki/Homophonie"
+    },
+    {
+      "id": "lan3-015",
+      "difficulty": 2,
+      "prompt": "Comment appelle-t-on une comparaison sans outil de comparaison, comme « cette femme est une perle » ?",
+      "answers": ["Métaphore", "Metaphore", "Une métaphore"],
+      "reject": ["Comparaison"],
+      "source": "https://fr.wikipedia.org/wiki/M%C3%A9taphore"
+    },
+    {
+      "id": "lan3-016",
+      "difficulty": 2,
+      "prompt": "Comment appelle-t-on une figure de style qui donne des traits humains à une chose ?",
+      "answers": ["Personnification", "Une personnification"],
+      "source": "https://fr.wikipedia.org/wiki/Personnification"
+    },
+    {
+      "id": "lan3-017",
+      "difficulty": 3,
+      "prompt": "Comment appelle-t-on la répétition d'un même son consonne, comme « Pour qui sont ces serpents qui sifflent sur vos têtes » ?",
+      "answers": ["Allitération", "Alliteration"],
+      "reject": ["Assonance"],
+      "source": "https://fr.wikipedia.org/wiki/Allit%C3%A9ration"
+    },
+    {
+      "id": "lan3-018",
+      "difficulty": 3,
+      "prompt": "Comment appelle-t-on une expression qui réunit deux mots contraires, comme « obscure clarté » ?",
+      "answers": ["Oxymore", "Oxymoron"],
+      "source": "https://fr.wikipedia.org/wiki/Oxymore"
+    },
+    {
+      "id": "lan3-019",
+      "difficulty": 2,
+      "prompt": "Comment appelle-t-on un mot formé en mélangeant les lettres d'un autre, comme « chien » et « niche » ?",
+      "answers": ["Anagramme", "Une anagramme"],
+      "source": "https://fr.wikipedia.org/wiki/Anagramme"
+    },
+    {
+      "id": "lan3-020",
+      "difficulty": 2,
+      "prompt": "Comment appelle-t-on un vers de douze syllabes ?",
+      "answers": ["Alexandrin", "Un alexandrin"],
+      "source": "https://fr.wikipedia.org/wiki/Alexandrin"
+    },
+    {
+      "id": "lan3-021",
+      "difficulty": 2,
+      "prompt": "Combien de vers compte un sonnet ?",
+      "answers": ["14", "quatorze"],
+      "source": "https://fr.wikipedia.org/wiki/Sonnet"
+    },
+    {
+      "id": "lan3-022",
+      "difficulty": 3,
+      "prompt": "Comment appelle-t-on une strophe de quatre vers ?",
+      "answers": ["Quatrain", "Un quatrain"],
+      "reject": ["Tercet"],
+      "source": "https://fr.wikipedia.org/wiki/Quatrain"
+    },
+    {
+      "id": "lan3-023",
+      "difficulty": 2,
+      "prompt": "Quel signe se place sous le c pour qu'il se prononce « s » ?",
+      "answers": ["Cédille", "Cedille", "La cédille"],
+      "source": "https://fr.wikipedia.org/wiki/C%C3%A9dille"
+    },
+    {
+      "id": "lan3-024",
+      "difficulty": 2,
+      "prompt": "Comment appelle-t-on les deux points placés sur une voyelle, comme dans « maïs » ?",
+      "answers": ["Tréma", "Trema", "Le tréma"],
+      "source": "https://fr.wikipedia.org/wiki/Tr%C3%A9ma"
+    },
+    {
+      "id": "lan3-025",
+      "difficulty": 2,
+      "prompt": "Quel accent porte le « e » de « fête » ?",
+      "answers": ["Circonflexe", "Accent circonflexe"],
+      "source": "https://fr.wikipedia.org/wiki/Accent_circonflexe"
+    },
+    {
+      "id": "lan3-026",
+      "difficulty": 2,
+      "prompt": "Quel est le seul mot français qui contient la lettre « ù » ?",
+      "answers": ["Où", "Ou"],
+      "source": "https://fr.wikipedia.org/wiki/%C3%99"
+    },
+    {
+      "id": "lan3-027",
+      "difficulty": 2,
+      "prompt": "Quel animal complète l'expression « avoir un … dans la gorge » ?",
+      "answers": ["Chat", "Un chat"],
+      "source": "https://fr.wikipedia.org/wiki/Avoir_un_chat_dans_la_gorge"
+    },
+    {
+      "id": "lan3-028",
+      "difficulty": 2,
+      "prompt": "Quel animal complète l'expression « quand les … auront des dents » ?",
+      "answers": ["Poules"],
+      "source": "https://fr.wikipedia.org/wiki/Quand_les_poules_auront_des_dents"
+    },
+    {
+      "id": "lan3-029",
+      "difficulty": 2,
+      "prompt": "Quel animal complète l'expression « froid de … » ?",
+      "answers": ["Canard"],
+      "source": "https://fr.wikipedia.org/wiki/Froid_de_canard"
+    },
+    {
+      "id": "lan3-030",
+      "difficulty": 2,
+      "prompt": "Quel animal complète l'expression « avoir une faim de … » ?",
+      "answers": ["Loup"],
+      "source": "https://fr.wikipedia.org/wiki/Faim_de_loup"
+    },
+    {
+      "id": "lan3-031",
+      "difficulty": 2,
+      "prompt": "Quel fruit complète l'expression « tomber dans les … » pour s'évanouir ?",
+      "answers": ["Pommes", "Pomme"],
+      "source": "https://fr.wikipedia.org/wiki/Tomber_dans_les_pommes"
+    },
+    {
+      "id": "lan3-032",
+      "difficulty": 2,
+      "prompt": "Quel légume complète l'expression « les carottes sont … » ?",
+      "answers": ["Cuites"],
+      "source": "https://fr.wikipedia.org/wiki/Les_carottes_sont_cuites"
+    },
+    {
+      "id": "lan3-033",
+      "difficulty": 2,
+      "prompt": "Quelle couleur complète l'expression « rire … » quand on rit sans en avoir envie ?",
+      "answers": ["Jaune"],
+      "source": "https://fr.wikipedia.org/wiki/Rire_jaune"
+    },
+    {
+      "id": "lan3-034",
+      "difficulty": 2,
+      "prompt": "Quelle couleur complète l'expression « être fleur … » pour être sentimental ?",
+      "answers": ["Bleue", "Bleu"],
+      "source": "https://fr.wikipedia.org/wiki/Fleur_bleue"
+    },
+    {
+      "id": "lan3-035",
+      "difficulty": 2,
+      "prompt": "Que veut dire le mot verlan « relou » ?",
+      "answers": ["Lourd"],
+      "source": "https://fr.wikipedia.org/wiki/Verlan"
+    },
+    {
+      "id": "lan3-036",
+      "difficulty": 2,
+      "prompt": "Que veut dire le mot verlan « vénère » ?",
+      "answers": ["Énervé", "Enervé", "Enerve"],
+      "source": "https://fr.wikipedia.org/wiki/Verlan"
+    },
+    {
+      "id": "lan3-037",
+      "difficulty": 2,
+      "prompt": "Que veut dire le mot verlan « zarbi » ?",
+      "answers": ["Bizarre"],
+      "source": "https://fr.wikipedia.org/wiki/Verlan"
+    },
+    {
+      "id": "lan3-038",
+      "difficulty": 2,
+      "prompt": "Que veut dire le mot verlan « téma » ?",
+      "answers": ["Mater", "Regarder", "Regarde"],
+      "source": "https://fr.wikipedia.org/wiki/Verlan"
+    },
+    {
+      "id": "lan3-039",
+      "difficulty": 2,
+      "prompt": "Quel mot français vient de l'arabe « qahwa » ?",
+      "answers": ["Café", "Cafe"],
+      "source": "https://fr.wikipedia.org/wiki/Caf%C3%A9"
+    },
+    {
+      "id": "lan3-040",
+      "difficulty": 3,
+      "prompt": "De quelle langue vient le mot « algèbre » ?",
+      "answers": ["Arabe", "L'arabe"],
+      "source": "https://fr.wikipedia.org/wiki/Alg%C3%A8bre"
+    },
+    {
+      "id": "lan3-041",
+      "difficulty": 3,
+      "prompt": "De quelle langue vient le mot « kayak » ?",
+      "answers": ["Inuktitut", "Inuit", "Esquimau", "Langue inuite"],
+      "source": "https://fr.wikipedia.org/wiki/Kayak"
+    },
+    {
+      "id": "lan3-042",
+      "difficulty": 2,
+      "prompt": "Comment appelle-t-on un spécialiste de la science du vin ?",
+      "answers": ["Œnologue", "Oenologue"],
+      "source": "https://fr.wikipedia.org/wiki/%C5%92nologie"
+    },
+    {
+      "id": "lan3-043",
+      "difficulty": 2,
+      "prompt": "Comment appelle-t-on une personne qui collectionne les timbres ?",
+      "answers": ["Philatéliste", "Philateliste"],
+      "source": "https://fr.wikipedia.org/wiki/Philat%C3%A9lie"
+    },
+    {
+      "id": "lan3-044",
+      "difficulty": 3,
+      "prompt": "Comment appelle-t-on une personne qui collectionne les étiquettes de camembert ?",
+      "answers": ["Tyrosémiophile", "Tyrosemiophile"],
+      "source": "https://fr.wikipedia.org/wiki/Tyros%C3%A9miophilie"
+    },
+    {
+      "id": "lan3-045",
+      "difficulty": 2,
+      "prompt": "Comment appelle-t-on une personne qui ne mange ni viande ni produits animaux ?",
+      "answers": ["Végan", "Vegan", "Végétalien", "Vegetalien"],
+      "reject": ["Végétarien"],
+      "source": "https://fr.wikipedia.org/wiki/V%C3%A9ganisme"
+    },
+    {
+      "id": "lan3-046",
+      "difficulty": 2,
+      "prompt": "Comment appelle-t-on un dictionnaire de mots de même sens ?",
+      "answers": ["Dictionnaire des synonymes", "Thésaurus", "Thesaurus"],
+      "source": "https://fr.wikipedia.org/wiki/Th%C3%A9saurus"
+    },
+    {
+      "id": "lan3-047",
+      "difficulty": 2,
+      "prompt": "Quel dictionnaire français a pour devise « Je sème à tout vent » ?",
+      "answers": ["Larousse", "Le Larousse"],
+      "reject": ["Robert"],
+      "source": "https://fr.wikipedia.org/wiki/Larousse"
+    },
+    {
+      "id": "lan3-048",
+      "difficulty": 2,
+      "prompt": "Comment s'appelle le dictionnaire concurrent du Larousse, au nom de son fondateur Paul ?",
+      "answers": ["Robert", "Le Robert", "Petit Robert"],
+      "source": "https://fr.wikipedia.org/wiki/Le_Robert"
+    },
+    {
+      "id": "lan3-049",
+      "difficulty": 2,
+      "prompt": "De quel dieu romain le mardi tire-t-il son nom ?",
+      "answers": ["Mars"],
+      "source": "https://fr.wikipedia.org/wiki/Mardi"
+    },
+    {
+      "id": "lan3-050",
+      "difficulty": 2,
+      "prompt": "De quel astre le lundi tire-t-il son nom ?",
+      "answers": ["Lune", "La Lune"],
+      "source": "https://fr.wikipedia.org/wiki/Lundi"
+    },
+    {
+      "id": "lan3-051",
+      "difficulty": 3,
+      "prompt": "De quel dieu romain le mercredi tire-t-il son nom ?",
+      "answers": ["Mercure"],
+      "source": "https://fr.wikipedia.org/wiki/Mercredi"
+    },
+    {
+      "id": "lan3-052",
+      "difficulty": 3,
+      "prompt": "Quel mois tire son nom de l'empereur Auguste ?",
+      "answers": ["Août", "Aout"],
+      "source": "https://fr.wikipedia.org/wiki/Ao%C3%BBt"
+    },
+    {
+      "id": "lan3-053",
+      "difficulty": 3,
+      "prompt": "Quel mois tire son nom de Jules César ?",
+      "answers": ["Juillet"],
+      "source": "https://fr.wikipedia.org/wiki/Juillet"
+    },
+    {
+      "id": "lan3-054",
+      "difficulty": 2,
+      "prompt": "Combien de lettres compte le mot « anticonstitutionnellement » ?",
+      "answers": ["25", "vingt-cinq"],
+      "source": "https://fr.wikipedia.org/wiki/Anticonstitutionnellement"
+    },
+    {
+      "id": "lan3-055",
+      "difficulty": 2,
+      "prompt": "Comment s'appelle le point qui termine une question ?",
+      "answers": ["Point d'interrogation"],
+      "source": "https://fr.wikipedia.org/wiki/Point_d%27interrogation"
+    },
+    {
+      "id": "lan3-056",
+      "difficulty": 2,
+      "prompt": "Comment appelle-t-on les signes « « » » qui encadrent une citation ?",
+      "answers": ["Guillemets", "Les guillemets", "Guillemet"],
+      "source": "https://fr.wikipedia.org/wiki/Guillemet"
+    },
+    {
+      "id": "lan3-057",
+      "difficulty": 2,
+      "prompt": "Quel temps de conjugaison est utilisé dans « je mangerai » ?",
+      "answers": ["Futur", "Futur simple", "Le futur"],
+      "reject": ["Conditionnel"],
+      "source": "https://fr.wikipedia.org/wiki/Futur_simple"
+    },
+    {
+      "id": "lan3-058",
+      "difficulty": 2,
+      "prompt": "Quel temps de conjugaison est utilisé dans « je mangeais » ?",
+      "answers": ["Imparfait", "L'imparfait"],
+      "source": "https://fr.wikipedia.org/wiki/Imparfait"
+    },
+    {
+      "id": "lan3-059",
+      "difficulty": 3,
+      "prompt": "Quel temps de conjugaison est utilisé dans « nous mangeâmes » ?",
+      "answers": ["Passé simple", "Passe simple"],
+      "source": "https://fr.wikipedia.org/wiki/Pass%C3%A9_simple"
+    },
+    {
+      "id": "lan3-060",
+      "difficulty": 2,
+      "prompt": "Quel mode exprime une hypothèse dans « je mangerais » ?",
+      "answers": ["Conditionnel", "Le conditionnel"],
+      "reject": ["Futur"],
+      "source": "https://fr.wikipedia.org/wiki/Conditionnel"
+    },
+    {
+      "id": "lan3-061",
+      "difficulty": 3,
+      "prompt": "Quel mot désigne un mot qui imite un bruit, comme « boum » ou « miaou » ?",
+      "answers": ["Onomatopée", "Onomatopee"],
+      "source": "https://fr.wikipedia.org/wiki/Onomatop%C3%A9e"
+    },
+    {
+      "id": "lan3-062",
+      "difficulty": 2,
+      "prompt": "Quel mot désigne une suite de mots difficile à prononcer, comme « les chaussettes de l'archiduchesse » ?",
+      "answers": ["Virelangue", "Un virelangue"],
+      "source": "https://fr.wikipedia.org/wiki/Virelangue"
     }
   ]
 }

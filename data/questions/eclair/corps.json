@@ -1,0 +1,399 @@
+{
+  "theme": "corps",
+  "questions": [
+    {
+      "id": "cor-001",
+      "difficulty": 1,
+      "prompt": "Quel organe pompe le sang dans tout le corps ?",
+      "answers": ["Cœur", "Coeur", "Le cœur"],
+      "source": "https://fr.wikipedia.org/wiki/C%C5%93ur"
+    },
+    {
+      "id": "cor-002",
+      "difficulty": 2,
+      "prompt": "Quel est l'os le plus long du corps humain, dans la cuisse ?",
+      "answers": ["Fémur", "Femur", "Le fémur"],
+      "reject": ["Tibia"],
+      "source": "https://fr.wikipedia.org/wiki/F%C3%A9mur"
+    },
+    {
+      "id": "cor-003",
+      "difficulty": 2,
+      "prompt": "Quel os protège le cerveau ?",
+      "answers": ["Crâne", "Crane", "Boîte crânienne"],
+      "source": "https://fr.wikipedia.org/wiki/Cr%C3%A2ne"
+    },
+    {
+      "id": "cor-004",
+      "difficulty": 2,
+      "prompt": "Comment s'appelle l'os du genou, en forme de petite plaque ?",
+      "answers": ["Rotule", "Patella", "La rotule"],
+      "source": "https://fr.wikipedia.org/wiki/Patella"
+    },
+    {
+      "id": "cor-005",
+      "difficulty": 2,
+      "prompt": "Combien de vertèbres cervicales a l'être humain, comme la girafe ?",
+      "answers": ["7", "sept"],
+      "fact": "Presque tous les mammifères en ont sept.",
+      "source": "https://fr.wikipedia.org/wiki/Vert%C3%A8bre_cervicale"
+    },
+    {
+      "id": "cor-006",
+      "difficulty": 2,
+      "prompt": "Quel organe filtre le sang et produit l'urine ?",
+      "answers": ["Rein", "Reins", "Les reins"],
+      "source": "https://fr.wikipedia.org/wiki/Rein"
+    },
+    {
+      "id": "cor-007",
+      "difficulty": 2,
+      "prompt": "Quel est le plus gros organe interne du corps humain ?",
+      "answers": ["Foie", "Le foie"],
+      "reject": ["Peau", "Cerveau"],
+      "source": "https://fr.wikipedia.org/wiki/Foie"
+    },
+    {
+      "id": "cor-008",
+      "difficulty": 2,
+      "prompt": "Quel organe produit la bile ?",
+      "answers": ["Foie", "Le foie"],
+      "reject": ["Vésicule biliaire"],
+      "source": "https://fr.wikipedia.org/wiki/Bile"
+    },
+    {
+      "id": "cor-009",
+      "difficulty": 2,
+      "prompt": "Dans quels organes l'oxygène passe-t-il de l'air au sang ?",
+      "answers": ["Poumons", "Poumon", "Les poumons"],
+      "source": "https://fr.wikipedia.org/wiki/Poumon"
+    },
+    {
+      "id": "cor-010",
+      "difficulty": 2,
+      "prompt": "Quel muscle en forme de dôme, sous les poumons, permet de respirer ?",
+      "answers": ["Diaphragme", "Le diaphragme"],
+      "source": "https://fr.wikipedia.org/wiki/Diaphragme_%28anatomie%29"
+    },
+    {
+      "id": "cor-011",
+      "difficulty": 2,
+      "prompt": "Quelle protéine des globules rouges transporte l'oxygène ?",
+      "answers": ["Hémoglobine", "Hemoglobine"],
+      "source": "https://fr.wikipedia.org/wiki/H%C3%A9moglobine"
+    },
+    {
+      "id": "cor-012",
+      "difficulty": 2,
+      "prompt": "Quelles cellules sanguines aident le sang à coaguler ?",
+      "answers": ["Plaquettes", "Plaquette", "Plaquettes sanguines", "Thrombocytes"],
+      "source": "https://fr.wikipedia.org/wiki/Plaquette_sanguine"
+    },
+    {
+      "id": "cor-013",
+      "difficulty": 2,
+      "prompt": "Quels vaisseaux ramènent le sang vers le cœur ?",
+      "answers": ["Veines", "Veine", "Les veines"],
+      "reject": ["Artères"],
+      "source": "https://fr.wikipedia.org/wiki/Veine"
+    },
+    {
+      "id": "cor-014",
+      "difficulty": 2,
+      "prompt": "Quelle est la plus grosse artère du corps humain ?",
+      "answers": ["Aorte", "L'aorte"],
+      "source": "https://fr.wikipedia.org/wiki/Aorte"
+    },
+    {
+      "id": "cor-015",
+      "difficulty": 3,
+      "prompt": "Combien de litres de sang contient en moyenne le corps d'un adulte ?",
+      "answers": ["5", "cinq"],
+      "fact": "Entre 4,5 et 6 litres selon la taille.",
+      "source": "https://fr.wikipedia.org/wiki/Sang"
+    },
+    {
+      "id": "cor-016",
+      "difficulty": 2,
+      "prompt": "Combien de groupes sanguins compte le système ABO ?",
+      "answers": ["4", "quatre"],
+      "fact": "A, B, AB et O.",
+      "source": "https://fr.wikipedia.org/wiki/Syst%C3%A8me_ABO"
+    },
+    {
+      "id": "cor-017",
+      "difficulty": 2,
+      "prompt": "Quelle partie colorée de l'œil entoure la pupille ?",
+      "answers": ["Iris", "L'iris"],
+      "source": "https://fr.wikipedia.org/wiki/Iris_%28anatomie%29"
+    },
+    {
+      "id": "cor-018",
+      "difficulty": 3,
+      "prompt": "Quelle membrane au fond de l'œil capte la lumière ?",
+      "answers": ["Rétine", "Retine", "La rétine"],
+      "reject": ["Cornée"],
+      "source": "https://fr.wikipedia.org/wiki/R%C3%A9tine"
+    },
+    {
+      "id": "cor-019",
+      "difficulty": 2,
+      "prompt": "Quel sens est associé aux papilles ?",
+      "answers": ["Goût", "Gout", "Le goût"],
+      "source": "https://fr.wikipedia.org/wiki/Go%C3%BBt"
+    },
+    {
+      "id": "cor-020",
+      "difficulty": 2,
+      "prompt": "Combien de sens l'être humain a-t-il traditionnellement ?",
+      "answers": ["5", "cinq"],
+      "source": "https://fr.wikipedia.org/wiki/Sens_%28physiologie%29"
+    },
+    {
+      "id": "cor-021",
+      "difficulty": 3,
+      "prompt": "Quel est le plus gros muscle du corps humain, dans la fesse ?",
+      "answers": ["Grand fessier", "Fessier", "Muscle grand fessier"],
+      "source": "https://fr.wikipedia.org/wiki/Muscle_grand_fessier"
+    },
+    {
+      "id": "cor-022",
+      "difficulty": 2,
+      "prompt": "Quel tendon relie le mollet au talon ?",
+      "answers": ["Tendon d'Achille", "Achille", "Tendon calcanéen"],
+      "source": "https://fr.wikipedia.org/wiki/Tendon_calcan%C3%A9en"
+    },
+    {
+      "id": "cor-023",
+      "difficulty": 2,
+      "prompt": "Combien de dents de lait a un enfant ?",
+      "answers": ["20", "vingt"],
+      "source": "https://fr.wikipedia.org/wiki/Dent_de_lait"
+    },
+    {
+      "id": "cor-024",
+      "difficulty": 2,
+      "prompt": "Quelle est la substance la plus dure du corps humain, qui recouvre les dents ?",
+      "answers": ["Émail", "Email", "Émail dentaire", "L'émail"],
+      "source": "https://fr.wikipedia.org/wiki/%C3%89mail_dentaire"
+    },
+    {
+      "id": "cor-025",
+      "difficulty": 2,
+      "prompt": "Quel organe en forme de J brasse les aliments avec des sucs acides ?",
+      "answers": ["Estomac", "L'estomac"],
+      "source": "https://fr.wikipedia.org/wiki/Estomac"
+    },
+    {
+      "id": "cor-026",
+      "difficulty": 2,
+      "prompt": "Quel petit organe en forme de doigt est relié au gros intestin et peut s'infecter ?",
+      "answers": ["Appendice", "L'appendice"],
+      "source": "https://fr.wikipedia.org/wiki/Appendice_vermiforme"
+    },
+    {
+      "id": "cor-027",
+      "difficulty": 2,
+      "prompt": "Comment appelle-t-on l'inflammation de l'appendice ?",
+      "answers": ["Appendicite", "Une appendicite"],
+      "source": "https://fr.wikipedia.org/wiki/Appendicite"
+    },
+    {
+      "id": "cor-028",
+      "difficulty": 2,
+      "prompt": "Quelle maladie de la peau donne des boutons à l'adolescence ?",
+      "answers": ["Acné", "Acne", "L'acné"],
+      "source": "https://fr.wikipedia.org/wiki/Acn%C3%A9"
+    },
+    {
+      "id": "cor-029",
+      "difficulty": 2,
+      "prompt": "Quelle maladie infantile donne des petites cloques qui démangent ?",
+      "answers": ["Varicelle", "La varicelle"],
+      "reject": ["Rougeole"],
+      "source": "https://fr.wikipedia.org/wiki/Varicelle"
+    },
+    {
+      "id": "cor-030",
+      "difficulty": 2,
+      "prompt": "Quel médecin soigne les dents ?",
+      "answers": ["Dentiste", "Chirurgien-dentiste", "Un dentiste"],
+      "reject": ["Orthodontiste"],
+      "source": "https://fr.wikipedia.org/wiki/Chirurgien-dentiste"
+    },
+    {
+      "id": "cor-031",
+      "difficulty": 2,
+      "prompt": "Quel médecin est spécialiste du cœur ?",
+      "answers": ["Cardiologue", "Un cardiologue"],
+      "source": "https://fr.wikipedia.org/wiki/Cardiologie"
+    },
+    {
+      "id": "cor-032",
+      "difficulty": 2,
+      "prompt": "Quel médecin est spécialiste de la peau ?",
+      "answers": ["Dermatologue", "Dermato", "Un dermatologue"],
+      "source": "https://fr.wikipedia.org/wiki/Dermatologie"
+    },
+    {
+      "id": "cor-033",
+      "difficulty": 2,
+      "prompt": "Quel médecin est spécialiste des enfants ?",
+      "answers": ["Pédiatre", "Pediatre", "Un pédiatre"],
+      "source": "https://fr.wikipedia.org/wiki/P%C3%A9diatrie"
+    },
+    {
+      "id": "cor-034",
+      "difficulty": 3,
+      "prompt": "Quel médecin est spécialiste des yeux ?",
+      "answers": ["Ophtalmologue", "Ophtalmologiste", "Ophtalmo"],
+      "reject": ["Opticien", "Orthoptiste"],
+      "source": "https://fr.wikipedia.org/wiki/Ophtalmologie"
+    },
+    {
+      "id": "cor-035",
+      "difficulty": 2,
+      "prompt": "Quel médecin grec de l'Antiquité a donné son nom au serment des médecins ?",
+      "answers": ["Hippocrate"],
+      "source": "https://fr.wikipedia.org/wiki/Serment_d%27Hippocrate"
+    },
+    {
+      "id": "cor-036",
+      "difficulty": 2,
+      "prompt": "Quel scientifique a mis au point le premier vaccin, contre la variole, en 1796 ?",
+      "answers": ["Edward Jenner", "Jenner"],
+      "reject": ["Pasteur"],
+      "lastNameOk": true,
+      "source": "https://fr.wikipedia.org/wiki/Edward_Jenner"
+    },
+    {
+      "id": "cor-037",
+      "difficulty": 3,
+      "prompt": "Quel scientifique allemand a découvert les rayons X en 1895 ?",
+      "answers": ["Wilhelm Röntgen", "Röntgen", "Rontgen", "Roentgen"],
+      "lastNameOk": true,
+      "source": "https://fr.wikipedia.org/wiki/Wilhelm_R%C3%B6ntgen"
+    },
+    {
+      "id": "cor-038",
+      "difficulty": 2,
+      "prompt": "Quelle maladie est causée par un manque d'insuline ?",
+      "answers": ["Diabète", "Diabete", "Le diabète"],
+      "source": "https://fr.wikipedia.org/wiki/Diab%C3%A8te"
+    },
+    {
+      "id": "cor-039",
+      "difficulty": 2,
+      "prompt": "Quel insecte transmet le paludisme ?",
+      "answers": ["Moustique", "Anophèle", "Le moustique"],
+      "source": "https://fr.wikipedia.org/wiki/Paludisme"
+    },
+    {
+      "id": "cor-040",
+      "difficulty": 2,
+      "prompt": "Quel appareil sert à écouter le cœur et les poumons ?",
+      "answers": ["Stéthoscope", "Stethoscope"],
+      "source": "https://fr.wikipedia.org/wiki/St%C3%A9thoscope"
+    },
+    {
+      "id": "cor-041",
+      "difficulty": 2,
+      "prompt": "Combien de cavités compte le cœur humain ?",
+      "answers": ["4", "quatre"],
+      "fact": "Deux oreillettes et deux ventricules.",
+      "source": "https://fr.wikipedia.org/wiki/C%C5%93ur"
+    },
+    {
+      "id": "cor-042",
+      "difficulty": 2,
+      "prompt": "Quelle partie du cerveau, à l'arrière, coordonne l'équilibre et les mouvements ?",
+      "answers": ["Cervelet", "Le cervelet"],
+      "source": "https://fr.wikipedia.org/wiki/Cervelet"
+    },
+    {
+      "id": "cor-043",
+      "difficulty": 2,
+      "prompt": "Quel liquide le corps produit-il pour se refroidir ?",
+      "answers": ["Sueur", "Transpiration", "La sueur"],
+      "source": "https://fr.wikipedia.org/wiki/Sueur"
+    },
+    {
+      "id": "cor-044",
+      "difficulty": 2,
+      "prompt": "Quelle hormone du stress est produite par les glandes surrénales en cas de danger ?",
+      "answers": ["Adrénaline", "Adrenaline"],
+      "reject": ["Cortisol"],
+      "source": "https://fr.wikipedia.org/wiki/Adr%C3%A9naline"
+    },
+    {
+      "id": "cor-045",
+      "difficulty": 3,
+      "prompt": "Quelle hormone, produite la nuit, aide à s'endormir ?",
+      "answers": ["Mélatonine", "Melatonine"],
+      "source": "https://fr.wikipedia.org/wiki/M%C3%A9latonine"
+    },
+    {
+      "id": "cor-046",
+      "difficulty": 2,
+      "prompt": "Comment appelle-t-on la peur de l'enfermement ?",
+      "answers": ["Claustrophobie"],
+      "source": "https://fr.wikipedia.org/wiki/Claustrophobie"
+    },
+    {
+      "id": "cor-047",
+      "difficulty": 2,
+      "prompt": "Comment appelle-t-on la peur des araignées ?",
+      "answers": ["Arachnophobie"],
+      "source": "https://fr.wikipedia.org/wiki/Arachnophobie"
+    },
+    {
+      "id": "cor-048",
+      "difficulty": 2,
+      "prompt": "Comment appelle-t-on la peur du vide ?",
+      "answers": ["Acrophobie", "Vertige"],
+      "source": "https://fr.wikipedia.org/wiki/Acrophobie"
+    },
+    {
+      "id": "cor-049",
+      "difficulty": 3,
+      "prompt": "Quel est le nom de l'os de la mâchoire inférieure ?",
+      "answers": ["Mandibule", "Maxillaire inférieur"],
+      "source": "https://fr.wikipedia.org/wiki/Mandibule"
+    },
+    {
+      "id": "cor-050",
+      "difficulty": 3,
+      "prompt": "Comment s'appelle la petite languette qui pend au fond de la gorge ?",
+      "answers": ["Luette", "Uvule", "La luette"],
+      "source": "https://fr.wikipedia.org/wiki/Luette"
+    },
+    {
+      "id": "cor-051",
+      "difficulty": 2,
+      "prompt": "Quel numéro d'urgence appelle-t-on pour le Samu en France ?",
+      "answers": ["15", "quinze"],
+      "source": "https://fr.wikipedia.org/wiki/Service_d%27aide_m%C3%A9dicale_urgente"
+    },
+    {
+      "id": "cor-052",
+      "difficulty": 2,
+      "prompt": "Quel numéro d'urgence européen fonctionne dans tous les pays de l'Union ?",
+      "answers": ["112"],
+      "source": "https://fr.wikipedia.org/wiki/112_%28num%C3%A9ro_d%27urgence%29"
+    },
+    {
+      "id": "cor-053",
+      "difficulty": 2,
+      "prompt": "Quelle vitamine trouve-t-on beaucoup dans les agrumes ?",
+      "answers": ["Vitamine C", "C"],
+      "source": "https://fr.wikipedia.org/wiki/Vitamine_C"
+    },
+    {
+      "id": "cor-054",
+      "difficulty": 3,
+      "prompt": "Quelle maladie touchait les marins privés de vitamine C ?",
+      "answers": ["Scorbut", "Le scorbut"],
+      "source": "https://fr.wikipedia.org/wiki/Scorbut"
+    }
+  ]
+}

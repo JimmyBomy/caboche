@@ -242,6 +242,452 @@
       "prompt": "Quel animal produit la soie ?",
       "answers": ["Ver à soie", "Bombyx", "Chenille du bombyx"],
       "source": "https://fr.wikipedia.org/wiki/Bombyx_du_m%C3%BBrier"
+    },
+    {
+      "id": "ani3-001",
+      "difficulty": 2,
+      "prompt": "Comment appelle-t-on le petit du lapin ?",
+      "answers": ["Lapereau"],
+      "source": "https://fr.wikipedia.org/wiki/Lapin"
+    },
+    {
+      "id": "ani3-002",
+      "difficulty": 2,
+      "prompt": "Comment appelle-t-on le petit de l'ours ?",
+      "answers": ["Ourson"],
+      "source": "https://fr.wikipedia.org/wiki/Ours"
+    },
+    {
+      "id": "ani3-003",
+      "difficulty": 2,
+      "prompt": "Comment appelle-t-on le petit de la brebis ?",
+      "answers": ["Agneau"],
+      "source": "https://fr.wikipedia.org/wiki/Mouton"
+    },
+    {
+      "id": "ani3-004",
+      "difficulty": 2,
+      "prompt": "Comment appelle-t-on le petit du canard ?",
+      "answers": ["Caneton"],
+      "source": "https://fr.wikipedia.org/wiki/Canard"
+    },
+    {
+      "id": "ani3-005",
+      "difficulty": 2,
+      "prompt": "Comment appelle-t-on le petit de la grenouille, avant sa transformation ?",
+      "answers": ["Têtard", "Tetard"],
+      "source": "https://fr.wikipedia.org/wiki/T%C3%AAtard"
+    },
+    {
+      "id": "ani3-006",
+      "difficulty": 3,
+      "prompt": "Comment appelle-t-on le petit du cerf ?",
+      "answers": ["Faon"],
+      "source": "https://fr.wikipedia.org/wiki/Cerf_%C3%A9laphe"
+    },
+    {
+      "id": "ani3-007",
+      "difficulty": 2,
+      "prompt": "Comment appelle-t-on le petit du sanglier ?",
+      "answers": ["Marcassin"],
+      "source": "https://fr.wikipedia.org/wiki/Sanglier"
+    },
+    {
+      "id": "ani3-008",
+      "difficulty": 3,
+      "prompt": "Comment appelle-t-on le petit de l'âne ?",
+      "answers": ["Ânon", "Anon"],
+      "source": "https://fr.wikipedia.org/wiki/%C3%82ne"
+    },
+    {
+      "id": "ani3-009",
+      "difficulty": 2,
+      "prompt": "Comment appelle-t-on la femelle du cerf ?",
+      "answers": ["Biche"],
+      "source": "https://fr.wikipedia.org/wiki/Cerf_%C3%A9laphe"
+    },
+    {
+      "id": "ani3-010",
+      "difficulty": 2,
+      "prompt": "Comment appelle-t-on le cri du cheval ?",
+      "answers": ["Hennissement", "Hennir"],
+      "source": "https://fr.wikipedia.org/wiki/Cheval"
+    },
+    {
+      "id": "ani3-011",
+      "difficulty": 2,
+      "prompt": "Comment appelle-t-on le cri de l'âne ?",
+      "answers": ["Braiment", "Braire"],
+      "source": "https://fr.wikipedia.org/wiki/%C3%82ne"
+    },
+    {
+      "id": "ani3-012",
+      "difficulty": 3,
+      "prompt": "Comment appelle-t-on le cri du serpent ?",
+      "answers": ["Sifflement", "Siffler"],
+      "source": "https://fr.wikipedia.org/wiki/Serpent"
+    },
+    {
+      "id": "ani3-013",
+      "difficulty": 2,
+      "prompt": "Quel animal est le plus grand félin du monde ?",
+      "answers": ["Tigre", "Le tigre"],
+      "reject": ["Lion"],
+      "source": "https://fr.wikipedia.org/wiki/Tigre"
+    },
+    {
+      "id": "ani3-014",
+      "difficulty": 2,
+      "prompt": "Quel grand singe roux vit à Bornéo et Sumatra ?",
+      "answers": ["Orang-outan", "Orang outan", "Orang-outang"],
+      "source": "https://fr.wikipedia.org/wiki/Orang-outan"
+    },
+    {
+      "id": "ani3-015",
+      "difficulty": 2,
+      "prompt": "Quel est le plus grand des singes ?",
+      "answers": ["Gorille", "Le gorille"],
+      "source": "https://fr.wikipedia.org/wiki/Gorille"
+    },
+    {
+      "id": "ani3-016",
+      "difficulty": 2,
+      "prompt": "Quel mammifère dort la tête en bas, suspendu par les pattes ?",
+      "answers": ["Chauve-souris", "Chauve souris"],
+      "source": "https://fr.wikipedia.org/wiki/Chiroptera"
+    },
+    {
+      "id": "ani3-017",
+      "difficulty": 2,
+      "prompt": "Quel animal d'Afrique, rayé noir et blanc, ressemble à un cheval ?",
+      "answers": ["Zèbre", "Zebre"],
+      "source": "https://fr.wikipedia.org/wiki/Z%C3%A8bre"
+    },
+    {
+      "id": "ani3-018",
+      "difficulty": 2,
+      "prompt": "Quel oiseau est le plus petit du monde ?",
+      "answers": ["Colibri", "Oiseau-mouche", "Colibri d'Elena"],
+      "source": "https://fr.wikipedia.org/wiki/Colibri_d%27Elena"
+    },
+    {
+      "id": "ani3-019",
+      "difficulty": 2,
+      "prompt": "Quel oiseau marin en smoking vit en Antarctique ?",
+      "answers": ["Manchot", "Manchot empereur", "Manchots"],
+      "reject": ["Pingouin"],
+      "source": "https://fr.wikipedia.org/wiki/Manchot_empereur"
+    },
+    {
+      "id": "ani3-020",
+      "difficulty": 3,
+      "prompt": "Quel oiseau a la plus grande envergure du monde ?",
+      "answers": ["Albatros", "Albatros hurleur", "Grand albatros"],
+      "source": "https://fr.wikipedia.org/wiki/Albatros_hurleur"
+    },
+    {
+      "id": "ani3-021",
+      "difficulty": 2,
+      "prompt": "Quel oiseau imite la voix humaine et vit souvent en cage ?",
+      "answers": ["Perroquet", "Le perroquet"],
+      "source": "https://fr.wikipedia.org/wiki/Perroquet"
+    },
+    {
+      "id": "ani3-022",
+      "difficulty": 2,
+      "prompt": "Quel oiseau construit son nid sur les toits et apporte les bébés selon la légende ?",
+      "answers": ["Cigogne", "La cigogne"],
+      "source": "https://fr.wikipedia.org/wiki/Cigogne_blanche"
+    },
+    {
+      "id": "ani3-023",
+      "difficulty": 2,
+      "prompt": "Quel oiseau noir et blanc aime voler les objets brillants, selon la légende ?",
+      "answers": ["Pie", "La pie"],
+      "source": "https://fr.wikipedia.org/wiki/Pie_bavarde"
+    },
+    {
+      "id": "ani3-024",
+      "difficulty": 3,
+      "prompt": "Quel oiseau tape les troncs d'arbres avec son bec ?",
+      "answers": ["Pic", "Pic-vert", "Pic vert", "Pivert"],
+      "source": "https://fr.wikipedia.org/wiki/Pic_%28oiseau%29"
+    },
+    {
+      "id": "ani3-025",
+      "difficulty": 2,
+      "prompt": "Quel animal marin a cinq bras et peut les faire repousser ?",
+      "answers": ["Étoile de mer", "Etoile de mer"],
+      "source": "https://fr.wikipedia.org/wiki/%C3%89toile_de_mer"
+    },
+    {
+      "id": "ani3-026",
+      "difficulty": 2,
+      "prompt": "Quel animal marin transparent peut piquer avec ses filaments ?",
+      "answers": ["Méduse", "Meduse"],
+      "source": "https://fr.wikipedia.org/wiki/M%C3%A9duse"
+    },
+    {
+      "id": "ani3-027",
+      "difficulty": 2,
+      "prompt": "Quel est le plus grand poisson du monde ?",
+      "answers": ["Requin-baleine", "Requin baleine"],
+      "reject": ["Baleine bleue", "Baleine"],
+      "source": "https://fr.wikipedia.org/wiki/Requin-baleine"
+    },
+    {
+      "id": "ani3-028",
+      "difficulty": 2,
+      "prompt": "Quel requin est le plus célèbre prédateur des mers, star du film « Les Dents de la mer » ?",
+      "answers": ["Grand requin blanc", "Requin blanc"],
+      "source": "https://fr.wikipedia.org/wiki/Grand_requin_blanc"
+    },
+    {
+      "id": "ani3-029",
+      "difficulty": 2,
+      "prompt": "Quel poisson d'Amazonie est réputé pour ses dents tranchantes ?",
+      "answers": ["Piranha"],
+      "source": "https://fr.wikipedia.org/wiki/Piranha"
+    },
+    {
+      "id": "ani3-030",
+      "difficulty": 3,
+      "prompt": "Quel poisson peut se gonfler comme un ballon ?",
+      "answers": ["Poisson-globe", "Poisson globe", "Fugu", "Tétraodon"],
+      "source": "https://fr.wikipedia.org/wiki/Tetraodontidae"
+    },
+    {
+      "id": "ani3-031",
+      "difficulty": 2,
+      "prompt": "Quel reptile est le plus grand du monde ?",
+      "answers": ["Crocodile marin", "Crocodile"],
+      "source": "https://fr.wikipedia.org/wiki/Crocodile_marin"
+    },
+    {
+      "id": "ani3-032",
+      "difficulty": 2,
+      "prompt": "Quel lézard géant vit sur l'île indonésienne de Komodo ?",
+      "answers": ["Dragon de Komodo", "Varan de Komodo"],
+      "source": "https://fr.wikipedia.org/wiki/Dragon_de_Komodo"
+    },
+    {
+      "id": "ani3-033",
+      "difficulty": 2,
+      "prompt": "Quel serpent dresse la tête et déploie un capuchon ?",
+      "answers": ["Cobra", "Le cobra"],
+      "source": "https://fr.wikipedia.org/wiki/Cobra"
+    },
+    {
+      "id": "ani3-034",
+      "difficulty": 3,
+      "prompt": "Quel serpent fait du bruit avec le bout de sa queue ?",
+      "answers": ["Crotale", "Serpent à sonnette", "Serpent a sonnette"],
+      "source": "https://fr.wikipedia.org/wiki/Crotale"
+    },
+    {
+      "id": "ani3-035",
+      "difficulty": 2,
+      "prompt": "Quel amphibien du Mexique garde toute sa vie des branchies et peut se régénérer ?",
+      "answers": ["Axolotl"],
+      "source": "https://fr.wikipedia.org/wiki/Axolotl"
+    },
+    {
+      "id": "ani3-036",
+      "difficulty": 2,
+      "prompt": "Combien de pattes a un crabe, pinces comprises ?",
+      "answers": ["10", "dix"],
+      "source": "https://fr.wikipedia.org/wiki/Crabe"
+    },
+    {
+      "id": "ani3-037",
+      "difficulty": 2,
+      "prompt": "Quel insecte lumineux brille la nuit ?",
+      "answers": ["Luciole", "Ver luisant", "Lampyre"],
+      "source": "https://fr.wikipedia.org/wiki/Lampyre"
+    },
+    {
+      "id": "ani3-038",
+      "difficulty": 2,
+      "prompt": "Quel insecte vert dévore parfois son partenaire après l'accouplement ?",
+      "answers": ["Mante religieuse", "Mante"],
+      "source": "https://fr.wikipedia.org/wiki/Mante_religieuse"
+    },
+    {
+      "id": "ani3-039",
+      "difficulty": 2,
+      "prompt": "Quel insecte chante l'été dans le sud de la France ?",
+      "answers": ["Cigale", "La cigale"],
+      "source": "https://fr.wikipedia.org/wiki/Cigale"
+    },
+    {
+      "id": "ani3-040",
+      "difficulty": 2,
+      "prompt": "Quel insecte rouge à points noirs est l'ami des jardiniers ?",
+      "answers": ["Coccinelle", "La coccinelle"],
+      "source": "https://fr.wikipedia.org/wiki/Coccinelle"
+    },
+    {
+      "id": "ani3-041",
+      "difficulty": 3,
+      "prompt": "Combien d'yeux a une araignée, le plus souvent ?",
+      "answers": ["8", "huit"],
+      "source": "https://fr.wikipedia.org/wiki/Araign%C3%A9e"
+    },
+    {
+      "id": "ani3-042",
+      "difficulty": 2,
+      "prompt": "Quel animal est connu pour sa lenteur et sa maison sur le dos, avec un pied musclé ?",
+      "answers": ["Escargot", "L'escargot"],
+      "source": "https://fr.wikipedia.org/wiki/Escargot"
+    },
+    {
+      "id": "ani3-043",
+      "difficulty": 2,
+      "prompt": "Quel mammifère est couvert de piquants et se roule en boule ?",
+      "answers": ["Hérisson", "Herisson"],
+      "source": "https://fr.wikipedia.org/wiki/H%C3%A9risson"
+    },
+    {
+      "id": "ani3-044",
+      "difficulty": 2,
+      "prompt": "Quel animal est le plus grand marsupial ?",
+      "answers": ["Kangourou roux", "Kangourou"],
+      "source": "https://fr.wikipedia.org/wiki/Kangourou_roux"
+    },
+    {
+      "id": "ani3-045",
+      "difficulty": 2,
+      "prompt": "Quel petit animal d'Australie aux joues souriantes vit sur l'île Rottnest ?",
+      "answers": ["Quokka"],
+      "source": "https://fr.wikipedia.org/wiki/Quokka"
+    },
+    {
+      "id": "ani3-046",
+      "difficulty": 2,
+      "prompt": "Quel ours noir et blanc se nourrit presque uniquement de bambou ?",
+      "answers": ["Panda géant", "Panda", "Panda geant"],
+      "source": "https://fr.wikipedia.org/wiki/Panda_g%C3%A9ant"
+    },
+    {
+      "id": "ani3-047",
+      "difficulty": 2,
+      "prompt": "Quel est le plus grand carnivore terrestre ?",
+      "answers": ["Ours polaire", "Ours blanc"],
+      "source": "https://fr.wikipedia.org/wiki/Ours_blanc"
+    },
+    {
+      "id": "ani3-048",
+      "difficulty": 3,
+      "prompt": "Quel mammifère marin à longues défenses vit dans l'Arctique ?",
+      "answers": ["Morse", "Le morse"],
+      "reject": ["Narval"],
+      "source": "https://fr.wikipedia.org/wiki/Morse_%28animal%29"
+    },
+    {
+      "id": "ani3-049",
+      "difficulty": 2,
+      "prompt": "Quel cétacé à corne torsadée est surnommé la licorne des mers ?",
+      "answers": ["Narval"],
+      "source": "https://fr.wikipedia.org/wiki/Narval"
+    },
+    {
+      "id": "ani3-050",
+      "difficulty": 2,
+      "prompt": "Quel animal du désert stocke de la graisse dans ses deux bosses ?",
+      "answers": ["Chameau", "Chameau de Bactriane"],
+      "reject": ["Dromadaire"],
+      "source": "https://fr.wikipedia.org/wiki/Chameau_de_Bactriane"
+    },
+    {
+      "id": "ani3-051",
+      "difficulty": 2,
+      "prompt": "Quel animal sud-américain, cousin du chameau, crache quand il est contrarié ?",
+      "answers": ["Lama", "Le lama", "Alpaga"],
+      "source": "https://fr.wikipedia.org/wiki/Lama_%28animal%29"
+    },
+    {
+      "id": "ani3-052",
+      "difficulty": 3,
+      "prompt": "Quel grand oiseau de proie est l'emblème des États-Unis ?",
+      "answers": ["Pygargue à tête blanche", "Pygargue", "Aigle à tête blanche"],
+      "source": "https://fr.wikipedia.org/wiki/Pygargue_%C3%A0_t%C3%AAte_blanche"
+    },
+    {
+      "id": "ani3-053",
+      "difficulty": 2,
+      "prompt": "Quel félin d'Amérique du Sud a un pelage tacheté de rosettes ?",
+      "answers": ["Jaguar"],
+      "source": "https://fr.wikipedia.org/wiki/Jaguar"
+    },
+    {
+      "id": "ani3-054",
+      "difficulty": 3,
+      "prompt": "Quel animal d'Afrique au cou court ressemble à un zèbre à l'arrière et à une girafe à l'avant ?",
+      "answers": ["Okapi"],
+      "source": "https://fr.wikipedia.org/wiki/Okapi"
+    },
+    {
+      "id": "ani3-055",
+      "difficulty": 2,
+      "prompt": "Quel animal est le symbole de l'Australie et figure sur ses armoiries avec l'émeu ?",
+      "answers": ["Kangourou"],
+      "source": "https://fr.wikipedia.org/wiki/Armoiries_de_l%27Australie"
+    },
+    {
+      "id": "ani3-056",
+      "difficulty": 2,
+      "prompt": "Comment appelle-t-on un animal qui mange de tout ?",
+      "answers": ["Omnivore", "Un omnivore"],
+      "source": "https://fr.wikipedia.org/wiki/Omnivore"
+    },
+    {
+      "id": "ani3-057",
+      "difficulty": 2,
+      "prompt": "Comment appelle-t-on un animal qui ne mange que des plantes ?",
+      "answers": ["Herbivore", "Un herbivore"],
+      "source": "https://fr.wikipedia.org/wiki/Herbivore"
+    },
+    {
+      "id": "ani3-058",
+      "difficulty": 2,
+      "prompt": "Comment appelle-t-on le long sommeil hivernal de certains animaux ?",
+      "answers": ["Hibernation", "L'hibernation"],
+      "source": "https://fr.wikipedia.org/wiki/Hibernation"
+    },
+    {
+      "id": "ani3-059",
+      "difficulty": 2,
+      "prompt": "Comment appelle-t-on les animaux à sang froid dont la température dépend du milieu ?",
+      "answers": ["Ectothermes", "Ectotherme", "Poïkilothermes", "Poikilotherme", "Sang froid"],
+      "source": "https://fr.wikipedia.org/wiki/Ectotherme"
+    },
+    {
+      "id": "ani3-060",
+      "difficulty": 3,
+      "prompt": "Quel oiseau incapable de voler, disparu à la fin du XVIIe siècle, vivait sur l'île Maurice ?",
+      "answers": ["Dodo", "Le dodo", "Dronte"],
+      "source": "https://fr.wikipedia.org/wiki/Dodo_%28oiseau%29"
+    },
+    {
+      "id": "ani3-061",
+      "difficulty": 3,
+      "prompt": "Quel grand animal laineux de l'ère glaciaire est un cousin de l'éléphant ?",
+      "answers": ["Mammouth", "Mammouth laineux"],
+      "source": "https://fr.wikipedia.org/wiki/Mammouth_laineux"
+    },
+    {
+      "id": "ani3-062",
+      "difficulty": 2,
+      "prompt": "Quel dinosaure carnivore géant est surnommé le roi des lézards tyrans ?",
+      "answers": ["Tyrannosaure", "T-rex", "T. rex", "Tyrannosaurus", "Tyrannosaurus rex"],
+      "source": "https://fr.wikipedia.org/wiki/Tyrannosaurus"
+    },
+    {
+      "id": "ani3-063",
+      "difficulty": 3,
+      "prompt": "Quel dinosaure herbivore avait trois cornes sur la tête ?",
+      "answers": ["Tricératops", "Triceratops"],
+      "source": "https://fr.wikipedia.org/wiki/Triceratops"
     }
   ]
 }

@@ -333,6 +333,383 @@
       "prompt": "Quel méchant de Marvel veut réunir les six Pierres d'Infinité ?",
       "answers": ["Thanos"],
       "source": "https://fr.wikipedia.org/wiki/Thanos"
+    },
+    {
+      "id": "cin3-001",
+      "difficulty": 2,
+      "prompt": "Quel réalisateur a signé « E.T. l'extra-terrestre » et « Jurassic Park » ?",
+      "answers": ["Steven Spielberg", "Spielberg"],
+      "lastNameOk": true,
+      "source": "https://fr.wikipedia.org/wiki/Steven_Spielberg"
+    },
+    {
+      "id": "cin3-002",
+      "difficulty": 2,
+      "prompt": "Quel réalisateur britannique a signé « Inception » et « Interstellar » ?",
+      "answers": ["Christopher Nolan", "Nolan"],
+      "lastNameOk": true,
+      "source": "https://fr.wikipedia.org/wiki/Christopher_Nolan"
+    },
+    {
+      "id": "cin3-003",
+      "difficulty": 2,
+      "prompt": "Quel réalisateur a signé « Psychose » et « Les Oiseaux » ?",
+      "answers": ["Alfred Hitchcock", "Hitchcock"],
+      "lastNameOk": true,
+      "source": "https://fr.wikipedia.org/wiki/Alfred_Hitchcock"
+    },
+    {
+      "id": "cin3-004",
+      "difficulty": 2,
+      "prompt": "Quel réalisateur a signé « Le Parrain » ?",
+      "answers": ["Francis Ford Coppola", "Coppola"],
+      "lastNameOk": true,
+      "source": "https://fr.wikipedia.org/wiki/Francis_Ford_Coppola"
+    },
+    {
+      "id": "cin3-005",
+      "difficulty": 2,
+      "prompt": "Quel réalisateur a tourné la trilogie « Le Seigneur des anneaux » ?",
+      "answers": ["Peter Jackson", "Jackson"],
+      "lastNameOk": true,
+      "source": "https://fr.wikipedia.org/wiki/Peter_Jackson"
+    },
+    {
+      "id": "cin3-006",
+      "difficulty": 2,
+      "prompt": "Quel réalisateur français a signé « Le Grand Bleu » et « Léon » ?",
+      "answers": ["Luc Besson", "Besson"],
+      "lastNameOk": true,
+      "source": "https://fr.wikipedia.org/wiki/Luc_Besson"
+    },
+    {
+      "id": "cin3-007",
+      "difficulty": 2,
+      "prompt": "Quel acteur britannique a incarné James Bond le premier au cinéma ?",
+      "answers": ["Sean Connery", "Connery"],
+      "lastNameOk": true,
+      "source": "https://fr.wikipedia.org/wiki/Sean_Connery"
+    },
+    {
+      "id": "cin3-008",
+      "difficulty": 2,
+      "prompt": "Quel est le matricule de James Bond ?",
+      "answers": ["007"],
+      "source": "https://fr.wikipedia.org/wiki/James_Bond"
+    },
+    {
+      "id": "cin3-009",
+      "difficulty": 2,
+      "prompt": "Quel acteur incarne Jack Dawson dans « Titanic » ?",
+      "answers": ["Leonardo DiCaprio", "DiCaprio", "Di Caprio"],
+      "lastNameOk": true,
+      "source": "https://fr.wikipedia.org/wiki/Titanic_%28film%2C_1997%29"
+    },
+    {
+      "id": "cin3-010",
+      "difficulty": 2,
+      "prompt": "Quel personnage de « Star Wars » est un Wookiee poilu, copilote de Han Solo ?",
+      "answers": ["Chewbacca", "Chewie"],
+      "source": "https://fr.wikipedia.org/wiki/Chewbacca"
+    },
+    {
+      "id": "cin3-011",
+      "difficulty": 2,
+      "prompt": "Quel robot doré de « Star Wars » parle plus de six millions de langues ?",
+      "answers": ["C-3PO", "C3PO", "Z-6PO", "Z6PO"],
+      "source": "https://fr.wikipedia.org/wiki/C-3PO"
+    },
+    {
+      "id": "cin3-012",
+      "difficulty": 2,
+      "prompt": "Comment s'appelle le sorcier gris du « Seigneur des anneaux » ?",
+      "answers": ["Gandalf"],
+      "source": "https://fr.wikipedia.org/wiki/Gandalf"
+    },
+    {
+      "id": "cin3-013",
+      "difficulty": 2,
+      "prompt": "Quelle créature du « Seigneur des anneaux » appelle l'Anneau « mon précieux » ?",
+      "answers": ["Gollum", "Sméagol", "Smeagol"],
+      "source": "https://fr.wikipedia.org/wiki/Gollum"
+    },
+    {
+      "id": "cin3-014",
+      "difficulty": 2,
+      "prompt": "Quel méchant de Harry Potter est surnommé « Celui-dont-on-ne-doit-pas-prononcer-le-nom » ?",
+      "answers": ["Voldemort", "Lord Voldemort", "Tom Jedusor"],
+      "source": "https://fr.wikipedia.org/wiki/Voldemort"
+    },
+    {
+      "id": "cin3-015",
+      "difficulty": 2,
+      "prompt": "Quelle actrice joue Hermione Granger dans les films Harry Potter ?",
+      "answers": ["Emma Watson", "Watson"],
+      "lastNameOk": true,
+      "source": "https://fr.wikipedia.org/wiki/Emma_Watson"
+    },
+    {
+      "id": "cin3-016",
+      "difficulty": 2,
+      "prompt": "Quel super-héros vert devient énorme quand il est en colère ?",
+      "answers": ["Hulk", "L'incroyable Hulk"],
+      "source": "https://fr.wikipedia.org/wiki/Hulk"
+    },
+    {
+      "id": "cin3-017",
+      "difficulty": 2,
+      "prompt": "Quel super-héros de Marvel est le roi du Wakanda ?",
+      "answers": ["Black Panther", "T'Challa"],
+      "source": "https://fr.wikipedia.org/wiki/Black_Panther"
+    },
+    {
+      "id": "cin3-018",
+      "difficulty": 2,
+      "prompt": "Quel méchant de Batman a un visage de clown ?",
+      "answers": ["Joker", "Le Joker"],
+      "source": "https://fr.wikipedia.org/wiki/Joker_%28comics%29"
+    },
+    {
+      "id": "cin3-019",
+      "difficulty": 2,
+      "prompt": "Quelle princesse de Disney perd une pantoufle de verre ?",
+      "answers": ["Cendrillon"],
+      "source": "https://fr.wikipedia.org/wiki/Cendrillon_%28film%2C_1950%29"
+    },
+    {
+      "id": "cin3-020",
+      "difficulty": 2,
+      "prompt": "Quelle princesse de Disney s'endort après s'être piquée au fuseau d'un rouet ?",
+      "answers": ["Aurore", "La Belle au bois dormant", "Belle au bois dormant"],
+      "source": "https://fr.wikipedia.org/wiki/La_Belle_au_bois_dormant_%28film%2C_1959%29"
+    },
+    {
+      "id": "cin3-021",
+      "difficulty": 2,
+      "prompt": "Quelle sirène de Disney rêve de vivre parmi les humains ?",
+      "answers": ["Ariel", "La Petite Sirène", "Petite Sirène"],
+      "source": "https://fr.wikipedia.org/wiki/La_Petite_Sir%C3%A8ne_%28film%2C_1989%29"
+    },
+    {
+      "id": "cin3-022",
+      "difficulty": 2,
+      "prompt": "Quel génie bleu sort de la lampe d'Aladdin ?",
+      "answers": ["Génie", "Le Génie", "Genie"],
+      "source": "https://fr.wikipedia.org/wiki/Aladdin_%28film%2C_1992%29"
+    },
+    {
+      "id": "cin3-023",
+      "difficulty": 2,
+      "prompt": "Quelle jeune Polynésienne traverse l'océan dans un film Disney de 2016 ?",
+      "answers": ["Vaiana", "Moana"],
+      "source": "https://fr.wikipedia.org/wiki/Vaiana_%3A_La_L%C3%A9gende_du_bout_du_monde"
+    },
+    {
+      "id": "cin3-024",
+      "difficulty": 2,
+      "prompt": "Quel phacochère chante « Hakuna Matata » avec Timon ?",
+      "answers": ["Pumbaa", "Pumba"],
+      "source": "https://fr.wikipedia.org/wiki/Le_Roi_lion"
+    },
+    {
+      "id": "cin3-025",
+      "difficulty": 2,
+      "prompt": "Quel bonhomme de neige de « La Reine des neiges » aime les câlins ?",
+      "answers": ["Olaf"],
+      "source": "https://fr.wikipedia.org/wiki/La_Reine_des_neiges"
+    },
+    {
+      "id": "cin3-026",
+      "difficulty": 2,
+      "prompt": "Quel astronaute jouet est le rival puis l'ami de Woody ?",
+      "answers": ["Buzz l'Éclair", "Buzz l'Eclair", "Buzz", "Buzz Lightyear"],
+      "source": "https://fr.wikipedia.org/wiki/Buzz_l%27%C3%89clair"
+    },
+    {
+      "id": "cin3-027",
+      "difficulty": 2,
+      "prompt": "Quels petits êtres jaunes en salopette servent Gru ?",
+      "answers": ["Minions", "Les Minions", "Minion"],
+      "source": "https://fr.wikipedia.org/wiki/Les_Minions"
+    },
+    {
+      "id": "cin3-028",
+      "difficulty": 2,
+      "prompt": "Quelle voiture de course rouge est le héros de « Cars » ?",
+      "answers": ["Flash McQueen", "Lightning McQueen", "McQueen"],
+      "source": "https://fr.wikipedia.org/wiki/Flash_McQueen"
+    },
+    {
+      "id": "cin3-029",
+      "difficulty": 2,
+      "prompt": "Quel monstre bleu poilu est la star de « Monstres et Cie », avec Bob ?",
+      "answers": ["Sulli", "Sulley", "James P. Sullivan"],
+      "source": "https://fr.wikipedia.org/wiki/Monstres_et_Cie"
+    },
+    {
+      "id": "cin3-030",
+      "difficulty": 2,
+      "prompt": "Quel film met en scène des jouets qui prennent vie quand les humains ne regardent pas ?",
+      "answers": ["Toy Story"],
+      "source": "https://fr.wikipedia.org/wiki/Toy_Story"
+    },
+    {
+      "id": "cin3-031",
+      "difficulty": 2,
+      "prompt": "Quel film de 1975 met en scène un requin blanc qui terrorise une station balnéaire ?",
+      "answers": ["Les Dents de la mer", "Dents de la mer", "Jaws"],
+      "source": "https://fr.wikipedia.org/wiki/Les_Dents_de_la_mer"
+    },
+    {
+      "id": "cin3-032",
+      "difficulty": 2,
+      "prompt": "Quel film de 1993 ramène des dinosaures à la vie dans un parc ?",
+      "answers": ["Jurassic Park"],
+      "source": "https://fr.wikipedia.org/wiki/Jurassic_Park_%28film%29"
+    },
+    {
+      "id": "cin3-033",
+      "difficulty": 2,
+      "prompt": "Quel film de science-fiction de 2009 se déroule sur la planète Pandora ?",
+      "answers": ["Avatar"],
+      "source": "https://fr.wikipedia.org/wiki/Avatar_%28film%2C_2009%29"
+    },
+    {
+      "id": "cin3-034",
+      "difficulty": 2,
+      "prompt": "Quel film de 1985 envoie Marty McFly dans le passé en DeLorean ?",
+      "answers": ["Retour vers le futur", "Back to the Future"],
+      "source": "https://fr.wikipedia.org/wiki/Retour_vers_le_futur"
+    },
+    {
+      "id": "cin3-035",
+      "difficulty": 2,
+      "prompt": "Quel film de 1994 avec Jim Carrey met en scène un masque vert magique ?",
+      "answers": ["The Mask", "Le Masque"],
+      "source": "https://fr.wikipedia.org/wiki/The_Mask"
+    },
+    {
+      "id": "cin3-036",
+      "difficulty": 2,
+      "prompt": "Quel film de Disney raconte l'histoire d'une jeune Chinoise qui se déguise en homme pour partir à la guerre ?",
+      "answers": ["Mulan"],
+      "source": "https://fr.wikipedia.org/wiki/Mulan_%28film%2C_1998%29"
+    },
+    {
+      "id": "cin3-037",
+      "difficulty": 2,
+      "prompt": "Quel film français de 2001 raconte l'histoire d'une serveuse de Montmartre qui aide les autres en secret ? Quel est le prénom de l'héroïne ?",
+      "answers": ["Amélie", "Amelie"],
+      "source": "https://fr.wikipedia.org/wiki/Le_Fabuleux_Destin_d%27Am%C3%A9lie_Poulain"
+    },
+    {
+      "id": "cin3-038",
+      "difficulty": 2,
+      "prompt": "Quel film français de 1966 avec Bourvil et Louis de Funès se déroule pendant l'Occupation ?",
+      "answers": ["La Grande Vadrouille", "Grande Vadrouille"],
+      "source": "https://fr.wikipedia.org/wiki/La_Grande_Vadrouille"
+    },
+    {
+      "id": "cin3-039",
+      "difficulty": 2,
+      "prompt": "Quel film français de 1993 envoie un chevalier du Moyen Âge à notre époque ?",
+      "answers": ["Les Visiteurs", "Visiteurs"],
+      "source": "https://fr.wikipedia.org/wiki/Les_Visiteurs"
+    },
+    {
+      "id": "cin3-040",
+      "difficulty": 2,
+      "prompt": "Quel acteur français joue Jacquouille la Fripouille dans « Les Visiteurs » ?",
+      "answers": ["Christian Clavier", "Clavier"],
+      "reject": ["Jean Reno"],
+      "lastNameOk": true,
+      "source": "https://fr.wikipedia.org/wiki/Christian_Clavier"
+    },
+    {
+      "id": "cin3-041",
+      "difficulty": 2,
+      "prompt": "Quel film français de 1998 réunit des amis autour d'un « dîner » pour se moquer d'un invité ?",
+      "answers": ["Le Dîner de cons", "Le Diner de cons", "Dîner de cons"],
+      "source": "https://fr.wikipedia.org/wiki/Le_D%C3%AEner_de_cons"
+    },
+    {
+      "id": "cin3-042",
+      "difficulty": 2,
+      "prompt": "Quel humoriste français joue dans « Rien à déclarer » et réalise « Bienvenue chez les Ch'tis » ?",
+      "answers": ["Dany Boon", "Boon"],
+      "lastNameOk": true,
+      "source": "https://fr.wikipedia.org/wiki/Dany_Boon"
+    },
+    {
+      "id": "cin3-043",
+      "difficulty": 2,
+      "prompt": "Quel acteur français a joué dans « Le Gendarme de Saint-Tropez » ?",
+      "answers": ["Louis de Funès", "Louis de Funes", "De Funès", "De Funes"],
+      "source": "https://fr.wikipedia.org/wiki/Le_Gendarme_de_Saint-Tropez"
+    },
+    {
+      "id": "cin3-044",
+      "difficulty": 2,
+      "prompt": "Quelle actrice française a reçu l'Oscar en 2008 pour son rôle d'Édith Piaf ?",
+      "answers": ["Marion Cotillard", "Cotillard"],
+      "lastNameOk": true,
+      "source": "https://fr.wikipedia.org/wiki/Marion_Cotillard"
+    },
+    {
+      "id": "cin3-045",
+      "difficulty": 2,
+      "prompt": "Quelle statuette dorée récompense les meilleurs films à Hollywood ?",
+      "answers": ["Oscar", "Oscars"],
+      "source": "https://fr.wikipedia.org/wiki/Oscars_du_cin%C3%A9ma"
+    },
+    {
+      "id": "cin3-046",
+      "difficulty": 2,
+      "prompt": "Comment s'appelle la récompense du cinéma français équivalente aux Oscars ?",
+      "answers": ["César", "Cesar", "Les César"],
+      "source": "https://fr.wikipedia.org/wiki/C%C3%A9sar_du_cin%C3%A9ma"
+    },
+    {
+      "id": "cin3-047",
+      "difficulty": 2,
+      "prompt": "Quelle récompense suprême est remise au Festival de Cannes ?",
+      "answers": ["Palme d'or", "Palme d'Or", "La Palme d'or"],
+      "source": "https://fr.wikipedia.org/wiki/Palme_d%27or"
+    },
+    {
+      "id": "cin3-048",
+      "difficulty": 2,
+      "prompt": "Quelle série britannique suit un détective joué par Benedict Cumberbatch ?",
+      "answers": ["Sherlock"],
+      "source": "https://fr.wikipedia.org/wiki/Sherlock_%28s%C3%A9rie_t%C3%A9l%C3%A9vis%C3%A9e%29"
+    },
+    {
+      "id": "cin3-049",
+      "difficulty": 2,
+      "prompt": "Quelle série suit une famille de mafieux du New Jersey dirigée par Tony ?",
+      "answers": ["Les Soprano", "The Sopranos", "Soprano"],
+      "source": "https://fr.wikipedia.org/wiki/Les_Soprano"
+    },
+    {
+      "id": "cin3-050",
+      "difficulty": 2,
+      "prompt": "Quelle série de Netflix suit Geralt de Riv, chasseur de monstres ?",
+      "answers": ["The Witcher", "Witcher"],
+      "source": "https://fr.wikipedia.org/wiki/The_Witcher_%28s%C3%A9rie_t%C3%A9l%C3%A9vis%C3%A9e%29"
+    },
+    {
+      "id": "cin3-051",
+      "difficulty": 2,
+      "prompt": "Quelle série d'animation pour adultes suit Rick et son petit-fils Morty ?",
+      "answers": ["Rick et Morty", "Rick and Morty"],
+      "source": "https://fr.wikipedia.org/wiki/Rick_et_Morty"
+    },
+    {
+      "id": "cin3-052",
+      "difficulty": 2,
+      "prompt": "Dans quelle série trouve-t-on Sheldon Cooper, physicien génial ?",
+      "answers": ["The Big Bang Theory", "Big Bang Theory"],
+      "source": "https://fr.wikipedia.org/wiki/The_Big_Bang_Theory"
     }
   ]
 }

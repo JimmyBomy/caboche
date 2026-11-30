@@ -1,0 +1,499 @@
+{
+  "theme": "mythologie",
+  "questions": [
+    {
+      "id": "myt-001",
+      "difficulty": 1,
+      "prompt": "Quel est le roi des dieux dans la mythologie grecque ?",
+      "answers": ["Zeus"],
+      "reject": ["Jupiter"],
+      "source": "https://fr.wikipedia.org/wiki/Zeus"
+    },
+    {
+      "id": "myt-002",
+      "difficulty": 2,
+      "prompt": "Quel est le nom romain de Zeus ?",
+      "answers": ["Jupiter"],
+      "source": "https://fr.wikipedia.org/wiki/Jupiter_%28mythologie%29"
+    },
+    {
+      "id": "myt-003",
+      "difficulty": 2,
+      "prompt": "Quel dieu grec règne sur les mers ?",
+      "answers": ["Poséidon", "Poseidon"],
+      "reject": ["Neptune"],
+      "source": "https://fr.wikipedia.org/wiki/Pos%C3%A9idon"
+    },
+    {
+      "id": "myt-004",
+      "difficulty": 2,
+      "prompt": "Quel est le nom romain de Poséidon ?",
+      "answers": ["Neptune"],
+      "source": "https://fr.wikipedia.org/wiki/Neptune_%28mythologie%29"
+    },
+    {
+      "id": "myt-005",
+      "difficulty": 2,
+      "prompt": "Quel dieu grec règne sur le monde des morts ?",
+      "answers": ["Hadès", "Hades"],
+      "reject": ["Pluton"],
+      "source": "https://fr.wikipedia.org/wiki/Had%C3%A8s"
+    },
+    {
+      "id": "myt-006",
+      "difficulty": 2,
+      "prompt": "Quelle déesse grecque de la sagesse a donné son nom à la capitale de la Grèce ?",
+      "answers": ["Athéna", "Athena", "Athéné"],
+      "source": "https://fr.wikipedia.org/wiki/Ath%C3%A9na"
+    },
+    {
+      "id": "myt-007",
+      "difficulty": 2,
+      "prompt": "Quelle déesse grecque de l'amour s'appelle Vénus chez les Romains ?",
+      "answers": ["Aphrodite"],
+      "source": "https://fr.wikipedia.org/wiki/Aphrodite"
+    },
+    {
+      "id": "myt-008",
+      "difficulty": 2,
+      "prompt": "Quel dieu grec de la guerre s'appelle Mars chez les Romains ?",
+      "answers": ["Arès", "Ares"],
+      "source": "https://fr.wikipedia.org/wiki/Ar%C3%A8s"
+    },
+    {
+      "id": "myt-009",
+      "difficulty": 2,
+      "prompt": "Quel dieu messager porte des sandales ailées ?",
+      "answers": ["Hermès", "Hermes", "Mercure"],
+      "source": "https://fr.wikipedia.org/wiki/Herm%C3%A8s"
+    },
+    {
+      "id": "myt-010",
+      "difficulty": 3,
+      "prompt": "Quel dieu grec forgeron est boiteux ?",
+      "answers": ["Héphaïstos", "Hephaistos", "Héphaistos", "Vulcain"],
+      "source": "https://fr.wikipedia.org/wiki/H%C3%A9pha%C3%AFstos"
+    },
+    {
+      "id": "myt-011",
+      "difficulty": 2,
+      "prompt": "Quel dieu grec du vin et de la fête s'appelle Bacchus chez les Romains ?",
+      "answers": ["Dionysos"],
+      "source": "https://fr.wikipedia.org/wiki/Dionysos"
+    },
+    {
+      "id": "myt-012",
+      "difficulty": 3,
+      "prompt": "Quelle déesse grecque de la chasse est la sœur jumelle d'Apollon ?",
+      "answers": ["Artémis", "Artemis", "Diane"],
+      "source": "https://fr.wikipedia.org/wiki/Art%C3%A9mis"
+    },
+    {
+      "id": "myt-013",
+      "difficulty": 2,
+      "prompt": "Sur quelle montagne vivent les dieux grecs ?",
+      "answers": ["Olympe", "L'Olympe", "Mont Olympe"],
+      "source": "https://fr.wikipedia.org/wiki/Mont_Olympe"
+    },
+    {
+      "id": "myt-014",
+      "difficulty": 1,
+      "prompt": "Quel héros grec a accompli douze travaux ?",
+      "answers": ["Héraclès", "Heracles", "Hercule"],
+      "source": "https://fr.wikipedia.org/wiki/H%C3%A9racl%C3%A8s"
+    },
+    {
+      "id": "myt-015",
+      "difficulty": 2,
+      "prompt": "Quel monstre mi-homme mi-taureau vivait dans le labyrinthe de Crète ?",
+      "answers": ["Minotaure", "Le Minotaure"],
+      "source": "https://fr.wikipedia.org/wiki/Minotaure"
+    },
+    {
+      "id": "myt-016",
+      "difficulty": 2,
+      "prompt": "Quel héros athénien a tué le Minotaure ?",
+      "answers": ["Thésée", "Thesee"],
+      "source": "https://fr.wikipedia.org/wiki/Th%C3%A9s%C3%A9e"
+    },
+    {
+      "id": "myt-017",
+      "difficulty": 2,
+      "prompt": "Quelle princesse a donné à Thésée le fil pour sortir du labyrinthe ?",
+      "answers": ["Ariane"],
+      "source": "https://fr.wikipedia.org/wiki/Ariane_%28mythologie%29"
+    },
+    {
+      "id": "myt-018",
+      "difficulty": 2,
+      "prompt": "Quelle Gorgone changeait en pierre ceux qui la regardaient ?",
+      "answers": ["Méduse", "Meduse"],
+      "source": "https://fr.wikipedia.org/wiki/M%C3%A9duse_%28mythologie%29"
+    },
+    {
+      "id": "myt-019",
+      "difficulty": 2,
+      "prompt": "Quel héros a coupé la tête de Méduse ?",
+      "answers": ["Persée", "Persee"],
+      "source": "https://fr.wikipedia.org/wiki/Pers%C3%A9e"
+    },
+    {
+      "id": "myt-020",
+      "difficulty": 2,
+      "prompt": "Quel cheval ailé est né du sang de Méduse ?",
+      "answers": ["Pégase", "Pegase"],
+      "source": "https://fr.wikipedia.org/wiki/P%C3%A9gase"
+    },
+    {
+      "id": "myt-021",
+      "difficulty": 2,
+      "prompt": "Quel héros grec a mis dix ans à rentrer chez lui après la guerre de Troie ?",
+      "answers": ["Ulysse", "Odysseus"],
+      "source": "https://fr.wikipedia.org/wiki/Ulysse"
+    },
+    {
+      "id": "myt-022",
+      "difficulty": 2,
+      "prompt": "Comment s'appelle l'épouse d'Ulysse, qui l'attend en tissant une toile ?",
+      "answers": ["Pénélope", "Penelope"],
+      "source": "https://fr.wikipedia.org/wiki/P%C3%A9n%C3%A9lope"
+    },
+    {
+      "id": "myt-023",
+      "difficulty": 2,
+      "prompt": "Quel poète grec est l'auteur présumé de l'Iliade et de l'Odyssée ?",
+      "answers": ["Homère", "Homere"],
+      "source": "https://fr.wikipedia.org/wiki/Hom%C3%A8re"
+    },
+    {
+      "id": "myt-024",
+      "difficulty": 2,
+      "prompt": "Quel objet en bois a permis aux Grecs d'entrer dans Troie ?",
+      "answers": ["Cheval de Troie", "Cheval", "Un cheval"],
+      "source": "https://fr.wikipedia.org/wiki/Cheval_de_Troie"
+    },
+    {
+      "id": "myt-025",
+      "difficulty": 2,
+      "prompt": "Quel guerrier grec n'était vulnérable qu'au talon ?",
+      "answers": ["Achille"],
+      "source": "https://fr.wikipedia.org/wiki/Achille"
+    },
+    {
+      "id": "myt-026",
+      "difficulty": 2,
+      "prompt": "Quel Titan a volé le feu aux dieux pour le donner aux hommes ?",
+      "answers": ["Prométhée", "Promethee"],
+      "source": "https://fr.wikipedia.org/wiki/Prom%C3%A9th%C3%A9e"
+    },
+    {
+      "id": "myt-027",
+      "difficulty": 2,
+      "prompt": "Quel Titan porte la voûte du ciel sur ses épaules ?",
+      "answers": ["Atlas"],
+      "source": "https://fr.wikipedia.org/wiki/Atlas_%28mythologie%29"
+    },
+    {
+      "id": "myt-028",
+      "difficulty": 2,
+      "prompt": "Quelle femme a ouvert une jarre qui a libéré tous les maux du monde ?",
+      "answers": ["Pandore"],
+      "source": "https://fr.wikipedia.org/wiki/Pandore"
+    },
+    {
+      "id": "myt-029",
+      "difficulty": 2,
+      "prompt": "Quel jeune homme est tombé amoureux de son propre reflet ?",
+      "answers": ["Narcisse"],
+      "source": "https://fr.wikipedia.org/wiki/Narcisse_%28mythologie%29"
+    },
+    {
+      "id": "myt-030",
+      "difficulty": 2,
+      "prompt": "Quel garçon s'est approché trop près du soleil avec des ailes collées à la cire ?",
+      "answers": ["Icare"],
+      "reject": ["Dédale"],
+      "source": "https://fr.wikipedia.org/wiki/Icare"
+    },
+    {
+      "id": "myt-031",
+      "difficulty": 3,
+      "prompt": "Comment s'appelle le père d'Icare, l'architecte du labyrinthe ?",
+      "answers": ["Dédale", "Dedale"],
+      "source": "https://fr.wikipedia.org/wiki/D%C3%A9dale"
+    },
+    {
+      "id": "myt-032",
+      "difficulty": 2,
+      "prompt": "Quel chien à trois têtes garde les Enfers ?",
+      "answers": ["Cerbère", "Cerbere"],
+      "source": "https://fr.wikipedia.org/wiki/Cerb%C3%A8re"
+    },
+    {
+      "id": "myt-033",
+      "difficulty": 3,
+      "prompt": "Quel passeur fait traverser le Styx aux âmes des morts ?",
+      "answers": ["Charon"],
+      "source": "https://fr.wikipedia.org/wiki/Charon_%28mythologie%29"
+    },
+    {
+      "id": "myt-034",
+      "difficulty": 2,
+      "prompt": "Quel roi transformait en or tout ce qu'il touchait ?",
+      "answers": ["Midas", "Le roi Midas"],
+      "source": "https://fr.wikipedia.org/wiki/Midas"
+    },
+    {
+      "id": "myt-035",
+      "difficulty": 3,
+      "prompt": "Quel musicien est descendu aux Enfers chercher Eurydice ?",
+      "answers": ["Orphée", "Orphee"],
+      "source": "https://fr.wikipedia.org/wiki/Orph%C3%A9e"
+    },
+    {
+      "id": "myt-036",
+      "difficulty": 3,
+      "prompt": "Quel héros est parti chercher la Toison d'or avec les Argonautes ?",
+      "answers": ["Jason"],
+      "source": "https://fr.wikipedia.org/wiki/Jason_%28mythologie%29"
+    },
+    {
+      "id": "myt-037",
+      "difficulty": 2,
+      "prompt": "Quel géant n'a qu'un œil au milieu du front ?",
+      "answers": ["Cyclope", "Un cyclope", "Polyphème"],
+      "source": "https://fr.wikipedia.org/wiki/Cyclope"
+    },
+    {
+      "id": "myt-038",
+      "difficulty": 3,
+      "prompt": "Quelles créatures attiraient les marins par leurs chants, dans l'Odyssée ?",
+      "answers": ["Sirènes", "Sirenes", "Les sirènes", "Sirène"],
+      "source": "https://fr.wikipedia.org/wiki/Sir%C3%A8ne_%28mythologie%29"
+    },
+    {
+      "id": "myt-039",
+      "difficulty": 3,
+      "prompt": "Quel serpent à plusieurs têtes repoussait quand on en coupait une ?",
+      "answers": ["Hydre de Lerne", "Hydre", "L'Hydre"],
+      "source": "https://fr.wikipedia.org/wiki/Hydre_de_Lerne"
+    },
+    {
+      "id": "myt-040",
+      "difficulty": 2,
+      "prompt": "Quel est le dieu du tonnerre dans la mythologie nordique ?",
+      "answers": ["Thor"],
+      "source": "https://fr.wikipedia.org/wiki/Thor"
+    },
+    {
+      "id": "myt-041",
+      "difficulty": 2,
+      "prompt": "Quel est le dieu principal de la mythologie nordique, qui n'a qu'un œil ?",
+      "answers": ["Odin", "Wotan"],
+      "source": "https://fr.wikipedia.org/wiki/Odin"
+    },
+    {
+      "id": "myt-042",
+      "difficulty": 2,
+      "prompt": "Quel dieu nordique rusé est le frère adoptif de Thor ?",
+      "answers": ["Loki"],
+      "source": "https://fr.wikipedia.org/wiki/Loki"
+    },
+    {
+      "id": "myt-043",
+      "difficulty": 3,
+      "prompt": "Comment s'appelle le palais où les guerriers vikings morts au combat rejoignent Odin ?",
+      "answers": ["Valhalla", "Walhalla", "Valhöll"],
+      "source": "https://fr.wikipedia.org/wiki/Valhalla"
+    },
+    {
+      "id": "myt-044",
+      "difficulty": 3,
+      "prompt": "Comment s'appelle l'arbre géant qui relie les mondes dans la mythologie nordique ?",
+      "answers": ["Yggdrasil"],
+      "source": "https://fr.wikipedia.org/wiki/Yggdrasil"
+    },
+    {
+      "id": "myt-045",
+      "difficulty": 3,
+      "prompt": "Comment s'appelle la fin du monde dans la mythologie nordique ?",
+      "answers": ["Ragnarök", "Ragnarok"],
+      "source": "https://fr.wikipedia.org/wiki/Ragnar%C3%B6k"
+    },
+    {
+      "id": "myt-046",
+      "difficulty": 2,
+      "prompt": "Quel dieu égyptien à tête de faucon est le fils d'Osiris et d'Isis ?",
+      "answers": ["Horus"],
+      "source": "https://fr.wikipedia.org/wiki/Horus"
+    },
+    {
+      "id": "myt-047",
+      "difficulty": 2,
+      "prompt": "Quel est le dieu du soleil dans l'Égypte ancienne ?",
+      "answers": ["Râ", "Ra", "Rê"],
+      "source": "https://fr.wikipedia.org/wiki/R%C3%AA"
+    },
+    {
+      "id": "myt-048",
+      "difficulty": 3,
+      "prompt": "Quel dieu égyptien à tête de chacal veille sur les morts ?",
+      "answers": ["Anubis"],
+      "source": "https://fr.wikipedia.org/wiki/Anubis"
+    },
+    {
+      "id": "myt-049",
+      "difficulty": 3,
+      "prompt": "Quel dieu égyptien a été découpé en morceaux par son frère Seth ?",
+      "answers": ["Osiris"],
+      "source": "https://fr.wikipedia.org/wiki/Osiris"
+    },
+    {
+      "id": "myt-050",
+      "difficulty": 3,
+      "prompt": "Quelle créature à corps de lion et tête humaine garde les pyramides de Gizeh ?",
+      "answers": ["Sphinx", "Le Sphinx", "Grand Sphinx"],
+      "source": "https://fr.wikipedia.org/wiki/Grand_Sphinx_de_Gizeh"
+    },
+    {
+      "id": "myt-051",
+      "difficulty": 2,
+      "prompt": "Quel oiseau légendaire renaît de ses cendres ?",
+      "answers": ["Phénix", "Phenix"],
+      "source": "https://fr.wikipedia.org/wiki/Ph%C3%A9nix"
+    },
+    {
+      "id": "myt-052",
+      "difficulty": 2,
+      "prompt": "Quels frères jumeaux, allaités par une louve, auraient fondé Rome ?",
+      "answers": ["Romulus et Rémus", "Romulus et Remus", "Romulus", "Remus"],
+      "source": "https://fr.wikipedia.org/wiki/Romulus_et_R%C3%A9mus"
+    },
+    {
+      "id": "myt-053",
+      "difficulty": 3,
+      "prompt": "Quel prince troyen, ancêtre légendaire des Romains, est le héros de l'Énéide ?",
+      "answers": ["Énée", "Enee"],
+      "source": "https://fr.wikipedia.org/wiki/%C3%89n%C3%A9e"
+    },
+    {
+      "id": "myt-054",
+      "difficulty": 2,
+      "prompt": "Quel enchanteur conseille le roi Arthur ?",
+      "answers": ["Merlin", "Merlin l'Enchanteur"],
+      "source": "https://fr.wikipedia.org/wiki/Merlin"
+    },
+    {
+      "id": "myt-055",
+      "difficulty": 2,
+      "prompt": "Quelle épée le jeune Arthur retire-t-il de la pierre ?",
+      "answers": ["Excalibur"],
+      "source": "https://fr.wikipedia.org/wiki/Excalibur"
+    },
+    {
+      "id": "myt-056",
+      "difficulty": 3,
+      "prompt": "Quel objet sacré cherchent les chevaliers de la Table ronde ?",
+      "answers": ["Graal", "Le Graal", "Saint Graal", "Saint-Graal"],
+      "source": "https://fr.wikipedia.org/wiki/Graal"
+    },
+    {
+      "id": "myt-057",
+      "difficulty": 2,
+      "prompt": "Quelle fée, demi-sœur du roi Arthur, est souvent son ennemie ?",
+      "answers": ["Morgane", "Fée Morgane"],
+      "source": "https://fr.wikipedia.org/wiki/Morgane"
+    },
+    {
+      "id": "myt-058",
+      "difficulty": 3,
+      "prompt": "Quel chevalier de la Table ronde est l'amant de la reine Guenièvre ?",
+      "answers": ["Lancelot", "Lancelot du Lac"],
+      "source": "https://fr.wikipedia.org/wiki/Lancelot_du_Lac"
+    },
+    {
+      "id": "myt-059",
+      "difficulty": 3,
+      "prompt": "Quelle fée de la forêt de Brocéliande a enfermé Merlin ?",
+      "answers": ["Viviane", "La Dame du Lac", "Dame du Lac"],
+      "source": "https://fr.wikipedia.org/wiki/Viviane"
+    },
+    {
+      "id": "myt-060",
+      "difficulty": 3,
+      "prompt": "Dans quelle forêt bretonne situe-t-on les légendes de Merlin ?",
+      "answers": ["Brocéliande", "Broceliande", "Forêt de Brocéliande", "Paimpont"],
+      "source": "https://fr.wikipedia.org/wiki/Broc%C3%A9liande"
+    },
+    {
+      "id": "myt-061",
+      "difficulty": 2,
+      "prompt": "Quel dieu grec de la musique et des arts avait son grand oracle à Delphes ?",
+      "answers": ["Apollon", "Apollo"],
+      "source": "https://fr.wikipedia.org/wiki/Apollon"
+    },
+    {
+      "id": "myt-062",
+      "difficulty": 3,
+      "prompt": "Quelle déesse grecque des moissons est la mère de Perséphone ?",
+      "answers": ["Déméter", "Demeter", "Cérès"],
+      "source": "https://fr.wikipedia.org/wiki/D%C3%A9m%C3%A9ter"
+    },
+    {
+      "id": "myt-063",
+      "difficulty": 3,
+      "prompt": "Quelle est l'épouse de Zeus, reine des dieux ?",
+      "answers": ["Héra", "Hera", "Junon"],
+      "source": "https://fr.wikipedia.org/wiki/H%C3%A9ra"
+    },
+    {
+      "id": "myt-064",
+      "difficulty": 3,
+      "prompt": "Quel Titan, père de Zeus, dévorait ses enfants ?",
+      "answers": ["Cronos", "Kronos", "Saturne"],
+      "source": "https://fr.wikipedia.org/wiki/Cronos"
+    },
+    {
+      "id": "myt-065",
+      "difficulty": 2,
+      "prompt": "Quelles créatures ont un buste d'homme et un corps de cheval ?",
+      "answers": ["Centaures", "Centaure", "Les centaures"],
+      "source": "https://fr.wikipedia.org/wiki/Centaure"
+    },
+    {
+      "id": "myt-066",
+      "difficulty": 3,
+      "prompt": "Quel dieu grec de l'amour tire des flèches, appelé Cupidon chez les Romains ?",
+      "answers": ["Éros", "Eros"],
+      "source": "https://fr.wikipedia.org/wiki/%C3%89ros"
+    },
+    {
+      "id": "myt-067",
+      "difficulty": 3,
+      "prompt": "Dans la mythologie aztèque, quel dieu porte le nom de serpent à plumes ?",
+      "answers": ["Quetzalcoatl", "Quetzalcóatl"],
+      "source": "https://fr.wikipedia.org/wiki/Quetzalcoatl"
+    },
+    {
+      "id": "myt-068",
+      "difficulty": 3,
+      "prompt": "Quel est le dieu hindou à tête d'éléphant ?",
+      "answers": ["Ganesh", "Ganesha", "Ganapati"],
+      "source": "https://fr.wikipedia.org/wiki/Ganesh"
+    },
+    {
+      "id": "myt-069",
+      "difficulty": 2,
+      "prompt": "Quel monstre légendaire vivrait dans un lac écossais ?",
+      "answers": ["Nessie", "Monstre du Loch Ness", "Loch Ness"],
+      "source": "https://fr.wikipedia.org/wiki/Monstre_du_loch_Ness"
+    },
+    {
+      "id": "myt-070",
+      "difficulty": 2,
+      "prompt": "Comment appelle-t-on le grand singe légendaire de l'Himalaya ?",
+      "answers": ["Yéti", "Yeti", "Abominable homme des neiges"],
+      "source": "https://fr.wikipedia.org/wiki/Y%C3%A9ti"
+    }
+  ]
+}

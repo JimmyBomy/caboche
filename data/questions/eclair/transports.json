@@ -1,0 +1,439 @@
+{
+  "theme": "transports",
+  "questions": [
+    {
+      "id": "tra-001",
+      "difficulty": 1,
+      "prompt": "Que signifie le sigle TGV ?",
+      "answers": ["Train à grande vitesse", "Train a grande vitesse"],
+      "source": "https://fr.wikipedia.org/wiki/TGV"
+    },
+    {
+      "id": "tra-002",
+      "difficulty": 2,
+      "prompt": "En quelle année le TGV a-t-il été mis en service commercial en France ?",
+      "answers": ["1981"],
+      "fact": "Entre Paris et Lyon.",
+      "source": "https://fr.wikipedia.org/wiki/TGV"
+    },
+    {
+      "id": "tra-003",
+      "difficulty": 3,
+      "prompt": "Quel record de vitesse sur rail un TGV a-t-il atteint en 2007, en km/h ?",
+      "answers": ["574,8", "574.8", "574", "575"],
+      "source": "https://fr.wikipedia.org/wiki/Record_de_vitesse_sur_rail"
+    },
+    {
+      "id": "tra-004",
+      "difficulty": 2,
+      "prompt": "Quel tunnel ferroviaire relie la France à l'Angleterre ?",
+      "answers": ["Tunnel sous la Manche", "Eurotunnel", "Tunnel de la Manche"],
+      "source": "https://fr.wikipedia.org/wiki/Tunnel_sous_la_Manche"
+    },
+    {
+      "id": "tra-005",
+      "difficulty": 2,
+      "prompt": "Quel train à grande vitesse relie Paris à Londres ?",
+      "answers": ["Eurostar"],
+      "source": "https://fr.wikipedia.org/wiki/Eurostar"
+    },
+    {
+      "id": "tra-006",
+      "difficulty": 2,
+      "prompt": "Quelle est l'entreprise nationale des chemins de fer français ?",
+      "answers": ["SNCF", "La SNCF"],
+      "source": "https://fr.wikipedia.org/wiki/SNCF"
+    },
+    {
+      "id": "tra-007",
+      "difficulty": 2,
+      "prompt": "Quelle est l'entreprise qui exploite le métro parisien ?",
+      "answers": ["RATP", "La RATP"],
+      "source": "https://fr.wikipedia.org/wiki/R%C3%A9gie_autonome_des_transports_parisiens"
+    },
+    {
+      "id": "tra-008",
+      "difficulty": 2,
+      "prompt": "En quelle année la première ligne du métro de Paris a-t-elle ouvert ?",
+      "answers": ["1900"],
+      "fact": "Pour l'Exposition universelle.",
+      "source": "https://fr.wikipedia.org/wiki/M%C3%A9tro_de_Paris"
+    },
+    {
+      "id": "tra-009",
+      "difficulty": 2,
+      "prompt": "Quelle ville possède le plus ancien métro du monde, ouvert en 1863 ?",
+      "answers": ["Londres", "London"],
+      "source": "https://fr.wikipedia.org/wiki/M%C3%A9tro_de_Londres"
+    },
+    {
+      "id": "tra-010",
+      "difficulty": 2,
+      "prompt": "Comment les Londoniens surnomment-ils leur métro ?",
+      "answers": ["Tube", "The Tube", "Le Tube"],
+      "source": "https://fr.wikipedia.org/wiki/M%C3%A9tro_de_Londres"
+    },
+    {
+      "id": "tra-011",
+      "difficulty": 2,
+      "prompt": "Quel célèbre train de luxe reliait Paris à Constantinople ?",
+      "answers": ["Orient-Express", "Orient Express", "L'Orient-Express"],
+      "source": "https://fr.wikipedia.org/wiki/Orient-Express"
+    },
+    {
+      "id": "tra-012",
+      "difficulty": 3,
+      "prompt": "Quelle ligne ferroviaire, la plus longue du monde, traverse la Russie jusqu'à Vladivostok ?",
+      "answers": ["Transsibérien", "Transsiberien", "Le Transsibérien"],
+      "source": "https://fr.wikipedia.org/wiki/Transsib%C3%A9rien"
+    },
+    {
+      "id": "tra-013",
+      "difficulty": 2,
+      "prompt": "Quel avion supersonique franco-britannique a volé de 1976 à 2003 ?",
+      "answers": ["Concorde", "Le Concorde"],
+      "source": "https://fr.wikipedia.org/wiki/Concorde"
+    },
+    {
+      "id": "tra-014",
+      "difficulty": 2,
+      "prompt": "Quel constructeur européen d'avions a son siège à Toulouse ?",
+      "answers": ["Airbus"],
+      "reject": ["Boeing"],
+      "source": "https://fr.wikipedia.org/wiki/Airbus"
+    },
+    {
+      "id": "tra-015",
+      "difficulty": 2,
+      "prompt": "Quel constructeur américain fabrique le 747 ?",
+      "answers": ["Boeing"],
+      "reject": ["Airbus"],
+      "source": "https://fr.wikipedia.org/wiki/Boeing"
+    },
+    {
+      "id": "tra-016",
+      "difficulty": 3,
+      "prompt": "Quel est le plus gros avion de ligne du monde, à deux étages, construit par Airbus ?",
+      "answers": ["A380", "Airbus A380"],
+      "source": "https://fr.wikipedia.org/wiki/Airbus_A380"
+    },
+    {
+      "id": "tra-017",
+      "difficulty": 2,
+      "prompt": "Quel aviateur français a traversé la Manche en avion le premier, en 1909 ?",
+      "answers": ["Louis Blériot", "Blériot", "Bleriot"],
+      "lastNameOk": true,
+      "source": "https://fr.wikipedia.org/wiki/Louis_Bl%C3%A9riot"
+    },
+    {
+      "id": "tra-018",
+      "difficulty": 2,
+      "prompt": "Quel aviateur américain a traversé l'Atlantique seul et sans escale en 1927 ?",
+      "answers": ["Charles Lindbergh", "Lindbergh"],
+      "lastNameOk": true,
+      "source": "https://fr.wikipedia.org/wiki/Charles_Lindbergh"
+    },
+    {
+      "id": "tra-019",
+      "difficulty": 3,
+      "prompt": "Quelle aviatrice américaine a disparu en 1937 en tentant le tour du monde ?",
+      "answers": ["Amelia Earhart", "Earhart"],
+      "lastNameOk": true,
+      "source": "https://fr.wikipedia.org/wiki/Amelia_Earhart"
+    },
+    {
+      "id": "tra-020",
+      "difficulty": 2,
+      "prompt": "Quel est le plus grand aéroport de France ?",
+      "answers": [
+        "Roissy",
+        "Charles-de-Gaulle",
+        "Paris-Charles-de-Gaulle",
+        "Roissy-Charles-de-Gaulle",
+        "CDG"
+      ],
+      "reject": ["Orly"],
+      "source": "https://fr.wikipedia.org/wiki/A%C3%A9roport_de_Paris-Charles-de-Gaulle"
+    },
+    {
+      "id": "tra-021",
+      "difficulty": 2,
+      "prompt": "Comment s'appelle la boîte qui enregistre les données de vol d'un avion ?",
+      "answers": ["Boîte noire", "Boite noire", "La boîte noire"],
+      "fact": "Elle est en réalité orange vif pour être retrouvée.",
+      "source": "https://fr.wikipedia.org/wiki/Enregistreur_de_vol"
+    },
+    {
+      "id": "tra-022",
+      "difficulty": 2,
+      "prompt": "Quel canal relie l'océan Atlantique à l'océan Pacifique en Amérique centrale ?",
+      "answers": ["Canal de Panama", "Panama"],
+      "reject": ["Suez"],
+      "source": "https://fr.wikipedia.org/wiki/Canal_de_Panama"
+    },
+    {
+      "id": "tra-023",
+      "difficulty": 3,
+      "prompt": "Quel canal français du XVIIe siècle relie Toulouse à la Méditerranée ?",
+      "answers": ["Canal du Midi"],
+      "source": "https://fr.wikipedia.org/wiki/Canal_du_Midi"
+    },
+    {
+      "id": "tra-024",
+      "difficulty": 2,
+      "prompt": "Comment appelle-t-on l'avant d'un bateau ?",
+      "answers": ["Proue", "La proue"],
+      "reject": ["Poupe"],
+      "source": "https://fr.wikipedia.org/wiki/Proue"
+    },
+    {
+      "id": "tra-025",
+      "difficulty": 2,
+      "prompt": "Comment appelle-t-on l'arrière d'un bateau ?",
+      "answers": ["Poupe", "La poupe"],
+      "reject": ["Proue"],
+      "source": "https://fr.wikipedia.org/wiki/Poupe"
+    },
+    {
+      "id": "tra-026",
+      "difficulty": 2,
+      "prompt": "Comment appelle-t-on le côté gauche d'un bateau quand on regarde vers l'avant ?",
+      "answers": ["Bâbord", "Babord"],
+      "reject": ["Tribord"],
+      "source": "https://fr.wikipedia.org/wiki/B%C3%A2bord_et_tribord"
+    },
+    {
+      "id": "tra-027",
+      "difficulty": 2,
+      "prompt": "Comment appelle-t-on le côté droit d'un bateau quand on regarde vers l'avant ?",
+      "answers": ["Tribord"],
+      "reject": ["Bâbord"],
+      "source": "https://fr.wikipedia.org/wiki/B%C3%A2bord_et_tribord"
+    },
+    {
+      "id": "tra-028",
+      "difficulty": 2,
+      "prompt": "Quelle unité mesure la vitesse des bateaux ?",
+      "answers": ["Nœud", "Noeud", "Nœuds", "Noeuds"],
+      "source": "https://fr.wikipedia.org/wiki/N%C5%93ud_%28unit%C3%A9%29"
+    },
+    {
+      "id": "tra-029",
+      "difficulty": 3,
+      "prompt": "À combien de mètres correspond un mille marin ?",
+      "answers": ["1852"],
+      "source": "https://fr.wikipedia.org/wiki/Mille_marin"
+    },
+    {
+      "id": "tra-030",
+      "difficulty": 2,
+      "prompt": "Quel véhicule à deux roues a été inventé sous le nom de draisienne ?",
+      "answers": ["Vélo", "Velo", "Bicyclette"],
+      "source": "https://fr.wikipedia.org/wiki/Draisienne"
+    },
+    {
+      "id": "tra-031",
+      "difficulty": 2,
+      "prompt": "Quelle célèbre voiture de Volkswagen a la forme d'un insecte ?",
+      "answers": ["Coccinelle", "La Coccinelle", "Beetle"],
+      "source": "https://fr.wikipedia.org/wiki/Volkswagen_Coccinelle"
+    },
+    {
+      "id": "tra-032",
+      "difficulty": 2,
+      "prompt": "Quelle petite voiture de Citroën, sortie en 1948, était surnommée la « deudeuche » ?",
+      "answers": ["2 CV", "2CV", "Deux chevaux", "Citroën 2 CV"],
+      "source": "https://fr.wikipedia.org/wiki/Citro%C3%ABn_2CV"
+    },
+    {
+      "id": "tra-033",
+      "difficulty": 2,
+      "prompt": "Quelle voiture de Ford, produite de 1908 à 1927, a été la première fabriquée à la chaîne en masse ?",
+      "answers": ["Ford T", "Ford Model T", "Modèle T", "Model T"],
+      "source": "https://fr.wikipedia.org/wiki/Ford_T"
+    },
+    {
+      "id": "tra-034",
+      "difficulty": 3,
+      "prompt": "Quelle voiture française de 1955 était surnommée « la déesse » ?",
+      "answers": ["DS", "Citroën DS", "Citroen DS"],
+      "source": "https://fr.wikipedia.org/wiki/Citro%C3%ABn_DS"
+    },
+    {
+      "id": "tra-035",
+      "difficulty": 2,
+      "prompt": "Quel est le constructeur automobile de la Clio ?",
+      "answers": ["Renault"],
+      "source": "https://fr.wikipedia.org/wiki/Renault_Clio"
+    },
+    {
+      "id": "tra-036",
+      "difficulty": 2,
+      "prompt": "Quel constructeur automobile français fabrique la 208 ?",
+      "answers": ["Peugeot"],
+      "source": "https://fr.wikipedia.org/wiki/Peugeot_208"
+    },
+    {
+      "id": "tra-037",
+      "difficulty": 2,
+      "prompt": "De quel pays vient la marque automobile Toyota ?",
+      "answers": ["Japon"],
+      "source": "https://fr.wikipedia.org/wiki/Toyota"
+    },
+    {
+      "id": "tra-038",
+      "difficulty": 2,
+      "prompt": "De quel pays vient la marque automobile Volvo ?",
+      "answers": ["Suède", "Suede"],
+      "source": "https://fr.wikipedia.org/wiki/Volvo"
+    },
+    {
+      "id": "tra-039",
+      "difficulty": 2,
+      "prompt": "De quel pays vient la marque automobile Fiat ?",
+      "answers": ["Italie"],
+      "source": "https://fr.wikipedia.org/wiki/Fiat"
+    },
+    {
+      "id": "tra-040",
+      "difficulty": 2,
+      "prompt": "De quel pays vient la marque automobile Kia ?",
+      "answers": ["Corée du Sud", "Coree du Sud", "Corée"],
+      "source": "https://fr.wikipedia.org/wiki/Kia"
+    },
+    {
+      "id": "tra-041",
+      "difficulty": 2,
+      "prompt": "De quel pays vient la marque automobile Skoda ?",
+      "answers": ["Tchéquie", "Tchequie", "République tchèque", "Republique tcheque"],
+      "source": "https://fr.wikipedia.org/wiki/%C5%A0koda_Auto"
+    },
+    {
+      "id": "tra-042",
+      "difficulty": 2,
+      "prompt": "De quel pays vient la marque automobile Seat ?",
+      "answers": ["Espagne"],
+      "source": "https://fr.wikipedia.org/wiki/SEAT"
+    },
+    {
+      "id": "tra-043",
+      "difficulty": 3,
+      "prompt": "Quelle marque italienne de voitures de luxe a un taureau pour emblème ?",
+      "answers": ["Lamborghini"],
+      "reject": ["Ferrari"],
+      "source": "https://fr.wikipedia.org/wiki/Lamborghini"
+    },
+    {
+      "id": "tra-044",
+      "difficulty": 3,
+      "prompt": "Quelle marque de voitures de sport allemande a son siège à Stuttgart et fabrique la 911 ?",
+      "answers": ["Porsche"],
+      "source": "https://fr.wikipedia.org/wiki/Porsche"
+    },
+    {
+      "id": "tra-045",
+      "difficulty": 3,
+      "prompt": "Quelle marque de voitures de sport de luxe est basée à Molsheim, en Alsace ?",
+      "answers": ["Bugatti"],
+      "source": "https://fr.wikipedia.org/wiki/Bugatti"
+    },
+    {
+      "id": "tra-046",
+      "difficulty": 2,
+      "prompt": "Quel constructeur de voitures électriques a été dirigé par Elon Musk ?",
+      "answers": ["Tesla"],
+      "source": "https://fr.wikipedia.org/wiki/Tesla_%28entreprise%29"
+    },
+    {
+      "id": "tra-047",
+      "difficulty": 2,
+      "prompt": "Quel panneau routier, rouge à huit côtés, impose de s'arrêter ?",
+      "answers": ["Stop", "Panneau stop"],
+      "source": "https://fr.wikipedia.org/wiki/Panneau_stop"
+    },
+    {
+      "id": "tra-048",
+      "difficulty": 2,
+      "prompt": "Quelle est la vitesse maximale sur autoroute en France par temps sec, en km/h ?",
+      "answers": ["130"],
+      "source": "https://fr.wikipedia.org/wiki/Limitation_de_vitesse_en_France"
+    },
+    {
+      "id": "tra-049",
+      "difficulty": 2,
+      "prompt": "Quelle est la vitesse maximale sur autoroute en France par temps de pluie, en km/h ?",
+      "answers": ["110"],
+      "source": "https://fr.wikipedia.org/wiki/Limitation_de_vitesse_en_France"
+    },
+    {
+      "id": "tra-050",
+      "difficulty": 2,
+      "prompt": "À quel âge peut-on passer son permis de conduire voiture en France depuis 2024 ?",
+      "answers": ["17", "dix-sept"],
+      "source": "https://fr.wikipedia.org/wiki/Permis_de_conduire_en_France"
+    },
+    {
+      "id": "tra-051",
+      "difficulty": 2,
+      "prompt": "Combien de points compte un permis de conduire français complet ?",
+      "answers": ["12", "douze"],
+      "source": "https://fr.wikipedia.org/wiki/Permis_%C3%A0_points"
+    },
+    {
+      "id": "tra-052",
+      "difficulty": 2,
+      "prompt": "Quel pays roule à gauche en Europe, avec l'Irlande, Chypre et Malte ?",
+      "answers": ["Royaume-Uni", "Royaume Uni", "Angleterre", "Grande-Bretagne"],
+      "source": "https://fr.wikipedia.org/wiki/Sens_de_circulation"
+    },
+    {
+      "id": "tra-053",
+      "difficulty": 2,
+      "prompt": "Comment appelle-t-on les célèbres taxis jaunes de New York ?",
+      "answers": ["Yellow cab", "Yellow cabs", "Taxi jaune"],
+      "source": "https://fr.wikipedia.org/wiki/Taxis_de_New_York"
+    },
+    {
+      "id": "tra-054",
+      "difficulty": 2,
+      "prompt": "Quel moyen de transport de Venise est une barque noire menée à la rame ?",
+      "answers": ["Gondole", "La gondole"],
+      "source": "https://fr.wikipedia.org/wiki/Gondole"
+    },
+    {
+      "id": "tra-055",
+      "difficulty": 2,
+      "prompt": "Comment s'appellent les célèbres tramways à câble de San Francisco ?",
+      "answers": ["Cable car", "Cable cars", "Cable Car"],
+      "source": "https://fr.wikipedia.org/wiki/Cable_car_de_San_Francisco"
+    },
+    {
+      "id": "tra-056",
+      "difficulty": 3,
+      "prompt": "Quel ballon dirigeable allemand a pris feu en 1937 aux États-Unis ?",
+      "answers": ["Hindenburg", "LZ 129 Hindenburg"],
+      "source": "https://fr.wikipedia.org/wiki/LZ_129_Hindenburg"
+    },
+    {
+      "id": "tra-057",
+      "difficulty": 2,
+      "prompt": "Quel engin volant a des pales qui tournent au-dessus de la cabine ?",
+      "answers": ["Hélicoptère", "Helicoptere"],
+      "source": "https://fr.wikipedia.org/wiki/H%C3%A9licopt%C3%A8re"
+    },
+    {
+      "id": "tra-058",
+      "difficulty": 3,
+      "prompt": "Quelle compagnie aérienne nationale française a pour emblème un hippocampe ailé ?",
+      "answers": ["Air France"],
+      "source": "https://fr.wikipedia.org/wiki/Air_France"
+    },
+    {
+      "id": "tra-059",
+      "difficulty": 3,
+      "prompt": "Quel bateau à fond plat glisse sur un coussin d'air au-dessus de l'eau ?",
+      "answers": ["Aéroglisseur", "Aeroglisseur", "Hovercraft"],
+      "source": "https://fr.wikipedia.org/wiki/A%C3%A9roglisseur"
+    }
+  ]
+}

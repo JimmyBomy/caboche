@@ -354,6 +354,561 @@
       "lastNameOk": true,
       "fact": "Il a été inauguré en 1977, après sa mort.",
       "source": "https://fr.wikipedia.org/wiki/Centre_Pompidou"
+    },
+    {
+      "id": "his3-001",
+      "difficulty": 2,
+      "prompt": "Quel roi de France a été assassiné par Ravaillac en 1610 ?",
+      "answers": ["Henri IV", "Henri 4"],
+      "source": "https://fr.wikipedia.org/wiki/Henri_IV_%28roi_de_France%29"
+    },
+    {
+      "id": "his3-002",
+      "difficulty": 2,
+      "prompt": "Quel édit signé par Henri IV en 1598 accorde la liberté de culte aux protestants ?",
+      "answers": ["Édit de Nantes", "Edit de Nantes", "Nantes"],
+      "source": "https://fr.wikipedia.org/wiki/%C3%89dit_de_Nantes"
+    },
+    {
+      "id": "his3-003",
+      "difficulty": 3,
+      "prompt": "Quel massacre de protestants a eu lieu à Paris le 24 août 1572 ?",
+      "answers": ["Saint-Barthélemy", "Saint Barthelemy", "Massacre de la Saint-Barthélemy"],
+      "source": "https://fr.wikipedia.org/wiki/Massacre_de_la_Saint-Barth%C3%A9lemy"
+    },
+    {
+      "id": "his3-004",
+      "difficulty": 2,
+      "prompt": "Quel empereur à la barbe fleurie a été couronné en l'an 800 ?",
+      "answers": ["Charlemagne"],
+      "source": "https://fr.wikipedia.org/wiki/Charlemagne"
+    },
+    {
+      "id": "his3-005",
+      "difficulty": 2,
+      "prompt": "Quelle bataille de 1066 a permis à Guillaume le Conquérant de prendre l'Angleterre ?",
+      "answers": ["Hastings", "Bataille d'Hastings"],
+      "source": "https://fr.wikipedia.org/wiki/Bataille_d%27Hastings"
+    },
+    {
+      "id": "his3-006",
+      "difficulty": 3,
+      "prompt": "Quel chef franc a arrêté une armée omeyyade à Poitiers en 732 ?",
+      "answers": ["Charles Martel", "Martel"],
+      "source": "https://fr.wikipedia.org/wiki/Bataille_de_Poitiers_%28732%29"
+    },
+    {
+      "id": "his3-007",
+      "difficulty": 2,
+      "prompt": "Quel roi de France a été surnommé le Bien-Aimé ?",
+      "answers": ["Louis XV", "Louis 15"],
+      "source": "https://fr.wikipedia.org/wiki/Louis_XV"
+    },
+    {
+      "id": "his3-008",
+      "difficulty": 2,
+      "prompt": "Quel roi de France est surnommé Saint Louis ?",
+      "answers": ["Louis IX", "Louis 9"],
+      "source": "https://fr.wikipedia.org/wiki/Louis_IX"
+    },
+    {
+      "id": "his3-009",
+      "difficulty": 3,
+      "prompt": "Quel roi de France a été fait prisonnier à la bataille de Pavie en 1525 ?",
+      "answers": ["François Ier", "Francois Ier", "François 1er", "François I"],
+      "source": "https://fr.wikipedia.org/wiki/Bataille_de_Pavie_%281525%29"
+    },
+    {
+      "id": "his3-010",
+      "difficulty": 2,
+      "prompt": "Quelle reine d'Égypte a séduit Jules César puis Marc Antoine ?",
+      "answers": ["Cléopâtre", "Cleopatre", "Cléopâtre VII"],
+      "source": "https://fr.wikipedia.org/wiki/Cl%C3%A9op%C3%A2tre_VII"
+    },
+    {
+      "id": "his3-011",
+      "difficulty": 2,
+      "prompt": "Quel conquérant macédonien a fondé une ville d'Égypte portant son nom ?",
+      "answers": ["Alexandre le Grand", "Alexandre"],
+      "source": "https://fr.wikipedia.org/wiki/Alexandre_le_Grand"
+    },
+    {
+      "id": "his3-012",
+      "difficulty": 3,
+      "prompt": "Quel empereur romain aurait joué de la lyre pendant l'incendie de Rome en 64 ?",
+      "answers": ["Néron", "Neron"],
+      "fact": "C'est une légende : il n'était sans doute même pas à Rome.",
+      "source": "https://fr.wikipedia.org/wiki/N%C3%A9ron"
+    },
+    {
+      "id": "his3-013",
+      "difficulty": 2,
+      "prompt": "Quels guerriers japonais suivaient le code du bushido ?",
+      "answers": ["Samouraïs", "Samourais", "Samouraï", "Samurai"],
+      "source": "https://fr.wikipedia.org/wiki/Samoura%C3%AF"
+    },
+    {
+      "id": "his3-014",
+      "difficulty": 2,
+      "prompt": "Quel empereur mongol a fondé le plus grand empire continu de l'histoire ?",
+      "answers": ["Gengis Khan", "Genghis Khan"],
+      "source": "https://fr.wikipedia.org/wiki/Gengis_Khan"
+    },
+    {
+      "id": "his3-015",
+      "difficulty": 2,
+      "prompt": "Quel marchand vénitien a raconté son voyage en Chine au XIIIe siècle ?",
+      "answers": ["Marco Polo"],
+      "source": "https://fr.wikipedia.org/wiki/Marco_Polo"
+    },
+    {
+      "id": "his3-016",
+      "difficulty": 2,
+      "prompt": "Quelle civilisation a bâti la ville de Tenochtitlan, aujourd'hui Mexico ?",
+      "answers": ["Aztèques", "Azteques", "Les Aztèques", "Aztèque"],
+      "source": "https://fr.wikipedia.org/wiki/Tenochtitlan"
+    },
+    {
+      "id": "his3-017",
+      "difficulty": 3,
+      "prompt": "Quel conquistador espagnol a fait tomber l'Empire aztèque ?",
+      "answers": ["Hernán Cortés", "Cortés", "Cortes", "Hernan Cortes"],
+      "reject": ["Pizarro"],
+      "source": "https://fr.wikipedia.org/wiki/Hern%C3%A1n_Cort%C3%A9s"
+    },
+    {
+      "id": "his3-018",
+      "difficulty": 2,
+      "prompt": "Quel navigateur portugais a ouvert la route maritime vers l'Inde en 1498 ?",
+      "answers": ["Vasco de Gama", "Gama"],
+      "reject": ["Magellan"],
+      "source": "https://fr.wikipedia.org/wiki/Vasco_de_Gama"
+    },
+    {
+      "id": "his3-019",
+      "difficulty": 2,
+      "prompt": "En quelle année les États-Unis ont-ils déclaré leur indépendance ?",
+      "answers": ["1776"],
+      "source": "https://fr.wikipedia.org/wiki/D%C3%A9claration_d%27ind%C3%A9pendance_des_%C3%89tats-Unis"
+    },
+    {
+      "id": "his3-020",
+      "difficulty": 2,
+      "prompt": "Quel a été le premier président des États-Unis ?",
+      "answers": ["George Washington", "Washington"],
+      "lastNameOk": true,
+      "source": "https://fr.wikipedia.org/wiki/George_Washington"
+    },
+    {
+      "id": "his3-021",
+      "difficulty": 2,
+      "prompt": "Quel texte de 1789 proclame que les hommes naissent libres et égaux en droits ?",
+      "answers": [
+        "Déclaration des droits de l'homme et du citoyen",
+        "Déclaration des droits de l'homme",
+        "DDHC"
+      ],
+      "source": "https://fr.wikipedia.org/wiki/D%C3%A9claration_des_droits_de_l%27homme_et_du_citoyen_de_1789"
+    },
+    {
+      "id": "his3-022",
+      "difficulty": 3,
+      "prompt": "Quel révolutionnaire a été guillotiné le 28 juillet 1794, mettant fin à la Terreur ?",
+      "answers": ["Robespierre", "Maximilien de Robespierre"],
+      "reject": ["Danton"],
+      "source": "https://fr.wikipedia.org/wiki/Maximilien_de_Robespierre"
+    },
+    {
+      "id": "his3-023",
+      "difficulty": 3,
+      "prompt": "Quel révolutionnaire a été assassiné dans sa baignoire par Charlotte Corday ?",
+      "answers": ["Marat", "Jean-Paul Marat"],
+      "source": "https://fr.wikipedia.org/wiki/Jean-Paul_Marat"
+    },
+    {
+      "id": "his3-024",
+      "difficulty": 2,
+      "prompt": "Quelle bataille de 1805 est la plus célèbre victoire de Napoléon ?",
+      "answers": ["Austerlitz", "Bataille d'Austerlitz"],
+      "source": "https://fr.wikipedia.org/wiki/Bataille_d%27Austerlitz"
+    },
+    {
+      "id": "his3-025",
+      "difficulty": 3,
+      "prompt": "Sur quelle île de la Méditerranée Napoléon a-t-il été exilé en 1814 ?",
+      "answers": ["Elbe", "Île d'Elbe", "Ile d'Elbe"],
+      "reject": ["Sainte-Hélène", "Corse"],
+      "source": "https://fr.wikipedia.org/wiki/%C3%8Ele_d%27Elbe"
+    },
+    {
+      "id": "his3-026",
+      "difficulty": 2,
+      "prompt": "Combien de temps a duré le retour au pouvoir de Napoléon en 1815 ?",
+      "answers": ["Cent-Jours", "100 jours", "Cent jours", "Les Cent-Jours"],
+      "source": "https://fr.wikipedia.org/wiki/Cent-Jours"
+    },
+    {
+      "id": "his3-027",
+      "difficulty": 3,
+      "prompt": "Quel roi des Français a régné de 1830 à 1848 ?",
+      "answers": ["Louis-Philippe", "Louis Philippe", "Louis-Philippe Ier"],
+      "source": "https://fr.wikipedia.org/wiki/Louis-Philippe_Ier"
+    },
+    {
+      "id": "his3-028",
+      "difficulty": 3,
+      "prompt": "Quel neveu de Napoléon Ier est devenu empereur sous le nom de Napoléon III ?",
+      "answers": ["Louis-Napoléon Bonaparte", "Louis-Napoléon", "Louis Napoleon"],
+      "source": "https://fr.wikipedia.org/wiki/Napol%C3%A9on_III"
+    },
+    {
+      "id": "his3-029",
+      "difficulty": 3,
+      "prompt": "En quelle année l'esclavage a-t-il été définitivement aboli en France ?",
+      "answers": ["1848"],
+      "source": "https://fr.wikipedia.org/wiki/Abolition_de_l%27esclavage_en_France"
+    },
+    {
+      "id": "his3-030",
+      "difficulty": 3,
+      "prompt": "Quel homme politique a porté l'abolition de l'esclavage en France en 1848 ?",
+      "answers": ["Victor Schœlcher", "Schoelcher", "Schœlcher", "Victor Schoelcher"],
+      "lastNameOk": true,
+      "source": "https://fr.wikipedia.org/wiki/Victor_Sch%C5%93lcher"
+    },
+    {
+      "id": "his3-031",
+      "difficulty": 2,
+      "prompt": "Quelle insurrection parisienne de 1871 a duré 72 jours ?",
+      "answers": ["Commune de Paris", "La Commune", "Commune"],
+      "source": "https://fr.wikipedia.org/wiki/Commune_de_Paris"
+    },
+    {
+      "id": "his3-032",
+      "difficulty": 3,
+      "prompt": "Quel officier juif, accusé à tort de trahison, est au cœur d'une affaire célèbre ?",
+      "answers": ["Alfred Dreyfus", "Dreyfus"],
+      "lastNameOk": true,
+      "source": "https://fr.wikipedia.org/wiki/Affaire_Dreyfus"
+    },
+    {
+      "id": "his3-033",
+      "difficulty": 3,
+      "prompt": "Quel écrivain a publié « J'accuse… ! » en 1898 ?",
+      "answers": ["Émile Zola", "Zola", "Emile Zola"],
+      "lastNameOk": true,
+      "source": "https://fr.wikipedia.org/wiki/J%27accuse%E2%80%A6%21"
+    },
+    {
+      "id": "his3-034",
+      "difficulty": 2,
+      "prompt": "En quelle année a été votée la loi de séparation des Églises et de l'État en France ?",
+      "answers": ["1905"],
+      "source": "https://fr.wikipedia.org/wiki/Loi_de_s%C3%A9paration_des_%C3%89glises_et_de_l%27%C3%89tat"
+    },
+    {
+      "id": "his3-035",
+      "difficulty": 2,
+      "prompt": "Quel archiduc a été assassiné à Sarajevo en 1914 ?",
+      "answers": [
+        "François-Ferdinand",
+        "Francois-Ferdinand",
+        "Franz Ferdinand",
+        "François Ferdinand"
+      ],
+      "source": "https://fr.wikipedia.org/wiki/Attentat_de_Sarajevo"
+    },
+    {
+      "id": "his3-036",
+      "difficulty": 2,
+      "prompt": "Quelle bataille de 1916 près de la Meuse est le symbole de la Grande Guerre en France ?",
+      "answers": ["Verdun", "Bataille de Verdun"],
+      "reject": ["Somme"],
+      "source": "https://fr.wikipedia.org/wiki/Bataille_de_Verdun"
+    },
+    {
+      "id": "his3-037",
+      "difficulty": 2,
+      "prompt": "Comment appelait-on les soldats français de la Première Guerre mondiale ?",
+      "answers": ["Poilus", "Les poilus", "Poilu"],
+      "source": "https://fr.wikipedia.org/wiki/Poilu"
+    },
+    {
+      "id": "his3-038",
+      "difficulty": 2,
+      "prompt": "Quelle date marque l'armistice de la Première Guerre mondiale ?",
+      "answers": ["11 novembre 1918", "11 novembre", "11/11/1918"],
+      "source": "https://fr.wikipedia.org/wiki/Armistice_de_1918"
+    },
+    {
+      "id": "his3-039",
+      "difficulty": 2,
+      "prompt": "Quelle révolution a éclaté en Russie en 1917 ?",
+      "answers": [
+        "Révolution russe",
+        "Revolution russe",
+        "Révolution d'Octobre",
+        "Revolution bolchevique"
+      ],
+      "source": "https://fr.wikipedia.org/wiki/R%C3%A9volution_russe"
+    },
+    {
+      "id": "his3-040",
+      "difficulty": 3,
+      "prompt": "Quel chef bolchevique a dirigé la révolution d'Octobre ?",
+      "answers": ["Lénine", "Lenine", "Vladimir Lénine"],
+      "reject": ["Staline", "Trotski"],
+      "source": "https://fr.wikipedia.org/wiki/L%C3%A9nine"
+    },
+    {
+      "id": "his3-041",
+      "difficulty": 2,
+      "prompt": "Quelle crise économique a commencé par un krach à Wall Street en 1929 ?",
+      "answers": [
+        "Grande Dépression",
+        "Grande Depression",
+        "Crise de 1929",
+        "La Grande Dépression"
+      ],
+      "source": "https://fr.wikipedia.org/wiki/Grande_D%C3%A9pression"
+    },
+    {
+      "id": "his3-042",
+      "difficulty": 2,
+      "prompt": "Quel général a lancé l'appel du 18 juin 1940 depuis Londres ?",
+      "answers": ["Charles de Gaulle", "De Gaulle"],
+      "lastNameOk": true,
+      "source": "https://fr.wikipedia.org/wiki/Appel_du_18_Juin"
+    },
+    {
+      "id": "his3-043",
+      "difficulty": 3,
+      "prompt": "Quel maréchal a dirigé le régime de Vichy ?",
+      "answers": ["Philippe Pétain", "Pétain", "Petain"],
+      "lastNameOk": true,
+      "source": "https://fr.wikipedia.org/wiki/Philippe_P%C3%A9tain"
+    },
+    {
+      "id": "his3-044",
+      "difficulty": 3,
+      "prompt": "Quel résistant, chef du Conseil national de la Résistance, est entré au Panthéon en 1964 ?",
+      "answers": ["Jean Moulin", "Moulin"],
+      "lastNameOk": true,
+      "source": "https://fr.wikipedia.org/wiki/Jean_Moulin"
+    },
+    {
+      "id": "his3-045",
+      "difficulty": 2,
+      "prompt": "Quelle jeune fille juive a tenu un journal caché à Amsterdam pendant la guerre ?",
+      "answers": ["Anne Frank", "Anne Franck"],
+      "source": "https://fr.wikipedia.org/wiki/Anne_Frank"
+    },
+    {
+      "id": "his3-046",
+      "difficulty": 2,
+      "prompt": "Quelle organisation internationale a été fondée en 1945 pour maintenir la paix ?",
+      "answers": ["ONU", "Organisation des Nations unies", "Nations unies"],
+      "reject": ["SDN"],
+      "source": "https://fr.wikipedia.org/wiki/Organisation_des_Nations_unies"
+    },
+    {
+      "id": "his3-047",
+      "difficulty": 2,
+      "prompt": "Comment appelle-t-on la période de tension entre les États-Unis et l'URSS de 1947 à 1991 ?",
+      "answers": ["Guerre froide", "La guerre froide"],
+      "source": "https://fr.wikipedia.org/wiki/Guerre_froide"
+    },
+    {
+      "id": "his3-048",
+      "difficulty": 3,
+      "prompt": "Quelle crise de 1962 a opposé les États-Unis et l'URSS autour de missiles ?",
+      "answers": ["Crise des missiles de Cuba", "Crise de Cuba", "Cuba"],
+      "source": "https://fr.wikipedia.org/wiki/Crise_des_missiles_de_Cuba"
+    },
+    {
+      "id": "his3-049",
+      "difficulty": 2,
+      "prompt": "Quel pasteur américain a prononcé le discours « I have a dream » en 1963 ?",
+      "answers": ["Martin Luther King", "Martin Luther King Jr", "MLK", "Luther King"],
+      "source": "https://fr.wikipedia.org/wiki/Martin_Luther_King"
+    },
+    {
+      "id": "his3-050",
+      "difficulty": 2,
+      "prompt": "Quelle couturière noire a refusé de céder sa place dans un bus en 1955 ?",
+      "answers": ["Rosa Parks", "Parks"],
+      "lastNameOk": true,
+      "source": "https://fr.wikipedia.org/wiki/Rosa_Parks"
+    },
+    {
+      "id": "his3-051",
+      "difficulty": 2,
+      "prompt": "En quelle année l'URSS a-t-elle été dissoute ?",
+      "answers": ["1991"],
+      "source": "https://fr.wikipedia.org/wiki/Dislocation_de_l%27URSS"
+    },
+    {
+      "id": "his3-052",
+      "difficulty": 2,
+      "prompt": "Quel traité de 1957 a fondé la Communauté économique européenne ?",
+      "answers": ["Traité de Rome", "Rome"],
+      "reject": ["Maastricht"],
+      "source": "https://fr.wikipedia.org/wiki/Trait%C3%A9_de_Rome"
+    },
+    {
+      "id": "his3-053",
+      "difficulty": 3,
+      "prompt": "Quel traité de 1992 a créé l'Union européenne ?",
+      "answers": ["Traité de Maastricht", "Maastricht"],
+      "reject": ["Rome", "Lisbonne"],
+      "source": "https://fr.wikipedia.org/wiki/Trait%C3%A9_de_Maastricht"
+    },
+    {
+      "id": "his3-054",
+      "difficulty": 3,
+      "prompt": "Quelle guerre a mené l'Algérie à son indépendance en 1962 ?",
+      "answers": ["Guerre d'Algérie", "Guerre d'indépendance algérienne"],
+      "source": "https://fr.wikipedia.org/wiki/Guerre_d%27Alg%C3%A9rie"
+    },
+    {
+      "id": "his3-055",
+      "difficulty": 2,
+      "prompt": "Quel président français a été élu en 1981 ?",
+      "answers": ["François Mitterrand", "Mitterrand", "Francois Mitterrand"],
+      "lastNameOk": true,
+      "source": "https://fr.wikipedia.org/wiki/Fran%C3%A7ois_Mitterrand"
+    },
+    {
+      "id": "his3-056",
+      "difficulty": 3,
+      "prompt": "Quel président de la République a fait voter la majorité à 18 ans en 1974 ?",
+      "answers": ["Valéry Giscard d'Estaing", "Giscard d'Estaing", "Giscard", "VGE"],
+      "source": "https://fr.wikipedia.org/wiki/Val%C3%A9ry_Giscard_d%27Estaing"
+    },
+    {
+      "id": "his3-057",
+      "difficulty": 2,
+      "prompt": "Quelle ministre a porté la loi autorisant l'IVG en 1975 ?",
+      "answers": ["Simone Veil", "Veil"],
+      "lastNameOk": true,
+      "source": "https://fr.wikipedia.org/wiki/Simone_Veil"
+    },
+    {
+      "id": "his3-058",
+      "difficulty": 3,
+      "prompt": "Quelle catastrophe nucléaire a eu lieu en Ukraine en 1986 ?",
+      "answers": ["Tchernobyl", "Tchernobyl", "Chernobyl"],
+      "reject": ["Fukushima"],
+      "source": "https://fr.wikipedia.org/wiki/Catastrophe_nucl%C3%A9aire_de_Tchernobyl"
+    },
+    {
+      "id": "his3-059",
+      "difficulty": 2,
+      "prompt": "Contre quels bâtiments les attentats du 11 septembre 2001 ont-ils frappé New York ?",
+      "answers": ["World Trade Center", "Tours jumelles", "WTC"],
+      "source": "https://fr.wikipedia.org/wiki/Attentats_du_11_septembre_2001"
+    },
+    {
+      "id": "his3-060",
+      "difficulty": 2,
+      "prompt": "Quel peuple de navigateurs a fondé Carthage ?",
+      "answers": ["Phéniciens", "Pheniciens", "Les Phéniciens"],
+      "source": "https://fr.wikipedia.org/wiki/Carthage"
+    },
+    {
+      "id": "his3-061",
+      "difficulty": 3,
+      "prompt": "Quelle cité grecque était célèbre pour ses guerriers et son éducation militaire stricte ?",
+      "answers": ["Sparte"],
+      "reject": ["Athènes"],
+      "source": "https://fr.wikipedia.org/wiki/Sparte"
+    },
+    {
+      "id": "his3-062",
+      "difficulty": 3,
+      "prompt": "Quel roi de Sparte a résisté aux Perses aux Thermopyles ?",
+      "answers": ["Léonidas", "Leonidas"],
+      "source": "https://fr.wikipedia.org/wiki/L%C3%A9onidas_Ier"
+    },
+    {
+      "id": "his3-063",
+      "difficulty": 2,
+      "prompt": "Quelle épidémie a tué environ un tiers des Européens au XIVe siècle ?",
+      "answers": ["Peste noire", "Peste", "La peste"],
+      "source": "https://fr.wikipedia.org/wiki/Peste_noire"
+    },
+    {
+      "id": "his3-064",
+      "difficulty": 3,
+      "prompt": "Quel moine allemand a lancé la Réforme protestante en 1517 ?",
+      "answers": ["Martin Luther", "Luther"],
+      "reject": ["Calvin"],
+      "lastNameOk": true,
+      "source": "https://fr.wikipedia.org/wiki/Martin_Luther"
+    },
+    {
+      "id": "his3-065",
+      "difficulty": 2,
+      "prompt": "Quelle période de renouveau artistique est née en Italie au XVe siècle ?",
+      "answers": ["Renaissance", "La Renaissance"],
+      "source": "https://fr.wikipedia.org/wiki/Renaissance"
+    },
+    {
+      "id": "his3-066",
+      "difficulty": 2,
+      "prompt": "Comment appelle-t-on les expéditions militaires chrétiennes vers Jérusalem au Moyen Âge ?",
+      "answers": ["Croisades", "Les croisades", "Croisade"],
+      "source": "https://fr.wikipedia.org/wiki/Croisades"
+    },
+    {
+      "id": "his3-067",
+      "difficulty": 3,
+      "prompt": "Quel ordre de moines-soldats a été dissous par Philippe le Bel au début du XIVe siècle ?",
+      "answers": ["Templiers", "Les Templiers", "Ordre du Temple"],
+      "source": "https://fr.wikipedia.org/wiki/Ordre_du_Temple"
+    },
+    {
+      "id": "his3-068",
+      "difficulty": 3,
+      "prompt": "Quel roi d'Angleterre a eu six épouses ?",
+      "answers": ["Henri VIII", "Henry VIII", "Henri 8"],
+      "source": "https://fr.wikipedia.org/wiki/Henri_VIII"
+    },
+    {
+      "id": "his3-069",
+      "difficulty": 2,
+      "prompt": "Quelle reine a régné sur le Royaume-Uni de 1952 à 2022 ?",
+      "answers": ["Élisabeth II", "Elisabeth II", "Elizabeth II", "Élisabeth 2"],
+      "source": "https://fr.wikipedia.org/wiki/%C3%89lisabeth_II"
+    },
+    {
+      "id": "his3-070",
+      "difficulty": 3,
+      "prompt": "Quelle reine britannique a régné 63 ans au XIXe siècle ?",
+      "answers": ["Victoria", "Reine Victoria"],
+      "source": "https://fr.wikipedia.org/wiki/Victoria_%28reine_du_Royaume-Uni%29"
+    },
+    {
+      "id": "his3-071",
+      "difficulty": 2,
+      "prompt": "Quel Premier ministre britannique a dirigé son pays pendant la Seconde Guerre mondiale ?",
+      "answers": ["Winston Churchill", "Churchill"],
+      "lastNameOk": true,
+      "source": "https://fr.wikipedia.org/wiki/Winston_Churchill"
+    },
+    {
+      "id": "his3-072",
+      "difficulty": 3,
+      "prompt": "Quel militant indien a mené la lutte non violente pour l'indépendance de l'Inde ?",
+      "answers": ["Gandhi", "Mahatma Gandhi", "Gandhi"],
+      "source": "https://fr.wikipedia.org/wiki/Mohandas_Karamchand_Gandhi"
+    },
+    {
+      "id": "his3-073",
+      "difficulty": 3,
+      "prompt": "Quel premier empereur de Chine a été enterré avec une armée de soldats en terre cuite ?",
+      "answers": ["Qin Shi Huang", "Qin Shi Huangdi", "Qin Shihuang"],
+      "source": "https://fr.wikipedia.org/wiki/Qin_Shi_Huang"
     }
   ]
 }

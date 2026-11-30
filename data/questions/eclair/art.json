@@ -264,6 +264,407 @@
       "prompt": "Quel personnage de Hugo est un forçat devenu maire ?",
       "answers": ["Jean Valjean", "Valjean"],
       "source": "https://fr.wikipedia.org/wiki/Jean_Valjean"
+    },
+    {
+      "id": "art3-001",
+      "difficulty": 2,
+      "prompt": "Qui a écrit « Le Rouge et le Noir » ?",
+      "answers": ["Stendhal"],
+      "source": "https://fr.wikipedia.org/wiki/Le_Rouge_et_le_Noir"
+    },
+    {
+      "id": "art3-002",
+      "difficulty": 2,
+      "prompt": "Qui a écrit « Madame Bovary » ?",
+      "answers": ["Gustave Flaubert", "Flaubert"],
+      "lastNameOk": true,
+      "source": "https://fr.wikipedia.org/wiki/Madame_Bovary"
+    },
+    {
+      "id": "art3-003",
+      "difficulty": 2,
+      "prompt": "Qui a écrit « Le Père Goriot » ?",
+      "answers": ["Honoré de Balzac", "Balzac", "Honore de Balzac"],
+      "lastNameOk": true,
+      "source": "https://fr.wikipedia.org/wiki/Le_P%C3%A8re_Goriot"
+    },
+    {
+      "id": "art3-004",
+      "difficulty": 2,
+      "prompt": "Qui a écrit « Le Tour du monde en quatre-vingts jours » ?",
+      "answers": ["Jules Verne", "Verne"],
+      "lastNameOk": true,
+      "source": "https://fr.wikipedia.org/wiki/Le_Tour_du_monde_en_quatre-vingts_jours"
+    },
+    {
+      "id": "art3-005",
+      "difficulty": 2,
+      "prompt": "Qui a écrit « Les Fables », dont « Le Corbeau et le Renard » ?",
+      "answers": ["Jean de La Fontaine", "La Fontaine"],
+      "source": "https://fr.wikipedia.org/wiki/Fables_de_La_Fontaine"
+    },
+    {
+      "id": "art3-006",
+      "difficulty": 2,
+      "prompt": "Qui a écrit les contes « Le Petit Chaperon rouge » et « Cendrillon » en 1697 ?",
+      "answers": ["Charles Perrault", "Perrault"],
+      "reject": ["Grimm"],
+      "lastNameOk": true,
+      "source": "https://fr.wikipedia.org/wiki/Charles_Perrault"
+    },
+    {
+      "id": "art3-007",
+      "difficulty": 2,
+      "prompt": "Quels frères allemands ont publié des contes comme « Hansel et Gretel » ?",
+      "answers": ["Grimm", "Frères Grimm", "Les frères Grimm"],
+      "source": "https://fr.wikipedia.org/wiki/Fr%C3%A8res_Grimm"
+    },
+    {
+      "id": "art3-008",
+      "difficulty": 2,
+      "prompt": "Quel auteur danois a écrit « La Petite Sirène » et « Le Vilain Petit Canard » ?",
+      "answers": ["Hans Christian Andersen", "Andersen"],
+      "lastNameOk": true,
+      "source": "https://fr.wikipedia.org/wiki/Hans_Christian_Andersen"
+    },
+    {
+      "id": "art3-009",
+      "difficulty": 2,
+      "prompt": "Qui a écrit « Cyrano de Bergerac » ?",
+      "answers": ["Edmond Rostand", "Rostand"],
+      "lastNameOk": true,
+      "source": "https://fr.wikipedia.org/wiki/Cyrano_de_Bergerac_%28Rostand%29"
+    },
+    {
+      "id": "art3-010",
+      "difficulty": 2,
+      "prompt": "Qui a écrit « Le Cid » ?",
+      "answers": ["Pierre Corneille", "Corneille"],
+      "reject": ["Racine"],
+      "lastNameOk": true,
+      "source": "https://fr.wikipedia.org/wiki/Le_Cid"
+    },
+    {
+      "id": "art3-011",
+      "difficulty": 3,
+      "prompt": "Qui a écrit « Phèdre » et « Andromaque » ?",
+      "answers": ["Jean Racine", "Racine"],
+      "reject": ["Corneille"],
+      "lastNameOk": true,
+      "source": "https://fr.wikipedia.org/wiki/Jean_Racine"
+    },
+    {
+      "id": "art3-012",
+      "difficulty": 2,
+      "prompt": "Quel dramaturge a écrit « L'Avare » et « Le Bourgeois gentilhomme » ?",
+      "answers": ["Molière", "Moliere"],
+      "source": "https://fr.wikipedia.org/wiki/Moli%C3%A8re"
+    },
+    {
+      "id": "art3-013",
+      "difficulty": 2,
+      "prompt": "Qui a écrit « Les Liaisons dangereuses » ?",
+      "answers": ["Choderlos de Laclos", "Laclos", "Pierre Choderlos de Laclos"],
+      "source": "https://fr.wikipedia.org/wiki/Les_Liaisons_dangereuses"
+    },
+    {
+      "id": "art3-014",
+      "difficulty": 2,
+      "prompt": "Qui a écrit « Bel-Ami » et « Le Horla » ?",
+      "answers": ["Guy de Maupassant", "Maupassant"],
+      "source": "https://fr.wikipedia.org/wiki/Guy_de_Maupassant"
+    },
+    {
+      "id": "art3-015",
+      "difficulty": 2,
+      "prompt": "Qui a écrit « À la recherche du temps perdu » ?",
+      "answers": ["Marcel Proust", "Proust"],
+      "lastNameOk": true,
+      "source": "https://fr.wikipedia.org/wiki/%C3%80_la_recherche_du_temps_perdu"
+    },
+    {
+      "id": "art3-016",
+      "difficulty": 3,
+      "prompt": "Quel poète a écrit « Demain, dès l'aube… » pour sa fille Léopoldine ?",
+      "answers": ["Victor Hugo", "Hugo"],
+      "lastNameOk": true,
+      "source": "https://fr.wikipedia.org/wiki/Demain%2C_d%C3%A8s_l%27aube%E2%80%A6"
+    },
+    {
+      "id": "art3-017",
+      "difficulty": 2,
+      "prompt": "Quel poète a écrit « Alcools », dont « Le Pont Mirabeau » ?",
+      "answers": ["Guillaume Apollinaire", "Apollinaire"],
+      "lastNameOk": true,
+      "source": "https://fr.wikipedia.org/wiki/Alcools"
+    },
+    {
+      "id": "art3-018",
+      "difficulty": 2,
+      "prompt": "Quel poète a écrit « Paroles », avec « Barbara » ?",
+      "answers": ["Jacques Prévert", "Prévert", "Prevert"],
+      "lastNameOk": true,
+      "source": "https://fr.wikipedia.org/wiki/Paroles_%28Pr%C3%A9vert%29"
+    },
+    {
+      "id": "art3-019",
+      "difficulty": 3,
+      "prompt": "Quelle écrivaine a publié « Le Deuxième Sexe » en 1949 ?",
+      "answers": ["Simone de Beauvoir", "Beauvoir", "De Beauvoir"],
+      "source": "https://fr.wikipedia.org/wiki/Le_Deuxi%C3%A8me_Sexe"
+    },
+    {
+      "id": "art3-020",
+      "difficulty": 3,
+      "prompt": "Quel écrivain a écrit « Huis clos », avec la phrase « L'enfer, c'est les autres » ?",
+      "answers": ["Jean-Paul Sartre", "Sartre"],
+      "lastNameOk": true,
+      "source": "https://fr.wikipedia.org/wiki/Huis_clos"
+    },
+    {
+      "id": "art3-021",
+      "difficulty": 2,
+      "prompt": "Quelle autrice française a reçu le prix Nobel de littérature en 2022 ?",
+      "answers": ["Annie Ernaux", "Ernaux"],
+      "lastNameOk": true,
+      "source": "https://fr.wikipedia.org/wiki/Annie_Ernaux"
+    },
+    {
+      "id": "art3-022",
+      "difficulty": 2,
+      "prompt": "Quel écrivain anglais a écrit « 1984 » et « La Ferme des animaux » ?",
+      "answers": ["George Orwell", "Orwell"],
+      "lastNameOk": true,
+      "source": "https://fr.wikipedia.org/wiki/George_Orwell"
+    },
+    {
+      "id": "art3-023",
+      "difficulty": 2,
+      "prompt": "Quel auteur a créé l'univers de la Terre du Milieu ?",
+      "answers": ["J. R. R. Tolkien", "Tolkien", "JRR Tolkien"],
+      "source": "https://fr.wikipedia.org/wiki/J._R._R._Tolkien"
+    },
+    {
+      "id": "art3-024",
+      "difficulty": 2,
+      "prompt": "Qui a écrit « Les Aventures d'Alice au pays des merveilles » ?",
+      "answers": ["Lewis Carroll", "Carroll"],
+      "lastNameOk": true,
+      "source": "https://fr.wikipedia.org/wiki/Lewis_Carroll"
+    },
+    {
+      "id": "art3-025",
+      "difficulty": 2,
+      "prompt": "Qui a écrit « Don Quichotte » ?",
+      "answers": ["Miguel de Cervantes", "Cervantes", "Cervantès"],
+      "lastNameOk": true,
+      "source": "https://fr.wikipedia.org/wiki/Don_Quichotte"
+    },
+    {
+      "id": "art3-026",
+      "difficulty": 3,
+      "prompt": "Qui a écrit « Guerre et Paix » ?",
+      "answers": ["Léon Tolstoï", "Tolstoï", "Tolstoi", "Leon Tolstoi"],
+      "reject": ["Dostoïevski"],
+      "lastNameOk": true,
+      "source": "https://fr.wikipedia.org/wiki/Guerre_et_Paix"
+    },
+    {
+      "id": "art3-027",
+      "difficulty": 2,
+      "prompt": "Quel auteur américain a écrit « Les Aventures de Tom Sawyer » ?",
+      "answers": ["Mark Twain", "Twain"],
+      "lastNameOk": true,
+      "source": "https://fr.wikipedia.org/wiki/Mark_Twain"
+    },
+    {
+      "id": "art3-028",
+      "difficulty": 2,
+      "prompt": "Qui a écrit « Frankenstein » en 1818 ?",
+      "answers": ["Mary Shelley", "Shelley"],
+      "lastNameOk": true,
+      "source": "https://fr.wikipedia.org/wiki/Mary_Shelley"
+    },
+    {
+      "id": "art3-029",
+      "difficulty": 2,
+      "prompt": "Quel auteur irlandais a écrit « Dracula » ?",
+      "answers": ["Bram Stoker", "Stoker"],
+      "lastNameOk": true,
+      "source": "https://fr.wikipedia.org/wiki/Bram_Stoker"
+    },
+    {
+      "id": "art3-030",
+      "difficulty": 2,
+      "prompt": "Quelle romancière britannique a créé Hercule Poirot ?",
+      "answers": ["Agatha Christie", "Christie"],
+      "lastNameOk": true,
+      "source": "https://fr.wikipedia.org/wiki/Agatha_Christie"
+    },
+    {
+      "id": "art3-031",
+      "difficulty": 2,
+      "prompt": "Quel écrivain français a créé le gentleman cambrioleur Arsène Lupin ?",
+      "answers": ["Maurice Leblanc", "Leblanc"],
+      "lastNameOk": true,
+      "source": "https://fr.wikipedia.org/wiki/Maurice_Leblanc"
+    },
+    {
+      "id": "art3-032",
+      "difficulty": 2,
+      "prompt": "Quel commissaire de police est le héros de Georges Simenon ?",
+      "answers": ["Maigret", "Commissaire Maigret", "Jules Maigret"],
+      "source": "https://fr.wikipedia.org/wiki/Jules_Maigret"
+    },
+    {
+      "id": "art3-033",
+      "difficulty": 2,
+      "prompt": "Quel prix littéraire français est le plus célèbre, décerné chaque automne ?",
+      "answers": ["Goncourt", "Prix Goncourt", "Le Goncourt"],
+      "source": "https://fr.wikipedia.org/wiki/Prix_Goncourt"
+    },
+    {
+      "id": "art3-034",
+      "difficulty": 2,
+      "prompt": "Quel peintre espagnol a cofondé le cubisme avec Georges Braque ?",
+      "answers": ["Pablo Picasso", "Picasso"],
+      "lastNameOk": true,
+      "source": "https://fr.wikipedia.org/wiki/Cubisme"
+    },
+    {
+      "id": "art3-035",
+      "difficulty": 2,
+      "prompt": "Quel peintre a peint « Les Tournesols » ?",
+      "answers": ["Vincent van Gogh", "Van Gogh"],
+      "reject": ["Gauguin"],
+      "source": "https://fr.wikipedia.org/wiki/Les_Tournesols"
+    },
+    {
+      "id": "art3-036",
+      "difficulty": 2,
+      "prompt": "Quel peintre français est parti peindre à Tahiti ?",
+      "answers": ["Paul Gauguin", "Gauguin"],
+      "lastNameOk": true,
+      "source": "https://fr.wikipedia.org/wiki/Paul_Gauguin"
+    },
+    {
+      "id": "art3-037",
+      "difficulty": 2,
+      "prompt": "Quel peintre a peint « Impression, soleil levant », qui a donné son nom à l'impressionnisme ?",
+      "answers": ["Claude Monet", "Monet"],
+      "reject": ["Manet"],
+      "lastNameOk": true,
+      "source": "https://fr.wikipedia.org/wiki/Impression%2C_soleil_levant"
+    },
+    {
+      "id": "art3-038",
+      "difficulty": 2,
+      "prompt": "Quel artiste américain a peint des boîtes de soupe Campbell et des portraits de Marilyn ?",
+      "answers": ["Andy Warhol", "Warhol"],
+      "lastNameOk": true,
+      "source": "https://fr.wikipedia.org/wiki/Andy_Warhol"
+    },
+    {
+      "id": "art3-039",
+      "difficulty": 2,
+      "prompt": "Quel mouvement artistique est associé à Andy Warhol ?",
+      "answers": ["Pop art", "Pop'art", "Le pop art"],
+      "source": "https://fr.wikipedia.org/wiki/Pop_art"
+    },
+    {
+      "id": "art3-040",
+      "difficulty": 3,
+      "prompt": "Quelle peintre mexicaine est célèbre pour ses autoportraits aux sourcils joints ?",
+      "answers": ["Frida Kahlo", "Kahlo", "Frida"],
+      "source": "https://fr.wikipedia.org/wiki/Frida_Kahlo"
+    },
+    {
+      "id": "art3-041",
+      "difficulty": 3,
+      "prompt": "Quel peintre belge surréaliste a peint « Ceci n'est pas une pipe » ?",
+      "answers": ["René Magritte", "Magritte", "Rene Magritte"],
+      "lastNameOk": true,
+      "source": "https://fr.wikipedia.org/wiki/La_Trahison_des_images"
+    },
+    {
+      "id": "art3-042",
+      "difficulty": 3,
+      "prompt": "Quel peintre américain a projeté de la peinture sur ses toiles posées au sol ?",
+      "answers": ["Jackson Pollock", "Pollock"],
+      "lastNameOk": true,
+      "source": "https://fr.wikipedia.org/wiki/Jackson_Pollock"
+    },
+    {
+      "id": "art3-043",
+      "difficulty": 2,
+      "prompt": "Quelle sculptrice a été l'élève et la compagne de Rodin ?",
+      "answers": ["Camille Claudel", "Claudel"],
+      "lastNameOk": true,
+      "source": "https://fr.wikipedia.org/wiki/Camille_Claudel"
+    },
+    {
+      "id": "art3-044",
+      "difficulty": 2,
+      "prompt": "Quel sculpteur italien de la Renaissance a sculpté le « David » de Florence ?",
+      "answers": ["Michel-Ange", "Michel Ange", "Michelangelo"],
+      "reject": ["Donatello"],
+      "source": "https://fr.wikipedia.org/wiki/David_%28Michel-Ange%29"
+    },
+    {
+      "id": "art3-045",
+      "difficulty": 2,
+      "prompt": "Dans quel musée se trouve la Vénus de Milo ?",
+      "answers": ["Louvre", "Le Louvre", "Musée du Louvre"],
+      "source": "https://fr.wikipedia.org/wiki/V%C3%A9nus_de_Milo"
+    },
+    {
+      "id": "art3-046",
+      "difficulty": 3,
+      "prompt": "Dans quelle ville se trouve le Rijksmuseum ?",
+      "answers": ["Amsterdam"],
+      "source": "https://fr.wikipedia.org/wiki/Rijksmuseum"
+    },
+    {
+      "id": "art3-047",
+      "difficulty": 3,
+      "prompt": "Dans quelle ville se trouve le MoMA ?",
+      "answers": ["New York"],
+      "source": "https://fr.wikipedia.org/wiki/Museum_of_Modern_Art"
+    },
+    {
+      "id": "art3-048",
+      "difficulty": 2,
+      "prompt": "Quelle couleur obtient-on en mélangeant du bleu et du jaune ?",
+      "answers": ["Vert"],
+      "source": "https://fr.wikipedia.org/wiki/Couleur_secondaire"
+    },
+    {
+      "id": "art3-049",
+      "difficulty": 2,
+      "prompt": "Quelle couleur obtient-on en mélangeant du rouge et du blanc ?",
+      "answers": ["Rose"],
+      "source": "https://fr.wikipedia.org/wiki/Rose_%28couleur%29"
+    },
+    {
+      "id": "art3-050",
+      "difficulty": 2,
+      "prompt": "Comment appelle-t-on un tableau qui représente des objets inanimés, comme des fruits ?",
+      "answers": ["Nature morte", "Une nature morte"],
+      "source": "https://fr.wikipedia.org/wiki/Nature_morte"
+    },
+    {
+      "id": "art3-051",
+      "difficulty": 2,
+      "prompt": "Comment appelle-t-on un portrait que l'artiste fait de lui-même ?",
+      "answers": ["Autoportrait", "Un autoportrait"],
+      "source": "https://fr.wikipedia.org/wiki/Autoportrait"
+    },
+    {
+      "id": "art3-052",
+      "difficulty": 2,
+      "prompt": "Sur quoi peint-on une fresque ?",
+      "answers": ["Mur", "Un mur", "Enduit frais", "Plâtre", "Murs"],
+      "source": "https://fr.wikipedia.org/wiki/Fresque"
     }
   ]
 }

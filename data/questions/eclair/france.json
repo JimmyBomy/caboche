@@ -1,0 +1,459 @@
+{
+  "theme": "france",
+  "questions": [
+    {
+      "id": "fra-001",
+      "difficulty": 1,
+      "prompt": "Quelle est la plus grande ville de France après Paris ?",
+      "answers": ["Marseille"],
+      "reject": ["Lyon"],
+      "source": "https://fr.wikipedia.org/wiki/Liste_des_communes_de_France_les_plus_peupl%C3%A9es"
+    },
+    {
+      "id": "fra-002",
+      "difficulty": 2,
+      "prompt": "Quel fleuve traverse Lyon avec la Saône ?",
+      "answers": ["Rhône", "Rhone", "Le Rhône"],
+      "source": "https://fr.wikipedia.org/wiki/Rh%C3%B4ne_%28fleuve%29"
+    },
+    {
+      "id": "fra-003",
+      "difficulty": 2,
+      "prompt": "Sur quel fleuve se trouve la ville de Bordeaux ?",
+      "answers": ["Garonne", "La Garonne"],
+      "reject": ["Gironde", "Dordogne"],
+      "source": "https://fr.wikipedia.org/wiki/Garonne"
+    },
+    {
+      "id": "fra-004",
+      "difficulty": 2,
+      "prompt": "Quel massif montagneux, aux volcans endormis, se trouve au centre de la France ?",
+      "answers": ["Massif central", "Le Massif central"],
+      "source": "https://fr.wikipedia.org/wiki/Massif_central"
+    },
+    {
+      "id": "fra-005",
+      "difficulty": 2,
+      "prompt": "Quelle est la plus haute dune d'Europe, en Gironde ?",
+      "answers": ["Dune du Pilat", "Pilat", "Dune du Pyla", "Pyla"],
+      "source": "https://fr.wikipedia.org/wiki/Dune_du_Pilat"
+    },
+    {
+      "id": "fra-006",
+      "difficulty": 2,
+      "prompt": "Quelle île française de la Méditerranée est surnommée l'île de Beauté ?",
+      "answers": ["Corse", "La Corse"],
+      "source": "https://fr.wikipedia.org/wiki/Corse"
+    },
+    {
+      "id": "fra-007",
+      "difficulty": 1,
+      "prompt": "Combien de régions compte la France métropolitaine depuis 2016 ?",
+      "answers": ["13", "treize"],
+      "fact": "Avec les 5 régions d'outre-mer, la France compte 18 régions.",
+      "source": "https://fr.wikipedia.org/wiki/R%C3%A9gion_fran%C3%A7aise"
+    },
+    {
+      "id": "fra-008",
+      "difficulty": 2,
+      "prompt": "Quelle est la capitale de la région Bretagne ?",
+      "answers": ["Rennes"],
+      "reject": ["Brest", "Nantes"],
+      "source": "https://fr.wikipedia.org/wiki/Rennes"
+    },
+    {
+      "id": "fra-009",
+      "difficulty": 2,
+      "prompt": "Quelle est la capitale de la région Occitanie ?",
+      "answers": ["Toulouse"],
+      "reject": ["Montpellier"],
+      "source": "https://fr.wikipedia.org/wiki/Occitanie_%28r%C3%A9gion_administrative%29"
+    },
+    {
+      "id": "fra-010",
+      "difficulty": 2,
+      "prompt": "Quelle est la capitale de la région Grand Est ?",
+      "answers": ["Strasbourg"],
+      "reject": ["Metz", "Reims", "Nancy"],
+      "source": "https://fr.wikipedia.org/wiki/Grand_Est"
+    },
+    {
+      "id": "fra-011",
+      "difficulty": 2,
+      "prompt": "Quelle est la capitale de la région Hauts-de-France ?",
+      "answers": ["Lille"],
+      "reject": ["Amiens"],
+      "source": "https://fr.wikipedia.org/wiki/Hauts-de-France"
+    },
+    {
+      "id": "fra-012",
+      "difficulty": 2,
+      "prompt": "Quelle est la capitale de la région Nouvelle-Aquitaine ?",
+      "answers": ["Bordeaux"],
+      "reject": ["Poitiers", "Limoges"],
+      "source": "https://fr.wikipedia.org/wiki/Nouvelle-Aquitaine"
+    },
+    {
+      "id": "fra-013",
+      "difficulty": 2,
+      "prompt": "Quelle est la capitale de la région Provence-Alpes-Côte d'Azur ?",
+      "answers": ["Marseille"],
+      "reject": ["Nice"],
+      "source": "https://fr.wikipedia.org/wiki/Provence-Alpes-C%C3%B4te_d%27Azur"
+    },
+    {
+      "id": "fra-014",
+      "difficulty": 2,
+      "prompt": "Quelle est la capitale de la région Normandie ?",
+      "answers": ["Rouen"],
+      "reject": ["Caen"],
+      "source": "https://fr.wikipedia.org/wiki/Normandie_%28r%C3%A9gion_administrative%29"
+    },
+    {
+      "id": "fra-015",
+      "difficulty": 2,
+      "prompt": "Quelle est la capitale de la région Pays de la Loire ?",
+      "answers": ["Nantes"],
+      "reject": ["Angers"],
+      "source": "https://fr.wikipedia.org/wiki/Pays_de_la_Loire"
+    },
+    {
+      "id": "fra-016",
+      "difficulty": 3,
+      "prompt": "Quelle est la capitale de la région Bourgogne-Franche-Comté ?",
+      "answers": ["Dijon"],
+      "reject": ["Besançon"],
+      "source": "https://fr.wikipedia.org/wiki/Bourgogne-Franche-Comt%C3%A9"
+    },
+    {
+      "id": "fra-017",
+      "difficulty": 3,
+      "prompt": "Quelle est la capitale de la région Centre-Val de Loire ?",
+      "answers": ["Orléans", "Orleans"],
+      "reject": ["Tours"],
+      "source": "https://fr.wikipedia.org/wiki/Centre-Val_de_Loire"
+    },
+    {
+      "id": "fra-018",
+      "difficulty": 3,
+      "prompt": "Quelle est la capitale de la région Auvergne-Rhône-Alpes ?",
+      "answers": ["Lyon"],
+      "reject": ["Clermont-Ferrand", "Grenoble"],
+      "source": "https://fr.wikipedia.org/wiki/Auvergne-Rh%C3%B4ne-Alpes"
+    },
+    {
+      "id": "fra-019",
+      "difficulty": 2,
+      "prompt": "Quel département porte le numéro 75 ?",
+      "answers": ["Paris"],
+      "source": "https://fr.wikipedia.org/wiki/Paris"
+    },
+    {
+      "id": "fra-020",
+      "difficulty": 2,
+      "prompt": "Quel numéro porte le département des Bouches-du-Rhône ?",
+      "answers": ["13", "treize"],
+      "source": "https://fr.wikipedia.org/wiki/Bouches-du-Rh%C3%B4ne"
+    },
+    {
+      "id": "fra-021",
+      "difficulty": 3,
+      "prompt": "Quel numéro porte le département du Nord ?",
+      "answers": ["59"],
+      "source": "https://fr.wikipedia.org/wiki/Nord_%28d%C3%A9partement_fran%C3%A7ais%29"
+    },
+    {
+      "id": "fra-022",
+      "difficulty": 3,
+      "prompt": "Quel numéro porte le département de la Gironde ?",
+      "answers": ["33"],
+      "source": "https://fr.wikipedia.org/wiki/Gironde_%28d%C3%A9partement%29"
+    },
+    {
+      "id": "fra-023",
+      "difficulty": 3,
+      "prompt": "Quel numéro porte le département du Rhône ?",
+      "answers": ["69"],
+      "source": "https://fr.wikipedia.org/wiki/Rh%C3%B4ne_%28d%C3%A9partement%29"
+    },
+    {
+      "id": "fra-024",
+      "difficulty": 2,
+      "prompt": "Quelle ville est surnommée la cité des Papes ?",
+      "answers": ["Avignon"],
+      "fact": "Les papes y ont résidé au XIVe siècle.",
+      "source": "https://fr.wikipedia.org/wiki/Avignon"
+    },
+    {
+      "id": "fra-025",
+      "difficulty": 3,
+      "prompt": "Quelle ville est surnommée la cité phocéenne ?",
+      "answers": ["Marseille"],
+      "fact": "Elle a été fondée par des marins grecs venus de Phocée.",
+      "source": "https://fr.wikipedia.org/wiki/Marseille"
+    },
+    {
+      "id": "fra-026",
+      "difficulty": 2,
+      "prompt": "Dans quelle ville se déroulent les 24 Heures automobiles les plus célèbres ?",
+      "answers": ["Le Mans", "Mans"],
+      "source": "https://fr.wikipedia.org/wiki/24_Heures_du_Mans"
+    },
+    {
+      "id": "fra-027",
+      "difficulty": 2,
+      "prompt": "Quelle ville bretonne est célèbre pour son festival interceltique ?",
+      "answers": ["Lorient"],
+      "source": "https://fr.wikipedia.org/wiki/Festival_interceltique_de_Lorient"
+    },
+    {
+      "id": "fra-028",
+      "difficulty": 2,
+      "prompt": "Dans quelle ville a lieu la Fête des lumières chaque mois de décembre ?",
+      "answers": ["Lyon"],
+      "source": "https://fr.wikipedia.org/wiki/F%C3%AAte_des_lumi%C3%A8res"
+    },
+    {
+      "id": "fra-029",
+      "difficulty": 2,
+      "prompt": "Quelle ville du Nord organise une immense braderie chaque premier week-end de septembre ?",
+      "answers": ["Lille"],
+      "source": "https://fr.wikipedia.org/wiki/Braderie_de_Lille"
+    },
+    {
+      "id": "fra-030",
+      "difficulty": 3,
+      "prompt": "Dans quelle ville se trouve le célèbre carnaval aux chars fleuris de la Côte d'Azur ?",
+      "answers": ["Nice"],
+      "reject": ["Menton"],
+      "source": "https://fr.wikipedia.org/wiki/Carnaval_de_Nice"
+    },
+    {
+      "id": "fra-031",
+      "difficulty": 2,
+      "prompt": "Quelle ville alsacienne accueille le Parlement européen ?",
+      "answers": ["Strasbourg"],
+      "reject": ["Colmar", "Bruxelles"],
+      "source": "https://fr.wikipedia.org/wiki/Parlement_europ%C3%A9en"
+    },
+    {
+      "id": "fra-032",
+      "difficulty": 2,
+      "prompt": "Quel département d'outre-mer se trouve en Amérique du Sud ?",
+      "answers": ["Guyane", "La Guyane", "Guyane française"],
+      "source": "https://fr.wikipedia.org/wiki/Guyane"
+    },
+    {
+      "id": "fra-033",
+      "difficulty": 2,
+      "prompt": "Quelle île française de l'océan Indien abrite le piton de la Fournaise ?",
+      "answers": ["La Réunion", "Réunion", "Reunion", "Île de la Réunion"],
+      "source": "https://fr.wikipedia.org/wiki/Piton_de_la_Fournaise"
+    },
+    {
+      "id": "fra-034",
+      "difficulty": 2,
+      "prompt": "Quelle est la préfecture de la Martinique ?",
+      "answers": ["Fort-de-France", "Fort de France"],
+      "source": "https://fr.wikipedia.org/wiki/Fort-de-France"
+    },
+    {
+      "id": "fra-035",
+      "difficulty": 3,
+      "prompt": "Quel département français se trouve dans l'archipel des Comores ?",
+      "answers": ["Mayotte"],
+      "source": "https://fr.wikipedia.org/wiki/Mayotte"
+    },
+    {
+      "id": "fra-036",
+      "difficulty": 2,
+      "prompt": "Quel bras de mer sépare la France de l'Angleterre ?",
+      "answers": ["Manche", "La Manche"],
+      "source": "https://fr.wikipedia.org/wiki/Manche_%28mer%29"
+    },
+    {
+      "id": "fra-037",
+      "difficulty": 2,
+      "prompt": "Quel lac alpin est partagé entre la France et la Suisse ?",
+      "answers": ["Léman", "Leman", "Lac Léman", "Lac de Genève"],
+      "source": "https://fr.wikipedia.org/wiki/L%C3%A9man"
+    },
+    {
+      "id": "fra-038",
+      "difficulty": 3,
+      "prompt": "Quel est le plus grand lac naturel entièrement français ?",
+      "answers": ["Lac du Bourget", "Bourget"],
+      "reject": ["Annecy", "Léman"],
+      "source": "https://fr.wikipedia.org/wiki/Lac_du_Bourget"
+    },
+    {
+      "id": "fra-039",
+      "difficulty": 2,
+      "prompt": "Quelle ville est la préfecture du Calvados ?",
+      "answers": ["Caen"],
+      "source": "https://fr.wikipedia.org/wiki/Caen"
+    },
+    {
+      "id": "fra-040",
+      "difficulty": 3,
+      "prompt": "Quelle ville est la préfecture de la Haute-Savoie ?",
+      "answers": ["Annecy"],
+      "reject": ["Chambéry"],
+      "source": "https://fr.wikipedia.org/wiki/Annecy"
+    },
+    {
+      "id": "fra-041",
+      "difficulty": 3,
+      "prompt": "Quelle ville est la préfecture du Finistère ?",
+      "answers": ["Quimper"],
+      "reject": ["Brest"],
+      "source": "https://fr.wikipedia.org/wiki/Quimper"
+    },
+    {
+      "id": "fra-042",
+      "difficulty": 3,
+      "prompt": "Quelle ville est la préfecture du Pas-de-Calais ?",
+      "answers": ["Arras"],
+      "reject": ["Calais", "Lens"],
+      "source": "https://fr.wikipedia.org/wiki/Arras"
+    },
+    {
+      "id": "fra-043",
+      "difficulty": 3,
+      "prompt": "Quelle ville est la préfecture de la Moselle ?",
+      "answers": ["Metz"],
+      "source": "https://fr.wikipedia.org/wiki/Metz"
+    },
+    {
+      "id": "fra-044",
+      "difficulty": 2,
+      "prompt": "Combien de départements compte la France, outre-mer compris ?",
+      "answers": ["101"],
+      "source": "https://fr.wikipedia.org/wiki/D%C3%A9partement_fran%C3%A7ais"
+    },
+    {
+      "id": "fra-045",
+      "difficulty": 2,
+      "prompt": "Quel prénom porte la figure féminine qui incarne la République française ?",
+      "answers": ["Marianne"],
+      "source": "https://fr.wikipedia.org/wiki/Marianne"
+    },
+    {
+      "id": "fra-046",
+      "difficulty": 1,
+      "prompt": "Quelle est la devise de la République française ?",
+      "answers": ["Liberté, Égalité, Fraternité", "Liberte Egalite Fraternite"],
+      "source": "https://fr.wikipedia.org/wiki/Libert%C3%A9%2C_%C3%89galit%C3%A9%2C_Fraternit%C3%A9"
+    },
+    {
+      "id": "fra-047",
+      "difficulty": 2,
+      "prompt": "Quelle est la date de la fête nationale française ?",
+      "answers": ["14 juillet", "14/07"],
+      "source": "https://fr.wikipedia.org/wiki/F%C3%AAte_nationale_fran%C3%A7aise"
+    },
+    {
+      "id": "fra-048",
+      "difficulty": 3,
+      "prompt": "Dans quelle ville est né Napoléon Bonaparte ?",
+      "answers": ["Ajaccio"],
+      "reject": ["Bastia"],
+      "source": "https://fr.wikipedia.org/wiki/Napol%C3%A9on_Ier"
+    },
+    {
+      "id": "fra-049",
+      "difficulty": 2,
+      "prompt": "Quel est le plus grand port de pêche de France, dans le Pas-de-Calais ?",
+      "answers": ["Boulogne-sur-Mer", "Boulogne sur Mer", "Boulogne"],
+      "source": "https://fr.wikipedia.org/wiki/Boulogne-sur-Mer"
+    },
+    {
+      "id": "fra-050",
+      "difficulty": 3,
+      "prompt": "Quel est le département le plus peuplé de France ?",
+      "answers": ["Nord", "Le Nord"],
+      "reject": ["Paris"],
+      "source": "https://fr.wikipedia.org/wiki/Nord_%28d%C3%A9partement_fran%C3%A7ais%29"
+    },
+    {
+      "id": "fra-051",
+      "difficulty": 3,
+      "prompt": "Quel est le département le moins peuplé de France métropolitaine ?",
+      "answers": ["Lozère", "Lozere"],
+      "reject": ["Creuse"],
+      "source": "https://fr.wikipedia.org/wiki/Loz%C3%A8re"
+    },
+    {
+      "id": "fra-052",
+      "difficulty": 2,
+      "prompt": "Quelle région française est connue pour ses champs de lavande ?",
+      "answers": ["Provence", "Provence-Alpes-Côte d'Azur", "PACA"],
+      "source": "https://fr.wikipedia.org/wiki/Lavande"
+    },
+    {
+      "id": "fra-053",
+      "difficulty": 2,
+      "prompt": "Quelle ville est la capitale mondiale du parfum, dans les Alpes-Maritimes ?",
+      "answers": ["Grasse"],
+      "source": "https://fr.wikipedia.org/wiki/Grasse"
+    },
+    {
+      "id": "fra-054",
+      "difficulty": 2,
+      "prompt": "Quel fleuve forme une partie de la frontière entre la France et l'Allemagne ?",
+      "answers": ["Rhin", "Le Rhin"],
+      "source": "https://fr.wikipedia.org/wiki/Rhin"
+    },
+    {
+      "id": "fra-055",
+      "difficulty": 3,
+      "prompt": "Quelle ville de Gironde est célèbre pour ses huîtres et son bassin ?",
+      "answers": ["Arcachon"],
+      "source": "https://fr.wikipedia.org/wiki/Bassin_d%27Arcachon"
+    },
+    {
+      "id": "fra-056",
+      "difficulty": 2,
+      "prompt": "Quelle région française a pour emblème l'hermine ?",
+      "answers": ["Bretagne"],
+      "source": "https://fr.wikipedia.org/wiki/Hermine_%28h%C3%A9raldique%29"
+    },
+    {
+      "id": "fra-057",
+      "difficulty": 2,
+      "prompt": "Comment s'appelle le drapeau breton, noir et blanc ?",
+      "answers": ["Gwenn ha du", "Gwenn-ha-du"],
+      "source": "https://fr.wikipedia.org/wiki/Gwenn_ha_du"
+    },
+    {
+      "id": "fra-058",
+      "difficulty": 3,
+      "prompt": "Quelle principauté de la Côte d'Azur, voisine de Nice, est le deuxième plus petit État du monde ?",
+      "answers": ["Monaco"],
+      "reject": ["Andorre"],
+      "source": "https://fr.wikipedia.org/wiki/Monaco"
+    },
+    {
+      "id": "fra-059",
+      "difficulty": 3,
+      "prompt": "Quelle ville est la plus peuplée de Corse ?",
+      "answers": ["Ajaccio"],
+      "reject": ["Bastia"],
+      "source": "https://fr.wikipedia.org/wiki/Ajaccio"
+    },
+    {
+      "id": "fra-060",
+      "difficulty": 2,
+      "prompt": "Quel viaduc, le plus haut pont du monde, enjambe le Tarn dans l'Aveyron ?",
+      "answers": ["Viaduc de Millau", "Millau"],
+      "source": "https://fr.wikipedia.org/wiki/Viaduc_de_Millau"
+    },
+    {
+      "id": "fra-061",
+      "difficulty": 2,
+      "prompt": "Quel quartier d'affaires aux gratte-ciel se trouve à l'ouest de Paris ?",
+      "answers": ["La Défense", "Défense", "Defense"],
+      "source": "https://fr.wikipedia.org/wiki/La_D%C3%A9fense"
+    }
+  ]
+}

@@ -1,0 +1,397 @@
+{
+  "theme": "espace",
+  "questions": [
+    {
+      "id": "esp-001",
+      "difficulty": 2,
+      "prompt": "Quelle planète est la plus éloignée du Soleil ?",
+      "answers": ["Neptune"],
+      "reject": ["Pluton", "Uranus"],
+      "source": "https://fr.wikipedia.org/wiki/Neptune_%28plan%C3%A8te%29"
+    },
+    {
+      "id": "esp-002",
+      "difficulty": 2,
+      "prompt": "Quelle planète tourne autour du Soleil couchée sur le côté ?",
+      "answers": ["Uranus"],
+      "source": "https://fr.wikipedia.org/wiki/Uranus_%28plan%C3%A8te%29"
+    },
+    {
+      "id": "esp-003",
+      "difficulty": 2,
+      "prompt": "Quelle planète est la troisième en partant du Soleil ?",
+      "answers": ["Terre", "La Terre"],
+      "source": "https://fr.wikipedia.org/wiki/Terre"
+    },
+    {
+      "id": "esp-004",
+      "difficulty": 2,
+      "prompt": "Quel ancien membre du système solaire a été déclassé en planète naine en 2006 ?",
+      "answers": ["Pluton"],
+      "source": "https://fr.wikipedia.org/wiki/Pluton_%28plan%C3%A8te_naine%29"
+    },
+    {
+      "id": "esp-005",
+      "difficulty": 2,
+      "prompt": "Comment s'appelle la tempête géante qui tourne sur Jupiter depuis des siècles ?",
+      "answers": ["Grande Tache rouge", "Tache rouge", "La Grande Tache rouge"],
+      "source": "https://fr.wikipedia.org/wiki/Grande_Tache_rouge"
+    },
+    {
+      "id": "esp-006",
+      "difficulty": 3,
+      "prompt": "Quel est le plus haut volcan connu du système solaire, sur Mars ?",
+      "answers": ["Olympus Mons", "Mont Olympe"],
+      "source": "https://fr.wikipedia.org/wiki/Olympus_Mons"
+    },
+    {
+      "id": "esp-007",
+      "difficulty": 3,
+      "prompt": "Quel est le plus grand satellite naturel du système solaire, autour de Jupiter ?",
+      "answers": ["Ganymède", "Ganymede"],
+      "reject": ["Titan"],
+      "source": "https://fr.wikipedia.org/wiki/Ganym%C3%A8de_%28lune%29"
+    },
+    {
+      "id": "esp-008",
+      "difficulty": 3,
+      "prompt": "Quelle lune de Saturne possède une épaisse atmosphère ?",
+      "answers": ["Titan"],
+      "source": "https://fr.wikipedia.org/wiki/Titan_%28lune%29"
+    },
+    {
+      "id": "esp-009",
+      "difficulty": 3,
+      "prompt": "Comment s'appellent les deux petites lunes de Mars ?",
+      "answers": ["Phobos et Déimos", "Phobos et Deimos", "Phobos", "Deimos", "Déimos"],
+      "source": "https://fr.wikipedia.org/wiki/Satellites_naturels_de_Mars"
+    },
+    {
+      "id": "esp-010",
+      "difficulty": 2,
+      "prompt": "Combien de temps met la Terre pour faire le tour du Soleil, en jours, environ ?",
+      "answers": ["365", "365,25", "365.25"],
+      "source": "https://fr.wikipedia.org/wiki/Ann%C3%A9e"
+    },
+    {
+      "id": "esp-011",
+      "difficulty": 2,
+      "prompt": "Combien de temps met la Terre pour tourner sur elle-même, en heures, environ ?",
+      "answers": ["24", "vingt-quatre"],
+      "source": "https://fr.wikipedia.org/wiki/Jour"
+    },
+    {
+      "id": "esp-012",
+      "difficulty": 2,
+      "prompt": "Quel phénomène se produit quand la Lune passe devant le Soleil ?",
+      "answers": ["Éclipse solaire", "Eclipse solaire", "Éclipse de Soleil", "Eclipse"],
+      "reject": ["Éclipse lunaire"],
+      "source": "https://fr.wikipedia.org/wiki/%C3%89clipse_solaire"
+    },
+    {
+      "id": "esp-013",
+      "difficulty": 2,
+      "prompt": "Comment appelle-t-on une étoile filante qui atteint le sol ?",
+      "answers": ["Météorite", "Meteorite"],
+      "reject": ["Météore", "Comète"],
+      "source": "https://fr.wikipedia.org/wiki/M%C3%A9t%C3%A9orite"
+    },
+    {
+      "id": "esp-014",
+      "difficulty": 2,
+      "prompt": "Quelle comète célèbre revient près de la Terre tous les 76 ans environ ?",
+      "answers": ["Comète de Halley", "Halley"],
+      "source": "https://fr.wikipedia.org/wiki/Com%C3%A8te_de_Halley"
+    },
+    {
+      "id": "esp-015",
+      "difficulty": 2,
+      "prompt": "Quelle constellation du nord a la forme d'une casserole ?",
+      "answers": ["Grande Ourse", "La Grande Ourse"],
+      "reject": ["Petite Ourse"],
+      "source": "https://fr.wikipedia.org/wiki/Grande_Ourse"
+    },
+    {
+      "id": "esp-016",
+      "difficulty": 2,
+      "prompt": "Quelle étoile indique le nord, au bout de la Petite Ourse ?",
+      "answers": ["Étoile polaire", "Etoile polaire", "Polaris"],
+      "source": "https://fr.wikipedia.org/wiki/%C3%89toile_polaire"
+    },
+    {
+      "id": "esp-017",
+      "difficulty": 3,
+      "prompt": "Quelle est l'étoile la plus brillante du ciel nocturne ?",
+      "answers": ["Sirius"],
+      "reject": ["Vénus", "Étoile polaire"],
+      "source": "https://fr.wikipedia.org/wiki/Sirius"
+    },
+    {
+      "id": "esp-018",
+      "difficulty": 3,
+      "prompt": "Quelle galaxie voisine se dirige vers la Voie lactée ?",
+      "answers": ["Andromède", "Andromede", "Galaxie d'Andromède"],
+      "source": "https://fr.wikipedia.org/wiki/Galaxie_d%27Androm%C3%A8de"
+    },
+    {
+      "id": "esp-019",
+      "difficulty": 2,
+      "prompt": "Comment appelle-t-on la planète Vénus quand elle brille au lever ou au coucher du soleil ?",
+      "answers": ["Étoile du berger", "Etoile du berger"],
+      "source": "https://fr.wikipedia.org/wiki/V%C3%A9nus_%28plan%C3%A8te%29"
+    },
+    {
+      "id": "esp-020",
+      "difficulty": 2,
+      "prompt": "Quelle agence spatiale américaine a lancé les missions Apollo ?",
+      "answers": ["NASA", "La NASA"],
+      "source": "https://fr.wikipedia.org/wiki/National_Aeronautics_and_Space_Administration"
+    },
+    {
+      "id": "esp-021",
+      "difficulty": 2,
+      "prompt": "Quelle est l'abréviation de l'Agence spatiale européenne ?",
+      "answers": ["ESA"],
+      "source": "https://fr.wikipedia.org/wiki/Agence_spatiale_europ%C3%A9enne"
+    },
+    {
+      "id": "esp-022",
+      "difficulty": 2,
+      "prompt": "Depuis quel territoire français d'Amérique du Sud décollent les fusées Ariane ?",
+      "answers": ["Guyane", "Guyane française", "Kourou"],
+      "source": "https://fr.wikipedia.org/wiki/Centre_spatial_guyanais"
+    },
+    {
+      "id": "esp-023",
+      "difficulty": 2,
+      "prompt": "Quelle chienne soviétique a été le premier animal mis en orbite, en 1957 ?",
+      "answers": ["Laïka", "Laika"],
+      "source": "https://fr.wikipedia.org/wiki/La%C3%AFka"
+    },
+    {
+      "id": "esp-024",
+      "difficulty": 2,
+      "prompt": "Comment s'appelle le premier satellite artificiel, lancé par l'URSS en 1957 ?",
+      "answers": ["Spoutnik", "Spoutnik 1", "Sputnik"],
+      "source": "https://fr.wikipedia.org/wiki/Spoutnik_1"
+    },
+    {
+      "id": "esp-025",
+      "difficulty": 3,
+      "prompt": "Quelle est la première femme à être allée dans l'espace, en 1963 ?",
+      "answers": ["Valentina Terechkova", "Terechkova", "Tereshkova"],
+      "lastNameOk": true,
+      "source": "https://fr.wikipedia.org/wiki/Valentina_Terechkova"
+    },
+    {
+      "id": "esp-026",
+      "difficulty": 2,
+      "prompt": "Quel astronaute français a vécu deux missions à bord de la Station spatiale internationale, en 2016 et 2021 ?",
+      "answers": ["Thomas Pesquet", "Pesquet"],
+      "lastNameOk": true,
+      "source": "https://fr.wikipedia.org/wiki/Thomas_Pesquet"
+    },
+    {
+      "id": "esp-027",
+      "difficulty": 3,
+      "prompt": "Quel est le prénom de Buzz Aldrin, le deuxième homme à marcher sur la Lune ?",
+      "answers": ["Edwin"],
+      "fact": "Il est né Edwin Aldrin. Buzz, son surnom d'enfance, est devenu son nom officiel en 1988.",
+      "source": "https://fr.wikipedia.org/wiki/Buzz_Aldrin"
+    },
+    {
+      "id": "esp-028",
+      "difficulty": 2,
+      "prompt": "Quel est le nom de la mission qui a posé les premiers hommes sur la Lune ?",
+      "answers": ["Apollo 11", "Apollo XI"],
+      "source": "https://fr.wikipedia.org/wiki/Apollo_11"
+    },
+    {
+      "id": "esp-029",
+      "difficulty": 2,
+      "prompt": "Quelle mission Apollo a connu un grave accident, avec la phrase « Houston, nous avons un problème » ?",
+      "answers": ["Apollo 13", "Apollo XIII"],
+      "source": "https://fr.wikipedia.org/wiki/Apollo_13"
+    },
+    {
+      "id": "esp-030",
+      "difficulty": 2,
+      "prompt": "Quel est le sigle de la Station spatiale internationale ?",
+      "answers": ["ISS"],
+      "source": "https://fr.wikipedia.org/wiki/Station_spatiale_internationale"
+    },
+    {
+      "id": "esp-031",
+      "difficulty": 3,
+      "prompt": "Comment s'appelait la station spatiale soviétique puis russe, en orbite de 1986 à 2001 ?",
+      "answers": ["Mir"],
+      "source": "https://fr.wikipedia.org/wiki/Mir_%28station_spatiale%29"
+    },
+    {
+      "id": "esp-032",
+      "difficulty": 3,
+      "prompt": "Quel télescope spatial, lancé en 1990, porte le nom d'un astronome américain ?",
+      "answers": ["Hubble", "Télescope spatial Hubble"],
+      "source": "https://fr.wikipedia.org/wiki/T%C3%A9lescope_spatial_Hubble"
+    },
+    {
+      "id": "esp-033",
+      "difficulty": 3,
+      "prompt": "Quel télescope spatial, lancé en 2021, a succédé à Hubble ?",
+      "answers": ["James Webb", "Télescope spatial James-Webb", "JWST", "Webb"],
+      "source": "https://fr.wikipedia.org/wiki/T%C3%A9lescope_spatial_James-Webb"
+    },
+    {
+      "id": "esp-034",
+      "difficulty": 3,
+      "prompt": "Comment s'appelle le robot de la NASA arrivé sur Mars en 2021 ?",
+      "answers": ["Perseverance"],
+      "reject": ["Curiosity"],
+      "source": "https://fr.wikipedia.org/wiki/Perseverance_%28rover%29"
+    },
+    {
+      "id": "esp-035",
+      "difficulty": 3,
+      "prompt": "Quelle entreprise d'Elon Musk fabrique les fusées Falcon ?",
+      "answers": ["SpaceX", "Space X"],
+      "reject": ["Tesla", "Blue Origin"],
+      "source": "https://fr.wikipedia.org/wiki/SpaceX"
+    },
+    {
+      "id": "esp-036",
+      "difficulty": 2,
+      "prompt": "Comment appelle-t-on un astre si dense que même la lumière ne peut en sortir ?",
+      "answers": ["Trou noir", "Un trou noir"],
+      "source": "https://fr.wikipedia.org/wiki/Trou_noir"
+    },
+    {
+      "id": "esp-037",
+      "difficulty": 2,
+      "prompt": "Comment appelle-t-on la distance parcourue par la lumière en un an ?",
+      "answers": ["Année-lumière", "Annee lumiere", "Année lumière"],
+      "source": "https://fr.wikipedia.org/wiki/Ann%C3%A9e-lumi%C3%A8re"
+    },
+    {
+      "id": "esp-038",
+      "difficulty": 3,
+      "prompt": "Quelle théorie décrit la naissance de l'Univers il y a environ 13,8 milliards d'années ?",
+      "answers": ["Big Bang", "Le Big Bang"],
+      "source": "https://fr.wikipedia.org/wiki/Big_Bang"
+    },
+    {
+      "id": "esp-039",
+      "difficulty": 3,
+      "prompt": "Quelle ceinture d'astéroïdes se trouve entre Mars et Jupiter ?",
+      "answers": [
+        "Ceinture principale",
+        "Ceinture d'astéroïdes",
+        "Ceinture principale d'astéroïdes"
+      ],
+      "source": "https://fr.wikipedia.org/wiki/Ceinture_d%27ast%C3%A9ro%C3%AFdes"
+    },
+    {
+      "id": "esp-040",
+      "difficulty": 3,
+      "prompt": "Comment appelle-t-on les lumières colorées qui dansent dans le ciel près des pôles ?",
+      "answers": [
+        "Aurores polaires",
+        "Aurore polaire",
+        "Aurore boréale",
+        "Aurores boréales",
+        "Aurore australe"
+      ],
+      "source": "https://fr.wikipedia.org/wiki/Aurore_polaire"
+    },
+    {
+      "id": "esp-041",
+      "difficulty": 2,
+      "prompt": "Comment appelle-t-on la Lune quand on la voit entièrement éclairée ?",
+      "answers": ["Pleine lune", "La pleine lune"],
+      "reject": ["Nouvelle lune"],
+      "source": "https://fr.wikipedia.org/wiki/Pleine_lune"
+    },
+    {
+      "id": "esp-042",
+      "difficulty": 3,
+      "prompt": "Combien de jours dure à peu près un cycle complet de la Lune ?",
+      "answers": ["29", "29,5", "29.5", "30"],
+      "fact": "Un mois lunaire dure 29 jours et demi.",
+      "source": "https://fr.wikipedia.org/wiki/Lunaison"
+    },
+    {
+      "id": "esp-043",
+      "difficulty": 2,
+      "prompt": "Quelle face de la Lune ne voit-on jamais depuis la Terre ?",
+      "answers": ["Face cachée", "La face cachée"],
+      "source": "https://fr.wikipedia.org/wiki/Face_cach%C3%A9e_de_la_Lune"
+    },
+    {
+      "id": "esp-044",
+      "difficulty": 3,
+      "prompt": "Quel astronome polonais a placé le Soleil au centre de l'Univers au XVIe siècle ?",
+      "answers": ["Nicolas Copernic", "Copernic"],
+      "lastNameOk": true,
+      "source": "https://fr.wikipedia.org/wiki/Nicolas_Copernic"
+    },
+    {
+      "id": "esp-045",
+      "difficulty": 3,
+      "prompt": "Quelle est la planète la plus petite du système solaire ?",
+      "answers": ["Mercure"],
+      "reject": ["Pluton", "Mars"],
+      "source": "https://fr.wikipedia.org/wiki/Mercure_%28plan%C3%A8te%29"
+    },
+    {
+      "id": "esp-046",
+      "difficulty": 3,
+      "prompt": "Combien de lunes possède la planète Vénus ?",
+      "answers": ["0", "zéro", "aucune"],
+      "source": "https://fr.wikipedia.org/wiki/V%C3%A9nus_%28plan%C3%A8te%29"
+    },
+    {
+      "id": "esp-047",
+      "difficulty": 2,
+      "prompt": "Quel gaz compose principalement le Soleil ?",
+      "answers": ["Hydrogène", "Hydrogene"],
+      "reject": ["Hélium"],
+      "source": "https://fr.wikipedia.org/wiki/Soleil"
+    },
+    {
+      "id": "esp-048",
+      "difficulty": 3,
+      "prompt": "De quelle couleur sont les étoiles les plus chaudes ?",
+      "answers": ["Bleu", "Bleue", "Bleues"],
+      "reject": ["Rouge"],
+      "source": "https://fr.wikipedia.org/wiki/Classification_spectrale"
+    },
+    {
+      "id": "esp-049",
+      "difficulty": 3,
+      "prompt": "Quel est le prénom du premier Français parti dans l'espace en 1982, Chrétien ?",
+      "answers": ["Jean-Loup", "Jean Loup"],
+      "source": "https://fr.wikipedia.org/wiki/Jean-Loup_Chr%C3%A9tien"
+    },
+    {
+      "id": "esp-050",
+      "difficulty": 2,
+      "prompt": "Comment s'appelle la combinaison qui permet aux astronautes de sortir dans l'espace ?",
+      "answers": ["Scaphandre", "Scaphandre spatial"],
+      "source": "https://fr.wikipedia.org/wiki/Scaphandre_spatial"
+    },
+    {
+      "id": "esp-051",
+      "difficulty": 3,
+      "prompt": "Combien de signes compte le zodiaque ?",
+      "answers": ["12", "douze"],
+      "source": "https://fr.wikipedia.org/wiki/Zodiaque"
+    },
+    {
+      "id": "esp-052",
+      "difficulty": 3,
+      "prompt": "Quelle planète a une journée plus longue que son année ?",
+      "answers": ["Vénus", "Venus"],
+      "fact": "Vénus tourne très lentement sur elle-même : 243 jours terrestres.",
+      "source": "https://fr.wikipedia.org/wiki/V%C3%A9nus_%28plan%C3%A8te%29"
+    }
+  ]
+}

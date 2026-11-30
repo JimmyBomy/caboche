@@ -1,0 +1,444 @@
+{
+  "theme": "bd",
+  "questions": [
+    {
+      "id": "bd-001",
+      "difficulty": 1,
+      "prompt": "Comment s'appelle le petit chien blanc de Tintin ?",
+      "answers": ["Milou"],
+      "source": "https://fr.wikipedia.org/wiki/Milou"
+    },
+    {
+      "id": "bd-002",
+      "difficulty": 2,
+      "prompt": "Quel capitaine, ami de Tintin, jure « Mille millions de mille sabords » ?",
+      "answers": ["Haddock", "Capitaine Haddock"],
+      "source": "https://fr.wikipedia.org/wiki/Capitaine_Haddock"
+    },
+    {
+      "id": "bd-003",
+      "difficulty": 2,
+      "prompt": "Quel professeur, inventeur un peu sourd, est un ami de Tintin ?",
+      "answers": ["Tournesol", "Professeur Tournesol", "Tryphon Tournesol"],
+      "source": "https://fr.wikipedia.org/wiki/Professeur_Tournesol"
+    },
+    {
+      "id": "bd-004",
+      "difficulty": 2,
+      "prompt": "Comment s'appellent les deux policiers moustachus de Tintin ?",
+      "answers": ["Dupond et Dupont", "Dupont et Dupond", "Dupont", "Dupond", "Les Dupondt"],
+      "source": "https://fr.wikipedia.org/wiki/Dupond_et_Dupont"
+    },
+    {
+      "id": "bd-005",
+      "difficulty": 2,
+      "prompt": "Comment s'appelle le château du capitaine Haddock ?",
+      "answers": ["Moulinsart", "Château de Moulinsart"],
+      "source": "https://fr.wikipedia.org/wiki/Ch%C3%A2teau_de_Moulinsart"
+    },
+    {
+      "id": "bd-006",
+      "difficulty": 2,
+      "prompt": "Quelle potion donne une force surhumaine aux Gaulois d'Astérix ?",
+      "answers": ["Potion magique", "La potion magique"],
+      "source": "https://fr.wikipedia.org/wiki/Potion_magique"
+    },
+    {
+      "id": "bd-007",
+      "difficulty": 2,
+      "prompt": "Comment s'appelle le druide du village d'Astérix ?",
+      "answers": ["Panoramix"],
+      "source": "https://fr.wikipedia.org/wiki/Panoramix"
+    },
+    {
+      "id": "bd-008",
+      "difficulty": 2,
+      "prompt": "Comment s'appelle le petit chien d'Obélix ?",
+      "answers": ["Idéfix", "Idefix"],
+      "source": "https://fr.wikipedia.org/wiki/Id%C3%A9fix"
+    },
+    {
+      "id": "bd-009",
+      "difficulty": 2,
+      "prompt": "Comment s'appelle le barde que personne ne veut entendre chanter, dans Astérix ?",
+      "answers": ["Assurancetourix"],
+      "source": "https://fr.wikipedia.org/wiki/Assurancetourix"
+    },
+    {
+      "id": "bd-010",
+      "difficulty": 2,
+      "prompt": "Comment s'appelle le chef du village d'Astérix ?",
+      "answers": ["Abraracourcix"],
+      "source": "https://fr.wikipedia.org/wiki/Abraracourcix"
+    },
+    {
+      "id": "bd-011",
+      "difficulty": 2,
+      "prompt": "De quoi le chef Abraracourcix a-t-il peur ?",
+      "answers": [
+        "Que le ciel lui tombe sur la tête",
+        "Le ciel lui tombe sur la tête",
+        "Le ciel",
+        "Que le ciel tombe"
+      ],
+      "source": "https://fr.wikipedia.org/wiki/Abraracourcix"
+    },
+    {
+      "id": "bd-012",
+      "difficulty": 2,
+      "prompt": "Quel cow-boy tire plus vite que son ombre ?",
+      "answers": ["Lucky Luke"],
+      "source": "https://fr.wikipedia.org/wiki/Lucky_Luke"
+    },
+    {
+      "id": "bd-013",
+      "difficulty": 2,
+      "prompt": "Comment s'appelle le cheval de Lucky Luke ?",
+      "answers": ["Jolly Jumper"],
+      "source": "https://fr.wikipedia.org/wiki/Jolly_Jumper"
+    },
+    {
+      "id": "bd-014",
+      "difficulty": 2,
+      "prompt": "Quels quatre frères bandits poursuivent Lucky Luke ?",
+      "answers": ["Dalton", "Les Dalton", "Les frères Dalton", "Daltons"],
+      "source": "https://fr.wikipedia.org/wiki/Fr%C3%A8res_Dalton"
+    },
+    {
+      "id": "bd-015",
+      "difficulty": 2,
+      "prompt": "Comment s'appelle le chien le plus bête de l'Ouest, dans Lucky Luke ?",
+      "answers": ["Rantanplan"],
+      "source": "https://fr.wikipedia.org/wiki/Rantanplan"
+    },
+    {
+      "id": "bd-016",
+      "difficulty": 2,
+      "prompt": "Quels petits êtres bleus vivent dans des champignons ?",
+      "answers": ["Schtroumpfs", "Les Schtroumpfs", "Schtroumpf"],
+      "source": "https://fr.wikipedia.org/wiki/Les_Schtroumpfs"
+    },
+    {
+      "id": "bd-017",
+      "difficulty": 2,
+      "prompt": "Quel sorcier veut attraper les Schtroumpfs avec son chat Azraël ?",
+      "answers": ["Gargamel"],
+      "source": "https://fr.wikipedia.org/wiki/Gargamel"
+    },
+    {
+      "id": "bd-018",
+      "difficulty": 2,
+      "prompt": "Quel dessinateur belge a créé les Schtroumpfs ?",
+      "answers": ["Peyo"],
+      "source": "https://fr.wikipedia.org/wiki/Peyo"
+    },
+    {
+      "id": "bd-019",
+      "difficulty": 2,
+      "prompt": "Quel employé gaffeur travaille au journal de Spirou ?",
+      "answers": ["Gaston Lagaffe", "Gaston"],
+      "source": "https://fr.wikipedia.org/wiki/Gaston_Lagaffe"
+    },
+    {
+      "id": "bd-020",
+      "difficulty": 2,
+      "prompt": "Quel animal imaginaire à longue queue a été inventé dans Spirou et Fantasio ?",
+      "answers": ["Marsupilami"],
+      "source": "https://fr.wikipedia.org/wiki/Marsupilami"
+    },
+    {
+      "id": "bd-021",
+      "difficulty": 2,
+      "prompt": "Quel écolier de BD suisse, à la mèche blonde dressée sur la tête, dit souvent « Tchô » ?",
+      "answers": ["Titeuf"],
+      "source": "https://fr.wikipedia.org/wiki/Titeuf"
+    },
+    {
+      "id": "bd-022",
+      "difficulty": 3,
+      "prompt": "Quel dessinateur suisse a créé Titeuf ?",
+      "answers": ["Zep"],
+      "source": "https://fr.wikipedia.org/wiki/Zep_%28auteur%29"
+    },
+    {
+      "id": "bd-023",
+      "difficulty": 2,
+      "prompt": "Quel chat paresseux, fan de lasagnes, déteste les lundis ?",
+      "answers": ["Garfield"],
+      "source": "https://fr.wikipedia.org/wiki/Garfield"
+    },
+    {
+      "id": "bd-024",
+      "difficulty": 2,
+      "prompt": "Quel petit garçon de BD parle à son tigre en peluche Hobbes ?",
+      "answers": ["Calvin", "Calvin et Hobbes"],
+      "source": "https://fr.wikipedia.org/wiki/Calvin_et_Hobbes"
+    },
+    {
+      "id": "bd-025",
+      "difficulty": 2,
+      "prompt": "Quel chien de Charlie Brown dort sur le toit de sa niche ?",
+      "answers": ["Snoopy"],
+      "source": "https://fr.wikipedia.org/wiki/Snoopy"
+    },
+    {
+      "id": "bd-026",
+      "difficulty": 2,
+      "prompt": "Quelle petite fille argentine de BD déteste la soupe ?",
+      "answers": ["Mafalda"],
+      "source": "https://fr.wikipedia.org/wiki/Mafalda"
+    },
+    {
+      "id": "bd-027",
+      "difficulty": 2,
+      "prompt": "Quel festival international de la BD a lieu chaque année en Charente ?",
+      "answers": ["Angoulême", "Angouleme", "Festival d'Angoulême"],
+      "source": "https://fr.wikipedia.org/wiki/Festival_international_de_la_bande_dessin%C3%A9e_d%27Angoul%C3%AAme"
+    },
+    {
+      "id": "bd-028",
+      "difficulty": 2,
+      "prompt": "Comment s'appellent les bandes dessinées japonaises ?",
+      "answers": ["Mangas", "Manga"],
+      "source": "https://fr.wikipedia.org/wiki/Manga"
+    },
+    {
+      "id": "bd-029",
+      "difficulty": 2,
+      "prompt": "Dans quel sens se lit un manga traditionnel ?",
+      "answers": ["De droite à gauche", "Droite à gauche", "De droite a gauche"],
+      "source": "https://fr.wikipedia.org/wiki/Manga"
+    },
+    {
+      "id": "bd-030",
+      "difficulty": 2,
+      "prompt": "Quel manga suit Son Goku à la recherche de sept boules magiques ?",
+      "answers": ["Dragon Ball"],
+      "source": "https://fr.wikipedia.org/wiki/Dragon_Ball"
+    },
+    {
+      "id": "bd-031",
+      "difficulty": 3,
+      "prompt": "Quel mangaka a créé Dragon Ball ?",
+      "answers": ["Akira Toriyama", "Toriyama"],
+      "lastNameOk": true,
+      "source": "https://fr.wikipedia.org/wiki/Akira_Toriyama"
+    },
+    {
+      "id": "bd-032",
+      "difficulty": 2,
+      "prompt": "Quel manga met en scène des humains réfugiés derrière des murs face à des Titans ?",
+      "answers": [
+        "L'Attaque des Titans",
+        "Attaque des Titans",
+        "Shingeki no Kyojin",
+        "Attack on Titan"
+      ],
+      "source": "https://fr.wikipedia.org/wiki/L%27Attaque_des_Titans"
+    },
+    {
+      "id": "bd-033",
+      "difficulty": 2,
+      "prompt": "Quel manga suit un lycéen qui trouve un cahier capable de tuer ?",
+      "answers": ["Death Note"],
+      "source": "https://fr.wikipedia.org/wiki/Death_Note"
+    },
+    {
+      "id": "bd-034",
+      "difficulty": 2,
+      "prompt": "Quel manga suit des chasseurs de démons, dont Tanjiro Kamado ?",
+      "answers": ["Demon Slayer", "Kimetsu no Yaiba"],
+      "source": "https://fr.wikipedia.org/wiki/Demon_Slayer"
+    },
+    {
+      "id": "bd-035",
+      "difficulty": 2,
+      "prompt": "Sous quel titre français est connu le manga de football « Captain Tsubasa » ?",
+      "answers": ["Olive et Tom"],
+      "source": "https://fr.wikipedia.org/wiki/Captain_Tsubasa"
+    },
+    {
+      "id": "bd-036",
+      "difficulty": 2,
+      "prompt": "Quel pirate au chapeau de paille veut devenir le roi des pirates ?",
+      "answers": ["Luffy", "Monkey D. Luffy"],
+      "source": "https://fr.wikipedia.org/wiki/Monkey_D._Luffy"
+    },
+    {
+      "id": "bd-037",
+      "difficulty": 3,
+      "prompt": "Quel manga suit Izuku Midoriya, né sans pouvoir dans un monde de super-héros ?",
+      "answers": ["My Hero Academia", "Boku no Hero Academia"],
+      "source": "https://fr.wikipedia.org/wiki/My_Hero_Academia"
+    },
+    {
+      "id": "bd-038",
+      "difficulty": 3,
+      "prompt": "Quel manga suit Yuji Itadori, qui avale le doigt d'un démon ?",
+      "answers": ["Jujutsu Kaisen"],
+      "source": "https://fr.wikipedia.org/wiki/Jujutsu_Kaisen"
+    },
+    {
+      "id": "bd-039",
+      "difficulty": 3,
+      "prompt": "Quel manga de basket met en scène Hanamichi Sakuragi ?",
+      "answers": ["Slam Dunk"],
+      "source": "https://fr.wikipedia.org/wiki/Slam_Dunk"
+    },
+    {
+      "id": "bd-040",
+      "difficulty": 2,
+      "prompt": "Quels chevaliers d'un célèbre manga portent des armures liées aux constellations ?",
+      "answers": ["Chevaliers du Zodiaque", "Saint Seiya", "Les Chevaliers du Zodiaque"],
+      "source": "https://fr.wikipedia.org/wiki/Saint_Seiya"
+    },
+    {
+      "id": "bd-041",
+      "difficulty": 3,
+      "prompt": "Comment s'appelle le studio d'animation japonais de Hayao Miyazaki ?",
+      "answers": ["Ghibli", "Studio Ghibli"],
+      "source": "https://fr.wikipedia.org/wiki/Studio_Ghibli"
+    },
+    {
+      "id": "bd-042",
+      "difficulty": 2,
+      "prompt": "Quelle grosse créature des bois est la vedette du film de Miyazaki de 1988 ?",
+      "answers": ["Totoro", "Mon voisin Totoro"],
+      "source": "https://fr.wikipedia.org/wiki/Mon_voisin_Totoro"
+    },
+    {
+      "id": "bd-043",
+      "difficulty": 2,
+      "prompt": "Quelle souris est la mascotte de Disney ?",
+      "answers": ["Mickey", "Mickey Mouse"],
+      "source": "https://fr.wikipedia.org/wiki/Mickey_Mouse"
+    },
+    {
+      "id": "bd-044",
+      "difficulty": 2,
+      "prompt": "Quel canard de Disney porte un costume de marin ?",
+      "answers": ["Donald", "Donald Duck"],
+      "source": "https://fr.wikipedia.org/wiki/Donald_Duck"
+    },
+    {
+      "id": "bd-045",
+      "difficulty": 2,
+      "prompt": "Quel oncle de Donald est le canard le plus riche du monde ?",
+      "answers": ["Picsou", "Balthazar Picsou", "Oncle Picsou", "Scrooge"],
+      "source": "https://fr.wikipedia.org/wiki/Balthazar_Picsou"
+    },
+    {
+      "id": "bd-046",
+      "difficulty": 2,
+      "prompt": "Comment s'appellent les trois neveux de Donald ? Donne l'un des trois.",
+      "answers": ["Riri", "Fifi", "Loulou"],
+      "source": "https://fr.wikipedia.org/wiki/Riri%2C_Fifi_et_Loulou"
+    },
+    {
+      "id": "bd-047",
+      "difficulty": 2,
+      "prompt": "Quel lapin demande « Quoi de neuf, docteur ? » ?",
+      "answers": ["Bugs Bunny", "Bugs"],
+      "source": "https://fr.wikipedia.org/wiki/Bugs_Bunny"
+    },
+    {
+      "id": "bd-048",
+      "difficulty": 2,
+      "prompt": "Quel oiseau très rapide échappe toujours au coyote en faisant « bip bip » ?",
+      "answers": ["Bip Bip", "Bip-Bip", "Road Runner"],
+      "source": "https://fr.wikipedia.org/wiki/Bip_Bip_et_Coyote"
+    },
+    {
+      "id": "bd-049",
+      "difficulty": 2,
+      "prompt": "Quel chat poursuit sans fin la souris Jerry ?",
+      "answers": ["Tom"],
+      "source": "https://fr.wikipedia.org/wiki/Tom_et_Jerry"
+    },
+    {
+      "id": "bd-050",
+      "difficulty": 2,
+      "prompt": "Quel dogue danois peureux résout des mystères avec ses amis ?",
+      "answers": ["Scooby-Doo", "Scooby Doo", "Scooby"],
+      "source": "https://fr.wikipedia.org/wiki/Scooby-Doo"
+    },
+    {
+      "id": "bd-051",
+      "difficulty": 2,
+      "prompt": "Quelle petite fille du dessin animé « Dora » est une exploratrice ?",
+      "answers": ["Dora", "Dora l'exploratrice"],
+      "source": "https://fr.wikipedia.org/wiki/Dora_l%27exploratrice"
+    },
+    {
+      "id": "bd-052",
+      "difficulty": 2,
+      "prompt": "Quel dessin animé met en scène une famille de cochons et la petite Peppa ?",
+      "answers": ["Peppa Pig", "Peppa"],
+      "source": "https://fr.wikipedia.org/wiki/Peppa_Pig"
+    },
+    {
+      "id": "bd-053",
+      "difficulty": 2,
+      "prompt": "Quelle super-héroïne parisienne porte un costume à pois avec son partenaire Chat Noir ?",
+      "answers": ["Ladybug", "Miraculous", "Marinette"],
+      "source": "https://fr.wikipedia.org/wiki/Miraculous_%3A_Les_Aventures_de_Ladybug_et_Chat_Noir"
+    },
+    {
+      "id": "bd-054",
+      "difficulty": 2,
+      "prompt": "Quel dessin animé met en scène un chat bleu et un poisson à pattes, Gumball et Darwin ?",
+      "answers": ["Le Monde incroyable de Gumball", "Gumball", "Monde incroyable de Gumball"],
+      "source": "https://fr.wikipedia.org/wiki/Le_Monde_incroyable_de_Gumball"
+    },
+    {
+      "id": "bd-055",
+      "difficulty": 2,
+      "prompt": "Quelle petite fille aux couettes vit dans les Alpes suisses avec son grand-père ?",
+      "answers": ["Heidi"],
+      "source": "https://fr.wikipedia.org/wiki/Heidi"
+    },
+    {
+      "id": "bd-056",
+      "difficulty": 2,
+      "prompt": "Quels quatre super-héros en carapace portent des noms de peintres italiens ?",
+      "answers": ["Tortues Ninja", "Les Tortues Ninja", "Teenage Mutant Ninja Turtles"],
+      "source": "https://fr.wikipedia.org/wiki/Tortues_Ninja"
+    },
+    {
+      "id": "bd-057",
+      "difficulty": 3,
+      "prompt": "Comment s'appelle la tortue ninja au bandeau bleu, armée de deux sabres ?",
+      "answers": ["Leonardo", "Léonard", "Léonardo"],
+      "source": "https://fr.wikipedia.org/wiki/Leonardo_%28Tortues_Ninja%29"
+    },
+    {
+      "id": "bd-058",
+      "difficulty": 2,
+      "prompt": "Quel personnage de Marvel est un milliardaire en armure, Tony Stark ?",
+      "answers": ["Iron Man"],
+      "source": "https://fr.wikipedia.org/wiki/Iron_Man"
+    },
+    {
+      "id": "bd-059",
+      "difficulty": 3,
+      "prompt": "Quelle maison d'édition américaine publie Batman et Superman ?",
+      "answers": ["DC", "DC Comics"],
+      "reject": ["Marvel"],
+      "source": "https://fr.wikipedia.org/wiki/DC_Comics"
+    },
+    {
+      "id": "bd-060",
+      "difficulty": 2,
+      "prompt": "Comment appelle-t-on la bulle qui contient les paroles en BD ?",
+      "answers": ["Phylactère", "Phylactere", "Bulle"],
+      "source": "https://fr.wikipedia.org/wiki/Phylact%C3%A8re"
+    },
+    {
+      "id": "bd-061",
+      "difficulty": 2,
+      "prompt": "Quel personnage de Goscinny et Sempé est un écolier avec sa bande de copains ?",
+      "answers": ["Le Petit Nicolas", "Petit Nicolas", "Nicolas"],
+      "source": "https://fr.wikipedia.org/wiki/Le_Petit_Nicolas"
+    }
+  ]
+}
