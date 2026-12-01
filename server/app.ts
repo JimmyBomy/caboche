@@ -72,6 +72,8 @@ export function createCabocheServer(
   const httpServer = createServer(app);
   const io = new Server(httpServer, {
     maxHttpBufferSize: config.maxPacketBytes,
+    pingInterval: config.pingIntervalMs,
+    pingTimeout: config.pingTimeoutMs,
     serveClient: false,
   });
 

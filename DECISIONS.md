@@ -130,3 +130,10 @@ Chaque réponse de la banque a été retapée de plusieurs façons naturelles pa
 ## Thème Ardennes moins fréquent (2026-12-01)
 
 JIMMY trouvait qu'il tombait trop de questions sur les Ardennes. Le tirage équilibre les thèmes, donc un petit thème local sortait autant que Pays ou Histoire. Les thèmes de `RARE_THEMES` (Game.ts, pour l'instant `ardennes`) comptent double et démarrent avec un retard aléatoire : ils sortent dans environ une partie sur trois, une fois au plus quand d'autres thèmes sont joués. Choisis seuls, ils sont tirés normalement.
+
+## Connexion perdue en pleine partie (01/12)
+
+- Cause du gel signalé par JIMMY (écran resté sur une révélation pendant que les autres jouaient) : une connexion morte sans prévenir n'était repérée qu'après 45 s (battement Socket.IO par défaut), sans rien afficher. Battement ramené à 8 s + 7 s.
+- Le client surveille l'état : si la phase aurait dû changer depuis 3,5 s, ou au retour sur l'onglet, il redemande l'état complet (`room:sync`) ; sans réponse en 3 s, il ouvre une connexion neuve et se rassoit à sa place.
+- Pendant la coupure, un mot « La table ne répond plus » est posé sur la carte grisée.
+- Serveur : la coupure tardive d'une ancienne connexion ne fait plus passer pour absent (puis retirer) un joueur déjà revenu sur une nouvelle.

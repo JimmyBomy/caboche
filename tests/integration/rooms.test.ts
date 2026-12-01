@@ -102,6 +102,45 @@ describe('salons en direct', () => {
     expect((await back).players[1]).toMatchObject({ nickname: 'Bob', connected: true });
   });
 
+  it("la coupure tardive d'une vieille connexion ne fait pas passer pour absent un joueur revenu", async () => {
+    const host = await createAndEnter(t, 'Alice');
+    const bob = await t.client();
+    const first: AnyAck = await bob.emitWithAck('room:join', {
+      code: host.code,
+      nickname: 'Bob',
+      avatar,
+    });
+    // Bob revient sur une connexion neuve alors que l'ancienne n'est pas encore tombée.
+    const bob2 = await t.client();
+    const again: AnyAck = await bob2.emitWithAck('room:join', {
+      code: host.code,
+      nickname: 'Bob',
+      avatar,
+      token: first.token,
+    });
+    expect(again.you).toBe(first.you);
+    const states: AnyAck[] = [];
+    host.socket.on('room:state', (s: AnyAck) => states.push(s));
+    bob.disconnect();
+    await new Promise((r) => setTimeout(r, 300));
+    expect(states.some((s) => s.players[1]?.connected === false)).toBe(false);
+    const sync: AnyAck = await bob2.emitWithAck('room:sync', {});
+    expect(sync.ok).toBe(true);
+    expect(sync.snapshot.players[1]).toMatchObject({ nickname: 'Bob', connected: true });
+  });
+
+  it("room:sync renvoie l'état complet, et refuse hors d'un salon", async () => {
+    const host = await createAndEnter(t, 'Alice');
+    const sync: AnyAck = await host.socket.emitWithAck('room:sync', {});
+    expect(sync).toMatchObject({ ok: true, game: null, me: null, chat: [] });
+    expect(sync.snapshot.hostId).toBe(host.joined.you);
+    const stranger = await t.client();
+    expect(await stranger.emitWithAck('room:sync', {})).toEqual({
+      ok: false,
+      error: 'not_in_room',
+    });
+  });
+
   it("l'hôte qui quitte passe la main", async () => {
     const host = await createAndEnter(t, 'Alice');
     const bob = await t.client();

@@ -47,6 +47,8 @@ export const clientEvents = {
     })
     .strict(),
   'room:leave': z.object({}).strict(),
+  /** Le client redemande l'état complet (retour d'un onglet en veille, état qui n'avance plus). */
+  'room:sync': z.object({}).strict(),
   'room:visibility': z.object({ isPublic: z.boolean() }).strict(),
   'room:kick': z.object({ id: z.string().regex(/^[0-9a-f]{16}$/) }).strict(),
   'room:mute': z.object({ id: z.string().regex(/^[0-9a-f]{16}$/), muted: z.boolean() }).strict(),
