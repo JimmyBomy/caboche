@@ -2329,6 +2329,12 @@ textarea {
   text-decoration-color: rgba(255, 154, 128, 0.7);
 }
 
+/* Un « presque » reste un essai refusé : barré lui aussi, pour ne pas passer pour une bonne réponse. */
+.guess--close:not(.guess--hidden) {
+  text-decoration: line-through;
+  text-decoration-thickness: 2px;
+}
+
 .guess--hidden {
   font-weight: 400;
   font-style: italic;

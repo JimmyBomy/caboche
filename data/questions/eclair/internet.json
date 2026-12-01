@@ -502,7 +502,7 @@
       "id": "int3-040",
       "difficulty": 2,
       "prompt": "Quelle invention de 1971 a permis d'envoyer le premier courrier électronique avec un @ ?",
-      "answers": ["E-mail", "Email", "Courriel", "Courrier électronique"],
+      "answers": ["E-mail", "Email", "Courriel", "Courrier électronique", "Mail"],
       "source": "https://fr.wikipedia.org/wiki/Courrier_%C3%A9lectronique"
     },
     {
