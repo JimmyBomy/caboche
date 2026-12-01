@@ -193,7 +193,7 @@ const GENERIC = new Set(
     'championnat tournoi grand prix film serie saga jeu groupe club equipe marque magasin ' +
     'restaurant journal magazine emission langue dialecte alphabet planete etoile constellation ' +
     'galaxie satellite mission fusee navire bateau train avion operation bataille guerre traite ' +
-    'loi edit fromage vin plat sauce dessert gateau biscuit boisson biere cocktail'
+    'loi edit tendon muscle nerf glande fromage vin plat sauce dessert gateau biscuit boisson biere cocktail'
   ).split(' '),
 );
 
@@ -313,6 +313,9 @@ export function matchAnswer(guess: string, q: Answerable): MatchResult {
   if (!g) return 'wrong';
   const forms = acceptedForms(q);
   if (forms.includes(g) || forms.some((f) => squash(f) === squash(g))) return 'correct';
+  // « d'achille » pour « Tendon d'Achille » : le joueur a gardé la liaison du nom complet.
+  const linked = normalize(g.match(/^(?:de|du|des|d) (.+)$/)?.[1] ?? '');
+  if (linked && forms.some((f) => squash(f) === squash(linked))) return 'correct';
   // « labeille » tapé sans apostrophe pour « l'abeille ».
   const unglued = g.replace(/^l(?=[aeiouyh]\S{3})/, '');
   if (unglued !== g && forms.some((f) => squash(f) === squash(unglued))) return 'correct';
