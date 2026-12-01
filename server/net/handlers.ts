@@ -193,6 +193,18 @@ export function registerHandlers(
       return { ok: true as const, room, memberId };
     };
 
+    on(socket, 'room:sync', (_payload, ack) => {
+      const ctx = context(false);
+      if (!ctx.ok) return ack({ ok: false, error: ctx.error });
+      ack({
+        ok: true,
+        snapshot: ctx.room.snapshot(),
+        game: ctx.room.game?.publicState() ?? null,
+        me: ctx.room.game?.privateState(ctx.memberId) ?? null,
+        chat: ctx.room.chat,
+      });
+    });
+
     on(socket, 'game:settings', (payload, ack) => {
       const ctx = context(true);
       if (!ctx.ok) return ack({ ok: false, error: ctx.error });
@@ -289,6 +301,13 @@ export function registerHandlers(
     socket.on('disconnect', () => {
       const { code, memberId } = socket.data;
       if (!code || !memberId) return;
+      // Un joueur revenu sur une nouvelle connexion avant que l'ancienne soit déclarée morte :
+      // la coupure tardive de l'ancienne ne doit pas le faire passer pour absent, ni le
+      // retirer du salon une minute plus tard alors qu'il joue.
+      for (const other of io.sockets.sockets.values()) {
+        const data = other.data as SocketData;
+        if (other !== rawSocket && data.code === code && data.memberId === memberId) return;
+      }
       manager.disconnect(code, memberId);
       const room = manager.get(code);
       if (room) broadcastRoom(io, room);

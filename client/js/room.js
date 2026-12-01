@@ -920,8 +920,12 @@ $('back-lobby').addEventListener('click', async () => {
   if (!response.ok) errorBox.textContent = t(`error.${response.error}`);
 });
 
+let currentProfile = null;
+
 async function join(profile) {
-  setStatus('room.connecting');
+  currentProfile = profile;
+  if (myId) setLink('back');
+  else setStatus('room.connecting');
   const response = await request(socket, 'room:join', {
     code,
     nickname: profile.nickname,
@@ -937,20 +941,36 @@ async function join(profile) {
       askNickname(profile);
       return;
     }
+    if (response.error === 'network' && myId && !left) {
+      // Reconnexion qui n'aboutit pas : on réessaie au lieu de lâcher la partie.
+      clearTimeout(resyncTimer);
+      resyncTimer = setTimeout(reconnect, 1500);
+      return;
+    }
     if (response.error !== 'network') saveToken(code, null);
+    setLink('ok');
     fail(response.error);
     return;
   }
+  const back = myId !== null;
   myId = response.you;
   saveToken(code, response.token);
   errorBox.textContent = '';
-  setStatus('');
+  setStatus(back ? 'room.back' : '');
+  if (back) clearStatusLater('room.back');
   $('enter-form').hidden = true;
   if (response.catalog) catalog = response.catalog;
   phaseKey = '';
+  applySync(response);
+  setLink('ok');
+}
+
+/** Remet l'écran d'aplomb avec l'état complet envoyé par le serveur. */
+function applySync(response) {
+  lastHeard = Date.now();
   chatMessages = response.chat ?? [];
   chatKey = '';
-  $('lobby').hidden = false;
+  if (!response.game || $('game').hidden) $('lobby').hidden = false;
   placeChat();
   renderPlayers(response.snapshot);
   if (response.game) {
@@ -961,7 +981,104 @@ async function join(profile) {
       if (myFound && response.game.phase === 'question') showStamp();
       $('answer-form').hidden = response.game.phase !== 'question' || myFound || triesLeft <= 0;
     }
+  } else if (!$('game').hidden) {
+    showLobby();
   }
+}
+
+/* ---------- Connexion ---------- */
+
+/**
+ * Bandeau posé sur la carte quand la connexion lâche : sans lui, l'écran restait figé sur
+ * la dernière carte reçue pendant que les autres continuaient, sans rien dire.
+ * `lost` : plus de nouvelles du serveur. `back` : reconnecté, on récupère la partie.
+ */
+function setLink(state) {
+  linkState = state;
+  const box = $('link-lost');
+  if (!box) return;
+  box.hidden = state === 'ok';
+  box.dataset.state = state;
+  $('link-lost-text').textContent = t(state === 'back' ? 'room.linkBack' : 'room.linkLost');
+  // Au salon d'attente, pas de carte : la ligne d'état suffit.
+  if (state !== 'ok' && $('game').hidden) setStatus('room.reconnecting');
+  else if (statusBox.textContent === t('room.reconnecting')) setStatus('');
+}
+
+let linkState = 'ok';
+/** Dernier message reçu du serveur (heure locale). */
+let lastHeard = Date.now();
+let syncing = false;
+let resyncTimer = null;
+
+/** Repart d'une connexion neuve : le serveur nous rassoit à notre place avec l'état à jour. */
+function reconnect() {
+  if (!socket || left) return;
+  setLink('lost');
+  socket.disconnect();
+  socket.connect();
+}
+
+/**
+ * Redemande l'état complet. Sans réponse rapide, la connexion est morte sans l'avoir dit
+ * (wifi qui saute, ordinateur sorti de veille) : on en ouvre une neuve.
+ */
+async function resync() {
+  if (!socket || left || !myId || syncing) return;
+  if (!socket.connected) {
+    setLink('lost');
+    socket.connect();
+    return;
+  }
+  syncing = true;
+  const response = await request(socket, 'room:sync', {}, 3000);
+  syncing = false;
+  if (left) return;
+  if (response.ok) {
+    applySync(response);
+    setLink('ok');
+    return;
+  }
+  if (response.error === 'network') reconnect();
+  else void join(currentProfile);
+}
+
+/** L'état de la partie devait changer depuis un moment et rien n'est arrivé. */
+function looksStuck() {
+  if (!game || !game.endsAt || game.phase === 'podium') return false;
+  return Date.now() + clockOffset > game.endsAt + STALE_MS;
+}
+
+const STALE_MS = 3500;
+
+setInterval(() => {
+  if (!socket || left || !myId) return;
+  if (linkState === 'ok' && socket.connected && looksStuck()) void resync();
+}, 1000);
+
+function checkOnReturn() {
+  if (document.visibilityState !== 'visible' || !socket || left || !myId) return;
+  // Onglet resté en arrière-plan : les minuteurs du navigateur ont pu dormir, on vérifie.
+  if (!socket.connected || looksStuck() || Date.now() - lastHeard > 4000) void resync();
+}
+document.addEventListener('visibilitychange', checkOnReturn);
+window.addEventListener('pageshow', checkOnReturn);
+window.addEventListener('focus', checkOnReturn);
+window.addEventListener('online', () => {
+  if (socket && !left && !socket.connected) {
+    setLink('lost');
+    socket.connect();
+  }
+});
+window.addEventListener('offline', () => {
+  if (socket && !left && myId) setLink('lost');
+});
+
+/** Efface un message d'état passager s'il est toujours affiché. */
+function clearStatusLater(key, ms = 4000) {
+  setTimeout(() => {
+    if (statusBox.textContent === t(key)) setStatus('');
+  }, ms);
 }
 
 function start(profile) {
@@ -977,10 +1094,16 @@ function start(profile) {
     $('chat').hidden = true;
     fail('kicked');
   });
-  socket.on('connect', () => void join(profile));
+  socket.onAny(() => (lastHeard = Date.now()));
+  socket.on('connect', () => void join(currentProfile ?? profile));
   socket.on('disconnect', (reason) => {
     if (left) return;
-    if (reason === 'io server disconnect') fail('room_not_found');
+    // Coupure voulue par le client (reconnect) : la reconnexion est déjà lancée.
+    if (reason === 'io client disconnect') return;
+    if (reason === 'io server disconnect') {
+      setLink('ok');
+      fail('room_not_found');
+    } else if (myId) setLink('lost');
     else setStatus('room.reconnecting');
   });
 }
@@ -1008,6 +1131,7 @@ async function copyInvite(button) {
   try {
     await navigator.clipboard.writeText(`${location.origin}/s/${code}`);
     setStatus('room.copied');
+    clearStatusLater('room.copied');
     if (button) {
       const label = button.textContent;
       button.textContent = t('room.copiedShort');

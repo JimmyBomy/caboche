@@ -3177,3 +3177,91 @@ textarea {
   line-height: 0;
   letter-spacing: 0;
 }
+
+/* Connexion perdue : un mot posé sur la carte, la carte grisée dessous. */
+.link-lost {
+  position: absolute;
+  inset: 0;
+  z-index: 3;
+  display: grid;
+  place-items: center;
+  padding: 1rem;
+  border-radius: var(--rayon);
+  background: rgba(7, 24, 32, 0.72);
+  backdrop-filter: grayscale(1) blur(1px);
+  animation: link-in 0.25s ease-out;
+}
+
+.link-lost[hidden] {
+  display: none;
+}
+
+.link-lost__slip {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  gap: 0.4rem;
+  max-width: 22rem;
+  padding: 1rem 1.4rem 1.1rem;
+  border-radius: 10px;
+  background: var(--papier);
+  color: var(--texte-carte);
+  text-align: center;
+  box-shadow: 4px 6px 0 var(--ombre);
+  transform: rotate(-2deg);
+}
+
+.link-lost__slip strong {
+  font-family: var(--display);
+  font-size: 1.3rem;
+  line-height: 1.15;
+}
+
+.link-lost[data-state='back'] .link-lost__slip {
+  transform: rotate(1.5deg);
+}
+
+.link-lost__dots {
+  display: flex;
+  gap: 0.35rem;
+}
+
+.link-lost__dots i {
+  width: 0.6rem;
+  height: 0.6rem;
+  border-radius: 50%;
+  background: var(--braise);
+  animation: link-dot 0.9s ease-in-out infinite;
+}
+
+.link-lost__dots i:nth-child(2) {
+  background: var(--moutarde);
+  animation-delay: 0.15s;
+}
+
+.link-lost__dots i:nth-child(3) {
+  background: var(--menthe);
+  animation-delay: 0.3s;
+}
+
+.link-lost[data-state='back'] .link-lost__dots i {
+  background: var(--menthe);
+}
+
+@keyframes link-in {
+  from {
+    opacity: 0;
+  }
+}
+
+@keyframes link-dot {
+  0%,
+  100% {
+    transform: translateY(0);
+    opacity: 0.5;
+  }
+  50% {
+    transform: translateY(-0.35rem);
+    opacity: 1;
+  }
+}

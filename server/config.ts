@@ -19,6 +19,13 @@ export const config = {
    * dès une quinzaine de parties jouées, et la mémoire anti-répétition ne servait plus.
    */
   maxPacketBytes: 160_000,
+  /**
+   * Battement de cœur Socket.IO. Avec les valeurs par défaut (25 s + 20 s), une connexion
+   * morte sans prévenir (wifi qui saute, ordinateur en veille) laissait l'écran figé
+   * jusqu'à 45 s pendant que la partie continuait. Ici, elle est repérée en 15 s au plus.
+   */
+  pingIntervalMs: 8_000,
+  pingTimeoutMs: 7_000,
   /** Délai avant de retirer un joueur déconnecté. */
   disconnectGraceMs: 60_000,
   /** Délai avant de détruire un salon vide. */
