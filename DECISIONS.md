@@ -126,3 +126,7 @@ Chaque réponse de la banque a été retapée de plusieurs façons naturelles pa
 
 - **Cause** : le serveur coupait tout message de plus de 2 Ko. Or l'entrée dans un salon envoie la liste des questions vues sur l'appareil (environ 10 octets par question). Après une quinzaine de parties, la liste dépassait 2 Ko : la connexion était coupée et reprise en boucle. La mémoire anti-répétition ne servait donc plus au moment où elle comptait. Limite portée à 160 Ko (3 000 identifiants au plus).
 - **Mémoire côté serveur par pseudo** (`vues.json` dans le dossier de données), en plus de celle de l'appareil : un autre navigateur, la navigation privée ou une source de stream retrouvent quand même des questions neuves. Deux joueurs au même pseudo partagent cette mémoire ; au pire, ils voient d'autres questions.
+
+## Thème Ardennes moins fréquent (2026-12-01)
+
+JIMMY trouvait qu'il tombait trop de questions sur les Ardennes. Le tirage équilibre les thèmes, donc un petit thème local sortait autant que Pays ou Histoire. Les thèmes de `RARE_THEMES` (Game.ts, pour l'instant `ardennes`) comptent double et démarrent avec un retard aléatoire : ils sortent dans environ une partie sur trois, une fois au plus quand d'autres thèmes sont joués. Choisis seuls, ils sont tirés normalement.

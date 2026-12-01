@@ -406,6 +406,9 @@ export type PublicGameState = ReturnType<Game['publicState']>;
  * puis celles du bon niveau ; à l'intérieur d'un même palier, les thèmes alternent.
  * `seen` compte combien de fois chaque question a déjà été vue (salon et joueurs présents).
  */
+/** Thèmes trop pointus pour revenir à chaque partie (voir drawQuestions). */
+export const RARE_THEMES: ReadonlySet<Theme> = new Set<Theme>(['ardennes']);
+
 export function drawQuestions(
   bank: EclairQuestion[],
   settings: GameSettings,
@@ -429,6 +432,13 @@ export function drawQuestions(
     tiers.set(t, list);
   }
 
+  // Thèmes locaux (une poignée de questions sur un coin précis) : ils pèsent plus lourd dans
+  // le décompte, donc sortent dans environ une partie sur trois, une fois au plus quand
+  // d'autres thèmes sont jouables. Seuls dans la sélection, ils restent tirés normalement.
+  const rareStart = new Map<Theme, number>();
+  for (const th of RARE_THEMES) rareStart.set(th, random() < 1 / 3 ? 0 : 1);
+  const cost = (th: Theme) => (RARE_THEMES.has(th) ? 2 : 1);
+
   const out: EclairQuestion[] = [];
   for (const t of [...tiers.keys()].sort((a, b) => a - b)) {
     if (out.length >= settings.rounds) break;
@@ -442,8 +452,8 @@ export function drawQuestions(
     for (const list of byTheme.values()) list.sort((a, b) => offLevel(b) - offLevel(a));
     // On sert toujours un des thèmes les moins présents dans la partie : les thèmes
     // se répartissent au mieux, même d'un palier à l'autre.
-    const count = new Map<Theme, number>();
-    for (const q of out) count.set(q.theme, (count.get(q.theme) ?? 0) + 1);
+    const count = new Map<Theme, number>(rareStart);
+    for (const q of out) count.set(q.theme, (count.get(q.theme) ?? 0) + cost(q.theme));
     while (out.length < settings.rounds) {
       const open = shuffle(
         [...byTheme.values()].filter((list) => list.length > 0),
@@ -457,7 +467,7 @@ export function drawQuestions(
       const q = open.sort((a, b) => rank(a) - rank(b))[0]?.pop();
       if (!q) break;
       out.push(q);
-      count.set(q.theme, fewest + 1);
+      count.set(q.theme, (count.get(q.theme) ?? 0) + cost(q.theme));
     }
   }
   // Si un thème prend plus de la moitié de la partie, il se suivrait forcément : on

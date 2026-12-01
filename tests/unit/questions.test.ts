@@ -53,6 +53,22 @@ describe('banque de questions Éclair', () => {
     expect(a.every((q) => q.theme === 'sport' || q.theme === 'cinema')).toBe(true);
   });
 
+  it('le thème Ardennes reste rare quand tous les thèmes sont joués', () => {
+    const settings: GameSettings = { rounds: 30, timeSec: 15, difficulty: 'melange', themes: [] };
+    let games = 0;
+    for (let g = 0; g < 300; g++) {
+      const n = drawQuestions(bank, settings, new Map(), g).filter(
+        (q) => q.theme === 'ardennes',
+      ).length;
+      expect(n).toBeLessThanOrEqual(1);
+      if (n) games++;
+    }
+    expect(games).toBeGreaterThan(50);
+    expect(games).toBeLessThan(150);
+    const seul: GameSettings = { ...settings, rounds: 10, themes: ['ardennes'] };
+    expect(drawQuestions(bank, seul, new Map(), 1)).toHaveLength(10);
+  });
+
   it('le tirage évite les questions récentes quand il le peut', () => {
     const settings: GameSettings = {
       rounds: 5,
