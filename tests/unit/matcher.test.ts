@@ -63,6 +63,8 @@ describe('matchAnswer', () => {
   it.each([
     ['Zidane', zidane, 'correct'],
     ['zinedine zidan', zidane, 'correct'],
+    ['voix lactee', { answers: ['Voie lactée'] }, 'close'],
+    ['voie lactee', { answers: ['Voie lactée'] }, 'correct'],
     ['Zinédine Zidane', zidane, 'correct'],
     ['ZIDANE', zidane, 'correct'],
     ['Zidone', zidane, 'correct'],

@@ -38,6 +38,6 @@ Q = [
  (2, "Quelle maison italienne de mode a créé le sac « Baguette » et a pour logo un double F ?", ["Fendi"], "Fendi"),
  (2, "Quel accessoire de mode protège les yeux du soleil ?", ["Lunettes de soleil", "Lunettes"], "Lunettes de soleil"),
  (2, "Quelle marque de lunettes de soleil a créé le modèle Aviator ?", ["Ray-Ban", "Ray Ban", "Rayban"], "Ray-Ban"),
- (2, "Comment appelle-t-on l'art de dessiner sur la peau avec de l'encre, de façon permanente ?", ["Tatouage", "Le tatouage"], "Tatouage"),
+ (2, "Comment appelle-t-on l'art de dessiner sur la peau avec de l'encre, de façon permanente ?", ["Tatouage", "Le tatouage", "Tattoo", "Tatoo"], "Tatouage"),
  (2, "Quelle teinture végétale orange sert à décorer les mains en Inde et au Maghreb ?", ["Henné", "Henne", "Le henné"], "Henné"),
 ]

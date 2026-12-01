@@ -40,7 +40,7 @@ Q = [
  (2, "Comment s'appelle le symbole # utilisé sur les réseaux sociaux ?", ["Hashtag", "Mot-dièse", "Dièse", "Croisillon"], "Hashtag"),
  (2, "Combien d'octets y a-t-il dans un kilo-octet, selon le Système international ?", ["1000", "mille"], "Octet"),
  (2, "Que signifie l'acronyme « URL » ? Donne le premier mot anglais.", ["Uniform"], "Uniform Resource Locator"),
- (2, "Quelle invention de 1971 a permis d'envoyer le premier courrier électronique avec un @ ?", ["E-mail", "Email", "Courriel", "Courrier électronique"], "Courrier électronique"),
+ (2, "Quelle invention de 1971 a permis d'envoyer le premier courrier électronique avec un @ ?", ["E-mail", "Email", "Courriel", "Courrier électronique", "Mail"], "Courrier électronique"),
  (2, "Quel était l'ancêtre militaire et universitaire d'Internet, créé aux États-Unis en 1969 ?", ["ARPANET", "Arpanet"], "ARPANET"),
  (2, "Quelle touche de clavier permet d'annuler la dernière action avec Ctrl ? Donne la lettre.", ["Z"], "Raccourci clavier"),
  (2, "Quel raccourci clavier copie un texte sous Windows ? Donne la lettre avec Ctrl.", ["C"], "Raccourci clavier"),

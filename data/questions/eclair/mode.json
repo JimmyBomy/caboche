@@ -281,7 +281,7 @@
       "id": "mod-038",
       "difficulty": 2,
       "prompt": "Comment appelle-t-on l'art de dessiner sur la peau avec de l'encre, de façon permanente ?",
-      "answers": ["Tatouage", "Le tatouage"],
+      "answers": ["Tatouage", "Le tatouage", "Tattoo", "Tatoo"],
       "source": "https://fr.wikipedia.org/wiki/Tatouage"
     },
     {
