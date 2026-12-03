@@ -4,6 +4,7 @@ import type { Room } from '../rooms/Room.js';
 import { randomInt } from 'node:crypto';
 import { Game, drawQuestions } from '../game/Game.js';
 import { HORS_TIRAGE_GENERAL, type EclairQuestion } from '../questions/schema.js';
+import { AttemptLimiter, clientIp } from './rateLimit.js';
 import { postChat } from '../rooms/chat.js';
 import { cleanNickname, validateNickname } from '../rooms/identity.js';
 import type { SeenStore } from '../rooms/seenStore.js';
@@ -121,6 +122,9 @@ function checkNickname(raw: string): { nickname: string } | { error: ErrorCode }
   return error ? { error } : { nickname };
 }
 
+/** Échecs de code de salon tolérés par adresse : 10 par minute, puis la connexion est freinée. */
+const FAILED_JOINS_PER_MINUTE = 10;
+
 export function registerHandlers(
   io: Server,
   manager: RoomManager,
@@ -128,8 +132,13 @@ export function registerHandlers(
   stats: StatsStore | null = null,
   memory: SeenStore | null = null,
 ): void {
+  const failedJoins = new AttemptLimiter(FAILED_JOINS_PER_MINUTE, 60_000);
+  const sweeper = setInterval(() => failedJoins.sweep(), 5 * 60_000);
+  sweeper.unref();
+
   io.on('connection', (rawSocket) => {
     const socket = rawSocket as GameSocket;
+    const ip = clientIp(rawSocket.request, rawSocket.handshake.address);
 
     on(socket, 'room:create', (payload, ack) => {
       const check = checkNickname(payload.nickname);
@@ -140,6 +149,7 @@ export function registerHandlers(
 
     on(socket, 'room:join', (payload, ack) => {
       if (socket.data.code) return ack({ ok: false, error: 'already_in_room' });
+      if (failedJoins.blocked(ip)) return ack({ ok: false, error: 'too_many_attempts' });
       const check = checkNickname(payload.nickname);
       // Un joueur qui revient avec son jeton garde son pseudo : inutile de le revalider.
       const resuming =
@@ -148,7 +158,11 @@ export function registerHandlers(
       const nickname = 'nickname' in check ? check.nickname : '';
       const key = payload.player ? statsKey(payload.player) : undefined;
       const result = manager.join(payload.code, nickname, payload.avatar, payload.token, key);
-      if (!result.ok) return ack({ ok: false, error: result.error });
+      if (!result.ok) {
+        // Seul un code qui n'existe pas compte : un salon plein ou un joueur expulsé ne se devine pas.
+        if (result.error === 'room_not_found') failedJoins.hit(ip);
+        return ack({ ok: false, error: result.error });
+      }
       // Vues sur cet appareil, plus celles que le serveur a gardées pour ce pseudo.
       const remembered = memory?.get(result.member.nickname) ?? [];
       if (payload.seen || remembered.length) {

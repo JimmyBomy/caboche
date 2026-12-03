@@ -2,8 +2,10 @@ import { randomInt } from 'node:crypto';
 
 /** Alphabet sans I, O ni L pour éviter les confusions à l'oral et à l'écrit. */
 export const CODE_ALPHABET = 'ABCDEFGHJKMNPQRSTUVWXYZ';
-export const CODE_LENGTH = 4;
-export const CODE_PATTERN = /^[ABCDEFGHJKMNPQRSTUVWXYZ]{4}$/;
+/** Longueur des codes des nouveaux salons : 23^6, environ 148 millions de combinaisons. */
+export const CODE_LENGTH = 6;
+/** Les anciens codes à 4 lettres restent valables pour les salons et liens en cours. */
+export const CODE_PATTERN = /^[ABCDEFGHJKMNPQRSTUVWXYZ]{4}$|^[ABCDEFGHJKMNPQRSTUVWXYZ]{6}$/;
 
 /** Codes refusés tels quels. */
 const BLOCKED_CODES = new Set([
@@ -68,7 +70,7 @@ export function randomCode(rand: RandomInt = randomInt): string {
 }
 
 /**
- * Tire un code libre et propre. Avec 23^4 ≈ 280 000 combinaisons, la boucle
+ * Tire un code libre et propre. Avec 23^6 combinaisons, la boucle
  * finit vite ; la limite protège contre un générateur défaillant.
  */
 export function generateCode(

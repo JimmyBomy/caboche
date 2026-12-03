@@ -17,11 +17,18 @@ function scripted(codes: string[]) {
 describe('codes de salon', () => {
   it("n'utilise jamais I, O ni L", () => {
     expect(CODE_ALPHABET).not.toMatch(/[IOL]/);
-    for (let i = 0; i < 2000; i++) expect(randomCode()).toMatch(/^[A-HJKMNP-Z]{4}$/);
+    for (let i = 0; i < 2000; i++) expect(randomCode()).toMatch(/^[A-HJKMNP-Z]{6}$/);
   });
 
-  it('produit 4 lettres majuscules', () => {
+  it('produit 6 lettres majuscules', () => {
     for (let i = 0; i < 200; i++) expect(randomCode()).toMatch(CODE_PATTERN);
+  });
+
+  it('accepte les anciens codes à 4 lettres et les nouveaux à 6', () => {
+    expect(CODE_PATTERN.test('ABCD')).toBe(true);
+    expect(CODE_PATTERN.test('ABCDEF')).toBe(true);
+    expect(CODE_PATTERN.test('ABCDE')).toBe(false);
+    expect(CODE_PATTERN.test('ABCDEFG')).toBe(false);
   });
 
   it('bloque les mots vulgaires et les fragments interdits', () => {
@@ -44,12 +51,12 @@ describe('codes de salon', () => {
   });
 
   it('saute un code bloqué', () => {
-    expect(generateCode(() => false, scripted(['FUCK', 'BRAV']))).toBe('BRAV');
+    expect(generateCode(() => false, scripted(['AFDPAB', 'BRAVEZ']))).toBe('BRAVEZ');
   });
 
   it('saute un code déjà pris', () => {
-    const taken = new Set(['ABCD']);
-    expect(generateCode((c) => taken.has(c), scripted(['ABCD', 'ABCE']))).toBe('ABCE');
+    const taken = new Set(['ABCDEF']);
+    expect(generateCode((c) => taken.has(c), scripted(['ABCDEF', 'ABCDEG']))).toBe('ABCDEG');
   });
 
   it('ne produit aucune collision sur 5000 salons', () => {
@@ -63,6 +70,6 @@ describe('codes de salon', () => {
   });
 
   it('abandonne proprement si tout est pris', () => {
-    expect(() => generateCode(() => true, scripted(['ABCD']))).toThrow();
+    expect(() => generateCode(() => true, scripted(['ABCDEF']))).toThrow();
   });
 });
