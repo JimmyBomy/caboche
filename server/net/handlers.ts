@@ -3,7 +3,7 @@ import type { RoomManager } from '../rooms/RoomManager.js';
 import type { Room } from '../rooms/Room.js';
 import { randomInt } from 'node:crypto';
 import { Game, drawQuestions } from '../game/Game.js';
-import type { EclairQuestion } from '../questions/schema.js';
+import { HORS_TIRAGE_GENERAL, type EclairQuestion } from '../questions/schema.js';
 import { postChat } from '../rooms/chat.js';
 import { cleanNickname, validateNickname } from '../rooms/identity.js';
 import type { SeenStore } from '../rooms/seenStore.js';
@@ -47,7 +47,8 @@ export function broadcastGame(io: Server, room: Room): void {
 export function catalog(bank: EclairQuestion[]) {
   const themes: Record<string, number> = {};
   for (const q of bank) themes[q.theme] = (themes[q.theme] ?? 0) + 1;
-  return { total: bank.length, themes };
+  const total = bank.filter((q) => !HORS_TIRAGE_GENERAL.has(q.theme)).length;
+  return { total, themes };
 }
 
 function startGame(

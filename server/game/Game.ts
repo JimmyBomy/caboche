@@ -1,6 +1,6 @@
 import type { Scheduler } from '../rooms/RoomManager.js';
 import type { Avatar } from '../rooms/identity.js';
-import type { EclairQuestion, Theme } from '../questions/schema.js';
+import { HORS_TIRAGE_GENERAL, type EclairQuestion, type Theme } from '../questions/schema.js';
 import { censor } from '../stats/moderation.js';
 import { matchAnswer, revealedAnswer, safeToShow, type MatchResult } from './matcher.js';
 import { seededRandom, shuffle } from './rng.js';
@@ -416,7 +416,11 @@ export function drawQuestions(
   seed: number,
 ): EclairQuestion[] {
   const random = seededRandom(seed);
-  const themes = new Set(settings.themes.length ? settings.themes : bank.map((q) => q.theme));
+  const themes = new Set(
+    settings.themes.length
+      ? settings.themes
+      : bank.map((q) => q.theme).filter((th) => !HORS_TIRAGE_GENERAL.has(th)),
+  );
   const inThemes = bank.filter((q) => themes.has(q.theme));
   const level = settings.difficulty === 'melange' ? null : DIFFICULTY_LEVEL[settings.difficulty];
   // Le niveau compte moins que la variété : à vue égale, une question d'un autre niveau

@@ -1,0 +1,486 @@
+{
+  "theme": "wr308d",
+  "questions": [
+    {
+      "id": "wr-001",
+      "difficulty": 1,
+      "prompt": "Le webdoc est une narration interactive multimédia à visée… ?",
+      "answers": [
+        "documentaire",
+        "documentaires",
+        "le documentaire",
+        "un documentaire",
+        "visée documentaire"
+      ],
+      "source": "https://fr.wikipedia.org/wiki/Webdocumentaire"
+    },
+    {
+      "id": "wr-002",
+      "difficulty": 1,
+      "prompt": "Le webdoc est diffusé par quel média ?",
+      "answers": ["le Web", "Web", "Internet", "l'Internet", "le net"],
+      "source": "https://fr.wikipedia.org/wiki/Webdocumentaire"
+    },
+    {
+      "id": "wr-003",
+      "difficulty": 1,
+      "prompt": "Le documentaire sert à présenter, décrire, expliquer une… ?",
+      "answers": ["réalité", "la réalité", "une réalité"],
+      "source": "https://fr.wikipedia.org/wiki/Webdocumentaire"
+    },
+    {
+      "id": "wr-004",
+      "difficulty": 2,
+      "prompt": "Combien de critères définissent le documentaire dans le cours ?",
+      "answers": ["4", "quatre"],
+      "fact": "Faits réels, sources citables, information vérifiable, faits non altérés.",
+      "source": "https://fr.wikipedia.org/wiki/Webdocumentaire"
+    },
+    {
+      "id": "wr-005",
+      "difficulty": 2,
+      "prompt": "Faits réels, sources citables, faits non altérés : quel est le 4e critère du documentaire ? Une information…",
+      "answers": [
+        "vérifiable",
+        "information vérifiable",
+        "une information vérifiable",
+        "verifiable"
+      ],
+      "source": "https://fr.wikipedia.org/wiki/Webdocumentaire"
+    },
+    {
+      "id": "wr-006",
+      "difficulty": 3,
+      "prompt": "L'auteur a un point de vue mais respecte les faits : quel mot du cours nomme cette tension ?",
+      "answers": ["ambivalence", "l'ambivalence", "une ambivalence"],
+      "source": "https://fr.wikipedia.org/wiki/Webdocumentaire"
+    },
+    {
+      "id": "wr-007",
+      "difficulty": 2,
+      "prompt": "Combien de spécificités du webdoc le cours donne-t-il ?",
+      "answers": ["4", "quatre"],
+      "fact": "Multimédia, interactif, narration éclatée, interface graphique.",
+      "source": "https://fr.wikipedia.org/wiki/Webdocumentaire"
+    },
+    {
+      "id": "wr-008",
+      "difficulty": 1,
+      "prompt": "Quelle spécificité du webdoc : plusieurs médias réunis dans un tout cohérent ?",
+      "answers": ["multimédia", "multimedia", "le multimédia", "multi-média", "multi média"],
+      "source": "https://fr.wikipedia.org/wiki/Webdocumentaire"
+    },
+    {
+      "id": "wr-009",
+      "difficulty": 1,
+      "prompt": "Quelle spécificité du webdoc : l'utilisateur navigue, explore, joue ?",
+      "answers": ["interactif", "interactivité", "l'interactivité", "interactive", "l'interactif"],
+      "source": "https://fr.wikipedia.org/wiki/Webdocumentaire"
+    },
+    {
+      "id": "wr-010",
+      "difficulty": 2,
+      "prompt": "Une narration non linéaire est une narration… ?",
+      "answers": ["éclatée", "eclatee", "éclaté", "narration éclatée"],
+      "source": "https://fr.wikipedia.org/wiki/Webdocumentaire"
+    },
+    {
+      "id": "wr-011",
+      "difficulty": 2,
+      "prompt": "Quel élément donne au webdoc son identité ?",
+      "answers": [
+        "interface graphique",
+        "interface",
+        "l'interface",
+        "l'interface graphique",
+        "UI",
+        "une interface graphique",
+        "interfaces graphiques"
+      ],
+      "source": "https://fr.wikipedia.org/wiki/Webdocumentaire"
+    },
+    {
+      "id": "wr-012",
+      "difficulty": 2,
+      "prompt": "Qui a dit que le webdoc est « fait par, pour et avec Internet » ?",
+      "answers": ["Alexandre Brachet", "Brachet", "A. Brachet"],
+      "source": "https://fr.wikipedia.org/wiki/Webdocumentaire"
+    },
+    {
+      "id": "wr-013",
+      "difficulty": 2,
+      "prompt": "Quelle société de production a été fondée par Alexandre Brachet ?",
+      "answers": ["Upian", "Upian studio", "l'agence Upian"],
+      "source": "https://fr.wikipedia.org/wiki/Webdocumentaire"
+    },
+    {
+      "id": "wr-014",
+      "difficulty": 2,
+      "prompt": "Quel webdoc de 2008 marque les débuts du genre ?",
+      "answers": [
+        "Gaza/Sderot",
+        "Gaza Sderot",
+        "Gaza-Sderot",
+        "Gaza Sderot, la vie malgré tout",
+        "Gaza et Sderot"
+      ],
+      "source": "https://fr.wikipedia.org/wiki/Webdocumentaire"
+    },
+    {
+      "id": "wr-015",
+      "difficulty": 2,
+      "prompt": "Quel webdoc fait exploser le genre vers 2010 ?",
+      "answers": ["Prison Valley", "Prison Valley le webdoc", "prisonvalley"],
+      "source": "https://fr.wikipedia.org/wiki/Webdocumentaire"
+    },
+    {
+      "id": "wr-016",
+      "difficulty": 3,
+      "prompt": "Fin des années 2010, le webdoc disparaît face aux plateformes et à un web devenu… ?",
+      "answers": ["uniformisé", "uniformise", "uniforme", "le web uniformisé"],
+      "source": "https://fr.wikipedia.org/wiki/Webdocumentaire"
+    },
+    {
+      "id": "wr-017",
+      "difficulty": 3,
+      "prompt": "Comment s'appelle la longue page unique qu'on fait défiler, héritière du webdoc ?",
+      "answers": ["longform", "long form", "long-form", "un longform", "le longform", "long forme"],
+      "source": "https://fr.wikipedia.org/wiki/Webdocumentaire"
+    },
+    {
+      "id": "wr-018",
+      "difficulty": 2,
+      "prompt": "Quelle unité d'un webdoc ne peut pas être découpée (chapitre, rubrique, page…) ?",
+      "answers": ["module", "un module", "le module", "modules", "les modules"],
+      "source": "https://fr.wikipedia.org/wiki/Webdocumentaire"
+    },
+    {
+      "id": "wr-019",
+      "difficulty": 1,
+      "prompt": "Un module est-il toujours égal à une page web ?",
+      "answers": ["non", "non pas toujours", "pas toujours"],
+      "source": "https://fr.wikipedia.org/wiki/Webdocumentaire"
+    },
+    {
+      "id": "wr-020",
+      "difficulty": 2,
+      "prompt": "Structure la plus fréquente : un récit principal et des modules… ?",
+      "answers": [
+        "complémentaires",
+        "complémentaire",
+        "complementaires",
+        "des modules complémentaires"
+      ],
+      "source": "https://fr.wikipedia.org/wiki/Webdocumentaire"
+    },
+    {
+      "id": "wr-021",
+      "difficulty": 2,
+      "prompt": "Quelle structure : chaque branche traite un aspect, avec des ponts possibles ?",
+      "answers": [
+        "branches parallèles",
+        "parallèles",
+        "parallèle",
+        "branche parallèle",
+        "branches paralleles",
+        "structure en branches parallèles"
+      ],
+      "source": "https://fr.wikipedia.org/wiki/Webdocumentaire"
+    },
+    {
+      "id": "wr-022",
+      "difficulty": 2,
+      "prompt": "Quelle structure mène à une ou plusieurs fins selon les choix de l'utilisateur ?",
+      "answers": [
+        "choix multiples",
+        "à choix multiples",
+        "a choix multiples",
+        "choix multiple",
+        "à choix multiple",
+        "structure à choix multiples"
+      ],
+      "source": "https://fr.wikipedia.org/wiki/Webdocumentaire"
+    },
+    {
+      "id": "wr-023",
+      "difficulty": 1,
+      "prompt": "Quel est souvent le fil narratif d'un webdoc ?",
+      "answers": ["l'enquête", "enquête", "une enquête", "les enquêtes", "enquêtes"],
+      "source": "https://fr.wikipedia.org/wiki/Webdocumentaire"
+    },
+    {
+      "id": "wr-024",
+      "difficulty": 2,
+      "prompt": "Le fil narratif crée une tension… ?",
+      "answers": ["narrative", "tension narrative", "une tension narrative"],
+      "source": "https://fr.wikipedia.org/wiki/Webdocumentaire"
+    },
+    {
+      "id": "wr-025",
+      "difficulty": 2,
+      "prompt": "Les personnages empruntés à la fiction favorisent l'… ?",
+      "answers": ["identification", "l'identification", "identification au personnage"],
+      "source": "https://fr.wikipedia.org/wiki/Webdocumentaire"
+    },
+    {
+      "id": "wr-026",
+      "difficulty": 2,
+      "prompt": "Un documentaire avec plusieurs personnages est un documentaire… ?",
+      "answers": ["choral", "chorale", "documentaire choral", "un documentaire choral"],
+      "source": "https://fr.wikipedia.org/wiki/Webdocumentaire"
+    },
+    {
+      "id": "wr-027",
+      "difficulty": 1,
+      "prompt": "Trame du récit : situation initiale, puis élément… ?",
+      "answers": [
+        "perturbateur",
+        "l'élément perturbateur",
+        "élément perturbateur",
+        "perturbateurs"
+      ],
+      "source": "https://fr.wikipedia.org/wiki/Webdocumentaire"
+    },
+    {
+      "id": "wr-028",
+      "difficulty": 2,
+      "prompt": "Le moment le plus intense du récit, avant la situation finale ?",
+      "answers": ["climax", "point culminant", "le climax", "le point culminant", "un climax"],
+      "source": "https://fr.wikipedia.org/wiki/Webdocumentaire"
+    },
+    {
+      "id": "wr-029",
+      "difficulty": 2,
+      "prompt": "Quel docu-fiction reconstitue la réalité de la vie d'un Inuit ?",
+      "answers": [
+        "Nanouk",
+        "Nanouk l'Esquimau",
+        "Nanook",
+        "Nanook of the North",
+        "Nanouk l'esquimau"
+      ],
+      "source": "https://fr.wikipedia.org/wiki/Webdocumentaire"
+    },
+    {
+      "id": "wr-030",
+      "difficulty": 3,
+      "prompt": "Quel docu-fiction fait passer un message par la fiction ?",
+      "answers": ["Climat sous tension", "climat sous tension"],
+      "source": "https://fr.wikipedia.org/wiki/Webdocumentaire"
+    },
+    {
+      "id": "wr-031",
+      "difficulty": 2,
+      "prompt": "Les 3 types d'interactivité : accéder, manipuler et… ?",
+      "answers": ["produire", "produire du contenu", "produit"],
+      "source": "https://fr.wikipedia.org/wiki/Webdocumentaire"
+    },
+    {
+      "id": "wr-032",
+      "difficulty": 2,
+      "prompt": "Gaza/Sderot et Connected Walls : quel type d'interactivité ?",
+      "answers": ["accéder", "acceder", "accès", "accéder au contenu", "acces"],
+      "source": "https://fr.wikipedia.org/wiki/Webdocumentaire"
+    },
+    {
+      "id": "wr-033",
+      "difficulty": 2,
+      "prompt": "Selfiecity, Bad News, Jeu d'influences : quel type d'interactivité ?",
+      "answers": ["manipuler", "jouer", "manipulation", "manipuler le contenu"],
+      "source": "https://fr.wikipedia.org/wiki/Webdocumentaire"
+    },
+    {
+      "id": "wr-034",
+      "difficulty": 2,
+      "prompt": "Do Not Track, où l'utilisateur donne du contenu : quel type d'interactivité ?",
+      "answers": ["produire", "produire du contenu", "production", "produit"],
+      "source": "https://fr.wikipedia.org/wiki/Webdocumentaire"
+    },
+    {
+      "id": "wr-035",
+      "difficulty": 3,
+      "prompt": "Quel webdoc combine plusieurs types d'interactivité ?",
+      "answers": ["Correspondances", "correspondances", "Correspondance"],
+      "source": "https://fr.wikipedia.org/wiki/Webdocumentaire"
+    },
+    {
+      "id": "wr-036",
+      "difficulty": 3,
+      "prompt": "Qui pointe que l'interactivité et le récit sont durs à concilier ?",
+      "answers": ["Antoine Viviani", "Viviani", "A. Viviani"],
+      "source": "https://fr.wikipedia.org/wiki/Webdocumentaire"
+    },
+    {
+      "id": "wr-037",
+      "difficulty": 2,
+      "prompt": "Selon Viviani, le risque est une suite de modules sans… ?",
+      "answers": ["cohérence", "coherence", "la cohérence"],
+      "source": "https://fr.wikipedia.org/wiki/Webdocumentaire"
+    },
+    {
+      "id": "wr-038",
+      "difficulty": 2,
+      "prompt": "Pour l'éviter, il faut soigner le… entre les médias ?",
+      "answers": ["dialogue", "le dialogue", "dialogues", "les dialogues"],
+      "source": "https://fr.wikipedia.org/wiki/Webdocumentaire"
+    },
+    {
+      "id": "wr-039",
+      "difficulty": 2,
+      "prompt": "En journalisme, la porte d'entrée choisie sur un sujet, c'est l'… ?",
+      "answers": ["angle", "l'angle", "un angle", "angles"],
+      "source": "https://fr.wikipedia.org/wiki/Webdocumentaire"
+    },
+    {
+      "id": "wr-040",
+      "difficulty": 1,
+      "prompt": "Méthode de réponse : la définition du cours, l'expliquer avec ses mots, puis un… ?",
+      "answers": ["exemple", "un exemple", "l'exemple", "exemples"],
+      "source": "https://fr.wikipedia.org/wiki/Webdocumentaire"
+    },
+    {
+      "id": "wr-041",
+      "difficulty": 1,
+      "prompt": "Quel est le titre de notre webdoc ?",
+      "answers": [
+        "Bloquer pour être entendus",
+        "Bloquer pour être entendus ?",
+        "Bloquer pour etre entendus",
+        "bloquer pour être entendus"
+      ],
+      "source": "https://fr.wikipedia.org/wiki/Webdocumentaire"
+    },
+    {
+      "id": "wr-042",
+      "difficulty": 2,
+      "prompt": "Problématique : les revendications des lycéens qui bloquent leur lycée reflètent-elles la réalité de… ?",
+      "answers": ["l'école", "école", "l'ecole", "ecole", "une école"],
+      "source": "https://fr.wikipedia.org/wiki/Webdocumentaire"
+    },
+    {
+      "id": "wr-043",
+      "difficulty": 1,
+      "prompt": "Dans quel département se passe la mobilisation lycéenne de notre webdoc ?",
+      "answers": ["Aube", "l'Aube", "l'aube", "aube", "département de l'Aube", "l'Aube (10)"],
+      "source": "https://fr.wikipedia.org/wiki/Webdocumentaire"
+    },
+    {
+      "id": "wr-044",
+      "difficulty": 2,
+      "prompt": "Les 2 branches de notre webdoc : « Ce qu'ils disent » et « Ce que disent… » ?",
+      "answers": ["les faits", "faits", "le fait", "fait", "ce que disent les faits"],
+      "source": "https://fr.wikipedia.org/wiki/Webdocumentaire"
+    },
+    {
+      "id": "wr-045",
+      "difficulty": 2,
+      "prompt": "Quel bouton sert de pont entre nos deux branches ?",
+      "answers": ["Vérifier", "verifier", "le bouton Vérifier", "bouton vérifier"],
+      "source": "https://fr.wikipedia.org/wiki/Webdocumentaire"
+    },
+    {
+      "id": "wr-046",
+      "difficulty": 1,
+      "prompt": "Notre webdoc s'inscrit dans le thème « être… » ?",
+      "answers": ["jeune", "être jeune", "etre jeune", "jeunes"],
+      "source": "https://fr.wikipedia.org/wiki/Webdocumentaire"
+    },
+    {
+      "id": "wr-047",
+      "difficulty": 2,
+      "prompt": "Vidéos d'angle : « Pourquoi on… » ?",
+      "answers": ["bloque", "pourquoi on bloque", "on bloque"],
+      "source": "https://fr.wikipedia.org/wiki/Webdocumentaire"
+    },
+    {
+      "id": "wr-048",
+      "difficulty": 2,
+      "prompt": "Avec notre interactivité « accéder », l'utilisateur devient un… ?",
+      "answers": ["enquêteur", "enquêteuse", "enqueteur", "un enquêteur", "l'enquêteur"],
+      "source": "https://fr.wikipedia.org/wiki/Webdocumentaire"
+    },
+    {
+      "id": "wr-049",
+      "difficulty": 1,
+      "prompt": "À quel pronom rédige-t-on la note d'intention ?",
+      "answers": ["nous", "le nous", "pronom nous", "« nous »"],
+      "source": "https://fr.wikipedia.org/wiki/Webdocumentaire"
+    },
+    {
+      "id": "wr-050",
+      "difficulty": 2,
+      "prompt": "Notre typographie est inspirée des… des blocus ?",
+      "answers": [
+        "pancartes",
+        "banderoles",
+        "pancartes et banderoles",
+        "les pancartes",
+        "les banderoles",
+        "pancarte",
+        "banderole",
+        "banderoles et pancartes"
+      ],
+      "source": "https://fr.wikipedia.org/wiki/Webdocumentaire"
+    },
+    {
+      "id": "wr-051",
+      "difficulty": 1,
+      "prompt": "Quelle rubrique rassemble toutes nos références ?",
+      "answers": ["Sources", "rubrique Sources", "les sources", "source", "la rubrique Sources"],
+      "source": "https://fr.wikipedia.org/wiki/Webdocumentaire"
+    },
+    {
+      "id": "wr-052",
+      "difficulty": 3,
+      "prompt": "Anne-Laure Perrone représente quelle association ?",
+      "answers": ["PEP", "PEP Troyes", "les PEP", "association PEP", "pep"],
+      "source": "https://fr.wikipedia.org/wiki/Webdocumentaire"
+    },
+    {
+      "id": "wr-053",
+      "difficulty": 3,
+      "prompt": "Philémon Jouglet-Marcus représente quel syndicat lycéen ?",
+      "answers": [
+        "USL",
+        "Union syndicale lycéenne",
+        "l'USL",
+        "l'Union syndicale lycéenne",
+        "union syndicale lyceenne"
+      ],
+      "source": "https://fr.wikipedia.org/wiki/Webdocumentaire"
+    },
+    {
+      "id": "wr-054",
+      "difficulty": 1,
+      "prompt": "Pour un témoin mineur, il faut l'autorisation écrite des… ?",
+      "answers": ["parents", "les parents", "parent", "ses parents", "représentants légaux"],
+      "source": "https://fr.wikipedia.org/wiki/Webdocumentaire"
+    },
+    {
+      "id": "wr-055",
+      "difficulty": 3,
+      "prompt": "Dans un scénario de webdoc, quel document décrit chaque module en détail ?",
+      "answers": ["séquencier", "un séquencier", "le séquencier", "sequencier", "séquenciers"],
+      "source": "https://fr.wikipedia.org/wiki/Webdocumentaire"
+    },
+    {
+      "id": "wr-056",
+      "difficulty": 3,
+      "prompt": "Écrire le scénario avant l'enquête fait risquer quel biais ?",
+      "answers": [
+        "confirmation",
+        "biais de confirmation",
+        "le biais de confirmation",
+        "un biais de confirmation"
+      ],
+      "source": "https://fr.wikipedia.org/wiki/Webdocumentaire"
+    },
+    {
+      "id": "wr-057",
+      "difficulty": 3,
+      "prompt": "Quel outil de scénario interactif est cité dans la méthodo ?",
+      "answers": ["Twine", "twine", "l'outil Twine"],
+      "source": "https://fr.wikipedia.org/wiki/Webdocumentaire"
+    }
+  ]
+}

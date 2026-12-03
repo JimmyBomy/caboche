@@ -75,6 +75,7 @@ const THEMES = [
   'marques',
   'mode',
   'ardennes',
+  'wr308d',
 ];
 const isHost = () => snapshot && snapshot.hostId === myId;
 
@@ -403,8 +404,8 @@ $('themes').addEventListener('click', (e) => {
   if (current.has(theme)) current.delete(theme);
   else current.add(theme);
   // Tout cocher revient à « tous les thèmes ».
-  const available = THEMES.filter((th) => catalog.themes[th]);
-  const themes = current.size === available.length ? [] : [...current];
+  const available = THEMES.filter((th) => catalog.themes[th] && th !== 'wr308d');
+  const themes = !current.has('wr308d') && current.size === available.length ? [] : [...current];
   pushSettings({ themes });
 });
 
