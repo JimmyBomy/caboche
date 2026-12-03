@@ -172,3 +172,23 @@ describe('images', () => {
     }
   });
 });
+
+describe('thème de révision wr308d', () => {
+  it('ne sort jamais dans « Tous les thèmes », seulement si on le coche', () => {
+    const tous = drawQuestions(
+      bank,
+      { timeSec: 15, difficulty: 'melange' as const, rounds: 30, themes: [] },
+      new Map(),
+      7,
+    );
+    expect(tous.some((q) => q.theme === 'wr308d')).toBe(false);
+    const seul = drawQuestions(
+      bank,
+      { timeSec: 15, difficulty: 'melange' as const, rounds: 10, themes: ['wr308d'] },
+      new Map(),
+      7,
+    );
+    expect(seul.length).toBe(10);
+    expect(seul.every((q) => q.theme === 'wr308d')).toBe(true);
+  });
+});

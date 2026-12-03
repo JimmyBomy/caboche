@@ -34,8 +34,12 @@ export const THEMES = [
   'mode',
   'pays',
   'regions',
+  'wr308d',
 ] as const;
 export type Theme = (typeof THEMES)[number];
+
+/** Thèmes de révision : jamais tirés dans « Tous les thèmes », seulement si l'hôte les coche. */
+export const HORS_TIRAGE_GENERAL: ReadonlySet<Theme> = new Set<Theme>(['wr308d']);
 
 export const DIFFICULTIES = [1, 2, 3] as const;
 

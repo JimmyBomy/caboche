@@ -47,6 +47,10 @@ export const THEME_LOOK = {
     color: '#ff9fc0',
     icon: '<path d="M12 3a9 9 0 1 0 0 18c1.4 0 2-1 2-2s-1-1.5-1-2.5 1-1.5 2-1.5h2a4 4 0 0 0 4-4c0-4.4-4-8-9-8z"/><circle cx="7.5" cy="11" r="1"/><circle cx="10.5" cy="7" r="1"/><circle cx="15.5" cy="8" r="1"/>',
   },
+  wr308d: {
+    color: '#7fd1d8',
+    icon: '<rect x="3" y="4" width="18" height="14" rx="2"/><path d="M10 8.5l5 2.5-5 2.5zM8 21h8"/>',
+  },
   ardennes: {
     color: '#8fcf8f',
     icon: '<path d="M12 3l5.5 7H15l4 6H5l4-6H6.5z"/><path d="M12 16v5"/>',
