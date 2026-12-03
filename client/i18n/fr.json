@@ -169,6 +169,7 @@
   "error.muted": "L'hôte t'a coupé le chat.",
   "error.chat_empty": "Ton message est vide.",
   "error.chat_too_fast": "Doucement, un message à la fois.",
+  "error.too_many_attempts": "Trop d'essais de codes. Attends une minute avant de réessayer.",
   "error.chat_spoiler": "Pas de réponse dans le chat pendant la question.",
   "game.guessHidden": "réponse cachée",
   "game.guessClose": "Presque !",

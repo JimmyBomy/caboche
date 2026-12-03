@@ -948,7 +948,8 @@ async function join(profile) {
       resyncTimer = setTimeout(reconnect, 1500);
       return;
     }
-    if (response.error !== 'network') saveToken(code, null);
+    if (response.error !== 'network' && response.error !== 'too_many_attempts')
+      saveToken(code, null);
     setLink('ok');
     fail(response.error);
     return;

@@ -20,7 +20,7 @@ afterEach(async () => {
 describe('salons en direct', () => {
   it('crée un salon et y entre comme hôte', async () => {
     const { code, joined } = await createAndEnter(t, 'Alice');
-    expect(code).toMatch(/^[A-HJKMNP-Z]{4}$/);
+    expect(code).toMatch(/^[A-HJKMNP-Z]{6}$/);
     expect(joined.ok).toBe(true);
     expect(joined.snapshot.players).toHaveLength(1);
     expect(joined.snapshot.players[0]).toMatchObject({

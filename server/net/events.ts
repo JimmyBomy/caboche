@@ -84,6 +84,7 @@ export type ErrorCode =
   | 'muted'
   | 'chat_empty'
   | 'chat_too_fast'
-  | 'chat_spoiler';
+  | 'chat_spoiler'
+  | 'too_many_attempts';
 
 export type Ack<T> = (response: ({ ok: true } & T) | { ok: false; error: ErrorCode }) => void;

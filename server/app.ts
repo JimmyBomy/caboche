@@ -14,6 +14,7 @@ import type { EclairQuestion } from './questions/schema.js';
 import { SuggestionStore } from './suggestions/store.js';
 import { registerSuggestionRoutes } from './suggestions/routes.js';
 import { StatsStore } from './stats/store.js';
+import { AttemptLimiter, clientIp } from './net/rateLimit.js';
 import { SeenStore } from './rooms/seenStore.js';
 import { registerStatsRoutes } from './stats/routes.js';
 
@@ -69,6 +70,11 @@ export function createCabocheServer(
   app.disable('x-powered-by');
   app.use(securityHeaders);
 
+  // Essais de codes de salon : au plus 20 vérifications par minute et par adresse.
+  const lookups = new AttemptLimiter(20, 60_000);
+  const sweeper = setInterval(() => lookups.sweep(), 5 * 60_000);
+  sweeper.unref();
+
   const httpServer = createServer(app);
   const io = new Server(httpServer, {
     maxHttpBufferSize: config.maxPacketBytes,
@@ -89,6 +95,11 @@ export function createCabocheServer(
   const dir = clientDir();
 
   app.get('/api/rooms/:code', (req, res) => {
+    res.setHeader('Cache-Control', 'no-store');
+    if (!lookups.hit(clientIp(req))) {
+      res.status(429).json({ exists: false, error: 'too_many_attempts' });
+      return;
+    }
     const code = req.params.code.toUpperCase();
     const room = CODE_PATTERN.test(code) ? manager.get(code) : undefined;
     if (!room) {
@@ -143,6 +154,7 @@ export function createCabocheServer(
     stats,
     close: async () => {
       manager.destroyAll();
+      clearInterval(sweeper);
       await io.close();
     },
   };

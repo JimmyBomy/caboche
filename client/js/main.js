@@ -6,7 +6,7 @@ import { loadPlayerId, loadProfile, saveProfile, saveToken } from './profile.js'
 import { avatarElement } from './avatar.js';
 import { themeColor, themeIcon } from './themes.js';
 
-const CODE_PATTERN = /^[ABCDEFGHJKMNPQRSTUVWXYZ]{4}$/;
+const CODE_PATTERN = /^[ABCDEFGHJKMNPQRSTUVWXYZ]{4}$|^[ABCDEFGHJKMNPQRSTUVWXYZ]{6}$/;
 
 const $ = (id) => document.getElementById(id);
 const nicknameInput = $('nickname');
@@ -100,7 +100,7 @@ async function goToRoom(code) {
   try {
     const res = await fetch(`/api/rooms/${code}`);
     if (!res.ok) {
-      showError('room_not_found');
+      showError(res.status === 429 ? 'too_many_attempts' : 'room_not_found');
       return;
     }
   } catch {
